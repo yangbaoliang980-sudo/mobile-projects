@@ -245,9 +245,20 @@ function start({ directory, port = Protocol.PORT, host = '0.0.0.0', appFile = pa
     throw Error('未知的整库补传操作。');
   }
   const installedDesktop = fs.existsSync(appFile);
-  const currentAddresses = () => [...new Set(Object.entries(os.networkInterfaces())
-    .sort(([a],[b]) => Number(/WLAN|Wi-Fi|以太网|Ethernet/i.test(b)) - Number(/WLAN|Wi-Fi|以太网|Ethernet/i.test(a)))
-    .flatMap(([,list])=>list||[]).filter(item => item.family === 'IPv4' && Protocol.privateIPv4(item.address)).map(item => item.address))];
+  const preferredAdapter = name => /WLAN|Wi-Fi|以太网|Ethernet|USB|RNDIS/i.test(name);
+  function currentAdapters() {
+    const entries = Object.entries(os.networkInterfaces())
+      .sort(([a], [b]) => Number(preferredAdapter(b)) - Number(preferredAdapter(a)))
+      .flatMap(([name, list]) => (list || [])
+        .filter(item => item.family === 'IPv4' && Protocol.privateIPv4(item.address))
+        .map(item => ({ name, address: item.address })));
+    const byAddress = new Map();
+    for (const adapter of entries) {
+      if (!byAddress.has(adapter.address)) byAddress.set(adapter.address, adapter);
+    }
+    return [...byAddress.values()];
+  }
+  const currentAddresses = () => currentAdapters().map(item => item.address);
 
   const server = http.createServer(async (request, response) => {
     const remote = (request.socket.remoteAddress || '').replace(/^::ffff:/, '');
@@ -316,10 +327,17 @@ function start({ directory, port = Protocol.PORT, host = '0.0.0.0', appFile = pa
       return;
     }
     if (request.method === 'GET' && requestPath === '/v1/local-setup') {
-      if (!localHost || request.headers['sec-fetch-site'] !== 'same-origin' || (origin && origin !== localOrigin)) return json(response,403,{error:'仅知径本机页面可读取配对设置'});
-      const addresses=currentAddresses();
-      if (!addresses.length) return json(response,503,{error:'未检测到电脑的局域网 IPv4 地址。'});
-      return json(response,200,{code:Protocol.pairCode(addresses[0],actualPort,credentials.id,key)});
+      if (!localPage) return json(response,403,{error:'仅知径本机页面可读取配对设置'});
+      const adapters = currentAdapters();
+      if (!adapters.length) return json(response,503,{error:'未检测到电脑的局域网 IPv4 地址。'});
+      const address = new URL(request.url,localOrigin).searchParams.get('address');
+      if (address !== null && !adapters.some(item => item.address === address)) {
+        return json(response,400,{error:'该网络已断开，请重开同步面板后选择当前连接。'});
+      }
+      return json(response,200,{
+        code:Protocol.pairCode(address ?? adapters[0].address,actualPort,credentials.id,key),
+        adapters,
+      });
     }
     if (request.method === 'GET' && request.url === '/health' && isLoopback) {
       const waiting = Object.values(db).filter(item => item.status === SENT).length;

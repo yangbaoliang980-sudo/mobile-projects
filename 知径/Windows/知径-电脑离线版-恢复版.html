@@ -955,6 +955,7 @@ dialog.jot-confirm{width:min(510px,calc(100vw - 28px))}
   <button type="button" id="lanSyncDesktopLibrary" class="button button-primary" hidden>打开电脑版同步入口并复制旧笔记</button>
   <button type="button" id="lanSyncDesktopNotes" class="button button-outline" hidden>查看我的笔记</button>
   <button type="button" id="lanSyncReadInbox" class="button button-outline" hidden>查看收到的随记</button>
+  <label id="lanSyncAdapterLabel" class="field-label" hidden>电脑连接<select id="lanSyncAdapter"><option value="">自动选择</option></select></label>
   <button type="button" id="lanSyncCopyPair" class="button button-outline" hidden>复制手机配对码</button>
   <button type="button" id="lanSyncShowQr" class="button button-primary" hidden>iPhone 扫码配对</button>
   <section id="lanSyncQr" class="lan-qr" hidden aria-label="iPhone 配对二维码">
@@ -5372,7 +5373,25 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
       root.addEventListener('pagehide', () => { clearInterval(autoTimer); clearTimeout(followup); }, { once: true });
     }
 
+    async function refreshPairAdapters(){
+      if(!localDesktop)return;
+      const picker=$('lanSyncAdapter'), label=$('lanSyncAdapterLabel');
+      label.hidden=true;
+      picker.replaceChildren(new Option('自动选择',''));
+      try{
+        const response=await fetch('/v1/local-setup',{cache:'no-store',credentials:'omit',redirect:'error',signal:AbortSignal.timeout(5000)});
+        if(!response.ok)return;
+        const {adapters}=await response.json();
+        if(!Array.isArray(adapters)||!adapters.length)return;
+        for(const adapter of adapters)picker.add(new Option(adapter.name+' · '+adapter.address,adapter.address));
+        const preference=localStorage.getItem('zhijing-lan-address');
+        if(adapters.some(item=>item.address===preference))picker.value=preference;
+        picker.onchange=()=>localStorage.setItem('zhijing-lan-address',picker.value);
+        label.hidden=false;
+      }catch{ /* The copy action reports a connection error when needed. */ }
+    }
     $('lanSyncTop').onclick = () => {
+      void refreshPairAdapters();
       $('lanSyncSettings').open = !pair;
       if (!Native && !localDesktop && $('lanSyncGuide')) $('lanSyncGuide').open = true;
       render();
@@ -5407,7 +5426,9 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
     const copyPair=$('lanSyncCopyPair');
     if (copyPair) copyPair.onclick=async()=>{
       try {
-        const response=await fetch('/v1/local-setup',{cache:'no-store',credentials:'omit',redirect:'error',signal:AbortSignal.timeout(5000)});
+        const address=$('lanSyncAdapter').value;
+        const url=address?'/v1/local-setup?address='+encodeURIComponent(address):'/v1/local-setup';
+        const response=await fetch(url,{cache:'no-store',credentials:'omit',redirect:'error',signal:AbortSignal.timeout(5000)});
         const value=await response.json();
         if(!response.ok)throw Error(value.error||'无法读取电脑当前的配对码。');
         P.parsePair(value.code);

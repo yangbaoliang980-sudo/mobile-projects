@@ -7,7 +7,11 @@ const test=require('node:test');
 const P=require('../src/sync/protocol.js');
 const {start}=require('../src/sync/server.cjs');
 
-test('本机网页版隔离、双向存储确认和两部手机各自接收',async()=>{
+test('本机网页版隔离、网卡配对、双向存储确认和两部手机各自接收',async t=>{
+  const wifi = { family: 'IPv4', address: '192.168.3.42' };
+  const usb = { family: 'IPv4', address: '192.168.42.10' };
+  const interfaces = { WLAN: [wifi], 'USB Ethernet': [usb] };
+  t.mock.method(os, 'networkInterfaces', () => interfaces);
   const temp=await fs.realpath(os.tmpdir());
   const folder=await fs.mkdtemp(path.join(temp,'zhijing-bidi-'));
   const directory=path.join(folder,'receiver');
@@ -38,9 +42,18 @@ test('本机网页版隔离、双向存储确认和两部手机各自接收',asy
     assert.match(await page.text(),/知径测试页面/);
     assert.equal(page.headers.get('x-frame-options'),'DENY');
     assert.equal((await fetch(url()+'/v1/local-setup')).status,403);
-    const local=await fetch(url()+'/v1/local-setup',{headers:{'Sec-Fetch-Site':'same-origin',Origin:url()}});
-    if(relay.addresses.length)assert.equal(P.parsePair((await local.json()).code).server,pair.server);
-    else assert.equal(local.status,503);
+    const localHeaders={'Sec-Fetch-Site':'same-origin',Origin:url()};
+    const local=await fetch(url()+'/v1/local-setup',{headers:localHeaders});
+    const {code,adapters}=await local.json();
+    assert.equal(P.parsePair(code).host,wifi.address);
+    assert.deepEqual(adapters,[{name:'WLAN',address:wifi.address},{name:'USB Ethernet',address:usb.address}]);
+    const usbSetup=url()+'/v1/local-setup?address='+usb.address;
+    const response=await fetch(usbSetup,{headers:localHeaders});
+    const usbPair=P.parsePair((await response.json()).code);
+    assert.equal(usbPair.host,usb.address);
+    assert.equal(usbPair.server,pair.server);
+    delete interfaces['USB Ethernet'];
+    assert.equal((await fetch(usbSetup,{headers:localHeaders})).status,400);
     assert.equal((await fetch(url()+'/v1/local-setup',{headers:{'Sec-Fetch-Site':'same-origin',Origin:'http://example.com'}})).status,403);
     const old=await fromDesktop({},'null');
     assert.match(old.error,/电脑版同步入口/);
