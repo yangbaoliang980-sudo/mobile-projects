@@ -13,6 +13,7 @@ import android.graphics.Path;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.RippleDrawable;
+import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.provider.Settings;
@@ -60,6 +61,7 @@ public final class MainActivity extends Activity {
     private TextView promptMode;
     private TextView generate;
     private TextView xAuto;
+    private final Runnable refreshXAuto = this::updateXAutoStatus;
     private boolean selecting;
     private final Set<String> selectedIds = new HashSet<>();
     private final Map<String, CheckBox> entryChecks = new HashMap<>();
@@ -107,10 +109,22 @@ public final class MainActivity extends Activity {
     }
 
     @Override
+    protected void onStart() {
+        super.onStart();
+        XCopyService.addConnectionListener(refreshXAuto);
+    }
+
+    @Override
     protected void onResume() {
         super.onResume();
         refreshQueue(false);
-        xAuto.setText(XCopyService.isEnabled(this) ? "X 自动采词 · 开" : "X 自动采词");
+        updateXAutoStatus();
+    }
+
+    @Override
+    protected void onStop() {
+        XCopyService.removeConnectionListener(refreshXAuto);
+        super.onStop();
     }
 
     @Override
@@ -182,14 +196,37 @@ public final class MainActivity extends Activity {
         }
     }
 
+    private void updateXAutoStatus() {
+        switch (XCopyService.status(this)) {
+            case CONNECTED: xAuto.setText("X 自动采词 · 开"); break;
+            case WAITING: xAuto.setText("X 自动采词 · 待连接"); break;
+            default: xAuto.setText("X 自动采词 · 关"); break;
+        }
+    }
+
     private void showXAutoSettings() {
-        boolean enabled = XCopyService.isEnabled(this);
+        String statusMessage;
+        switch (XCopyService.status(this)) {
+            case CONNECTED:
+                statusMessage = "采词服务已连接。";
+                break;
+            case WAITING:
+                statusMessage = "系统开关已开启，采词服务正在等待连接。若一直未连接，请在系统设置里关闭后再打开本服务。";
+                break;
+            default:
+                statusMessage = "采词服务已关闭。请在无障碍设置里进入「" + getString(R.string.x_auto_name)
+                        + "」，打开页面顶部的「使用」开关。";
+                break;
+        }
         AlertDialog dialog = new AlertDialog.Builder(this)
                 .setTitle("X 自动采词")
-                .setMessage((enabled ? "已开启。" : "开启后可自动记录。")
-                        + "在 X 长按选中文字并点「复制」，刚复制的文字会存入本机单词待办。"
-                        + "此功能只处理 X 的选词复制。可在系统无障碍设置随时关闭。")
+                .setMessage(statusMessage
+                        + "\n\n在 X 长按选中文字并点「复制」，文字会存入本机单词待办。"
+                        + "\n\n小米或红米手机可在应用信息里将本应用的「省电策略」设为「无限制」。"
+                        + "若在最近任务上划清理应用后失效，请回到无障碍设置重新开启服务。")
                 .setNegativeButton("关闭弹窗", null)
+                .setNeutralButton("应用信息", (ignored, which) -> startActivity(
+                        new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getPackageName()))))
                 .setPositiveButton("打开无障碍设置", (ignored, which) ->
                         startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)))
                 .create();

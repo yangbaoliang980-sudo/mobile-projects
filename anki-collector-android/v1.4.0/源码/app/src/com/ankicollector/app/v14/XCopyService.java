@@ -1,12 +1,12 @@
 package com.ankicollector.app.v14;
 
 import android.accessibilityservice.AccessibilityService;
-import android.accessibilityservice.AccessibilityServiceInfo;
 import android.content.ClipData;
 import android.content.ClipDescription;
 import android.content.ClipboardManager;
 import android.content.ComponentName;
 import android.content.Context;
+import android.content.Intent;
 import android.graphics.Color;
 import android.graphics.PixelFormat;
 import android.graphics.drawable.GradientDrawable;
@@ -14,22 +14,28 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.PersistableBundle;
 import android.os.SystemClock;
+import android.provider.Settings;
 import android.view.Gravity;
 import android.view.View;
 import android.view.WindowManager;
 import android.view.accessibility.AccessibilityEvent;
-import android.view.accessibility.AccessibilityManager;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import java.util.HashSet;
 import java.util.Locale;
+import java.util.Set;
 
 public final class XCopyService extends AccessibilityService {
+    enum Status { DISABLED, WAITING, CONNECTED }
+
     private static final String X_PACKAGE = "com.twitter.android";
     private static final int COPY_EVENT_MAX_AGE_MS = 1000;
     private static final int COPY_TIMESTAMP_TOLERANCE_MS = 350;
     private static final int READ_TIMEOUT_MS = 1200;
+    private static final Set<Runnable> connectionListeners = new HashSet<>();
+    private static boolean connected;
 
     private final Handler handler = new Handler(Looper.getMainLooper());
     private final Runnable readClipboard = this::readFreshCopy;
@@ -43,21 +49,41 @@ public final class XCopyService extends AccessibilityService {
     private TextView banner;
     private WindowManager.LayoutParams bannerParams;
 
-    static boolean isEnabled(Context context) {
-        AccessibilityManager manager = context.getSystemService(AccessibilityManager.class);
-        if (manager == null) return false;
-        ComponentName component = new ComponentName(context, XCopyService.class);
-        for (AccessibilityServiceInfo info : manager.getEnabledAccessibilityServiceList(
-                AccessibilityServiceInfo.FEEDBACK_ALL_MASK)) {
-            if (component.equals(ComponentName.unflattenFromString(info.getId()))) return true;
+    static Status status(Context context) {
+        if (Settings.Secure.getInt(context.getContentResolver(), Settings.Secure.ACCESSIBILITY_ENABLED, 0) == 0) {
+            return Status.DISABLED;
         }
-        return false;
+        String enabled = Settings.Secure.getString(context.getContentResolver(),
+                Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES);
+        if (enabled == null) return Status.DISABLED;
+        ComponentName component = new ComponentName(context, XCopyService.class);
+        for (String service : enabled.split(":")) {
+            if (component.equals(ComponentName.unflattenFromString(service))) {
+                return connected ? Status.CONNECTED : Status.WAITING;
+            }
+        }
+        return Status.DISABLED;
+    }
+
+    static void addConnectionListener(Runnable listener) {
+        connectionListeners.add(listener);
+    }
+
+    static void removeConnectionListener(Runnable listener) {
+        connectionListeners.remove(listener);
+    }
+
+    private static void setConnected(boolean active) {
+        if (connected == active) return;
+        connected = active;
+        for (Runnable listener : connectionListeners) listener.run();
     }
 
     @Override protected void onServiceConnected() {
         windows = getSystemService(WindowManager.class);
         clipboard = getSystemService(ClipboardManager.class);
         store = new CollectorStore(this);
+        setConnected(windows != null && clipboard != null);
     }
 
     @Override public void onAccessibilityEvent(AccessibilityEvent event) {
@@ -199,7 +225,14 @@ public final class XCopyService extends AccessibilityService {
         clearBanner();
     }
 
+    @Override public boolean onUnbind(Intent intent) {
+        setConnected(false);
+        onInterrupt();
+        return super.onUnbind(intent);
+    }
+
     @Override public void onDestroy() {
+        setConnected(false);
         clearBanner();
         super.onDestroy();
     }
