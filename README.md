@@ -9,7 +9,7 @@
 | 言灵旅团 | [APK 0.3.15][yanling-android] | [Windows 便携版 ZIP][yanling-windows] | [言灵旅团](./言灵旅团/) |
 | Anki 采词 | [APK 1.3.3][anki-android] | Android 专用应用 | [Anki 采词](./anki-collector-android/) |
 
-下载前请用已获得仓库访问权限的 GitHub 账号登录。[查看全部安装包和发布说明][release]
+安装包可直接下载，无需登录 GitHub。[查看全部安装包和发布说明][release]
 
 [phone-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/PhoneText-Android.apk
 [phone-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/PhoneText-Windows.zip
