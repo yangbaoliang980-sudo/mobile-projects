@@ -1,8 +1,7 @@
 # 知径
 
-| 文件 | 版本与来源 |
-| --- | --- |
-| [电脑版离线 HTML](./电脑版/知径-电脑离线版-恢复版.html) | 基于 Android 1.10.6 中的同源页面及 2026-12-03 的电脑版发布改动恢复。已通过断网打开、Markdown 导入、搜索和详解折叠验证。恢复文件的 SHA-256 与当时的电脑版发布记录有差异。 |
-| [Android APK](./Android/知径-Android离线版-1.10.6.apk) | 红米 K60 上取回的原版 1.10.6，应用包名为 `app.zhijing.offline`，版本代码为 `11006`，APK 签名校验通过。 |
+- [Android 原版 APK 1.10.6](https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/Zhijing-Android-1.10.6.apk)
+- [Windows 离线页面恢复版 ZIP](./Windows/)
+- [iPhone 版本状态](./iOS/)
 
-将 HTML 下载到本地，用浏览器打开即可使用。
+[下载安装与导入第一篇笔记](../使用指南.md#知径)

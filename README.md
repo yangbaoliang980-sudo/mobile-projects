@@ -1,8 +1,21 @@
-# 手机项目合集
+# 手机与电脑项目合集
 
-| 项目 | 平台 | 内容 |
-| --- | --- | --- |
-| [手机传文字](./手机传文字/) | Android、Windows | 在局域网内把手机上的文字发送到电脑。[使用与构建说明](./手机传文字/使用说明.md) |
-| [言灵旅团·学习成长体验版](./言灵旅团/) | Android、iOS 探索 | Android 0.3.15 的 Unity 工程、离线后端、移动端构建脚本和同步服务源码，以及 iOS 探针。 |
-| [Anki 采词](./anki-collector-android/) | Android | 分类收录词句、管理待办和按提示词生成学习材料。含已恢复并验证的 v1.3.3 源码和原版 APK。 |
-| [知径](./知径/) | Windows、Android | 2026-12-03 电脑版离线页面的恢复版，以及同批 Android 1.10.6 原版安装包。 |
+从下表选择项目和设备。Android 链接下载 APK，Windows 链接下载完整 ZIP。第一次使用时，请先看[中文使用指南](./使用指南.md)。
+
+| 项目 | Android 安装包 | Windows 整包 | 项目目录 |
+| --- | --- | --- | --- |
+| 手机传文字 | [APK 2.0.1][phone-android] | [Windows ZIP][phone-windows] | [手机传文字](./手机传文字/) |
+| 知径 | [APK 1.10.6][zhijing-android] | [离线页面恢复版 ZIP][zhijing-windows] | [知径](./知径/) |
+| 言灵旅团 | [APK 0.3.15][yanling-android] | [Windows 便携版 ZIP][yanling-windows] | [言灵旅团](./言灵旅团/) |
+| Anki 采词 | [APK 1.3.3][anki-android] | Android 专用应用 | [Anki 采词](./anki-collector-android/) |
+
+下载前请用已获得仓库访问权限的 GitHub 账号登录。[查看全部安装包和发布说明][release]
+
+[phone-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/PhoneText-Android.apk
+[phone-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/PhoneText-Windows.zip
+[zhijing-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/Zhijing-Android-1.10.6.apk
+[zhijing-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/Zhijing-Windows-20261203-Recovered.zip
+[yanling-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/YanlingBrigade-Android-0.3.15.apk
+[yanling-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/YanlingBrigade-Windows-20261202-230324.zip
+[anki-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/AnkiCollector-Android-1.3.3.apk
+[release]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/tag/downloads-2026-12-07
