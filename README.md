@@ -2,12 +2,12 @@
 
 从下表选择项目和设备。Android 链接下载 APK，Windows 链接下载完整 ZIP。第一次使用时，请先看[中文使用指南](./使用指南.md)。
 
-| 项目 | Android 安装包 | Windows 整包 | 项目目录 |
-| --- | --- | --- | --- |
-| 手机传文字 | [APK 2.0.1][phone-android] | [Windows ZIP][phone-windows] | [手机传文字](./手机传文字/) |
-| 知径 | [APK 1.10.6][zhijing-android] | [离线页面恢复版 ZIP][zhijing-windows] | [知径](./知径/) |
-| 言灵旅团 | [APK 0.3.15][yanling-android] | [Windows 便携版 ZIP][yanling-windows] | [言灵旅团](./言灵旅团/) |
-| Anki 采词 | [APK 1.3.3][anki-android] | Android 专用应用 | [Anki 采词](./anki-collector-android/) |
+| 项目 | 主要用途 | Android 安装包 | Windows 整包 | 中文手册 |
+| --- | --- | --- | --- | --- |
+| [手机传文字](./手机传文字/) | 把手机文字发送到电脑 | [APK 2.0.1][phone-android] | [Windows ZIP][phone-windows] | [配对与发送](./手机传文字/使用手册.md) |
+| [知径](./知径/) | 导入、整理和检索 Markdown 笔记 | [APK 1.10.6][zhijing-android] | [离线页面恢复版 ZIP][zhijing-windows] | [记笔记与查笔记](./知径/使用手册.md) |
+| [言灵旅团](./言灵旅团/) | 在角色冒险和战斗中复习词卡 | [APK 0.3.15][yanling-android] | [Windows 便携版 ZIP][yanling-windows] | [冒险、复习与存档](./言灵旅团/使用手册.md) |
+| [Anki 采词](./anki-collector-android/) | 把生词和句子分类收录为学习待办 | [APK 1.3.3][anki-android] | Android 专用应用 | [采词与整理](./anki-collector-android/使用手册.md) |
 
 安装包可直接下载，无需登录 GitHub。[查看全部安装包和发布说明][release]
 
