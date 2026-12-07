@@ -1,5 +1,10 @@
 # Anki 采词
 
-[下载 Android 原版 APK 1.3.3](https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/AnkiCollector-Android-1.3.3.apk)
+收集单词、语法、短句和整句待办，按分类模板生成可以复制的制卡提示词。
 
-[使用手册 · 采词、分类和生成材料](./使用手册.md) · [源码与构建说明](./源码/)
+| 版本 | 安装包 | 手册和源码 |
+| --- | --- | --- |
+| **1.4.0 · 最新版** | [下载 Android 并存版](./v1.4.0/Android/AnkiCollector-1.4.0.apk?raw=1) | [操作手册](./v1.4.0/操作手册.md) · [开发手册](./v1.4.0/开发手册.md) · [源码](./v1.4.0/源码/) |
+| 1.3.3 | [下载 Android 原版](./v1.3.3/Android/AnkiCollector-1.3.3.apk?raw=1) | [操作手册](./v1.3.3/操作手册.md) · [开发手册](./v1.3.3/开发手册.md) · [源码](./v1.3.3/源码/) |
+
+1.4.0 在桌面显示为「Anki 采词 1.4」，能和 1.3.3 同时安装。两个版本各自保存待办和提示词，旧有内容在 1.3.3 中查看。

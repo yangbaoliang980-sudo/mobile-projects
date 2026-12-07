@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anki 采词 1.4</string>
+    <string name="capture_action">加入 Anki 1.4 待办</string>
+    <string name="x_auto_name">Anki 采词 1.4 · X 自动采词</string>
+    <string name="x_auto_description">在 X 的选词菜单中点「复制」后，把刚复制的文字保存到本机单词待办。</string>
+</resources>

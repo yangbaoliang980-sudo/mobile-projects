@@ -1,0 +1,6 @@
+.build/
+.android-qa/
+.qa-fixture/
+.signing/
+/AnkiCollector.apk
+/AnkiCollector.apk.idsig
