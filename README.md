@@ -5,7 +5,7 @@
 | 项目 | 主要用途 | Android 安装包 | Windows 整包 | 中文手册 |
 | --- | --- | --- | --- | --- |
 | [手机传文字](./手机传文字/) | 把手机文字发送到电脑 | [APK 2.0.1][phone-android] | [Windows ZIP][phone-windows] | [配对与发送](./手机传文字/使用手册.md) |
-| [知径](./知径/) | 导入、整理和检索 Markdown 笔记 | [APK 1.10.6][zhijing-android] | [离线页面恢复版 ZIP][zhijing-windows] | [记笔记与查笔记](./知径/使用手册.md) |
+| [知径](./知径/) | 整理、检索和跨设备同步 Markdown 笔记 | [APK 1.10.6][zhijing-android] | [局域网同步版 ZIP][zhijing-windows] | [笔记与双向同步](./知径/使用手册.md) |
 | [言灵旅团](./言灵旅团/) | 在角色冒险和战斗中复习词卡 | [APK 0.3.15][yanling-android] | [Windows 便携版 ZIP][yanling-windows] | [冒险、复习与存档](./言灵旅团/使用手册.md) |
 | [Anki 采词](./anki-collector-android/) | 把生词和句子分类收录为学习待办 | [APK 1.3.3][anki-android] | Android 专用应用 | [采词与整理](./anki-collector-android/使用手册.md) |
 
@@ -14,7 +14,7 @@
 [phone-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/PhoneText-Android.apk
 [phone-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/PhoneText-Windows.zip
 [zhijing-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/Zhijing-Android-1.10.6.apk
-[zhijing-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/Zhijing-Windows-20261203-Recovered.zip
+[zhijing-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/zhijing-windows-sync-1.10.6/Zhijing-Windows-LAN-Sync.zip
 [yanling-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/YanlingBrigade-Android-0.3.15.apk
 [yanling-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/YanlingBrigade-Windows-20261202-230324.zip
 [anki-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/AnkiCollector-Android-1.3.3.apk
