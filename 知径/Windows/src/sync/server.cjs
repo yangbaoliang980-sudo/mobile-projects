@@ -10,6 +10,7 @@ const Files = require('./files-server.cjs');
 const Direction = require('./direction.cjs');
 const IphoneRelease = require('./iphone-release.cjs');
 const IphonePairing = require('./iphone-pairing.cjs');
+const UsbDirect = require('./usb-direct.cjs');
 const { SENT, DELIVERED, ORGANIZED } = Protocol.STATUS;
 
 function save(file, value) {
@@ -260,7 +261,8 @@ function start({ directory, port = Protocol.PORT, host = '0.0.0.0', appFile = pa
   }
   const currentAddresses = () => currentAdapters().map(item => item.address);
 
-  const server = http.createServer(async (request, response) => {
+  const usbDirect = UsbDirect.create(dispatch);
+  async function dispatch(request, response) {
     const remote = (request.socket.remoteAddress || '').replace(/^::ffff:/, '');
     const isLoopback = remote === '127.0.0.1' || remote === '::1';
     const actualPort=server.address().port;
@@ -339,6 +341,15 @@ function start({ directory, port = Protocol.PORT, host = '0.0.0.0', appFile = pa
         adapters,
       });
     }
+    if (request.method === 'POST' && request.url === '/v1/local-usb') {
+      if (!localPage) return json(response,403,{error:'仅知径本机页面可建立 USB 直连'});
+      try {
+        const {host,port} = await usbDirect.connect();
+        return json(response,200,{code:Protocol.pairCode(host,port,credentials.id,key)});
+      } catch (error) {
+        return json(response,503,{error:error.message});
+      }
+    }
     if (request.method === 'GET' && request.url === '/health' && isLoopback) {
       const waiting = Object.values(db).filter(item => item.status === SENT).length;
       response.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store',
@@ -402,7 +413,9 @@ function start({ directory, port = Protocol.PORT, host = '0.0.0.0', appFile = pa
     } catch (error) {
       return json(response, 200, Protocol.seal(kind + '-reply', { server: credentials.id, error: error.message }, key, packet.nonce));
     }
-  });
+  }
+  const server = http.createServer(dispatch);
+  server.once('close', () => usbDirect.close());
   server.requestTimeout = 20000;
   server.headersTimeout = 8000;
   server.maxConnections = 20;

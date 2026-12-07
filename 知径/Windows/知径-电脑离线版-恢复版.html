@@ -957,6 +957,7 @@ dialog.jot-confirm{width:min(510px,calc(100vw - 28px))}
   <button type="button" id="lanSyncReadInbox" class="button button-outline" hidden>查看收到的随记</button>
   <label id="lanSyncAdapterLabel" class="field-label" hidden>电脑连接<select id="lanSyncAdapter"><option value="">自动选择</option></select></label>
   <button type="button" id="lanSyncCopyPair" class="button button-outline" hidden>复制手机配对码</button>
+  <button type="button" id="lanSyncCopyUsb" class="button button-outline" hidden>复制 USB 直连配对码</button>
   <button type="button" id="lanSyncShowQr" class="button button-primary" hidden>iPhone 扫码配对</button>
   <section id="lanSyncQr" class="lan-qr" hidden aria-label="iPhone 配对二维码">
     <img id="lanSyncQrImage" width="246" height="246" alt="用 iPhone 相机扫描的知径配对二维码" hidden>
@@ -4879,6 +4880,7 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
       if (readInbox) readInbox.hidden = !api.readDocument || !inbox(state.documents,Native?'d_':'p_');
       const copyPair=$('lanSyncCopyPair');
       if (copyPair) copyPair.hidden = !localDesktop || !pair || !api.copy;
+      $('lanSyncCopyUsb').hidden = !localDesktop || !pair || !api.copy;
       state.lanOrganized = new Set([...statuses].filter(([,value]) => value === ORGANIZED).map(([id]) => id));
       api.refreshJot?.();
       renderProgress();
@@ -5424,19 +5426,27 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
       if (doc){api.closeDialog('lanSyncDialog');api.readDocument?.(doc.id);}
     };
     const copyPair=$('lanSyncCopyPair');
-    if (copyPair) copyPair.onclick=async()=>{
+    const copyUsb=$('lanSyncCopyUsb');
+    async function copyPhonePair(useUsb){
+      const button=useUsb?copyUsb:copyPair;
+      button.disabled=true;
       try {
         const address=$('lanSyncAdapter').value;
-        const url=address?'/v1/local-setup?address='+encodeURIComponent(address):'/v1/local-setup';
-        const response=await fetch(url,{cache:'no-store',credentials:'omit',redirect:'error',signal:AbortSignal.timeout(5000)});
+        const lanUrl=address?'/v1/local-setup?address='+encodeURIComponent(address):'/v1/local-setup';
+        const response=await fetch(useUsb?'/v1/local-usb':lanUrl,{
+          method:useUsb?'POST':'GET',cache:'no-store',credentials:'omit',redirect:'error',
+          signal:AbortSignal.timeout(useUsb?18000:5000),
+        });
         const value=await response.json();
         if(!response.ok)throw Error(value.error||'无法读取电脑当前的配对码。');
         P.parsePair(value.code);
         await api.copy(value.code);
-        api.toast('配对码已复制，可以粘贴到手机。');
-      }
-      catch (error) { api.toast(error.message); }
-    };
+        api.toast(useUsb?'USB 直连配对码已复制，请保持数据线连接。':'配对码已复制，可以粘贴到手机。');
+      } catch (error) { api.toast(error.message); }
+      finally { button.disabled=false; }
+    }
+    if (copyPair) copyPair.onclick=()=>copyPhonePair(false);
+    if (copyUsb) copyUsb.onclick=()=>copyPhonePair(true);
     const iphoneTrace=$('lanIphoneTrace');
     async function refreshIphoneTrace(){
       if(!localDesktop||!iphoneTrace?.open||!$('lanSyncDialog').open||document.hidden)return;

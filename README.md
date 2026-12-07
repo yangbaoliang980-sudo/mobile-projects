@@ -11,6 +11,10 @@
 
 安装包可直接下载，无需登录 GitHub。[查看全部安装包和发布说明][release]
 
+## 发布规则
+
+只有新增功能或特性时才另开版本。修复、调优和文档更新默认直接覆盖该项目最新版本，沿用原版本号和下载链接。
+
 [phone-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/PhoneText-Android.apk
 [phone-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/PhoneText-Windows.zip
 [zhijing-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/Zhijing-Android-1.10.6.apk

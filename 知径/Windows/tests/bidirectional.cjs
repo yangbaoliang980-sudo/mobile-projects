@@ -55,6 +55,8 @@ test('本机网页版隔离、网卡配对、双向存储确认和两部手机�
     delete interfaces['USB Ethernet'];
     assert.equal((await fetch(usbSetup,{headers:localHeaders})).status,400);
     assert.equal((await fetch(url()+'/v1/local-setup',{headers:{'Sec-Fetch-Site':'same-origin',Origin:'http://example.com'}})).status,403);
+    assert.equal((await fetch(url()+'/v1/local-usb',{method:'POST'})).status,403);
+    assert.equal((await fetch(url()+'/v1/local-usb',{method:'POST',headers:{...localHeaders,Origin:'http://example.com'}})).status,403);
     const old=await fromDesktop({},'null');
     assert.match(old.error,/电脑版同步入口/);
 
