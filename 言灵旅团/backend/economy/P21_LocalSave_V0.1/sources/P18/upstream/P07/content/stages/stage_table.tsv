@@ -1,0 +1,3 @@
+stage_id	chapter_id	order	tier	display_name	enemy_id	enemy_count	requires_stage_id	boss_phase_graph_id	first_clear_reward_id	repeat_reward_id	first_tokens_shared	first_xp_each_admitted_character	repeat_tokens	repeat_xp	on_failure	content_version	production_enabled	runtime_status
+MOCK_P07_STAGE_001	MOCK_P07_CHAPTER_001	1	NORMAL	01·游离字屑	MOCK_P06_ENEMY_001	1			MOCK_P07_REWARD_001_FIRST	MOCK_P07_REWARD_001_REPEAT	3	4	0	0	RETRY_OR_RETURN_TO_CHAPTER_SELECT	P07-STAGES-0.1.0-proposal	false	NOT_RUN
+MOCK_P07_STAGE_002	MOCK_P07_CHAPTER_001	2	BOSS	02·失序校勘者	MOCK_P06_ENEMY_003	1	MOCK_P07_STAGE_001	MOCK_P06_GRAPH_001	MOCK_P07_REWARD_002_FIRST	MOCK_P07_REWARD_002_REPEAT	12	18	0	0	RETRY_OR_RETURN_TO_CHAPTER_SELECT	P07-STAGES-0.1.0-proposal	false	NOT_RUN

@@ -1,0 +1,16 @@
+本轮选择 P26 Candidate A 的 512×512 透明头像，用于项目负责人本机的隔离验证画面，显示标签「Candidate A · 本地候审」。这次选择仅涉及一个可辨认的审稿图位，不建立角色技能或编队绑定。正式入库仍为 BLOCKED。
+
+实际核验
+读取 P26-CANDIDATE-A/0.1.0 的 docs/source_provenance.md、sample_gate.json、sample_submission.json、P25_sample_acceptance_reference.tsv 和导出清单，并观察 512 头像、64 缩图与半身审查图。暖金眼、两侧发饰和紫色发冠在小图上可辨；左侧装饰弧裁到边缘，发尾与领口在小尺寸易连成一块。当前只将头像投到隔离审稿图位。全身服装、手部和角色职业辨识留待 P25/P04 复审。
+
+P26 的制作记录声明角色从手工 SVG 矢量路径绘制。此处对照源 SVG 的元素、链接和渐变引用，未找到外嵌图片、字体文字或外部资源引用。源、头像 SHA 与原包导出清单一致，已核对包内 46 项哈希和 10 层 ORA 结构。用户指明将其已有资源用于本项目，并要求开展本地验证，据此接收该隔离审稿样本。现有资料没有 P37 对发行用途的签收，也没有 P22 正式 ID。原库中未找到比它具有更齐全正式签收的可替代角色图。
+
+在 Edge 将 SVG 的 60_front_hair 命名层复制到内存、单独修改透明度并重绘。512×768 栅格出现 5640 个变化像素。原件保持原哈希。原生绘画软件复开与正式引擎导入未执行。
+
+已发现回执缺陷。P26 包的 sample_submission.json 登记 ORA 哈希 45e1058f…，实际文件与总清单为 7d5721b5…。错误只影响该回执的 ORA 字段，运行时头像的原始 PNG 通过字节比对。原始失败保存在 P26-ORA-回执校验.log，交 P26 核对修复，再由复核岗位验证。
+
+复现方式
+以原包 P26_CandidateA_Isolated_V0.1.zip 为输入，路径可由 reviewed_asset.json 的固定提交与仓内路径定位。在本目录使用带 Pillow 的 Python 运行 python verify_art.py <P26原包>，成功退出 0。运行 python check_receipt.py <P26原包> 可复现 ORA 登记差异，退出 1。解压原包后，设置 P19_PLAYWRIGHT_MODULE 和 P19_BROWSER_EXECUTABLE 为本机 Playwright 和 Edge 路径，运行 node probe_svg.cjs <原包解压目录/source/candidate_a_master_layers.svg>。
+
+接收方
+EXT-INTEGRATOR 读取 reviewed_asset.json 并仅发送其列明的 PNG 路径。P04、P22 核对人设与正式 ID；P26 修订 ORA 回执；P25、P37、P30、P35 分别接收美术复核、用途审查、引擎导入和独立放行事项。

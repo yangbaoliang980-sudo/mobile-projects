@@ -1,0 +1,554 @@
+{
+  "id": "growth.details",
+  "title": "角色培养 · 角色详情",
+  "presentation": "popup",
+  "actions": [
+    "growth.details-tab",
+    "growth.details-close",
+    "growth.open-level",
+    "growth.open-skills",
+    "growth.open-blossom"
+  ],
+  "fields": [
+    "character",
+    "portrait",
+    "role",
+    "level",
+    "rank",
+    "selectedTab",
+    "tabs",
+    "summary",
+    "stats",
+    "storyTitle",
+    "storyLine",
+    "storyTip",
+    "rankValue"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "背景遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#060a17ad"
+    },
+    {
+      "id": "surface",
+      "label": "详情外框",
+      "kind": "native",
+      "rect": [
+        54,
+        40,
+        1092,
+        720
+      ],
+      "component": "growth-surface",
+      "text": ""
+    },
+    {
+      "id": "header",
+      "label": "标题条",
+      "kind": "native",
+      "rect": [
+        60,
+        46,
+        1080,
+        47
+      ],
+      "component": "growth-ribbon",
+      "text": "角色详情"
+    },
+    {
+      "id": "portrait",
+      "label": "角色立绘",
+      "kind": "native",
+      "rect": [
+        60,
+        94,
+        540,
+        558
+      ],
+      "component": "growth-profile-art",
+      "text": {
+        "field": "portrait"
+      }
+    },
+    {
+      "id": "portrait-fade",
+      "label": "立绘过渡遮罩",
+      "kind": "native",
+      "rect": [
+        500,
+        94,
+        100,
+        558
+      ],
+      "component": "growth-profile-fade",
+      "text": ""
+    },
+    {
+      "id": "name",
+      "label": "角色名称",
+      "kind": "text",
+      "rect": [
+        610,
+        100,
+        340,
+        40
+      ],
+      "text": {
+        "field": "character"
+      },
+      "size": 26,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "combat-role",
+      "label": "站位及攻击类型",
+      "kind": "text",
+      "rect": [
+        900,
+        100,
+        223,
+        40
+      ],
+      "text": {
+        "field": "role"
+      },
+      "size": 18,
+      "color": "sky",
+      "align": "right"
+    },
+    {
+      "id": "level",
+      "label": "等级星级",
+      "kind": "text",
+      "rect": [
+        610,
+        148,
+        330,
+        35
+      ],
+      "text": {
+        "field": "level"
+      },
+      "size": 23,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "rank",
+      "label": "Rank",
+      "kind": "text",
+      "rect": [
+        950,
+        148,
+        173,
+        35
+      ],
+      "text": {
+        "field": "rank"
+      },
+      "size": 21,
+      "color": "sky",
+      "align": "right"
+    },
+    {
+      "id": "tabs",
+      "label": "属性 / Rank / 资料",
+      "kind": "list",
+      "rect": [
+        607,
+        200,
+        522,
+        43
+      ],
+      "items": {
+        "field": "tabs"
+      },
+      "cell": [
+        174,
+        43
+      ],
+      "columns": 3,
+      "gap": [
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "tab",
+          "label": "切换详情标签",
+          "kind": "button",
+          "rect": [
+            0,
+            0,
+            174,
+            43
+          ],
+          "text": {
+            "field": "label"
+          },
+          "action": "growth.details-tab",
+          "style": "equipment-tab",
+          "primary": {
+            "field": "selected"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stats-area",
+      "label": "属性",
+      "kind": "group",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "combat-summary",
+          "label": "技能与职业说明",
+          "kind": "text",
+          "rect": [
+            611,
+            259,
+            510,
+            82
+          ],
+          "text": {
+            "field": "summary"
+          },
+          "size": 19,
+          "color": "navy",
+          "align": "top-left"
+        },
+        {
+          "id": "stats",
+          "label": "角色属性",
+          "kind": "list",
+          "rect": [
+            607,
+            362,
+            526,
+            254
+          ],
+          "items": {
+            "field": "stats"
+          },
+          "cell": [
+            250,
+            46
+          ],
+          "columns": 2,
+          "gap": [
+            0,
+            0
+          ],
+          "children": [
+            {
+              "id": "stat-chip",
+              "label": "属性标签底条",
+              "kind": "fill",
+              "rect": [
+                3,
+                3,
+                135,
+                33
+              ],
+              "color": "sky"
+            },
+            {
+              "id": "stat-name",
+              "label": "属性项",
+              "kind": "text",
+              "rect": [
+                8,
+                3,
+                125,
+                33
+              ],
+              "text": {
+                "field": "label"
+              },
+              "size": 17,
+              "color": "white",
+              "align": "left"
+            },
+            {
+              "id": "stat-value",
+              "label": "属性值",
+              "kind": "text",
+              "rect": [
+                141,
+                3,
+                104,
+                33
+              ],
+              "text": {
+                "field": "value"
+              },
+              "size": 20,
+              "color": "navy",
+              "align": "right"
+            },
+            {
+              "id": "stat-rule",
+              "label": "分隔线",
+              "kind": "fill",
+              "rect": [
+                3,
+                40,
+                242,
+                1
+              ],
+              "color": "#b8c7d6"
+            },
+            {
+              "id": "open-level",
+              "label": "跳转等级强化",
+              "kind": "button",
+              "rect": [
+                3,
+                3,
+                242,
+                38
+              ],
+              "text": "跳转等级强化",
+              "action": "growth.open-level",
+              "style": "transparent",
+              "visible": {
+                "field": "level"
+              }
+            },
+            {
+              "id": "open-skill",
+              "label": "跳转技能强化",
+              "kind": "button",
+              "rect": [
+                3,
+                3,
+                242,
+                38
+              ],
+              "text": "跳转技能强化",
+              "action": "growth.open-skills",
+              "style": "transparent",
+              "visible": {
+                "field": "skill"
+              }
+            }
+          ],
+          "overflow": "scroll"
+        },
+        {
+          "id": "stat-hint",
+          "label": "强化说明",
+          "kind": "text",
+          "rect": [
+            610,
+            624,
+            510,
+            25
+          ],
+          "text": "点 › 进入对应强化；属性含装备与成长加成",
+          "size": 15,
+          "color": "sky",
+          "align": "left"
+        }
+      ],
+      "visible": false
+    },
+    {
+      "id": "rank-area",
+      "label": "Rank 详情",
+      "kind": "group",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "future-ranks",
+          "label": "未来 Rank 装备需求",
+          "kind": "native",
+          "rect": [
+            610,
+            247,
+            520,
+            374
+          ],
+          "component": "growth-future-ranks",
+          "text": {
+            "field": "rankValue"
+          }
+        }
+      ],
+      "visible": false
+    },
+    {
+      "id": "story-area",
+      "label": "角色资料",
+      "kind": "group",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "story-title",
+          "label": "资料标题",
+          "kind": "text",
+          "rect": [
+            610,
+            265,
+            510,
+            45
+          ],
+          "text": {
+            "field": "storyTitle"
+          },
+          "size": 25,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "story-line",
+          "label": "角色台词",
+          "kind": "text",
+          "rect": [
+            610,
+            330,
+            510,
+            95
+          ],
+          "text": {
+            "field": "storyLine"
+          },
+          "size": 23,
+          "color": "sky",
+          "align": "top-left"
+        },
+        {
+          "id": "story-tip",
+          "label": "角色说明",
+          "kind": "text",
+          "rect": [
+            610,
+            448,
+            510,
+            100
+          ],
+          "text": {
+            "field": "storyTip"
+          },
+          "size": 20,
+          "color": "navy",
+          "align": "top-left"
+        },
+        {
+          "id": "credits",
+          "label": "设定说明",
+          "kind": "text",
+          "rect": [
+            610,
+            600,
+            510,
+            30
+          ],
+          "text": "学习体验版原创设定",
+          "size": 16,
+          "color": "sky",
+          "align": "left"
+        }
+      ],
+      "visible": false
+    },
+    {
+      "id": "close",
+      "label": "关闭",
+      "kind": "button",
+      "rect": [
+        475,
+        675,
+        250,
+        64
+      ],
+      "text": "关闭",
+      "action": "growth.details-close",
+      "style": "tile"
+    },
+    {
+      "id": "blossom",
+      "label": "前往开花",
+      "kind": "button",
+      "rect": [
+        970,
+        675,
+        153,
+        64
+      ],
+      "text": "前往开花",
+      "action": "growth.open-blossom",
+      "style": "tile"
+    }
+  ],
+  "states": [
+    {
+      "id": "stats",
+      "label": "属性",
+      "when": {
+        "field": "selectedTab",
+        "eq": 0
+      },
+      "patch": {
+        "stats-area": {
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": "rank",
+      "label": "Rank 详情",
+      "when": {
+        "field": "selectedTab",
+        "eq": 1
+      },
+      "patch": {
+        "rank-area": {
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": "story",
+      "label": "资料",
+      "when": {
+        "field": "selectedTab",
+        "eq": 2
+      },
+      "patch": {
+        "story-area": {
+          "visible": true
+        }
+      }
+    }
+  ],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "close"
+  }
+}

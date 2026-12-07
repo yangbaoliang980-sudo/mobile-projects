@@ -1,0 +1,223 @@
+{
+  "id": "growth.confirm.unique-unlock",
+  "title": "角色培养 · 专武解锁确认",
+  "presentation": "popup",
+  "actions": [
+    "growth-confirm.cancel",
+    "growth-confirm.apply"
+  ],
+  "fields": [
+    "character",
+    "before",
+    "after",
+    "cost",
+    "summary",
+    "canApply",
+    "slots"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "背景遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#060c17ad"
+    },
+    {
+      "id": "frame",
+      "label": "强化确认底板",
+      "kind": "native",
+      "rect": [
+        260,
+        60,
+        680,
+        680
+      ],
+      "component": "growth-surface",
+      "text": ""
+    },
+    {
+      "id": "title",
+      "label": "确认标题",
+      "kind": "native",
+      "rect": [
+        268,
+        68,
+        664,
+        54
+      ],
+      "component": "growth-ribbon",
+      "text": "专武解锁确认"
+    },
+    {
+      "id": "before-face",
+      "label": "当前角色头像",
+      "kind": "native",
+      "rect": [
+        352,
+        144,
+        100,
+        106
+      ],
+      "component": "dawn-member",
+      "text": {
+        "field": "character"
+      }
+    },
+    {
+      "id": "after-face",
+      "label": "强化后角色头像",
+      "kind": "native",
+      "rect": [
+        748,
+        144,
+        100,
+        106
+      ],
+      "component": "dawn-member",
+      "text": {
+        "field": "character"
+      }
+    },
+    {
+      "id": "arrow",
+      "label": "升级箭头",
+      "kind": "text",
+      "rect": [
+        540,
+        170,
+        120,
+        60
+      ],
+      "text": "→",
+      "size": 40,
+      "color": "gold",
+      "align": "center"
+    },
+    {
+      "id": "before",
+      "label": "强化前",
+      "kind": "text",
+      "rect": [
+        300,
+        256,
+        230,
+        35
+      ],
+      "text": {
+        "field": "before"
+      },
+      "size": 25,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "after",
+      "label": "强化后",
+      "kind": "text",
+      "rect": [
+        670,
+        256,
+        230,
+        35
+      ],
+      "text": {
+        "field": "after"
+      },
+      "size": 25,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "stat-preview",
+      "label": "属性对照表",
+      "kind": "native",
+      "rect": [
+        297,
+        303,
+        606,
+        165
+      ],
+      "component": "growth-confirm-stat-preview",
+      "text": ""
+    },
+    {
+      "id": "cost",
+      "label": "本次消耗",
+      "kind": "text",
+      "rect": [
+        300,
+        470,
+        600,
+        36
+      ],
+      "text": {
+        "field": "cost"
+      },
+      "size": 18,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "summary",
+      "label": "强化说明",
+      "kind": "text",
+      "rect": [
+        300,
+        521,
+        600,
+        109
+      ],
+      "text": {
+        "field": "summary"
+      },
+      "size": 18,
+      "color": "navy",
+      "align": "top-left"
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        300,
+        660,
+        260,
+        52
+      ],
+      "text": "取消",
+      "action": "growth-confirm.cancel",
+      "style": "confirm-tile"
+    },
+    {
+      "id": "apply",
+      "label": "确认",
+      "kind": "button",
+      "rect": [
+        640,
+        660,
+        260,
+        52
+      ],
+      "text": "确认",
+      "action": "growth-confirm.apply",
+      "style": "confirm-tile",
+      "primary": true,
+      "enabled": {
+        "field": "canApply"
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel",
+    "Return": "apply"
+  }
+}

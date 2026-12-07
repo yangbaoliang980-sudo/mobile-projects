@@ -1,0 +1,509 @@
+{
+  "id": "dawn.route",
+  "title": "黎明界 · 路线地图与路线预览",
+  "presentation": "page",
+  "actions": [
+    "route.select-node",
+    "route.members",
+    "route.relics",
+    "route.build",
+    "route.departure",
+    "route.retreat",
+    "route.return",
+    "route.close-preview"
+  ],
+  "fields": [
+    "nodes",
+    "edges",
+    "size",
+    "camera",
+    "cameraId",
+    "interactive",
+    "preview",
+    "showFooter",
+    "memberCount",
+    "relicCount",
+    "departure",
+    "practice",
+    "retreatLabel",
+    "returnLabel",
+    "mapArt",
+    "showBackdrop",
+    "showManagedArt",
+    "practiceBadge"
+  ],
+  "nodes": [
+    {
+      "id": "backdrop",
+      "label": "路线背景",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "component": "dawn-route-background",
+      "text": "",
+      "visible": {
+        "field": "showBackdrop"
+      }
+    },
+    {
+      "id": "managed-backdrop",
+      "label": "已发布自定义路线素材",
+      "kind": "native",
+      "rect": [
+        0,
+        76,
+        1200,
+        635
+      ],
+      "visible": {
+        "field": "showManagedArt"
+      },
+      "component": "dawn-route-custom-background",
+      "text": {
+        "field": "mapArt"
+      }
+    },
+    {
+      "id": "map-canvas",
+      "label": "横向路线地图",
+      "kind": "group",
+      "rect": [
+        10,
+        90,
+        1180,
+        610
+      ],
+      "pan": "horizontal",
+      "extent": {
+        "field": "size"
+      },
+      "focusKey": {
+        "field": "cameraId"
+      },
+      "initialPan": {
+        "field": "camera"
+      },
+      "children": [
+        {
+          "id": "route-edges",
+          "label": "节点连接线",
+          "kind": "list",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "items": {
+            "field": "edges"
+          },
+          "cell": [
+            1,
+            1
+          ],
+          "columns": 1,
+          "gap": [
+            0,
+            0
+          ],
+          "children": [
+            {
+              "id": "line",
+              "label": "路线连线",
+              "kind": "native",
+              "rect": {
+                "field": "line"
+              },
+              "component": "dawn-route-edge",
+              "text": {
+                "field": "highlight"
+              }
+            }
+          ],
+          "itemPosition": {
+            "field": "origin"
+          }
+        },
+        {
+          "id": "route-nodes",
+          "label": "路线节点",
+          "kind": "list",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "items": {
+            "field": "nodes"
+          },
+          "cell": [
+            1,
+            1
+          ],
+          "columns": 1,
+          "gap": [
+            0,
+            0
+          ],
+          "children": [
+            {
+              "id": "node-art",
+              "label": "关卡、事件或当前角色素材",
+              "kind": "native",
+              "rect": [
+                -104,
+                -105,
+                208,
+                174
+              ],
+              "component": "dawn-route-node",
+              "text": {
+                "field": "kind"
+              }
+            },
+            {
+              "id": "combat-rewards",
+              "label": "战斗奖励图标",
+              "kind": "native",
+              "rect": [
+                -90,
+                48,
+                180,
+                34
+              ],
+              "component": "dawn-route-rewards",
+              "text": {
+                "field": "kind"
+              },
+              "visible": {
+                "field": "combatRewards"
+              }
+            },
+            {
+              "id": "authored-reward",
+              "label": "作者指定金币",
+              "kind": "text",
+              "rect": [
+                -90,
+                48,
+                180,
+                34
+              ],
+              "text": {
+                "field": "authoredReward"
+              },
+              "size": 17,
+              "color": "gold",
+              "align": "center",
+              "visible": {
+                "field": "hasAuthoredReward"
+              }
+            },
+            {
+              "id": "node-status",
+              "label": "当前位置或通关状态",
+              "kind": "text",
+              "rect": [
+                -102,
+                -126,
+                204,
+                25
+              ],
+              "text": {
+                "field": "statusLabel"
+              },
+              "size": 17,
+              "color": "gold",
+              "align": "center",
+              "visible": {
+                "field": "namedStatus"
+              }
+            },
+            {
+              "id": "node-caption-plate",
+              "label": "节点标签底色",
+              "kind": "fill",
+              "rect": [
+                -70,
+                18,
+                140,
+                27
+              ],
+              "color": "#293357"
+            },
+            {
+              "id": "node-caption",
+              "label": "节点类型名称",
+              "kind": "text",
+              "rect": [
+                -70,
+                18,
+                140,
+                27
+              ],
+              "text": {
+                "field": "caption"
+              },
+              "size": 19,
+              "color": "white",
+              "align": "center"
+            },
+            {
+              "id": "support-reward-background",
+              "label": "助益节点说明底色",
+              "kind": "fill",
+              "rect": [
+                -93,
+                47,
+                186,
+                28
+              ],
+              "color": "#142442e0",
+              "visible": {
+                "not": {
+                  "field": "isCombat"
+                }
+              }
+            },
+            {
+              "id": "support-reward",
+              "label": "助益节点说明",
+              "kind": "text",
+              "rect": [
+                -93,
+                47,
+                186,
+                28
+              ],
+              "text": {
+                "field": "supportLine"
+              },
+              "size": 17,
+              "color": "white",
+              "align": "center",
+              "visible": {
+                "not": {
+                  "field": "isCombat"
+                }
+              }
+            },
+            {
+              "id": "node-select",
+              "label": "选择节点或查看条件",
+              "kind": "button",
+              "rect": [
+                -104,
+                -105,
+                208,
+                174
+              ],
+              "text": {
+                "field": "hint"
+              },
+              "action": "route.select-node",
+              "style": "hub-hit",
+              "enabled": {
+                "field": "canSelect"
+              }
+            }
+          ],
+          "itemPosition": {
+            "field": "anchor"
+          },
+          "itemStates": [
+            {
+              "id": "available",
+              "label": "可选择",
+              "when": {
+                "field": "reachable"
+              },
+              "patch": {
+                "node-caption-plate": {
+                  "color": "#2b94cc"
+                },
+                "support-reward": {
+                  "color": "gold"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "members",
+      "label": "角色",
+      "kind": "button",
+      "rect": [
+        20,
+        713,
+        112,
+        62
+      ],
+      "text": {
+        "field": "memberCount"
+      },
+      "action": "route.members",
+      "style": "tile",
+      "visible": {
+        "field": "showFooter"
+      }
+    },
+    {
+      "id": "relics",
+      "label": "遗物",
+      "kind": "button",
+      "rect": [
+        142,
+        713,
+        112,
+        62
+      ],
+      "text": {
+        "field": "relicCount"
+      },
+      "action": "route.relics",
+      "style": "tile",
+      "visible": {
+        "field": "showFooter"
+      }
+    },
+    {
+      "id": "bonuses",
+      "label": "本局加成",
+      "kind": "button",
+      "rect": [
+        264,
+        713,
+        138,
+        62
+      ],
+      "text": "本局加成",
+      "action": "route.build",
+      "style": "tile",
+      "visible": {
+        "field": "showFooter"
+      }
+    },
+    {
+      "id": "departure",
+      "label": "出发记录",
+      "kind": "button",
+      "rect": [
+        410,
+        713,
+        146,
+        62
+      ],
+      "text": "出发记录",
+      "action": "route.departure",
+      "style": "tile",
+      "visible": {
+        "field": "departure"
+      }
+    },
+    {
+      "id": "practice",
+      "label": "练习说明",
+      "kind": "text",
+      "rect": [
+        565,
+        712,
+        169,
+        59
+      ],
+      "text": "无奖励练习\n护照 0 · Anki 计入",
+      "size": 16,
+      "color": "white",
+      "align": "center",
+      "visible": {
+        "field": "practiceBadge"
+      }
+    },
+    {
+      "id": "retreat",
+      "label": "撤退",
+      "kind": "button",
+      "rect": [
+        740,
+        713,
+        210,
+        62
+      ],
+      "text": {
+        "field": "retreatLabel"
+      },
+      "action": "route.retreat",
+      "style": "tile",
+      "visible": {
+        "field": "showFooter"
+      }
+    },
+    {
+      "id": "return",
+      "label": "归还",
+      "kind": "button",
+      "rect": [
+        965,
+        713,
+        215,
+        62
+      ],
+      "text": {
+        "field": "returnLabel"
+      },
+      "action": "route.return",
+      "style": "tile",
+      "primary": true,
+      "visible": {
+        "field": "showFooter"
+      }
+    },
+    {
+      "id": "close-preview",
+      "label": "返回当前地点",
+      "kind": "button",
+      "rect": [
+        440,
+        700,
+        320,
+        60
+      ],
+      "text": "返回当前地点",
+      "action": "route.close-preview",
+      "style": "tile",
+      "primary": true,
+      "visible": {
+        "field": "preview"
+      }
+    }
+  ],
+  "states": [
+    {
+      "id": "preview",
+      "label": "返回前浏览路线",
+      "when": {
+        "field": "preview"
+      },
+      "patch": {}
+    },
+    {
+      "id": "interactive",
+      "label": "选择远征节点",
+      "when": {
+        "field": "interactive"
+      },
+      "patch": {}
+    }
+  ],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "close-preview"
+  }
+}

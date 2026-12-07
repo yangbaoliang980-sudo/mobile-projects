@@ -1,0 +1,545 @@
+{
+  "art": {
+    "spear": "lingzhi",
+    "lunge": "shuangqiao",
+    "flare": "kilnbeast",
+    "bulwark": "core-bulwark",
+    "watchtower": "core-watchtower",
+    "lampcaptain": "core-lampcaptain",
+    "shieldkit": "core-shieldkit",
+    "lantern": "core-lantern",
+    "dart": "core-dart",
+    "windslash": "core-windslash",
+    "gather": "core-gather",
+    "inkscribe": "core-inkscribe",
+    "inkverdict": "core-inkverdict",
+    "hope": "core-hope",
+    "spark": "core-spark",
+    "ford": "art-ford",
+    "citadel": "art-citadel",
+    "mountain": "art-mountain",
+    "sentry": "art-sentry",
+    "aegis": "art-aegis",
+    "pursuit": "art-pursuit",
+    "crosswind": "art-crosswind",
+    "leap": "art-leap",
+    "bright": "art-bright",
+    "quiet": "art-quiet",
+    "strong": "art-strong",
+    "warm": "art-warm",
+    "dense": "art-dense",
+    "keen": "art-keen",
+    "calm": "art-calm",
+    "sturdy": "art-sturdy",
+    "follow": "art-follow",
+    "together": "art-together",
+    "echo": "art-echo",
+    "lookback": "art-lookback",
+    "company": "art-company",
+    "clause": "art-clause",
+    "aside": "art-aside",
+    "inversion": "art-inversion",
+    "yet": "art-yet",
+    "until": "art-until",
+    "unless": "art-unless",
+    "though": "art-though",
+    "never": "art-never",
+    "frostwarden": "art-frostwarden",
+    "duel_1_01": "art-duel_1_01",
+    "duel_1_02": "art-duel_1_02",
+    "duel_1_03": "art-duel_1_03",
+    "duel_1_04": "art-duel_1_04",
+    "duel_1_05": "art-duel_1_05",
+    "duel_1_06": "art-duel_1_06",
+    "duel_1_07": "art-duel_1_07",
+    "duel_1_08": "art-duel_1_08",
+    "duel_1_09": "art-duel_1_09",
+    "duel_1_10": "art-duel_1_10",
+    "duel_1_11": "art-duel_1_11",
+    "duel_1_12": "art-duel_1_12",
+    "duel_1_13": "art-duel_1_13",
+    "duel_1_14": "art-duel_1_14",
+    "duel_1_15": "art-duel_1_15",
+    "duel_1_16": "art-duel_1_16",
+    "duel_1_17": "art-duel_1_17",
+    "duel_1_18": "art-duel_1_18",
+    "duel_1_19": "art-duel_1_19",
+    "duel_1_20": "art-duel_1_20",
+    "duel_1_21": "art-duel_1_21",
+    "duel_1_22": "art-duel_1_22",
+    "duel_1_23": "art-duel_1_23",
+    "duel_1_24": "art-duel_1_24",
+    "duel_1_25": "art-duel_1_25",
+    "duel_1_26": "art-duel_1_26",
+    "duel_1_27": "art-duel_1_27",
+    "duel_1_28": "art-duel_1_28",
+    "duel_1_29": "art-duel_1_29",
+    "duel_1_30": "art-duel_1_30",
+    "duel_1_31": "art-duel_1_31",
+    "duel_1_32": "art-duel_1_32",
+    "duel_1_33": "art-duel_1_33",
+    "duel_1_34": "art-duel_1_34",
+    "duel_1_35": "art-duel_1_35",
+    "duel_1_36": "art-duel_1_36",
+    "duel_1_37": "art-duel_1_37",
+    "duel_1_38": "art-duel_1_38",
+    "duel_1_39": "art-duel_1_39",
+    "duel_1_40": "art-duel_1_40",
+    "duel_2_01": "art-duel_2_01",
+    "duel_2_02": "art-duel_2_02",
+    "duel_2_03": "art-duel_2_03",
+    "duel_2_04": "art-duel_2_04",
+    "duel_2_05": "art-duel_2_05",
+    "duel_2_06": "art-duel_2_06",
+    "duel_2_07": "art-duel_2_07",
+    "duel_2_08": "art-duel_2_08",
+    "duel_2_09": "art-duel_2_09",
+    "duel_2_10": "art-duel_2_10",
+    "duel_2_11": "art-duel_2_11",
+    "duel_2_12": "art-duel_2_12",
+    "duel_2_13": "art-duel_2_13",
+    "duel_2_14": "art-duel_2_14",
+    "duel_2_15": "art-duel_2_15",
+    "duel_2_16": "art-duel_2_16",
+    "duel_2_17": "art-duel_2_17",
+    "duel_2_18": "art-duel_2_18",
+    "duel_2_19": "art-duel_2_19",
+    "duel_2_20": "art-duel_2_20",
+    "duel_2_21": "art-duel_2_21",
+    "duel_2_22": "art-duel_2_22",
+    "duel_2_23": "art-duel_2_23",
+    "duel_2_24": "art-duel_2_24",
+    "duel_2_25": "art-duel_2_25",
+    "duel_2_26": "art-duel_2_26",
+    "duel_2_27": "art-duel_2_27",
+    "duel_2_28": "art-duel_2_28",
+    "duel_2_29": "art-duel_2_29",
+    "duel_2_30": "art-duel_2_30",
+    "duel_2_31": "art-duel_2_31",
+    "duel_2_32": "art-duel_2_32",
+    "duel_2_33": "art-duel_2_33",
+    "duel_2_34": "art-duel_2_34",
+    "duel_2_35": "art-duel_2_35",
+    "duel_2_36": "art-duel_2_36",
+    "duel_2_37": "art-duel_2_37",
+    "duel_2_38": "art-duel_2_38",
+    "duel_2_39": "art-duel_2_39",
+    "duel_2_40": "art-duel_2_40",
+    "duel_3_01": "art-duel_3_01",
+    "duel_3_02": "art-duel_3_02",
+    "duel_3_03": "art-duel_3_03",
+    "duel_3_04": "art-duel_3_04",
+    "duel_3_05": "art-duel_3_05",
+    "duel_3_06": "art-duel_3_06",
+    "duel_3_07": "art-duel_3_07",
+    "duel_3_08": "art-duel_3_08",
+    "duel_3_09": "art-duel_3_09",
+    "duel_3_10": "art-duel_3_10",
+    "duel_3_11": "art-duel_3_11",
+    "duel_3_12": "art-duel_3_12",
+    "duel_3_13": "art-duel_3_13",
+    "duel_3_14": "art-duel_3_14",
+    "duel_3_15": "art-duel_3_15",
+    "duel_3_16": "art-duel_3_16",
+    "duel_3_17": "art-duel_3_17",
+    "duel_3_18": "art-duel_3_18",
+    "duel_3_19": "art-duel_3_19",
+    "duel_3_20": "art-duel_3_20",
+    "duel_3_21": "art-duel_3_21",
+    "duel_3_22": "art-duel_3_22",
+    "duel_3_23": "art-duel_3_23",
+    "duel_3_24": "art-duel_3_24",
+    "duel_3_25": "art-duel_3_25",
+    "duel_3_26": "art-duel_3_26",
+    "duel_3_27": "art-duel_3_27",
+    "duel_3_28": "art-duel_3_28",
+    "duel_3_29": "art-duel_3_29",
+    "duel_3_30": "art-duel_3_30",
+    "duel_3_31": "art-duel_3_31",
+    "duel_3_32": "art-duel_3_32",
+    "duel_3_33": "art-duel_3_33",
+    "duel_3_34": "art-duel_3_34",
+    "duel_3_35": "art-duel_3_35",
+    "duel_3_36": "art-duel_3_36",
+    "duel_3_37": "art-duel_3_37",
+    "duel_3_38": "art-duel_3_38",
+    "duel_3_39": "art-duel_3_39",
+    "duel_3_40": "art-duel_3_40",
+    "duel_4_01": "art-duel_4_01",
+    "duel_4_02": "art-duel_4_02",
+    "duel_4_03": "art-duel_4_03",
+    "duel_4_04": "art-duel_4_04",
+    "duel_4_05": "art-duel_4_05",
+    "duel_4_06": "art-duel_4_06",
+    "duel_4_07": "art-duel_4_07",
+    "duel_4_08": "art-duel_4_08",
+    "duel_4_09": "art-duel_4_09",
+    "duel_4_10": "art-duel_4_10",
+    "duel_4_11": "art-duel_4_11",
+    "duel_4_12": "art-duel_4_12",
+    "duel_4_13": "art-duel_4_13",
+    "duel_4_14": "art-duel_4_14",
+    "duel_4_15": "art-duel_4_15",
+    "duel_4_16": "art-duel_4_16",
+    "duel_4_17": "art-duel_4_17",
+    "duel_4_18": "art-duel_4_18",
+    "duel_4_19": "art-duel_4_19",
+    "duel_4_20": "art-duel_4_20",
+    "duel_4_21": "art-duel_4_21",
+    "duel_4_22": "art-duel_4_22",
+    "duel_4_23": "art-duel_4_23",
+    "duel_4_24": "art-duel_4_24",
+    "duel_4_25": "art-duel_4_25",
+    "duel_4_26": "art-duel_4_26",
+    "duel_4_27": "art-duel_4_27",
+    "duel_4_28": "art-duel_4_28",
+    "duel_4_29": "art-duel_4_29",
+    "duel_4_30": "art-duel_4_30",
+    "duel_4_31": "art-duel_4_31",
+    "duel_4_32": "art-duel_4_32",
+    "duel_4_33": "art-duel_4_33",
+    "duel_4_34": "art-duel_4_34",
+    "duel_4_35": "art-duel_4_35",
+    "duel_4_36": "art-duel_4_36",
+    "duel_4_37": "art-duel_4_37",
+    "duel_4_38": "art-duel_4_38",
+    "duel_4_39": "art-duel_4_39",
+    "duel_4_40": "art-duel_4_40",
+    "duel_5_01": "art-duel_5_01",
+    "duel_5_02": "art-duel_5_02",
+    "duel_5_03": "art-duel_5_03",
+    "duel_5_04": "art-duel_5_04",
+    "duel_5_05": "art-duel_5_05",
+    "duel_5_06": "art-duel_5_06",
+    "duel_5_07": "art-duel_5_07",
+    "duel_5_08": "art-duel_5_08",
+    "duel_5_09": "art-duel_5_09",
+    "duel_5_10": "art-duel_5_10",
+    "duel_5_11": "art-duel_5_11",
+    "duel_5_12": "art-duel_5_12",
+    "duel_5_13": "art-duel_5_13",
+    "duel_5_14": "art-duel_5_14",
+    "duel_5_15": "art-duel_5_15",
+    "duel_5_16": "art-duel_5_16",
+    "duel_5_17": "art-duel_5_17",
+    "duel_5_18": "art-duel_5_18",
+    "duel_5_19": "art-duel_5_19",
+    "duel_5_20": "art-duel_5_20",
+    "duel_5_21": "art-duel_5_21",
+    "duel_5_22": "art-duel_5_22",
+    "duel_5_23": "art-duel_5_23",
+    "duel_5_24": "art-duel_5_24",
+    "duel_5_25": "art-duel_5_25",
+    "duel_5_26": "art-duel_5_26",
+    "duel_5_27": "art-duel_5_27",
+    "duel_5_28": "art-duel_5_28",
+    "duel_5_29": "art-duel_5_29",
+    "duel_5_30": "art-duel_5_30",
+    "duel_5_31": "art-duel_5_31",
+    "duel_5_32": "art-duel_5_32",
+    "duel_5_33": "art-duel_5_33",
+    "duel_5_34": "art-duel_5_34",
+    "duel_5_35": "art-duel_5_35",
+    "duel_5_36": "art-duel_5_36",
+    "duel_5_37": "art-duel_5_37",
+    "duel_5_38": "art-duel_5_38",
+    "duel_5_39": "art-duel_5_39",
+    "duel_5_40": "art-duel_5_40",
+    "paper_figure": "art-paper_figure"
+  },
+  "cards": [
+    {
+      "id": "frostwarden",
+      "name": "霜境灾厄",
+      "category": "名词",
+      "price": 5,
+      "attack": 5,
+      "hp": 6,
+      "skill": "guard",
+      "power": 0
+    },
+    {
+      "id": "lampcaptain",
+      "name": "林灯旗官",
+      "category": "名词",
+      "price": 3,
+      "attack": 2,
+      "hp": 4,
+      "skill": "guard_rally",
+      "power": 1
+    },
+    {
+      "id": "windslash",
+      "name": "踏风连刺",
+      "category": "动词",
+      "price": 2,
+      "attack": 0,
+      "hp": 0,
+      "skill": "combo_damage",
+      "power": 2
+    },
+    {
+      "id": "inkscribe",
+      "name": "抄符学徒",
+      "category": "语法",
+      "price": 2,
+      "attack": 1,
+      "hp": 3,
+      "skill": "scribe",
+      "power": 2
+    },
+    {
+      "id": "inkverdict",
+      "name": "墨阵裁决",
+      "category": "语法",
+      "price": 3,
+      "attack": 0,
+      "hp": 0,
+      "skill": "ink_damage",
+      "power": 3
+    }
+  ],
+  "packs": [
+    {
+      "name": "林灯守线",
+      "style": "护卫蓄力",
+      "opponent": "守灯管事",
+      "summary": "先保护两名护卫，让旗官加固，留守军反攻。",
+      "opening": "优先留下沿堤护卫、纸灯哨卫，再看林灯旗官。",
+      "sequence": [
+        "先用沿堤护卫站场，再用纸灯哨卫挡住第二路。",
+        "林灯旗官上场，已有护卫各增加 1 攻和 1 生命。",
+        "让一名随从先攻击。有护卫时，使这名随从再攻一次。"
+      ],
+      "key_cards": [
+        "bulwark",
+        "lampcaptain",
+        "duel_1_36"
+      ],
+      "cards": [
+        [
+          "bulwark",
+          3
+        ],
+        [
+          "lantern",
+          3
+        ],
+        [
+          "watchtower",
+          3
+        ],
+        [
+          "shieldkit",
+          3
+        ],
+        [
+          "quiet",
+          3
+        ],
+        [
+          "ford",
+          3
+        ],
+        [
+          "sentry",
+          3
+        ],
+        [
+          "lampcaptain",
+          3
+        ],
+        [
+          "duel_1_33",
+          3
+        ],
+        [
+          "sturdy",
+          3
+        ],
+        [
+          "duel_1_36",
+          3
+        ],
+        [
+          "duel_1_30",
+          3
+        ],
+        [
+          "mountain",
+          2
+        ],
+        [
+          "frostwarden",
+          2
+        ]
+      ]
+    },
+    {
+      "name": "逐潮突进",
+      "style": "低费连刺",
+      "opponent": "潮线巡官",
+      "summary": "低费牌争场并补牌，留两点 PP 打强化连刺。",
+      "opening": "优先留下灯亮了、逐风信使。面对快攻可留踏空重击。",
+      "sequence": [
+        "灯亮了上场抽一张，寻隙一击补上伤害。",
+        "连续打过两张牌后，踏风连刺由 2 伤提高到 4 伤。",
+        "场上有已攻击随从时，改用待我回身再攻一次。"
+      ],
+      "key_cards": [
+        "lantern",
+        "windslash",
+        "duel_2_25"
+      ],
+      "cards": [
+        [
+          "dart",
+          3
+        ],
+        [
+          "lantern",
+          3
+        ],
+        [
+          "duel_2_21",
+          3
+        ],
+        [
+          "pursuit",
+          3
+        ],
+        [
+          "leap",
+          1
+        ],
+        [
+          "gather",
+          3
+        ],
+        [
+          "windslash",
+          3
+        ],
+        [
+          "hope",
+          3
+        ],
+        [
+          "spear",
+          3
+        ],
+        [
+          "lunge",
+          3
+        ],
+        [
+          "crosswind",
+          2
+        ],
+        [
+          "duel_2_25",
+          3
+        ],
+        [
+          "flare",
+          2
+        ],
+        [
+          "duel_2_32",
+          2
+        ],
+        [
+          "duel_2_23",
+          2
+        ],
+        [
+          "duel_2_28",
+          1
+        ]
+      ]
+    },
+    {
+      "name": "符灯术阵",
+      "style": "蓄符控场",
+      "opponent": "掌符书吏",
+      "summary": "保护学徒，用法术循环补牌，留裁决处理关键目标。",
+      "opening": "优先留下抄符学徒、柱廊誓卫和寻隙一击。",
+      "sequence": [
+        "抄符学徒先上场。每打出两张法术抽一张，可跨回合。",
+        "先打一张法术，再用点点若星抽牌并保护最右随从。",
+        "保持学徒在场，墨阵裁决由 3 伤提高到 5 伤。"
+      ],
+      "key_cards": [
+        "inkscribe",
+        "duel_3_32",
+        "inkverdict"
+      ],
+      "cards": [
+        [
+          "dart",
+          3
+        ],
+        [
+          "duel_3_21",
+          3
+        ],
+        [
+          "duel_3_32",
+          3
+        ],
+        [
+          "lantern",
+          3
+        ],
+        [
+          "inkscribe",
+          3
+        ],
+        [
+          "leap",
+          1
+        ],
+        [
+          "lookback",
+          3
+        ],
+        [
+          "duel_1_04",
+          3
+        ],
+        [
+          "duel_3_10",
+          3
+        ],
+        [
+          "duel_3_08",
+          3
+        ],
+        [
+          "inkverdict",
+          3
+        ],
+        [
+          "crosswind",
+          2
+        ],
+        [
+          "until",
+          2
+        ],
+        [
+          "duel_3_15",
+          2
+        ],
+        [
+          "duel_3_34",
+          2
+        ],
+        [
+          "duel_5_04",
+          1
+        ]
+      ]
+    }
+  ]
+}

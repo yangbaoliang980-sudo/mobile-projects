@@ -1,0 +1,174 @@
+{
+  "id": "dawn.permanent-buy",
+  "title": "黎明界 · 永久兑换确认",
+  "presentation": "popup",
+  "fields": [
+    "title",
+    "balance",
+    "notice",
+    "available",
+    "exists"
+  ],
+  "actions": [
+    "permanent.cancel",
+    "permanent.buy",
+    "permanent.source"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "背景遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "shade"
+    },
+    {
+      "id": "window",
+      "label": "兑换确认外框",
+      "kind": "native",
+      "rect": [
+        280,
+        150,
+        640,
+        500
+      ],
+      "component": "dawn-window",
+      "text": "购买确认"
+    },
+    {
+      "id": "title",
+      "label": "兑换内容",
+      "kind": "text",
+      "rect": [
+        310,
+        222,
+        580,
+        85
+      ],
+      "text": {
+        "field": "title"
+      },
+      "size": 27
+    },
+    {
+      "id": "balance",
+      "label": "材料和金币变化",
+      "kind": "text",
+      "rect": [
+        320,
+        343,
+        560,
+        100
+      ],
+      "text": {
+        "field": "balance"
+      },
+      "size": 25
+    },
+    {
+      "id": "notice",
+      "label": "兑换条件",
+      "kind": "text",
+      "rect": [
+        320,
+        460,
+        560,
+        45
+      ],
+      "text": {
+        "field": "notice"
+      },
+      "size": 22,
+      "color": "sky"
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        320,
+        553,
+        250,
+        58
+      ],
+      "text": "取消",
+      "action": "permanent.cancel"
+    },
+    {
+      "id": "confirm",
+      "label": "确认购买",
+      "kind": "button",
+      "rect": [
+        630,
+        553,
+        250,
+        58
+      ],
+      "text": "确认购买",
+      "action": "permanent.buy",
+      "primary": true,
+      "visible": {
+        "field": "available"
+      }
+    },
+    {
+      "id": "source",
+      "label": "查看金币来源",
+      "kind": "button",
+      "rect": [
+        630,
+        553,
+        250,
+        58
+      ],
+      "text": "查看金币来源",
+      "action": "permanent.source",
+      "visible": false
+    }
+  ],
+  "states": [
+    {
+      "id": "denied",
+      "label": "暂不可兑换",
+      "priority": 10,
+      "when": {
+        "field": "available",
+        "eq": false
+      },
+      "patch": {
+        "notice": {
+          "color": "rose"
+        },
+        "source": {
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": "missing",
+      "label": "兑换项不存在",
+      "priority": 20,
+      "when": {
+        "field": "exists",
+        "eq": false
+      },
+      "patch": {
+        "notice": {
+          "color": "rose"
+        }
+      }
+    }
+  ],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel",
+    "Return": "confirm",
+    "KeypadEnter": "confirm"
+  }
+}

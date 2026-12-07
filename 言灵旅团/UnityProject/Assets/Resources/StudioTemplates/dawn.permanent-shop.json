@@ -1,0 +1,203 @@
+{
+  "id": "dawn.permanent-shop",
+  "title": "黎明界 · 永久商店",
+  "fields": [
+    "title",
+    "items"
+  ],
+  "actions": [
+    "permanent.inspect"
+  ],
+  "nodes": [
+    {
+      "id": "portrait",
+      "label": "远征向导",
+      "kind": "native",
+      "rect": [
+        -130,
+        110,
+        530,
+        700
+      ],
+      "component": "home-motion"
+    },
+    {
+      "id": "title",
+      "label": "远征金币",
+      "kind": "text",
+      "rect": [
+        355,
+        104,
+        790,
+        45
+      ],
+      "text": {
+        "field": "title"
+      },
+      "size": 28,
+      "color": "white"
+    },
+    {
+      "id": "shelf",
+      "label": "货架底板",
+      "kind": "panel",
+      "rect": [
+        340,
+        163,
+        825,
+        492
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "items",
+      "label": "兑换商品",
+      "kind": "list",
+      "rect": [
+        355,
+        188,
+        796,
+        425
+      ],
+      "items": {
+        "field": "items"
+      },
+      "columns": 4,
+      "cell": [
+        190,
+        425
+      ],
+      "gap": [
+        9,
+        0
+      ],
+      "children": [
+        {
+          "id": "item-panel",
+          "label": "商品底板",
+          "kind": "panel",
+          "rect": [
+            0,
+            0,
+            190,
+            425
+          ],
+          "color": "white",
+          "fitCell": true
+        },
+        {
+          "id": "item-icon",
+          "label": "兑换图标",
+          "kind": "native",
+          "rect": [
+            45,
+            17,
+            100,
+            100
+          ],
+          "component": "home-stamp",
+          "text": {
+            "field": "icon"
+          }
+        },
+        {
+          "id": "item-name",
+          "label": "商品与数量",
+          "kind": "text",
+          "rect": [
+            10,
+            124,
+            170,
+            75
+          ],
+          "text": {
+            "field": "name"
+          },
+          "size": 23
+        },
+        {
+          "id": "item-gained",
+          "label": "累计获得",
+          "kind": "text",
+          "rect": [
+            9,
+            207,
+            172,
+            54
+          ],
+          "text": {
+            "field": "held"
+          },
+          "size": 19,
+          "color": "sky"
+        },
+        {
+          "id": "item-cost",
+          "label": "金币价格",
+          "kind": "text",
+          "rect": [
+            10,
+            279,
+            170,
+            38
+          ],
+          "text": {
+            "field": "costLabel"
+          },
+          "size": 24
+        },
+        {
+          "id": "item-buy",
+          "label": "购买",
+          "kind": "button",
+          "rect": [
+            13,
+            341,
+            164,
+            57
+          ],
+          "text": "购买",
+          "action": "permanent.inspect",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "label": "材料提示",
+      "kind": "text",
+      "rect": [
+        350,
+        665,
+        805,
+        40
+      ],
+      "text": "兑换材料进入角色成长仓库",
+      "size": 20,
+      "color": "white"
+    },
+    {
+      "id": "navigation",
+      "label": "商店底栏",
+      "kind": "native",
+      "rect": [
+        0,
+        655,
+        1200,
+        145
+      ],
+      "component": "dawn-navigation"
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {},
+  "itemFields": [
+    "id",
+    "icon",
+    "name",
+    "held",
+    "costLabel"
+  ]
+}

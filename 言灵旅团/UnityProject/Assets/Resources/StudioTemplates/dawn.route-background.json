@@ -1,0 +1,26 @@
+{
+  "id": "dawn.route-background",
+  "title": "黎明界 · 路线背景",
+  "presentation": "page",
+  "actions": [],
+  "fields": [],
+  "nodes": [
+    {
+      "id": "backdrop",
+      "label": "路线原始背景",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "component": "dawn-route-background",
+      "text": ""
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>言灵旅团 · 词卡演练</title><link rel="stylesheet" href="/assets/word-battle.css"></head>
+<body><main><nav><b>言灵旅团　/　词卡演练</b><a href="/#U03">返回营地</a></nav>
+<header><div><small>第一场演练　·　中央广场</small><h1>游离字屑</h1><p id="intent"></p><strong id="enemy"></strong></div><img src="/assets/enemies/wisp.png" alt=""></header>
+<section aria-live="polite"><small id="round"></small><h2 id="title"></h2><p id="guide"></p><p id="stats"></p><div id="hand"></div><button id="next"></button></section>
+<details><summary>战斗记录</summary><ol id="log"></ol></details>
+<details><summary>设置词性映射 · 固定示例笔记</summary><form id="rules"><p>选择笔记中的词性字段，再为每个字段值指定出牌效果。应用后将重新发牌并开始一场演练。</p><label>词性字段 <select id="field"><option>词性</option><option>Part of Speech</option></select></label><div id="mapping"></div><button>应用并重新开战</button></form></details>
+</main><script type="module" src="/assets/word-battle.mjs"></script></body></html>

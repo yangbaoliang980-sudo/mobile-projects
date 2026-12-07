@@ -1,0 +1,333 @@
+{
+  "id": "adventure.stage-list",
+  "title": "冒险 · 首领挑战与通关重战",
+  "presentation": "page",
+  "actions": [
+    "adventure.back",
+    "adventure.gacha",
+    "adventure.inspect-stage"
+  ],
+  "fields": [
+    "title",
+    "progress",
+    "stamina",
+    "coins",
+    "gacha",
+    "xp",
+    "stages",
+    "empty",
+    "emptyText"
+  ],
+  "nodes": [
+    {
+      "id": "background",
+      "label": "冒险地图背景",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        718
+      ],
+      "component": "adventure-background",
+      "text": ""
+    },
+    {
+      "id": "back",
+      "label": "‹",
+      "kind": "button",
+      "rect": [
+        14,
+        18,
+        65,
+        47
+      ],
+      "text": "‹",
+      "action": "adventure.back",
+      "style": "tile"
+    },
+    {
+      "id": "title",
+      "label": "关卡列表标题",
+      "kind": "text",
+      "rect": [
+        87,
+        20,
+        360,
+        47
+      ],
+      "text": {
+        "field": "title"
+      },
+      "size": 30,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "resource-plate",
+      "label": "资源底板",
+      "kind": "panel",
+      "rect": [
+        493,
+        17,
+        702,
+        57
+      ],
+      "color": "paper",
+      "resource": "QuestIcons/quest-resources"
+    },
+    {
+      "id": "player-progress",
+      "label": "玩家等级与经验",
+      "kind": "text",
+      "rect": [
+        508,
+        20,
+        220,
+        27
+      ],
+      "text": {
+        "field": "progress"
+      },
+      "size": 17,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "xp-bar",
+      "label": "玩家经验条",
+      "kind": "meter",
+      "rect": [
+        516,
+        55,
+        205,
+        7
+      ],
+      "value": {
+        "field": "xp"
+      },
+      "color": "mint"
+    },
+    {
+      "id": "stamina",
+      "label": "无体力限制",
+      "kind": "text",
+      "rect": [
+        735,
+        22,
+        110,
+        42
+      ],
+      "text": "体力 ∞",
+      "size": 22,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "token",
+      "label": "训练代币图标",
+      "kind": "native",
+      "rect": [
+        860,
+        34,
+        21,
+        21
+      ],
+      "component": "adventure-token",
+      "text": ""
+    },
+    {
+      "id": "coins",
+      "label": "训练代币",
+      "kind": "text",
+      "rect": [
+        890,
+        22,
+        115,
+        42
+      ],
+      "text": {
+        "field": "coins"
+      },
+      "size": 19,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "gacha",
+      "label": "扭蛋机会",
+      "kind": "text",
+      "rect": [
+        1010,
+        22,
+        174,
+        42
+      ],
+      "text": {
+        "field": "gacha"
+      },
+      "size": 18,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "gacha-action",
+      "label": "使用冒险扭蛋机会",
+      "kind": "button",
+      "rect": [
+        1008,
+        19,
+        180,
+        50
+      ],
+      "text": "使用冒险扭蛋机会",
+      "action": "adventure.gacha",
+      "style": "hub-hit"
+    },
+    {
+      "id": "stage-board",
+      "label": "关卡列表底板",
+      "kind": "panel",
+      "rect": [
+        80,
+        110,
+        1040,
+        570
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "hint",
+      "label": "关卡选择说明",
+      "kind": "text",
+      "rect": [
+        110,
+        125,
+        980,
+        42
+      ],
+      "text": "选择关卡 · 查看详情后确认出战",
+      "size": 21,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "empty",
+      "label": "无可用关卡说明",
+      "kind": "text",
+      "rect": [
+        170,
+        280,
+        860,
+        90
+      ],
+      "text": {
+        "field": "emptyText"
+      },
+      "size": 24,
+      "color": "navy",
+      "align": "center",
+      "visible": {
+        "field": "empty"
+      }
+    },
+    {
+      "id": "stage-list",
+      "label": "可挑战关卡",
+      "kind": "list",
+      "rect": [
+        110,
+        185,
+        980,
+        465
+      ],
+      "items": {
+        "field": "stages"
+      },
+      "cell": [
+        945,
+        90
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        10
+      ],
+      "children": [
+        {
+          "id": "card",
+          "label": "关卡项底板",
+          "kind": "panel",
+          "rect": [
+            0,
+            0,
+            945,
+            90
+          ],
+          "color": "ivory"
+        },
+        {
+          "id": "name",
+          "label": "关卡名",
+          "kind": "text",
+          "rect": [
+            20,
+            12,
+            650,
+            34
+          ],
+          "text": {
+            "field": "label"
+          },
+          "size": 24,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "state",
+          "label": "首通状态",
+          "kind": "text",
+          "rect": [
+            20,
+            51,
+            650,
+            27
+          ],
+          "text": {
+            "field": "subtitle"
+          },
+          "size": 17,
+          "color": "sky",
+          "align": "left"
+        },
+        {
+          "id": "open",
+          "label": "查看关卡",
+          "kind": "button",
+          "rect": [
+            735,
+            17,
+            190,
+            55
+          ],
+          "text": "查看关卡",
+          "action": "adventure.inspect-stage",
+          "style": "tile",
+          "primary": true
+        }
+      ],
+      "overflow": "scroll",
+      "visible": {
+        "not": {
+          "field": "empty"
+        }
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "back"
+  }
+}

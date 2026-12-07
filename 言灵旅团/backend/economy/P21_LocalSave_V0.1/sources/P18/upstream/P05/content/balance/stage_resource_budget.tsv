@@ -1,0 +1,7 @@
+scenario	normal_first_clears	elite_first_clears	boss_first_clears	tokens_from_stage_only	cumulative_xp_each_character	minimum_cost_lv1_to_lv2_all_3	lv1_to_lv5_cost_each	lv1_to_lv5_cost_all_3	skill_rank1_to3_cost_each	full_level_plus_skill_all_3	character_xp_threshold_lv5	token_spent_on_levels	token_balance	level_upgrades	skill_upgrades	notes
+NO_CLEAR	0	0	0	0	0	12	28	84	32	180	70	0	0	0	0	ONE_TIME_FIRST_CLEAR_FIXTURE; P18_DROP_TABLE_PENDING; zero study; XP equal per character is P05 testing assumption
+ONE_NORMAL	1	0	0	3	4	12	28	84	32	180	70	0	3	0	0	ONE_TIME_FIRST_CLEAR_FIXTURE; P18_DROP_TABLE_PENDING; zero study; XP equal per character is P05 testing assumption
+NORMAL_3_ELITE_1	3	1	0	15	21	12	28	84	32	180	70	12	3	3	0	ONE_TIME_FIRST_CLEAR_FIXTURE; P18_DROP_TABLE_PENDING; zero study; XP equal per character is P05 testing assumption
+NORMAL_3_ELITE_1_BOSS_1	3	1	1	27	39	12	28	84	32	180	70	24	3	5	0	ONE_TIME_FIRST_CLEAR_FIXTURE; P18_DROP_TABLE_PENDING; zero study; XP equal per character is P05 testing assumption
+NORMAL_6_ELITE_2_BOSS_1	6	2	1	42	60	12	28	84	32	180	70	38	4	7	0	ONE_TIME_FIRST_CLEAR_FIXTURE; P18_DROP_TABLE_PENDING; zero study; XP equal per character is P05 testing assumption
+NORMAL_12_ELITE_4_BOSS_2	12	4	2	84	120	12	28	84	32	180	70	84	0	12	0	ONE_TIME_FIRST_CLEAR_FIXTURE; P18_DROP_TABLE_PENDING; zero study; XP equal per character is P05 testing assumption

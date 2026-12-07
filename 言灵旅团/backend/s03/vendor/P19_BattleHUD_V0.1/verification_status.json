@@ -1,0 +1,129 @@
+{
+  "format": "P19-VERIFICATION/0.1.0",
+  "task_id": "P19-S03-HUD-001",
+  "delivery_version": "P19-HUD/0.1.0-isolated",
+  "owner": "P19",
+  "overall": "ISOLATED_UI_DELIVERED_PRODUCTION_INTEGRATION_BLOCKED",
+  "counting_rule": "98 JS cases, 18 Python cases, and 23 browser scenario checks are distinct reporting layers; repeated runs are not added as new functionality coverage.",
+  "layers": [
+    {
+      "layer": "P19_AUTHOR_DESIGN_REVIEW",
+      "status": "COMPLETED_AUTHOR_REVIEW",
+      "independent": false,
+      "evidence": [
+        "README.md",
+        "P19_API.md",
+        "presentation_adapter_spec.md",
+        "blockers.json"
+      ]
+    },
+    {
+      "layer": "P19_JAVASCRIPT_UNIT",
+      "status": "PASS",
+      "passed": 98,
+      "failed": 0,
+      "skipped": 0,
+      "independent": false,
+      "run": "evidence/runs/author_all_final/run_receipt.json",
+      "stdout": "evidence/runs/author_all_final/stdout.log"
+    },
+    {
+      "layer": "P19_NATIVE_P13_P14_P15_P16_CONTRACT",
+      "status": "PASS",
+      "passed": 18,
+      "failed": 0,
+      "skipped": 0,
+      "independent": false,
+      "scope": "Unmodified producer code in isolated test composition; P16 candidate only.",
+      "run": "evidence/runs/author_all_final/run_receipt.json",
+      "stderr": "evidence/runs/author_all_final/stderr.log"
+    },
+    {
+      "layer": "P19_LINUX_CHROMIUM_COMPONENT",
+      "status": "PASS",
+      "passed": 23,
+      "failed": 0,
+      "independent": false,
+      "browser": "153.0.8010.0",
+      "evidence": "evidence/browser_final/browser_results.json",
+      "scope": "Actual browser DOM/HTTP + original isolated core, not full-game E2E."
+    },
+    {
+      "layer": "FORMAL_PRODUCTION_PREFLIGHT",
+      "status": "BLOCKED",
+      "expected_exit_code": 3,
+      "evidence": "evidence/runs/preflight_final/"
+    },
+    {
+      "layer": "P23_UX_ACCEPTANCE",
+      "status": "NOT_RUN",
+      "independent": true,
+      "reason": "Responsible owner has not supplied or executed this gate in this handoff."
+    },
+    {
+      "layer": "P25_STYLE_REVIEW",
+      "status": "NOT_RUN",
+      "independent": true,
+      "reason": "Responsible owner has not supplied or executed this gate in this handoff."
+    },
+    {
+      "layer": "P32_INDEPENDENT_AUTOMATION",
+      "status": "NOT_RUN",
+      "independent": true,
+      "reason": "Responsible owner has not supplied or executed this gate in this handoff."
+    },
+    {
+      "layer": "P33_MANUAL_TARGET_ACCEPTANCE",
+      "status": "NOT_RUN",
+      "independent": true,
+      "reason": "Responsible owner has not supplied or executed this gate in this handoff."
+    },
+    {
+      "layer": "P35_INDEPENDENT_EVIDENCE_GATE",
+      "status": "NOT_RUN",
+      "independent": true,
+      "reason": "Responsible owner has not supplied or executed this gate in this handoff."
+    },
+    {
+      "layer": "P37_COMPLIANCE_REVIEW",
+      "status": "NOT_RUN",
+      "independent": true,
+      "reason": "Responsible owner has not supplied or executed this gate in this handoff."
+    },
+    {
+      "layer": "TARGET_ENGINE",
+      "status": "NOT_RUN",
+      "reason": "No actual engine project/target mapping received."
+    },
+    {
+      "layer": "TARGET_WINDOWS",
+      "status": "NOT_RUN",
+      "reason": "Actual run environment was Linux."
+    },
+    {
+      "layer": "REAL_P29_ANIMATION",
+      "status": "NOT_RUN",
+      "reason": "No real driver implementation received."
+    },
+    {
+      "layer": "CONTINUOUS_P16_AI",
+      "status": "NOT_RUN",
+      "reason": "Only independent original candidate consumption tested."
+    },
+    {
+      "layer": "TRUE_ANKI_REVIEW",
+      "status": "NOT_RUN",
+      "reason": "Outside P19 task and no Anki desktop tested."
+    },
+    {
+      "layer": "FULL_GAME_E2E",
+      "status": "NOT_RUN",
+      "reason": "No authorized cross-module integration performed."
+    },
+    {
+      "layer": "PRODUCTION_RELEASE",
+      "status": "NOT_RUN",
+      "reason": "No release or production integration authorized/performed."
+    }
+  ]
+}

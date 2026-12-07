@@ -1,0 +1,60 @@
+.unit-avatar{width:100%;height:100%;object-fit:cover;border-radius:50%}.unit[data-art] .portrait{border-radius:50%;width:44px;height:44px;overflow:hidden}.card-art{width:100%;height:100%;object-fit:cover}.hand-card[data-art] .card-ornament{height:70px;margin:2px -8px 5px;overflow:hidden}.card-target{font-size:9px;color:#536c67;margin-top:4px}.hand-card{position:relative}.card-cost{position:relative;z-index:2}.card-ornament img{object-position:50% 25%}
+.card-art{object-position:center 12%!important}
+:root{color-scheme:dark;--ink:#f0eddd;--muted:#b9ccc6;--line:#829d8e66;--gold:#e2be79;--paper:#18353c;--focus:#f5d18b}
+body{background:linear-gradient(#10252ec9,#10252ef2),url('/assets/scenes/camp.png') center/cover fixed;color:var(--ink)}
+.topbar{border-color:#a7a37d66}.brand-mark{background:#2e504c}.brand small,.scope-note{color:#c4c6a8}
+.battle-layout{background:linear-gradient(#112b3270,#112b3270),url('/assets/scenes/camp.png') center/cover;border:1px solid #c2ac7666}
+.unit,.enemy-intent,.energy-panel{background:#17363ce8;color:#f3eedf;border-color:#b6aa7b77}
+.enemy-card{width:190px;min-height:180px;padding:10px 12px;background:radial-gradient(ellipse,#40615c99,#142c34ed)}
+.enemy-emblem{height:100px!important;width:100%!important;transform:none!important;border:0!important;background:none!important}
+.enemy-art{width:100%;height:100%;object-fit:contain}
+.enemy-kind{font-size:10px;letter-spacing:1px;color:#e2be79}.enemy-card .unit-name{font-size:16px}
+.enemy-intent small{color:#b9c9bd}.enemy-intent{max-width:190px}
+.enemy-card[data-boss-phase="2"]{border-color:#cf9eee;box-shadow:0 0 20px #a76ee055}.enemy-card[data-boss-phase="2"] .enemy-art{filter:drop-shadow(0 0 6px #ce90ff)}
+.enemy-card[data-boss-phase="3"]{border:2px solid #f1b46d;box-shadow:0 0 24px #da774166}.enemy-card[data-boss-phase="3"] .enemy-art{filter:drop-shadow(0 0 8px #ffad66)}
+.hand-card{background:linear-gradient(#f5edda,#dbdfca);color:#15363b;border:1px solid #c9af73;border-radius:10px 10px 5px 5px;overflow:hidden;min-height:214px}
+.hand-card .card-ornament{position:relative;height:84px;margin-bottom:6px;overflow:hidden;border-radius:28px 28px 4px 4px;background:linear-gradient(120deg,#677e78,#d1d2b9)}
+.hand-card .card-art{width:100%;height:100%;object-fit:cover;object-position:center 6%!important}
+.effect-icon{position:absolute;right:3px;bottom:3px;width:28px;height:28px}
+.hand-card.selected-card{outline:3px solid #ffe09b;transform:translateY(-8px);box-shadow:0 0 18px #ffe09b44}
+.card-cost{background:#12353c;color:#fff4ce;border-color:#e2be79;font-size:18px}
+.card-target{font-size:10px;margin-top:3px;color:#274c52}
+.unit .portrait{width:48px;height:48px;border-radius:50%;overflow:hidden;border:1px solid #e2be79;background:#9caaa2}
+.unit-avatar{width:100%;height:100%;object-fit:cover}.unit.dead{filter:grayscale(1);opacity:.55}
+.unit.targetable{outline:2px dashed #e2be79;outline-offset:3px}.unit.selected-target{outline:3px solid #ffdb85;box-shadow:0 0 20px #f1ca6b66}
+.unit.caster{border-left:5px solid #98c8bb}.shield-label{color:#9fe0eb}
+.notice{background:#17343ce8;color:#dfeddf;border-color:#b4bc9e66}
+.journal-column{background:#10272ddd;color:#e7ecd8}.battle-log .log-label{color:#d8c184}
+.play-button,.end-button{background:#dfc18a;color:#183b3e;font-weight:700}
+.command-buttons button:disabled{opacity:.45}.command-buttons button:not(:disabled):hover{border-color:#f2d9a4}
+#outcome{background:#172f36ef;color:#ffe0a0;border:1px solid #dfc18a}
+#card-dialog{color:#f0eddd;background:#17353c;border:1px solid #e2be79;max-width:650px}
+#card-dialog .detail-art{display:block;width:180px;height:230px;object-fit:cover;object-position:top;margin:auto;border:2px solid #e2be79;border-radius:45px 45px 5px 5px}
+@media(min-width:1600px){.enemy-card{width:240px;min-height:225px}.enemy-emblem{height:145px!important}.hand-card .card-ornament{height:112px}.hand-card{min-height:250px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.unit:not(.enemy-card){background:#183940ed;color:#f3efdd}.unit .unit-sub{color:#b9ccc6}
+.enemy-card.targetable{width:190px;min-height:180px;background:radial-gradient(ellipse,#40615c99,#142c34ed);color:#f3eedf}
+.enemy-emblem::before{display:none}.enemy-card .enemy-emblem{margin:0 auto}
+.top-actions select,.top-actions button,.quiet-button,#card-detail,#cancel-card{background:#26434a;color:#f4eddb}
+#energy{color:#f5d18b}
+@media(max-height:850px) and (min-width:900px){
+ .topbar{min-height:54px}.battle-heading{padding-block:4px}.battle-heading h1{font-size:21px}
+ .enemy-card,.enemy-card.targetable{min-height:145px}.enemy-emblem{height:75px!important}
+ .unit .portrait{width:38px;height:38px}.battle-layout{padding:7px 16px}
+ .hand-card{min-height:184px}.hand-card .card-ornament{height:62px}.hand-heading p{margin:3px 0}
+ .hand{padding-block:8px}.command-bar{margin-top:2px}.test-notice{margin:6px 0}
+}
+body{background-image:linear-gradient(#10252ec9,#10252ef2),url('/assets/scenes/battle.png')}
+.battle-layout{background-image:linear-gradient(#112b3299,#112b3299),url('/assets/scenes/battle.png')}
+.enemy-emblem{display:block!important;overflow:hidden}
+.enemy-art{display:block;width:100%;height:100%;max-height:100%;object-fit:contain}
+.card-owner{color:#355159}.card-desc{color:#36525a}
+@media(max-height:850px) and (min-width:900px){.hand-card{min-height:172px}.hand-card .card-ornament{height:52px}.enemy-card,.enemy-card.targetable{min-height:135px}.enemy-emblem{height:65px!important}}
+@media(max-height:850px) and (min-width:900px){
+ .hand-card{padding:7px 10px;min-height:158px}.hand-card .card-ornament{height:42px;margin-bottom:3px}
+ .card-owner{padding-top:3px}.enemy-card,.enemy-card.targetable{min-height:120px}.enemy-emblem{height:50px!important}
+ .enemy-card .status-list{font-size:9px}.target-help{font-size:10px;padding:2px}
+ .battle-layout .section-label{margin-top:0}.hand-heading{margin-bottom:2px}
+}
+[data-effect="card_travel"]{background:linear-gradient(130deg,#677e78,#163940);border-color:#e2be79;overflow:hidden}
+[data-effect="card_travel"] img{width:100%;height:100%;object-fit:cover;object-position:top}

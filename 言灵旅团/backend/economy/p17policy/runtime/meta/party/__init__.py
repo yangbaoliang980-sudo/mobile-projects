@@ -1,0 +1,1 @@
+"""Party-owned read projections."""

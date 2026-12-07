@@ -1,0 +1,194 @@
+{
+  "id": "dawn.receipt",
+  "title": "黎明界 · 远征回执",
+  "fields": [
+    "title",
+    "lines",
+    "battleReceipt",
+    "confirmRect"
+  ],
+  "itemFields": [
+    "id",
+    "line",
+    "icon",
+    "member",
+    "illustrated",
+    "textRect"
+  ],
+  "actions": [
+    "receipt.next",
+    "receipt.report",
+    "receipt.replay",
+    "receipt.study"
+  ],
+  "nodes": [
+    {
+      "id": "window",
+      "label": "回执窗口",
+      "kind": "native",
+      "component": "dawn-window",
+      "rect": [
+        280,
+        85,
+        640,
+        650
+      ],
+      "text": {
+        "field": "title"
+      }
+    },
+    {
+      "id": "items",
+      "label": "回执条目",
+      "kind": "list",
+      "rect": [
+        305,
+        158,
+        558,
+        445
+      ],
+      "items": {
+        "field": "lines"
+      },
+      "columns": 1,
+      "cell": [
+        558,
+        88
+      ],
+      "gap": [
+        0,
+        10
+      ],
+      "overflow": "scroll",
+      "children": [
+        {
+          "id": "row",
+          "label": "条目底板",
+          "kind": "panel",
+          "color": "white",
+          "rect": [
+            0,
+            0,
+            558,
+            88
+          ]
+        },
+        {
+          "id": "icon",
+          "label": "遗物图标",
+          "kind": "native",
+          "component": "dawn-relic",
+          "rect": [
+            10,
+            8,
+            72,
+            72
+          ],
+          "text": {
+            "field": "icon"
+          },
+          "visible": {
+            "field": "icon"
+          }
+        },
+        {
+          "id": "actor",
+          "label": "伙伴头像",
+          "kind": "native",
+          "component": "dawn-member",
+          "rect": [
+            10,
+            8,
+            72,
+            72
+          ],
+          "text": {
+            "field": "member"
+          },
+          "visible": {
+            "field": "member"
+          }
+        },
+        {
+          "id": "line",
+          "label": "回执说明",
+          "kind": "text",
+          "rect": {
+            "field": "textRect"
+          },
+          "text": {
+            "field": "line"
+          },
+          "size": 21,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "report",
+      "label": "战斗贡献",
+      "text": "战斗贡献",
+      "kind": "button",
+      "action": "receipt.report",
+      "rect": [
+        306,
+        638,
+        139,
+        55
+      ],
+      "visible": {
+        "field": "battleReceipt"
+      }
+    },
+    {
+      "id": "replay",
+      "label": "回放",
+      "text": "回放",
+      "kind": "button",
+      "action": "receipt.replay",
+      "rect": [
+        453,
+        638,
+        139,
+        55
+      ],
+      "visible": {
+        "field": "battleReceipt"
+      }
+    },
+    {
+      "id": "study",
+      "label": "学习记录",
+      "text": "学习记录",
+      "kind": "button",
+      "action": "receipt.study",
+      "rect": [
+        600,
+        638,
+        139,
+        55
+      ],
+      "visible": {
+        "field": "battleReceipt"
+      }
+    },
+    {
+      "id": "confirm",
+      "label": "确认",
+      "text": "确认",
+      "kind": "button",
+      "action": "receipt.next",
+      "primary": true,
+      "rect": {
+        "field": "confirmRect"
+      }
+    }
+  ],
+  "states": [],
+  "keys": {
+    "Return": "confirm",
+    "KeypadEnter": "confirm"
+  },
+  "widths": {},
+  "combinations": {}
+}

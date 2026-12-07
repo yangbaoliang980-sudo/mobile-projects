@@ -1,0 +1,23 @@
+S03 首轮隔离战斗验证
+
+测试机为 Windows，使用 Python 3.12.15、Node 24.22.1、Edge 156.0.4314.58。根目录以下的 evidence 是本轮实测记录。P19 的上游 browser_tests.mjs 成功输出中含 Linux 字样，那是它硬编码的 scope 值；本次实际运行环境取自上述可执行程序及浏览器版本。
+
+1. 原版复现。从 baseline/P19_BattleHUD_V0.1.zip 全新解压，以原 run_ui.py 启动。原作者浏览器套件打到 WIN，最终 revision=13、敌方 0/18；22 个检查通过，最后的无异常控制台错误检查失败。意外请求是 /favicon.ico 404。两次 503 和一次 400 是套件按设计注入的负例。证据在 evidence/baseline/。
+
+2. 同输入对照。qa/replay.cjs 每次另起 Python 进程、Edge 上下文和内存战斗。初始种子 2。测试仅在浏览器的测试上下文固定 crypto.randomUUID() 以生成可重复的 command_id。原版通过真实界面选定 5 条指令；集成版 normal 和 none 独立按原指令的实例 ID 与目标点击，发送前后核对相同请求体。对照每条 P14 回执、所有收集到的权威批次、每步快照、完整终态。三路均 WIN，revision=8、末事件 seq=66，P14 状态 SHA-256 全部为 065a47ec323b08bfdeeaaaa706eaf7439c799c8f762664266f483687eb8fb3dd。与作者套件的 revision=13 不同源于两套操作序列不同。
+
+3. 动效检查。浏览器观察真实叠加层元素、非零尺寸和 Web Animation。normal 有出牌移动、撞击、伤害数字；核对 5 次命中 seq、目标和 HP 变化，实际显示 −6、−4、−1、−4、−4，包含一次敌方命中 hero_a。每次目标卡面的计算样式均出现 s03-hit 动画。none 下呈现 HTTP 请求和叠加层动画均为 0。双模式均未产生控制台错误。证据在 evidence/replay-final/comparison.json、三份 *.trace.json、三份 *.visuals.json 和 normal-travel.png / normal-hit.png。
+
+4. 原套件对集成入口回归。原作者测试代码保持 SHA-256 8fb084f8cb162ef2757454ec84a7cf1a7ac5549f85b50fca8d9aa078b27ae872。只在临时解压副本将测试宿主启动入口转发到本轮 run_game.py。集成初版在 1280×800 的结束回合按钮底边达到 y=866.67；17 项通过后断言中止，尚未运行的后续项不作结论。见 evidence/original-suite-integrated/ 和 evidence/layout-diagnosis/。修正候审头像布局后，在同样的环境执行相同测试，最终 23/23 通过，见 evidence/original-suite-final/。
+
+5. P29 独立复测。在全新解压 P32_QA_Automation_V0.1.zip 内，由独测人先运行原 target_fixture，再只替换此临时副本的 runtime/animation/battle_animation_player.py 为本轮候选。原 7 项中 2 项失败；修复后 7/7 通过。输入原件与候选源码 SHA-256 及原始结果在 evidence/p32-independent/{original,candidate}.log。
+
+6. 失败路线补测。原脚本持续攻击阵亡的 hero_a 会触发 TARGET_INVALID，原始记录在 evidence/loss-route.stderr.log。集成入口切换 GameFixture 后，再执行原 23 项浏览器套件及三路对照，分别见 evidence/accepted-suite/ 和 evidence/accepted-replay/。前述 23/23、完整快照与终态比对、渲染数字与摇晃位置全部保持通过；这两个目录是交付入口的最终数据。
+   在同一 GameFixture 上用 Edge 逐次点击「结束回合」，第 10 次结束后 hero_a 阵亡，第 11 次预告与实际攻击同为 hero_b；第 20 次结束后 hero_b 阵亡，第 21 次预告与实际攻击同为 hero_c。第 30 次结束后显示「战斗失败」，revision=90；三名队员 HP 全部为 0、敌方 HP=18，出牌与结束回合按钮均锁定。evidence/accepted-loss/ 保存两次切换时的界面、loss.png、逐回合输入/意图文本对应目标/实际 P14 伤害事件及终态。复现命令为 node qa/loss-browser.cjs evidence/loss-new，环境变量同下。
+
+复现三路对照（从首轮项目根执行）
+  配置 P19_PYTHON 为 Python 3.12 路径，P19_BROWSER_EXECUTABLE 为 Edge 可执行文件，P19_PLAYWRIGHT_MODULE 为已安装的 Playwright 模块目录。
+  node qa/replay.cjs evidence/replay-new
+  输出目录必须尚不存在。若仅需重建固定输入的原版胜利回放，执行 node qa/replay.cjs evidence/original-new baseline-only。
+
+此次复测覆盖独立本机浏览器战斗。继续保留素材候审范围；Anki 四键、Undo、学习账本和 Unity 桌面构建的结果另行签收。

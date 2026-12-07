@@ -1,0 +1,968 @@
+{
+  "id": "home.main",
+  "title": "主页 · 主画面",
+  "presentation": "page",
+  "actions": [
+    "home.party",
+    "home.journal",
+    "home.board",
+    "home.inspect",
+    "home.train",
+    "home.study",
+    "home.greet",
+    "home.records",
+    "home.review",
+    "home.previous",
+    "home.next",
+    "home.growth",
+    "home.gacha",
+    "home.calendar",
+    "home.missions",
+    "home.materials",
+    "home.stamina",
+    "home.wallet",
+    "home.banner",
+    "home.banner-tab"
+  ],
+  "fields": [
+    "level",
+    "experience",
+    "experienceRatio",
+    "tokens",
+    "gacha",
+    "missions",
+    "growth",
+    "resumeTitle",
+    "resumeInfo",
+    "resumeHint",
+    "bannerTitle",
+    "bannerSubtitle",
+    "bannerPage",
+    "gachaCount"
+  ],
+  "nodes": [
+    {
+      "id": "background",
+      "label": "主页背景",
+      "kind": "image",
+      "rect": [
+        0,
+        0,
+        1280,
+        660
+      ],
+      "resource": "ArtV1/bg-home-v1",
+      "fit": "cover"
+    },
+    {
+      "id": "portrait",
+      "label": "当前看板角色",
+      "kind": "native",
+      "rect": [
+        260,
+        110,
+        740,
+        550
+      ],
+      "component": "home-standing",
+      "text": ""
+    },
+    {
+      "id": "vignette",
+      "label": "舞台渐暗边缘",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1280,
+        660
+      ],
+      "component": "home-shade",
+      "text": ""
+    },
+    {
+      "id": "resources",
+      "label": "资源组底板",
+      "kind": "panel",
+      "rect": [
+        14,
+        16,
+        419,
+        87
+      ],
+      "color": "paper",
+      "resource": "UI/topbar-capsule"
+    },
+    {
+      "id": "level-icon",
+      "label": "等级徽章",
+      "kind": "image",
+      "rect": [
+        12,
+        23,
+        86,
+        84
+      ],
+      "resource": "UI/level-medal"
+    },
+    {
+      "id": "level-caption",
+      "label": "玩家等级标记",
+      "kind": "text",
+      "rect": [
+        19,
+        39,
+        72,
+        18
+      ],
+      "text": "玩家 Lv.",
+      "size": 12,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "level",
+      "label": "玩家等级",
+      "kind": "text",
+      "rect": [
+        19,
+        56,
+        72,
+        42
+      ],
+      "text": {
+        "field": "level"
+      },
+      "size": 30,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "experience",
+      "label": "玩家经验",
+      "kind": "text",
+      "rect": [
+        105,
+        17,
+        144,
+        24
+      ],
+      "text": {
+        "field": "experience"
+      },
+      "size": 13,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "experience-meter",
+      "label": "玩家经验条",
+      "kind": "meter",
+      "rect": [
+        106,
+        43,
+        139,
+        10
+      ],
+      "value": {
+        "field": "experienceRatio"
+      },
+      "color": "mint",
+      "style": "home-meter"
+    },
+    {
+      "id": "stamina",
+      "label": "无限体力",
+      "kind": "text",
+      "rect": [
+        260,
+        17,
+        144,
+        24
+      ],
+      "text": "体力 ∞",
+      "size": 17,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "stamina-meter",
+      "label": "体力条",
+      "kind": "meter",
+      "rect": [
+        259,
+        43,
+        146,
+        10
+      ],
+      "value": 1,
+      "color": "gold",
+      "style": "home-meter"
+    },
+    {
+      "id": "stamina-description",
+      "label": "无限体力说明",
+      "kind": "button",
+      "rect": [
+        253,
+        16,
+        174,
+        42
+      ],
+      "text": "无限体力说明",
+      "action": "home.stamina",
+      "style": "home-hit"
+    },
+    {
+      "id": "token-icon",
+      "label": "训练代币图标",
+      "kind": "native",
+      "rect": [
+        105,
+        68,
+        23,
+        23
+      ],
+      "component": "home-coin",
+      "text": ""
+    },
+    {
+      "id": "token-caption",
+      "label": "训练代币",
+      "kind": "text",
+      "rect": [
+        135,
+        64,
+        77,
+        30
+      ],
+      "text": "训练代币",
+      "size": 15,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "token-count",
+      "label": "代币数量",
+      "kind": "text",
+      "rect": [
+        215,
+        64,
+        37,
+        30
+      ],
+      "text": {
+        "field": "tokens"
+      },
+      "size": 17,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "wallet",
+      "label": "训练代币明细",
+      "kind": "button",
+      "rect": [
+        103,
+        61,
+        145,
+        37
+      ],
+      "text": "训练代币明细",
+      "action": "home.wallet",
+      "style": "home-hit"
+    },
+    {
+      "id": "gacha-count",
+      "label": "抽卡机会",
+      "kind": "text",
+      "rect": [
+        258,
+        64,
+        150,
+        30
+      ],
+      "text": {
+        "field": "gacha"
+      },
+      "size": 18,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "gacha-opportunities",
+      "label": "查看扭蛋机会",
+      "kind": "button",
+      "rect": [
+        254,
+        61,
+        173,
+        37
+      ],
+      "text": "查看扭蛋机会",
+      "action": "home.gacha",
+      "style": "home-hit"
+    },
+    {
+      "id": "party",
+      "label": "编队",
+      "kind": "button",
+      "rect": [
+        966,
+        25,
+        62,
+        66
+      ],
+      "text": "编队",
+      "action": "home.party",
+      "style": "medallion",
+      "resource": "HomeDock/shield",
+      "caption": true
+    },
+    {
+      "id": "journal",
+      "label": "手记",
+      "kind": "button",
+      "rect": [
+        1041,
+        25,
+        62,
+        66
+      ],
+      "text": "手记",
+      "action": "home.journal",
+      "style": "medallion",
+      "resource": "HomeDock/mail",
+      "caption": true
+    },
+    {
+      "id": "board",
+      "label": "看板",
+      "kind": "button",
+      "rect": [
+        1118,
+        25,
+        62,
+        66
+      ],
+      "text": "看板",
+      "action": "home.board",
+      "style": "medallion",
+      "resource": "HomeDock/person",
+      "caption": true
+    },
+    {
+      "id": "inspect",
+      "label": "欣赏当前角色",
+      "kind": "button",
+      "rect": [
+        1195,
+        25,
+        62,
+        66
+      ],
+      "text": "欣赏当前角色",
+      "action": "home.inspect",
+      "style": "medallion",
+      "resource": "HomeDock/expand",
+      "caption": false
+    },
+    {
+      "id": "train",
+      "label": "培养",
+      "kind": "button",
+      "rect": [
+        18,
+        112,
+        70,
+        73
+      ],
+      "text": "培养",
+      "action": "home.train",
+      "style": "medallion",
+      "resource": "HomeDock/character",
+      "caption": true
+    },
+    {
+      "id": "study",
+      "label": "词卡",
+      "kind": "button",
+      "rect": [
+        107,
+        112,
+        70,
+        73
+      ],
+      "text": "词卡",
+      "action": "home.study",
+      "style": "medallion",
+      "resource": "HomeDock/cards",
+      "caption": true
+    },
+    {
+      "id": "right-decoration",
+      "label": "右侧入口底图",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1280,
+        660
+      ],
+      "component": "home-round-art",
+      "text": ""
+    },
+    {
+      "id": "growth",
+      "label": "角色培养",
+      "kind": "button",
+      "rect": [
+        784,
+        539,
+        79,
+        76
+      ],
+      "text": "角色培养",
+      "action": "home.growth",
+      "style": "medallion",
+      "resource": "HomeDock/training",
+      "caption": true
+    },
+    {
+      "id": "gacha",
+      "label": "扭蛋",
+      "kind": "button",
+      "rect": [
+        884,
+        539,
+        79,
+        76
+      ],
+      "text": "扭蛋",
+      "action": "home.gacha",
+      "style": "medallion",
+      "resource": "HomeDock/strength",
+      "caption": true
+    },
+    {
+      "id": "calendar",
+      "label": "研习日历",
+      "kind": "button",
+      "rect": [
+        984,
+        539,
+        79,
+        76
+      ],
+      "text": "研习日历",
+      "action": "home.calendar",
+      "style": "medallion",
+      "resource": "HomeDock/book",
+      "caption": true
+    },
+    {
+      "id": "missions",
+      "label": "冒险任务",
+      "kind": "button",
+      "rect": [
+        1084,
+        539,
+        79,
+        76
+      ],
+      "text": "冒险任务",
+      "action": "home.missions",
+      "style": "medallion",
+      "resource": "HomeDock/journal",
+      "caption": true
+    },
+    {
+      "id": "materials",
+      "label": "材料",
+      "kind": "button",
+      "rect": [
+        1184,
+        539,
+        79,
+        76
+      ],
+      "text": "材料",
+      "action": "home.materials",
+      "style": "medallion",
+      "resource": "HomeDock/shield",
+      "caption": true
+    },
+    {
+      "id": "talk",
+      "label": "与看板角色互动",
+      "kind": "button",
+      "rect": [
+        352,
+        130,
+        515,
+        385
+      ],
+      "text": "与看板角色互动",
+      "action": "home.greet",
+      "style": "home-hit"
+    },
+    {
+      "id": "records",
+      "label": "学习报告",
+      "kind": "button",
+      "rect": [
+        16,
+        202,
+        239,
+        68
+      ],
+      "text": "学习报告",
+      "action": "home.records",
+      "style": "home-capsule",
+      "resource": "HomeDock/book"
+    },
+    {
+      "id": "review-plate",
+      "label": "短复习底板",
+      "kind": "panel",
+      "rect": [
+        54,
+        286,
+        201,
+        70
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "review-title",
+      "label": "短复习标题",
+      "kind": "text",
+      "rect": [
+        61,
+        290,
+        187,
+        26
+      ],
+      "text": {
+        "field": "resumeTitle"
+      },
+      "size": 18,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "review-info",
+      "label": "可用牌组信息",
+      "kind": "text",
+      "rect": [
+        61,
+        318,
+        187,
+        19
+      ],
+      "text": {
+        "field": "resumeInfo"
+      },
+      "size": 12,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "review-help",
+      "label": "行动说明",
+      "kind": "text",
+      "rect": [
+        61,
+        337,
+        187,
+        15
+      ],
+      "text": {
+        "field": "resumeHint"
+      },
+      "size": 11,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "review",
+      "label": "开始 / 继续复习",
+      "kind": "button",
+      "rect": [
+        54,
+        286,
+        201,
+        70
+      ],
+      "text": "开始 / 继续复习",
+      "action": "home.review",
+      "style": "home-hit"
+    },
+    {
+      "id": "fields",
+      "label": "词卡工坊",
+      "kind": "button",
+      "rect": [
+        16,
+        367,
+        239,
+        68
+      ],
+      "text": "词卡工坊",
+      "action": "home.study",
+      "style": "home-capsule",
+      "resource": "HomeDock/fields-dock"
+    },
+    {
+      "id": "member-card",
+      "label": "当前看板头像卡",
+      "kind": "native",
+      "rect": [
+        16,
+        463,
+        239,
+        127
+      ],
+      "component": "home-member",
+      "text": ""
+    },
+    {
+      "id": "member-caption-background",
+      "label": "看板说明底条",
+      "kind": "fill",
+      "rect": [
+        16,
+        556,
+        239,
+        34
+      ],
+      "color": "#172136cc"
+    },
+    {
+      "id": "member-caption",
+      "label": "更换提示",
+      "kind": "text",
+      "rect": [
+        16,
+        556,
+        239,
+        34
+      ],
+      "text": "更换看板角色",
+      "size": 18,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "change-board",
+      "label": "更换看板角色",
+      "kind": "button",
+      "rect": [
+        16,
+        463,
+        239,
+        127
+      ],
+      "text": "更换看板角色",
+      "action": "home.board",
+      "style": "home-hit"
+    },
+    {
+      "id": "banner-art",
+      "label": "推荐图画",
+      "kind": "native",
+      "rect": [
+        970,
+        98,
+        260,
+        140
+      ],
+      "component": "home-banner",
+      "text": ""
+    },
+    {
+      "id": "banner-title-background",
+      "label": "推荐标题底条",
+      "kind": "fill",
+      "rect": [
+        968,
+        241,
+        263,
+        36
+      ],
+      "color": "#1a2b4ae8"
+    },
+    {
+      "id": "banner-title",
+      "label": "推荐标题",
+      "kind": "text",
+      "rect": [
+        968,
+        241,
+        263,
+        36
+      ],
+      "text": {
+        "field": "bannerTitle"
+      },
+      "size": 24,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "banner-subtitle-background",
+      "label": "推荐副标题底条",
+      "kind": "fill",
+      "rect": [
+        968,
+        278,
+        263,
+        31
+      ],
+      "color": "#6d1f2bf7"
+    },
+    {
+      "id": "banner-subtitle",
+      "label": "推荐说明",
+      "kind": "text",
+      "rect": [
+        968,
+        278,
+        263,
+        31
+      ],
+      "text": {
+        "field": "bannerSubtitle"
+      },
+      "size": 16,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "banner-open",
+      "label": "进入推荐功能",
+      "kind": "button",
+      "rect": [
+        958,
+        103,
+        280,
+        204
+      ],
+      "text": "进入推荐功能",
+      "action": "home.banner",
+      "style": "home-hit"
+    },
+    {
+      "id": "banner-pages-background",
+      "label": "推荐分页底条",
+      "kind": "fill",
+      "rect": [
+        1015,
+        205,
+        165,
+        31
+      ],
+      "color": "#121f40de"
+    },
+    {
+      "id": "page-dot-0",
+      "label": "推荐页码 1",
+      "kind": "native",
+      "rect": [
+        1030,
+        214,
+        14,
+        14
+      ],
+      "component": "home-page-dot",
+      "text": "0"
+    },
+    {
+      "id": "page-tab-0",
+      "label": "切到推荐 1",
+      "kind": "button",
+      "rect": [
+        1021,
+        207,
+        34,
+        29
+      ],
+      "text": "切到推荐 1",
+      "action": "home.banner-tab",
+      "style": "home-hit",
+      "argument": 0
+    },
+    {
+      "id": "page-dot-1",
+      "label": "推荐页码 2",
+      "kind": "native",
+      "rect": [
+        1077,
+        214,
+        14,
+        14
+      ],
+      "component": "home-page-dot",
+      "text": "1"
+    },
+    {
+      "id": "page-tab-1",
+      "label": "切到推荐 2",
+      "kind": "button",
+      "rect": [
+        1068,
+        207,
+        34,
+        29
+      ],
+      "text": "切到推荐 2",
+      "action": "home.banner-tab",
+      "style": "home-hit",
+      "argument": 1
+    },
+    {
+      "id": "page-dot-2",
+      "label": "推荐页码 3",
+      "kind": "native",
+      "rect": [
+        1124,
+        214,
+        14,
+        14
+      ],
+      "component": "home-page-dot",
+      "text": "2"
+    },
+    {
+      "id": "page-tab-2",
+      "label": "切到推荐 3",
+      "kind": "button",
+      "rect": [
+        1115,
+        207,
+        34,
+        29
+      ],
+      "text": "切到推荐 3",
+      "action": "home.banner-tab",
+      "style": "home-hit",
+      "argument": 2
+    },
+    {
+      "id": "previous-arrow",
+      "label": "上一角色箭头",
+      "kind": "native",
+      "rect": [
+        286,
+        280,
+        58,
+        64
+      ],
+      "component": "home-arrow",
+      "text": "previous"
+    },
+    {
+      "id": "next-arrow",
+      "label": "下一角色箭头",
+      "kind": "native",
+      "rect": [
+        876,
+        280,
+        58,
+        64
+      ],
+      "component": "home-arrow",
+      "text": "next"
+    },
+    {
+      "id": "previous",
+      "label": "上一位角色",
+      "kind": "button",
+      "rect": [
+        286,
+        280,
+        58,
+        64
+      ],
+      "text": "上一位角色",
+      "action": "home.previous",
+      "style": "home-hit"
+    },
+    {
+      "id": "next",
+      "label": "下一位角色",
+      "kind": "button",
+      "rect": [
+        876,
+        280,
+        58,
+        64
+      ],
+      "text": "下一位角色",
+      "action": "home.next",
+      "style": "home-hit"
+    },
+    {
+      "id": "growth-badge",
+      "label": "可强化提醒",
+      "kind": "native",
+      "rect": [
+        845,
+        531,
+        13,
+        13
+      ],
+      "component": "home-counter",
+      "text": {
+        "field": "growth"
+      }
+    },
+    {
+      "id": "gacha-badge",
+      "label": "扭蛋提醒",
+      "kind": "native",
+      "rect": [
+        938,
+        531,
+        26,
+        22
+      ],
+      "component": "home-counter",
+      "text": {
+        "field": "gachaCount"
+      }
+    },
+    {
+      "id": "missions-badge",
+      "label": "任务领奖提醒",
+      "kind": "native",
+      "rect": [
+        1137,
+        531,
+        26,
+        22
+      ],
+      "component": "home-counter",
+      "text": {
+        "field": "missions"
+      }
+    },
+    {
+      "id": "greeting",
+      "label": "角色对话",
+      "kind": "native",
+      "rect": [
+        938,
+        358,
+        313,
+        137
+      ],
+      "component": "home-greeting",
+      "text": ""
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

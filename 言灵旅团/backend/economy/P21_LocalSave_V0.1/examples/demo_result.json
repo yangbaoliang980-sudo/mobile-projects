@@ -1,0 +1,203 @@
+{
+  "schema_version": "P21-EXECUTED-DEMO/1",
+  "scope": "ISOLATED_SYNTHETIC_EVIDENCE_REAL_P21_SQLITE",
+  "stage_steps": [
+    {
+      "step": "SYNTHETIC_GENESIS",
+      "sequence": 0,
+      "wallet_available": 0,
+      "characters": [
+        {
+          "character_id": "MOCK_P04_CHAR_001",
+          "level": 1,
+          "xp_total": 0
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_002",
+          "level": 1,
+          "xp_total": 0
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_003",
+          "level": 1,
+          "xp_total": 0
+        }
+      ],
+      "first_clear_count": 0,
+      "state_sha256": "29e4f84ad5f38361003d319140a39c9b8d7484685dfb531848f88a4444127516"
+    },
+    {
+      "step": "NORMAL_FIRST_CLEAR",
+      "sequence": 2,
+      "wallet_available": 3,
+      "characters": [
+        {
+          "character_id": "MOCK_P04_CHAR_001",
+          "level": 1,
+          "xp_total": 4
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_002",
+          "level": 1,
+          "xp_total": 4
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_003",
+          "level": 1,
+          "xp_total": 4
+        }
+      ],
+      "first_clear_count": 1,
+      "state_sha256": "06646a40801fbd52e4d34a5284e48eec35acc9ed0391485246b291d9f132e2c1"
+    },
+    {
+      "step": "DUPLICATE_SAME_SETTLEMENT",
+      "sequence": 2,
+      "wallet_available": 3,
+      "characters": [
+        {
+          "character_id": "MOCK_P04_CHAR_001",
+          "level": 1,
+          "xp_total": 4
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_002",
+          "level": 1,
+          "xp_total": 4
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_003",
+          "level": 1,
+          "xp_total": 4
+        }
+      ],
+      "first_clear_count": 1,
+      "state_sha256": "06646a40801fbd52e4d34a5284e48eec35acc9ed0391485246b291d9f132e2c1"
+    },
+    {
+      "step": "BOSS_FIRST_CLEAR",
+      "sequence": 4,
+      "wallet_available": 15,
+      "characters": [
+        {
+          "character_id": "MOCK_P04_CHAR_001",
+          "level": 1,
+          "xp_total": 22
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_002",
+          "level": 1,
+          "xp_total": 22
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_003",
+          "level": 1,
+          "xp_total": 22
+        }
+      ],
+      "first_clear_count": 2,
+      "state_sha256": "daa5d7c33a261e749f837482177557ea0ad0af4e9667ccd27972ee099e07d6ef"
+    },
+    {
+      "step": "LEVEL_UP",
+      "sequence": 5,
+      "wallet_available": 11,
+      "characters": [
+        {
+          "character_id": "MOCK_P04_CHAR_001",
+          "level": 2,
+          "xp_total": 22
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_002",
+          "level": 1,
+          "xp_total": 22
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_003",
+          "level": 1,
+          "xp_total": 22
+        }
+      ],
+      "first_clear_count": 2,
+      "state_sha256": "0f5e99e4df5df0b48fdbe1a77a7628a96ab2f880d3b43223d4df022e94c91c55"
+    },
+    {
+      "step": "REOPEN_IDENTICAL_NET",
+      "sequence": 5,
+      "wallet_available": 11,
+      "characters": [
+        {
+          "character_id": "MOCK_P04_CHAR_001",
+          "level": 2,
+          "xp_total": 22
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_002",
+          "level": 1,
+          "xp_total": 22
+        },
+        {
+          "character_id": "MOCK_P04_CHAR_003",
+          "level": 1,
+          "xp_total": 22
+        }
+      ],
+      "first_clear_count": 2,
+      "state_sha256": "0f5e99e4df5df0b48fdbe1a77a7628a96ab2f880d3b43223d4df022e94c91c55"
+    }
+  ],
+  "study_steps": [
+    {
+      "state": "APPLIED",
+      "net": 10,
+      "legacy_receipt": {
+        "transaction_id": "process:90ee8698ce9cebfaa2388e3659e6ff7658206fec036587b58503c427902b64f9",
+        "request_sha256": "79dfdf730c526b025de611da74e0190cd4ff18c7f0c391ea2a9074b8c7c80e28",
+        "store_instance": "fixture.store",
+        "sequence": 2,
+        "ledger_sha256": "1201691f9776b185794fe3d5e68148b2482f01d1165a7b8c8119b0c5c9ee8d04",
+        "wallet_sha256": "da8ca9e5f8fff0bbeb6fbccbcfc32e287f37d9d543d73ca289c8d281e234a868",
+        "origin": "P21_SIMULATOR",
+        "durable": true
+      }
+    },
+    {
+      "state": "REVERTED",
+      "net": 0,
+      "legacy_receipt": {
+        "transaction_id": "process:674bc77ca99104f4fc1c97514c3a346789c3796d37b8bc6f34acdfa81fc26fbc",
+        "request_sha256": "ed82a77f4da94bcd30b1cc5c3244ef80886ec07456fa515c9067166af790c742",
+        "store_instance": "fixture.store",
+        "sequence": 4,
+        "ledger_sha256": "325a2e7b497a74740ea2594355f000cd1ed1d8f20ff5ad90d3af330d50a4b648",
+        "wallet_sha256": "ff7c99e1676bb5f2ef10f405d0c6c494accaef40f30b180ede2e8625439d3714",
+        "origin": "P21_SIMULATOR",
+        "durable": true
+      }
+    },
+    {
+      "state": "APPLIED",
+      "net": 10,
+      "legacy_receipt": {
+        "transaction_id": "process:b4cc74612f4adafd7c45e3f5961bd63b4f236527fd739452d6b51df59fd571c0",
+        "request_sha256": "4986b40d20a66f9a222dc8d0cfb5c3de02c879d7f8ddd7b01ca263765b1948a0",
+        "store_instance": "fixture.store",
+        "sequence": 6,
+        "ledger_sha256": "e19119aa2e87a543e626f01b1810927ea480c546f76dea981c3a6928c1709816",
+        "wallet_sha256": "2d49f45d9b36937b4a5c59e5887cbe5de737093244aa60465971d56c4b84c094",
+        "origin": "P21_SIMULATOR",
+        "durable": true
+      }
+    }
+  ],
+  "study_wallet": "SYNTHETIC_LEGACY_BINDING_NOT_NATIVE_P17",
+  "paths": {
+    "stage_store": "/workspace/scratch/ef3976254a8a/p21_work/demo_author_001/stage/save",
+    "stage_anchor": "/workspace/scratch/ef3976254a8a/p21_work/demo_author_001/stage/authority/head.json",
+    "stage_backup": "/workspace/scratch/ef3976254a8a/p21_work/demo_author_001/stage_backup",
+    "v1_backup": "/workspace/scratch/ef3976254a8a/p21_work/demo_author_001/v1_backup"
+  },
+  "production_integration": "BLOCKED",
+  "real_Anki": "NOT_RUN"
+}

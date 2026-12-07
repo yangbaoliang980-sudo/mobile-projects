@@ -1,0 +1,1040 @@
+{
+  "id": "adventure.hub",
+  "title": "冒险 · 首页",
+  "presentation": "page",
+  "actions": [
+    "adventure.back",
+    "adventure.gacha",
+    "adventure.chapter",
+    "adventure.regions",
+    "adventure.board",
+    "adventure.prep",
+    "adventure.reload-missions",
+    "adventure.claim",
+    "adventure.retry-missions",
+    "adventure.authored"
+  ],
+  "fields": [
+    "progress",
+    "coins",
+    "gacha",
+    "xp",
+    "stageArt",
+    "chapterTitle",
+    "chapterRegion",
+    "chapterDetails",
+    "chapterAction",
+    "canChapter",
+    "hasManagedRoutes",
+    "missionsTitle",
+    "canClaim",
+    "missionsReward",
+    "missionRows",
+    "missionsReady",
+    "missionError",
+    "canReload",
+    "missionFooter",
+    "pendingMissions",
+    "canRetry"
+  ],
+  "nodes": [
+    {
+      "id": "background",
+      "label": "冒险山谷背景",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        739.56
+      ],
+      "component": "adventure-valley",
+      "text": ""
+    },
+    {
+      "id": "back",
+      "label": "‹",
+      "kind": "button",
+      "rect": [
+        14,
+        18,
+        65,
+        47
+      ],
+      "text": "‹",
+      "action": "adventure.back",
+      "style": "tile"
+    },
+    {
+      "id": "title",
+      "label": "页面标题",
+      "kind": "text",
+      "rect": [
+        87,
+        20,
+        360,
+        47
+      ],
+      "text": "冒险任务",
+      "size": 30,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "resources",
+      "label": "资源栏底板",
+      "kind": "panel",
+      "rect": [
+        493,
+        17,
+        702,
+        57
+      ],
+      "color": "paper",
+      "resource": "QuestIcons/quest-resources"
+    },
+    {
+      "id": "progress",
+      "label": "玩家等级与经验",
+      "kind": "text",
+      "rect": [
+        508,
+        20,
+        220,
+        27
+      ],
+      "text": {
+        "field": "progress"
+      },
+      "size": 17,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "xp-bar",
+      "label": "经验进度",
+      "kind": "meter",
+      "rect": [
+        516,
+        55,
+        205,
+        7
+      ],
+      "value": {
+        "field": "xp"
+      },
+      "color": "mint"
+    },
+    {
+      "id": "stamina",
+      "label": "体力",
+      "kind": "text",
+      "rect": [
+        735,
+        22,
+        110,
+        42
+      ],
+      "text": "体力 ∞",
+      "size": 22,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "token",
+      "label": "训练代币图标",
+      "kind": "native",
+      "rect": [
+        860,
+        34,
+        21,
+        21
+      ],
+      "component": "adventure-token",
+      "text": ""
+    },
+    {
+      "id": "coins",
+      "label": "训练代币",
+      "kind": "text",
+      "rect": [
+        890,
+        22,
+        115,
+        42
+      ],
+      "text": {
+        "field": "coins"
+      },
+      "size": 19,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "gacha",
+      "label": "扭蛋机会",
+      "kind": "text",
+      "rect": [
+        1010,
+        22,
+        174,
+        42
+      ],
+      "text": {
+        "field": "gacha"
+      },
+      "size": 18,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "gacha-action",
+      "label": "使用冒险扭蛋机会",
+      "kind": "button",
+      "rect": [
+        1008,
+        19,
+        180,
+        50
+      ],
+      "text": "使用冒险扭蛋机会",
+      "action": "adventure.gacha",
+      "style": "hub-hit"
+    },
+    {
+      "id": "chapter-plate",
+      "label": "当前关卡场景",
+      "kind": "native",
+      "rect": [
+        108,
+        115,
+        501,
+        205
+      ],
+      "component": "adventure-chapter-art",
+      "text": {
+        "field": "stageArt"
+      }
+    },
+    {
+      "id": "chapter-shade",
+      "label": "主线卡片压暗",
+      "kind": "fill",
+      "rect": [
+        108,
+        115,
+        501,
+        205
+      ],
+      "color": "#0917299e"
+    },
+    {
+      "id": "chapter-title",
+      "label": "主线标题",
+      "kind": "text",
+      "rect": [
+        129,
+        130,
+        458,
+        41
+      ],
+      "text": {
+        "field": "chapterTitle"
+      },
+      "size": 32,
+      "color": "white",
+      "align": "left"
+    },
+    {
+      "id": "chapter-region",
+      "label": "当前区域",
+      "kind": "text",
+      "rect": [
+        129,
+        182,
+        458,
+        40
+      ],
+      "text": {
+        "field": "chapterRegion"
+      },
+      "size": 25,
+      "color": "white",
+      "align": "left"
+    },
+    {
+      "id": "chapter-details",
+      "label": "下关与首通进度",
+      "kind": "text",
+      "rect": [
+        129,
+        231,
+        458,
+        27
+      ],
+      "text": {
+        "field": "chapterDetails"
+      },
+      "size": 17,
+      "color": "white",
+      "align": "left"
+    },
+    {
+      "id": "chapter-action",
+      "label": "当前入口状态",
+      "kind": "text",
+      "rect": [
+        129,
+        275,
+        458,
+        30
+      ],
+      "text": {
+        "field": "chapterAction"
+      },
+      "size": 21,
+      "color": "white",
+      "align": "right"
+    },
+    {
+      "id": "chapter",
+      "label": "继续冒险",
+      "kind": "button",
+      "rect": [
+        108,
+        115,
+        501,
+        205
+      ],
+      "text": "继续冒险",
+      "action": "adventure.chapter",
+      "style": "hub-hit",
+      "enabled": {
+        "field": "canChapter"
+      }
+    },
+    {
+      "id": "region-background",
+      "label": "区域地图卡片背景",
+      "kind": "native",
+      "rect": [
+        108,
+        342,
+        501,
+        195
+      ],
+      "component": "adventure-background",
+      "text": ""
+    },
+    {
+      "id": "region-shade",
+      "label": "区域地图遮罩",
+      "kind": "fill",
+      "rect": [
+        108,
+        342,
+        501,
+        195
+      ],
+      "color": "#09172991"
+    },
+    {
+      "id": "region-title",
+      "label": "地图入口",
+      "kind": "text",
+      "rect": [
+        129,
+        359,
+        458,
+        45
+      ],
+      "text": "区域地图",
+      "size": 32,
+      "color": "white",
+      "align": "left"
+    },
+    {
+      "id": "region-description",
+      "label": "地图说明",
+      "kind": "text",
+      "rect": [
+        129,
+        414,
+        458,
+        31
+      ],
+      "text": "浏览各区域 · 查看开放与通关进度",
+      "size": 19,
+      "color": "white",
+      "align": "left"
+    },
+    {
+      "id": "region-action",
+      "label": "区域浏览提示",
+      "kind": "text",
+      "rect": [
+        129,
+        479,
+        458,
+        34
+      ],
+      "text": "选择冒险区域  ›",
+      "size": 23,
+      "color": "white",
+      "align": "right"
+    },
+    {
+      "id": "region",
+      "label": "浏览区域总览",
+      "kind": "button",
+      "rect": [
+        108,
+        342,
+        501,
+        195
+      ],
+      "text": "浏览区域总览",
+      "action": "adventure.regions",
+      "style": "hub-hit"
+    },
+    {
+      "id": "prep-deck-icon",
+      "label": "牌组图标",
+      "kind": "image",
+      "rect": [
+        177,
+        548,
+        91,
+        96
+      ],
+      "resource": "QuestIcons/hub-deck",
+      "fit": "contain"
+    },
+    {
+      "id": "prep-deck-label",
+      "label": "牌组说明",
+      "kind": "text",
+      "rect": [
+        170,
+        642,
+        105,
+        34
+      ],
+      "text": "牌组",
+      "size": 20,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "prep-deck",
+      "label": "牌组",
+      "kind": "button",
+      "rect": [
+        170,
+        548,
+        105,
+        131
+      ],
+      "text": "牌组",
+      "action": "adventure.prep",
+      "style": "hub-hit",
+      "argument": 0
+    },
+    {
+      "id": "prep-limits-icon",
+      "label": "行动额度图标",
+      "kind": "image",
+      "rect": [
+        291,
+        548,
+        91,
+        96
+      ],
+      "resource": "QuestIcons/hub-limits",
+      "fit": "contain"
+    },
+    {
+      "id": "prep-limits-label",
+      "label": "行动额度说明",
+      "kind": "text",
+      "rect": [
+        284,
+        642,
+        105,
+        34
+      ],
+      "text": "行动额度",
+      "size": 20,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "prep-limits",
+      "label": "行动额度",
+      "kind": "button",
+      "rect": [
+        284,
+        548,
+        105,
+        131
+      ],
+      "text": "行动额度",
+      "action": "adventure.prep",
+      "style": "hub-hit",
+      "argument": 1
+    },
+    {
+      "id": "prep-fields-icon",
+      "label": "字段映射图标",
+      "kind": "image",
+      "rect": [
+        405,
+        548,
+        91,
+        96
+      ],
+      "resource": "QuestIcons/hub-fields",
+      "fit": "contain"
+    },
+    {
+      "id": "prep-fields-label",
+      "label": "字段映射说明",
+      "kind": "text",
+      "rect": [
+        398,
+        642,
+        105,
+        34
+      ],
+      "text": "字段映射",
+      "size": 20,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "prep-fields",
+      "label": "字段映射",
+      "kind": "button",
+      "rect": [
+        398,
+        548,
+        105,
+        131
+      ],
+      "text": "字段映射",
+      "action": "adventure.prep",
+      "style": "hub-hit",
+      "argument": 2
+    },
+    {
+      "id": "prep-level-icon",
+      "label": "等级强化图标",
+      "kind": "image",
+      "rect": [
+        519,
+        548,
+        91,
+        96
+      ],
+      "resource": "QuestIcons/hub-level",
+      "fit": "contain"
+    },
+    {
+      "id": "prep-level-label",
+      "label": "等级强化说明",
+      "kind": "text",
+      "rect": [
+        512,
+        642,
+        105,
+        34
+      ],
+      "text": "等级强化",
+      "size": 20,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "prep-level",
+      "label": "等级强化",
+      "kind": "button",
+      "rect": [
+        512,
+        548,
+        105,
+        131
+      ],
+      "text": "等级强化",
+      "action": "adventure.prep",
+      "style": "hub-hit",
+      "argument": 3
+    },
+    {
+      "id": "boss-plate",
+      "label": "首领挑战卡片",
+      "kind": "panel",
+      "rect": [
+        662,
+        115,
+        163,
+        194
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "boss-art",
+      "label": "首领挑战图标",
+      "kind": "image",
+      "rect": [
+        674,
+        127,
+        139,
+        106
+      ],
+      "resource": "QuestIcons/hub-arena",
+      "fit": "contain"
+    },
+    {
+      "id": "boss-title",
+      "label": "首领挑战标题",
+      "kind": "text",
+      "rect": [
+        672,
+        237,
+        143,
+        32
+      ],
+      "text": "首领挑战",
+      "size": 24,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "boss-description",
+      "label": "首领挑战说明",
+      "kind": "text",
+      "rect": [
+        672,
+        273,
+        143,
+        28
+      ],
+      "text": "已开放首领",
+      "size": 16,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "boss",
+      "label": "首领挑战",
+      "kind": "button",
+      "rect": [
+        662,
+        115,
+        163,
+        194
+      ],
+      "text": "首领挑战",
+      "action": "adventure.board",
+      "style": "hub-hit",
+      "argument": 0
+    },
+    {
+      "id": "replay-plate",
+      "label": "通关重战卡片",
+      "kind": "panel",
+      "rect": [
+        838,
+        115,
+        163,
+        194
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "replay-art",
+      "label": "通关重战图标",
+      "kind": "image",
+      "rect": [
+        850,
+        127,
+        139,
+        106
+      ],
+      "resource": "QuestIcons/hub-records",
+      "fit": "contain"
+    },
+    {
+      "id": "replay-title",
+      "label": "通关重战标题",
+      "kind": "text",
+      "rect": [
+        848,
+        237,
+        143,
+        32
+      ],
+      "text": "通关重战",
+      "size": 24,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "replay-description",
+      "label": "通关重战说明",
+      "kind": "text",
+      "rect": [
+        848,
+        273,
+        143,
+        28
+      ],
+      "text": "已通关关卡",
+      "size": 16,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "replay",
+      "label": "通关重战",
+      "kind": "button",
+      "rect": [
+        838,
+        115,
+        163,
+        194
+      ],
+      "text": "通关重战",
+      "action": "adventure.board",
+      "style": "hub-hit",
+      "argument": 1
+    },
+    {
+      "id": "dawn-plate",
+      "label": "学习远征卡片",
+      "kind": "panel",
+      "rect": [
+        1014,
+        115,
+        163,
+        194
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "dawn-art",
+      "label": "学习远征图标",
+      "kind": "image",
+      "rect": [
+        1026,
+        127,
+        139,
+        106
+      ],
+      "resource": "StageFields/tower-battle-source",
+      "fit": "contain"
+    },
+    {
+      "id": "dawn-title",
+      "label": "学习远征标题",
+      "kind": "text",
+      "rect": [
+        1024,
+        237,
+        143,
+        32
+      ],
+      "text": "学习远征",
+      "size": 24,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "dawn-description",
+      "label": "学习远征说明",
+      "kind": "text",
+      "rect": [
+        1024,
+        273,
+        143,
+        28
+      ],
+      "text": "黎明界",
+      "size": 16,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "dawn",
+      "label": "学习远征",
+      "kind": "button",
+      "rect": [
+        1014,
+        115,
+        163,
+        194
+      ],
+      "text": "学习远征",
+      "action": "adventure.board",
+      "style": "hub-hit",
+      "argument": 2
+    },
+    {
+      "id": "mission-board",
+      "label": "冒险任务底板",
+      "kind": "panel",
+      "rect": [
+        662,
+        325,
+        514,
+        350
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "mission-title",
+      "label": "可领取任务总数",
+      "kind": "text",
+      "rect": [
+        679,
+        333,
+        304,
+        36
+      ],
+      "text": {
+        "field": "missionsTitle"
+      },
+      "size": 23,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "claim-all",
+      "label": "一键领取",
+      "kind": "button",
+      "rect": [
+        985,
+        332,
+        175,
+        35
+      ],
+      "text": "一键领取",
+      "action": "adventure.claim",
+      "style": "tile",
+      "primary": true,
+      "enabled": {
+        "field": "canClaim"
+      },
+      "argument": "all"
+    },
+    {
+      "id": "reward",
+      "label": "每项奖励",
+      "kind": "text",
+      "rect": [
+        679,
+        370,
+        480,
+        28
+      ],
+      "text": {
+        "field": "missionsReward"
+      },
+      "size": 16,
+      "color": "sky",
+      "align": "left"
+    },
+    {
+      "id": "missions",
+      "label": "最多三项当日任务",
+      "kind": "list",
+      "rect": [
+        679,
+        406,
+        481,
+        234
+      ],
+      "items": {
+        "field": "missionRows"
+      },
+      "cell": [
+        481,
+        73
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        5
+      ],
+      "children": [
+        {
+          "id": "mission-name",
+          "label": "任务名称",
+          "kind": "text",
+          "rect": [
+            0,
+            0,
+            292,
+            29
+          ],
+          "text": {
+            "field": "label"
+          },
+          "size": 20,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "mission-progress",
+          "label": "任务进度",
+          "kind": "text",
+          "rect": [
+            0,
+            30,
+            290,
+            25
+          ],
+          "text": {
+            "field": "line"
+          },
+          "size": 16,
+          "color": "sky",
+          "align": "left"
+        },
+        {
+          "id": "claim-one",
+          "label": "领取单项奖励",
+          "kind": "button",
+          "rect": [
+            306,
+            5,
+            175,
+            48
+          ],
+          "text": {
+            "field": "button"
+          },
+          "action": "adventure.claim",
+          "style": "tile",
+          "primary": {
+            "field": "claimable"
+          },
+          "enabled": {
+            "field": "claimable"
+          }
+        }
+      ],
+      "limit": 3,
+      "visible": {
+        "field": "missionsReady"
+      }
+    },
+    {
+      "id": "mission-error",
+      "label": "任务读取提示",
+      "kind": "text",
+      "rect": [
+        683,
+        430,
+        470,
+        65
+      ],
+      "text": {
+        "field": "missionError"
+      },
+      "size": 21,
+      "color": "navy",
+      "align": "center",
+      "visible": {
+        "not": {
+          "field": "missionsReady"
+        }
+      }
+    },
+    {
+      "id": "reload",
+      "label": "重新读取任务",
+      "kind": "button",
+      "rect": [
+        760,
+        525,
+        310,
+        48
+      ],
+      "text": "重新读取任务",
+      "action": "adventure.reload-missions",
+      "style": "tile",
+      "primary": true,
+      "visible": {
+        "field": "canReload"
+      }
+    },
+    {
+      "id": "mission-footer",
+      "label": "周期与下一次重置",
+      "kind": "text",
+      "rect": [
+        680,
+        642,
+        480,
+        27
+      ],
+      "text": {
+        "field": "missionFooter"
+      },
+      "size": 15,
+      "color": "sky",
+      "align": "center",
+      "visible": {
+        "not": {
+          "field": "pendingMissions"
+        }
+      }
+    },
+    {
+      "id": "mission-retry",
+      "label": "领奖结果未确认 · 重试原操作",
+      "kind": "button",
+      "rect": [
+        680,
+        642,
+        480,
+        27
+      ],
+      "text": "领奖结果未确认 · 重试原操作",
+      "action": "adventure.retry-missions",
+      "style": "tile",
+      "primary": true,
+      "enabled": {
+        "field": "canRetry"
+      },
+      "visible": {
+        "field": "pendingMissions"
+      }
+    },
+    {
+      "id": "authored-routes",
+      "label": "编辑器发布的冒险路线",
+      "kind": "button",
+      "rect": [
+        108,
+        549,
+        501,
+        52
+      ],
+      "text": "编辑器发布的冒险路线",
+      "action": "adventure.authored",
+      "style": "tile",
+      "primary": true,
+      "visible": {
+        "field": "hasManagedRoutes"
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "back"
+  }
+}

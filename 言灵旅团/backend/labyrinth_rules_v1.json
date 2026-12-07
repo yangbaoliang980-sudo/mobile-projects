@@ -1,0 +1,251 @@
+{
+  "relics": {
+    "princess_force": {
+      "name": "公主之力",
+      "stars": 2,
+      "series": "guard",
+      "points": 1,
+      "description": "全体最大生命 +15%；造成伤害 +15%",
+      "hp": 15,
+      "all_damage_boost": 15,
+      "price": 0
+    },
+    "princess_enchant": {
+      "name": "公主祝福",
+      "stars": 2,
+      "series": "strength",
+      "points": 1,
+      "description": "攻击提高本局加入角色数 ×4%，最多 +100%",
+      "recruit_attack": true,
+      "price": 0
+    },
+    "engage": {
+      "name": "萨伦蒂亚订约",
+      "stars": 2,
+      "series": "acceleration",
+      "points": 1,
+      "description": "本局商店价格 -10%",
+      "price": 0
+    },
+    "noble": {
+      "name": "萨伦蒂亚高贵",
+      "stars": 2,
+      "series": "critical",
+      "points": 1,
+      "description": "普通行动伤害增加当前远征金币 ×0.01%，最多 +100%",
+      "money_normal": true,
+      "price": 0
+    },
+    "fist": {
+      "name": "裂断之拳",
+      "stars": 1,
+      "series": "critical",
+      "points": 1,
+      "description": "普通行动伤害 +30%",
+      "normal": 30,
+      "price": 1000
+    },
+    "gauntlet": {
+      "name": "狂喜手甲",
+      "stars": 2,
+      "series": "critical",
+      "points": 2,
+      "description": "普通行动伤害 +60%",
+      "normal": 60,
+      "price": 2000
+    },
+    "axe": {
+      "name": "吸命之斧",
+      "stars": 2,
+      "series": "critical",
+      "points": 2,
+      "description": "普通行动后，恢复相当于本次伤害 20% 的生命",
+      "lifesteal": 20,
+      "price": 2000
+    },
+    "ring": {
+      "name": "生命指环",
+      "stars": 1,
+      "series": "guard",
+      "points": 1,
+      "description": "全体最大生命 +10%",
+      "hp": 10,
+      "price": 1000
+    },
+    "staff": {
+      "name": "再生之杖",
+      "stars": 1,
+      "series": "guard",
+      "points": 1,
+      "description": "治疗效果 +10%",
+      "healing": 10,
+      "price": 1000
+    },
+    "green_staff": {
+      "name": "创生翠杖",
+      "stars": 2,
+      "series": "guard",
+      "points": 2,
+      "description": "治疗效果 +20%",
+      "healing": 20,
+      "price": 2000
+    },
+    "robe": {
+      "name": "魔护长袍",
+      "stars": 1,
+      "series": "guard",
+      "points": 1,
+      "description": "每次完成学习行动后获得攻击力 10% 的护盾；这是计时护盾的学习制适配",
+      "shield": 10,
+      "price": 1000
+    },
+    "war_banner": {
+      "name": "远征战旗",
+      "stars": 2,
+      "series": "strength",
+      "points": 2,
+      "description": "全体攻击 +15%",
+      "attack": 15,
+      "price": 1800
+    },
+    "war_crown": {
+      "name": "勇气冠冕",
+      "stars": 3,
+      "series": "strength",
+      "points": 3,
+      "description": "全体攻击 +20%；最大生命 +10%",
+      "attack": 20,
+      "hp": 10,
+      "price": 2600
+    },
+    "camp_lantern": {
+      "name": "营地提灯",
+      "stars": 2,
+      "series": "acceleration",
+      "points": 2,
+      "description": "普通行动吸血 +10%；治疗效果 +10%",
+      "lifesteal": 10,
+      "healing": 10,
+      "price": 1600
+    },
+    "study_hourglass": {
+      "name": "旅途沙漏",
+      "stars": 3,
+      "series": "acceleration",
+      "points": 3,
+      "description": "每次学习行动获得攻击力 15% 的护盾",
+      "shield": 15,
+      "price": 2200
+    },
+    "citadel": {
+      "name": "坚城纹章",
+      "stars": 3,
+      "series": "guard",
+      "points": 3,
+      "description": "全体最大生命 +20%",
+      "hp": 20,
+      "price": 2400
+    },
+    "red_blade": {
+      "name": "赤红利刃",
+      "stars": 3,
+      "series": "critical",
+      "points": 3,
+      "description": "普通行动伤害 +75%",
+      "normal": 75,
+      "price": 2600
+    }
+  },
+  "series_rules": {
+    "critical": [
+      {
+        "threshold": 4,
+        "description": "普通行动与 UB 主攻击伤害 +8%",
+        "implemented": "学习制效果"
+      },
+      {
+        "threshold": 9,
+        "description": "主攻击增伤改为强攻点数 ×2%（替换 4 点效果）",
+        "implemented": "学习制效果"
+      },
+      {
+        "threshold": 15,
+        "description": "主攻击追加伤害：强攻点数 ×2%",
+        "implemented": "与前两档叠加"
+      }
+    ],
+    "guard": [
+      {
+        "threshold": 4,
+        "description": "受到的伤害减少 33%",
+        "implemented": "学习制效果"
+      },
+      {
+        "threshold": 9,
+        "description": "受到敌方攻击或获得友方护盾时斗志 +1，最多50层；每层造成伤害 +3%",
+        "implemented": "斗志在本场战斗内保留"
+      },
+      {
+        "threshold": 15,
+        "description": "每名角色每场战斗免于一次致命伤，并恢复全部生命",
+        "implemented": "与前两档叠加"
+      }
+    ],
+    "acceleration": [
+      {
+        "threshold": 4,
+        "description": "治疗效果 +10%；每次学习行动获得攻击力 10% 的护盾",
+        "implemented": "不会自动答题或恢复 UB 蓄力"
+      },
+      {
+        "threshold": 9,
+        "description": "普通行动伤害额外 +30%",
+        "implemented": "与前一档叠加"
+      },
+      {
+        "threshold": 15,
+        "description": "造成伤害额外 +20%",
+        "implemented": "与前两档叠加"
+      }
+    ],
+    "strength": [
+      {
+        "threshold": 4,
+        "description": "全体攻击 +20%",
+        "implemented": "与遗物攻击加成相加"
+      },
+      {
+        "threshold": 9,
+        "description": "全体攻击加成提高到 +40%",
+        "implemented": "替换前一档"
+      },
+      {
+        "threshold": 15,
+        "description": "全体攻击加成提高到 +60%",
+        "implemented": "替换前一档"
+      }
+    ]
+  },
+  "guilds": [
+    {
+      "id": "gourmet",
+      "name": "美食殿",
+      "description": "生命与伤害 +15%；根据本局加入角色数提高攻击",
+      "relics": [
+        "princess_force",
+        "princess_enchant"
+      ],
+      "discount": 0
+    },
+    {
+      "id": "rescue",
+      "name": "萨伦蒂亚救护院",
+      "description": "商店价格 -10%；根据持有的远征金币强化普通行动",
+      "relics": [
+        "engage",
+        "noble"
+      ],
+      "discount": 10
+    }
+  ]
+}

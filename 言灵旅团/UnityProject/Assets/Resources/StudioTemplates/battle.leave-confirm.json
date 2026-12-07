@@ -1,0 +1,144 @@
+{
+  "id": "battle.leave-confirm",
+  "title": "战斗 · 退出本场确认",
+  "presentation": "popup",
+  "actions": [
+    "battle-menu.cancel-exit",
+    "battle-menu.confirm-exit"
+  ],
+  "fields": [
+    "ready",
+    "button",
+    "error"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#0a0f1f9e"
+    },
+    {
+      "id": "surface",
+      "label": "弹窗底板",
+      "kind": "native",
+      "rect": [
+        330,
+        250,
+        540,
+        290
+      ],
+      "component": "study-plate",
+      "text": ""
+    },
+    {
+      "id": "title-strip",
+      "label": "标题条",
+      "kind": "fill",
+      "rect": [
+        333,
+        253,
+        534,
+        48
+      ],
+      "color": "sky"
+    },
+    {
+      "id": "title",
+      "label": "标题",
+      "kind": "text",
+      "rect": [
+        333,
+        253,
+        534,
+        48
+      ],
+      "text": "退出本场战斗",
+      "size": 26,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "warning",
+      "label": "退出影响",
+      "kind": "text",
+      "rect": [
+        355,
+        320,
+        490,
+        108
+      ],
+      "text": "已提交的评分、已领取奖励和已消耗资源保持原样。\n本场进度结束，未完成奖励不发放。\n黎明界的本场退出与整次远征归还是独立操作。",
+      "size": 18,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        355,
+        456,
+        225,
+        54
+      ],
+      "text": "取消",
+      "action": "battle-menu.cancel-exit",
+      "style": "hud",
+      "enabled": {
+        "field": "ready"
+      }
+    },
+    {
+      "id": "quit",
+      "label": "确认退出",
+      "kind": "button",
+      "rect": [
+        620,
+        456,
+        225,
+        54
+      ],
+      "text": {
+        "field": "button"
+      },
+      "action": "battle-menu.confirm-exit",
+      "style": "hud",
+      "enabled": {
+        "field": "ready"
+      }
+    },
+    {
+      "id": "error",
+      "label": "失败原因",
+      "kind": "text",
+      "rect": [
+        345,
+        550,
+        510,
+        48
+      ],
+      "text": "退出未完成，请重试；当前进度仍保留。",
+      "size": 18,
+      "color": "rose",
+      "align": "center",
+      "visible": {
+        "field": "error"
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel",
+    "Return": "quit"
+  }
+}

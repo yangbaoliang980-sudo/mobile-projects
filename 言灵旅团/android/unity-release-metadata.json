@@ -1,0 +1,994 @@
+{
+  "offset": 0,
+  "limit": 1,
+  "total": 1,
+  "results": [
+    {
+      "version": "6000.6.6f1",
+      "releaseDate": "2026-10-15T10:53:45.590Z",
+      "releaseNotes": {
+        "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/6000_6_6f1_93cd96eca2/6000_6_6f1_93cd96eca2.md",
+        "type": "MD"
+      },
+      "downloads": [
+        {
+          "url": "https://download.unity3d.com/download_unity/d20c9ac777da/Windows64EditorInstaller/UnitySetup64-6000.6.6f1.exe",
+          "type": "EXE",
+          "platform": "WINDOWS",
+          "architecture": "X86_64",
+          "downloadSize": {
+            "value": 3856567088,
+            "unit": "BYTE"
+          },
+          "installedSize": {
+            "value": 8927816918,
+            "unit": "BYTE"
+          },
+          "modules": [
+            {
+              "id": "visualstudio",
+              "slug": "6000.6.6f1-windows-x86_64-visualstudio",
+              "name": "Microsoft Visual Studio Community 2026",
+              "description": "Downloads and installs Microsoft Visual Studio Community 2022. By installing this you accept the license terms for Visual Studio.",
+              "category": "DEV_TOOL",
+              "url": "https://go.microsoft.com/fwlink/?linkid=2348715",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 1699733504,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 1702887424,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": true,
+              "noHeadlessEditorSupport": false,
+              "integrity": "",
+              "subModules": [],
+              "cmd": "\"{FILENAME}\" --productId \"Microsoft.VisualStudio.Product.Community\" --add \"Microsoft.VisualStudio.Workload.ManagedGame\" --add \"Microsoft.VisualStudio.Workload.NativeDesktop\" --add \"Microsoft.VisualStudio.Component.VC.Tools.x86.x64\" --add \"Microsoft.VisualStudio.Component.Windows10SDK.16299\" --campaign \"Unity3d_Unity\" --passive --norestart --wait",
+              "eula": [
+                {
+                  "url": "https://go.microsoft.com/fwlink/?linkid=2348932",
+                  "type": "TEXT",
+                  "label": "Visual Studio 2026 Community License Terms",
+                  "message": "Please review and accept the license terms before downloading and installing Microsoft Visual Studio."
+                }
+              ]
+            },
+            {
+              "id": "visualstudioprofessionalunityworkload",
+              "slug": "6000.6.6f1-windows-x86_64-visualstudioprofessionalunityworkload",
+              "name": "Unity Game Development for Microsoft Visual Studio Professional 2022",
+              "description": "Unity Game Development for Microsoft Visual Studio Professional 2022. By installing this you accept the license terms for Visual Studio Tools for Unity.",
+              "category": "PLUGIN",
+              "url": "https://aka.ms/vs/17/release/vs_Professional.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 1024000000,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 327680000,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": true,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "",
+              "subModules": [],
+              "cmd": "\"{FILENAME}\" --add \"Microsoft.VisualStudio.Workload.ManagedGame\" --add \"Microsoft.VisualStudio.Workload.NativeDesktop\" --add \"Microsoft.VisualStudio.Component.VC.Tools.x86.x64\" --add \"Microsoft.VisualStudio.Component.Windows10SDK.16299\" --passive --norestart --wait",
+              "eula": [
+                {
+                  "url": "https://go.microsoft.com/fwlink/?linkid=617019",
+                  "type": "TEXT",
+                  "label": "Visual Studio Tools for Unity License Terms",
+                  "message": "Please review and accept the license terms before downloading and installing Unity Game Development for Microsoft Visual Studio Professional 2022."
+                }
+              ]
+            },
+            {
+              "id": "visualstudioenterpriseunityworkload",
+              "slug": "6000.6.6f1-windows-x86_64-visualstudioenterpriseunityworkload",
+              "name": "Unity Game Development for Microsoft Visual Studio Enterprise 2019",
+              "description": "Unity Game Development for Microsoft Visual Studio Enterprise 2019. By installing this you accept the license terms for Visual Studio Tools for Unity.",
+              "category": "PLUGIN",
+              "url": "https://aka.ms/vs/17/release/vs_Enterprise.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 1024000000,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 327680000,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": true,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "",
+              "subModules": [],
+              "cmd": "\"{FILENAME}\" --add \"Microsoft.VisualStudio.Workload.ManagedGame\" --add \"Microsoft.VisualStudio.Workload.NativeDesktop\" --add \"Microsoft.VisualStudio.Component.VC.Tools.x86.x64\" --add \"Microsoft.VisualStudio.Component.Windows10SDK.16299\" --passive --norestart --wait",
+              "eula": [
+                {
+                  "url": "https://go.microsoft.com/fwlink/?LinkId=617019",
+                  "type": "TEXT",
+                  "label": "Visual Studio Tools for Unity License Terms",
+                  "message": "Please review and accept the license terms before downloading and installing Unity Game Development for Microsoft Visual Studio Enterprise 2022."
+                }
+              ]
+            },
+            {
+              "id": "android",
+              "slug": "6000.6.6f1-windows-x86_64-android",
+              "name": "Android Build Support",
+              "description": "Android Playback Engine",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-Android-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 1329567888,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 5848209847,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-im3WnaEYQebz7FHaM48v3A==",
+              "subModules": [
+                {
+                  "id": "android-open-jdk-17.0.18+8",
+                  "slug": "6000.6.6f1-windows-x86_64-android-open-jdk-17.0.18+8",
+                  "name": "OpenJDK",
+                  "description": "Android Open JDK 17.0.18+8",
+                  "category": "PLATFORM",
+                  "url": "https://download.unity3d.com/download_unity/open-jdk/open-jdk-win-x64/jdk17.0.18-8_15e8817d1f5db6db3571ebe7430ef37f7fa8e60e8ff6f3e18ca1cb4c29f78774.zip",
+                  "type": "ZIP",
+                  "downloadSize": {
+                    "value": 118110508,
+                    "unit": "BYTE"
+                  },
+                  "installedSize": {
+                    "value": 239507431,
+                    "unit": "BYTE"
+                  },
+                  "required": true,
+                  "hidden": false,
+                  "preSelected": false,
+                  "noHeadlessEditorSupport": false,
+                  "integrity": "sha384-6aAXbkzf3bu0C5pgLooFr2H07nWvT4mJacQyPJ6SpSg0r7YEz4Z/Mg+Mq50//KUf",
+                  "subModules": [],
+                  "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/OpenJDK",
+                  "eula": []
+                },
+                {
+                  "id": "android-sdk-ndk-tools",
+                  "slug": "6000.6.6f1-windows-x86_64-android-sdk-ndk-tools",
+                  "name": "Android SDK & NDK Tools",
+                  "description": "android-sdk-ndk-tools",
+                  "category": "PLATFORM",
+                  "url": "https://download.unity3d.com/download_unity/android-sdk-tools/1_5312bb398affd0d94b90d3780976e1a162aa91944ef6bb40c8feb10ad6cc360d.zip",
+                  "type": "ZIP",
+                  "downloadSize": {
+                    "value": 166,
+                    "unit": "BYTE"
+                  },
+                  "installedSize": {
+                    "value": 1,
+                    "unit": "BYTE"
+                  },
+                  "required": true,
+                  "hidden": false,
+                  "preSelected": false,
+                  "noHeadlessEditorSupport": false,
+                  "integrity": "sha384-MUfRm1NfDgYjsMKa4jVqDsD2TFXAGBwF7cFMDQl6ZvYomQPehNZPuAcYKRlDeI/O",
+                  "subModules": [
+                    {
+                      "id": "android-ndk-r27c",
+                      "slug": "6000.6.6f1-windows-x86_64-android-ndk-r27c",
+                      "name": "Android NDK",
+                      "description": "Android NDK r27c",
+                      "category": "PLATFORM",
+                      "url": "https://dl.google.com/android/repository/android-ndk-r27c-windows.zip",
+                      "type": "ZIP",
+                      "downloadSize": {
+                        "value": 781511249,
+                        "unit": "BYTE"
+                      },
+                      "installedSize": {
+                        "value": 2361056613,
+                        "unit": "BYTE"
+                      },
+                      "required": true,
+                      "hidden": true,
+                      "preSelected": false,
+                      "noHeadlessEditorSupport": false,
+                      "integrity": "sha384-HGDUOJ/0s7njhyEL4LKqVy++Y+mob+86+pa3xWDruHelhQsq2SfAimv6p4BxHtLh",
+                      "subModules": [],
+                      "extractedPathRename": {
+                        "from": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/NDK/android-ndk-r27c",
+                        "to": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/NDK"
+                      },
+                      "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/NDK",
+                      "eula": []
+                    },
+                    {
+                      "id": "cmake-3.22.1",
+                      "slug": "6000.6.6f1-windows-x86_64-cmake-3.22.1",
+                      "name": "CMake",
+                      "description": "CMake 3.22.1",
+                      "category": "PLATFORM",
+                      "url": "https://dl.google.com/android/repository/cmake-3.22.1-windows.zip",
+                      "type": "ZIP",
+                      "downloadSize": {
+                        "value": 16116742,
+                        "unit": "BYTE"
+                      },
+                      "installedSize": {
+                        "value": 39348489,
+                        "unit": "BYTE"
+                      },
+                      "required": true,
+                      "hidden": true,
+                      "preSelected": false,
+                      "noHeadlessEditorSupport": false,
+                      "integrity": "sha384-ubkkpyTNRdHYTXpJJFm2rCyWwCUgPx3TVZWplGpUtS+3p5tBCkw7t1DyiXxIMG54",
+                      "subModules": [],
+                      "extractedPathRename": {
+                        "from": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/cmake/cmake",
+                        "to": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/cmake/3.22.1"
+                      },
+                      "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/cmake/cmake",
+                      "eula": []
+                    },
+                    {
+                      "id": "android-sdk-build-tools-36.0.0",
+                      "slug": "6000.6.6f1-windows-x86_64-android-sdk-build-tools-36.0.0",
+                      "name": "Android SDK Build Tools",
+                      "description": "Android SDK Build Tools 36.0.0",
+                      "category": "PLATFORM",
+                      "url": "https://dl.google.com/android/repository/build-tools_r36_windows.zip",
+                      "type": "ZIP",
+                      "downloadSize": {
+                        "value": 58699878,
+                        "unit": "BYTE"
+                      },
+                      "installedSize": {
+                        "value": 143241305,
+                        "unit": "BYTE"
+                      },
+                      "required": true,
+                      "hidden": true,
+                      "preSelected": false,
+                      "noHeadlessEditorSupport": false,
+                      "integrity": "sha384-oCn/tanmwwaeFnRtAv+DaV+dXwORU7GMlSK2N8DovihBeIG+I3/zv/frPtP/jGXA",
+                      "subModules": [],
+                      "extractedPathRename": {
+                        "from": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/build-tools/android-16",
+                        "to": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/build-tools/36.0.0"
+                      },
+                      "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/build-tools",
+                      "eula": []
+                    },
+                    {
+                      "id": "android-sdk-platform-tools-37.0.1",
+                      "slug": "6000.6.6f1-windows-x86_64-android-sdk-platform-tools-37.0.1",
+                      "name": "Android SDK Platform Tools",
+                      "description": "Android SDK Platform Tools 37.0.1",
+                      "category": "PLATFORM",
+                      "url": "https://dl.google.com/android/repository/platform-tools_r37.0.1-win.zip",
+                      "type": "ZIP",
+                      "downloadSize": {
+                        "value": 8044989,
+                        "unit": "BYTE"
+                      },
+                      "installedSize": {
+                        "value": 17529398,
+                        "unit": "BYTE"
+                      },
+                      "required": true,
+                      "hidden": true,
+                      "preSelected": false,
+                      "noHeadlessEditorSupport": false,
+                      "integrity": "sha384-atvWWFtpHrXGSWp5V3g4K8bzOo/q/sLhSxuvexWsQ2m3VXZXtZWFQVhqD8GdgUPO",
+                      "subModules": [],
+                      "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK",
+                      "eula": []
+                    },
+                    {
+                      "id": "android-sdk-platforms-34",
+                      "slug": "6000.6.6f1-windows-x86_64-android-sdk-platforms-34",
+                      "name": "Android SDK Platforms 34",
+                      "description": "Android SDK Platforms 34",
+                      "category": "PLATFORM",
+                      "url": "https://dl.google.com/android/repository/platform-34-ext7_r02.zip",
+                      "type": "ZIP",
+                      "downloadSize": {
+                        "value": 63180079,
+                        "unit": "BYTE"
+                      },
+                      "installedSize": {
+                        "value": 99855424,
+                        "unit": "BYTE"
+                      },
+                      "required": true,
+                      "hidden": true,
+                      "preSelected": false,
+                      "noHeadlessEditorSupport": false,
+                      "integrity": "sha384-LkkJWLJ01ztXWPjV2uxJckshlwNYzxoNNeQI5clQrMWCrHBaHcpaPygn1ii7EpEq",
+                      "subModules": [],
+                      "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/platforms",
+                      "eula": []
+                    },
+                    {
+                      "id": "android-sdk-platforms-36",
+                      "slug": "6000.6.6f1-windows-x86_64-android-sdk-platforms-36",
+                      "name": "Android SDK Platforms 36",
+                      "description": "Android SDK Platforms 36",
+                      "category": "PLATFORM",
+                      "url": "https://dl.google.com/android/repository/platform-36_r02.zip",
+                      "type": "ZIP",
+                      "downloadSize": {
+                        "value": 65878410,
+                        "unit": "BYTE"
+                      },
+                      "installedSize": {
+                        "value": 106177284,
+                        "unit": "BYTE"
+                      },
+                      "required": true,
+                      "hidden": true,
+                      "preSelected": false,
+                      "noHeadlessEditorSupport": false,
+                      "integrity": "sha384-9v7E8tTx7DciqyA/iblrEcCf0XLLxnE+m5BSvv5LvZRW7gQDo7cZht3b1vARQ90P",
+                      "subModules": [],
+                      "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/platforms",
+                      "eula": []
+                    },
+                    {
+                      "id": "android-sdk-platforms-37.0",
+                      "slug": "6000.6.6f1-windows-x86_64-android-sdk-platforms-37.0",
+                      "name": "Android SDK Platforms 37",
+                      "description": "Android SDK Platforms 37",
+                      "category": "PLATFORM",
+                      "url": "https://dl.google.com/android/repository/platform-37.0_r02.zip",
+                      "type": "ZIP",
+                      "downloadSize": {
+                        "value": 67281901,
+                        "unit": "BYTE"
+                      },
+                      "installedSize": {
+                        "value": 124986304,
+                        "unit": "BYTE"
+                      },
+                      "required": true,
+                      "hidden": true,
+                      "preSelected": false,
+                      "noHeadlessEditorSupport": false,
+                      "integrity": "sha384-9IeJRzd3/WvRUwXzwi7OJ+B+dh/qCd5VJyDlHi4o1ful5ACBptxRHECwF/OXk79w",
+                      "subModules": [],
+                      "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/platforms",
+                      "eula": []
+                    },
+                    {
+                      "id": "android-sdk-command-line-tools-16.0",
+                      "slug": "6000.6.6f1-windows-x86_64-android-sdk-command-line-tools-16.0",
+                      "name": "Android SDK Command Line Tools",
+                      "description": "Android SDK Command Line Tools 16.0",
+                      "category": "PLATFORM",
+                      "url": "https://dl.google.com/android/repository/commandlinetools-win-12266719_latest.zip",
+                      "type": "ZIP",
+                      "downloadSize": {
+                        "value": 143481958,
+                        "unit": "BYTE"
+                      },
+                      "installedSize": {
+                        "value": 165583436,
+                        "unit": "BYTE"
+                      },
+                      "required": true,
+                      "hidden": true,
+                      "preSelected": false,
+                      "noHeadlessEditorSupport": false,
+                      "integrity": "sha384-3H6q0QmivqDyr88w9L8AsYO9yGt41w/Or/JYqclRY2ZbCh3kdguKuyAQYM6JwyWe",
+                      "subModules": [],
+                      "extractedPathRename": {
+                        "from": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/cmdline-tools/cmdline-tools",
+                        "to": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/cmdline-tools/16.0"
+                      },
+                      "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/cmdline-tools",
+                      "eula": []
+                    }
+                  ],
+                  "destination": "{UNITY_PATH}/Editor/Data/PlaybackEngines/AndroidPlayer/SDK",
+                  "eula": [
+                    {
+                      "url": "https://dl.google.com/dl/android/repository/repository2-1.xml",
+                      "type": "TEXT",
+                      "label": "Android SDK and NDK License Terms from Google",
+                      "message": "Please review and accept the license terms before downloading and installing Android's SDK and NDK."
+                    }
+                  ]
+                }
+              ],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "ios",
+              "slug": "6000.6.6f1-windows-x86_64-ios",
+              "name": "iOS Build Support",
+              "description": "iOS Playback Engine",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-iOS-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 616876664,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 2844061661,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-YlSmr5zS/DinfedtUyyADw==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "appletv",
+              "slug": "6000.6.6f1-windows-x86_64-appletv",
+              "name": "tvOS Build Support",
+              "description": "tvOS Playback Engine",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-AppleTV-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 592968192,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 2712114467,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-tNdE44cWh83CHZ+AL67u7Q==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "visionos",
+              "slug": "6000.6.6f1-windows-x86_64-visionos",
+              "name": "visionOS Build Support",
+              "description": "visionOS Playback Engine",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-VisionOS-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 272699512,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 1254197442,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-5molgHUEp3IaswrpJVA5ZQ==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "linux-il2cpp",
+              "slug": "6000.6.6f1-windows-x86_64-linux-il2cpp",
+              "name": "Linux Build Support (IL2CPP)",
+              "description": "Linux Playback Engine (IL2CPP Scripting Backend)",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-Linux-IL2CPP-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 67272664,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 282263171,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-jJ349zLdVBblqFp14K2vqg==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "linux-mono",
+              "slug": "6000.6.6f1-windows-x86_64-linux-mono",
+              "name": "Linux Build Support (Mono)",
+              "description": "Linux Playback Engine (Mono Scripting Backend)",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-Linux-Mono-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 58239576,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 221182490,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-fs0MNwzavVoVc8Q+LBSscA==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "linux-server",
+              "slug": "6000.6.6f1-windows-x86_64-linux-server",
+              "name": "Linux Dedicated Server Build Support",
+              "description": "Linux Server Playback Engine",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-Linux-Server-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 167466944,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 579951478,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-JCEd8NFDVCmLBNryqAZ+MQ==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "mac-mono",
+              "slug": "6000.6.6f1-windows-x86_64-mac-mono",
+              "name": "Mac Build Support (Mono)",
+              "description": "Mac Playback Engine (Mono Scripting Backend)",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-Mac-Mono-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 533405104,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 2248172325,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-BPm/tdui1imn5UG5TZfbMQ==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "mac-server",
+              "slug": "6000.6.6f1-windows-x86_64-mac-server",
+              "name": "Mac Dedicated Server Build Support",
+              "description": "Mac Server Playback Engine",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-Mac-Server-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 529222480,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 2215592292,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-6cGGTTe2mE6KuVDhwHVK/A==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "universal-windows-platform",
+              "slug": "6000.6.6f1-windows-x86_64-universal-windows-platform",
+              "name": "Universal Windows Platform Build Support",
+              "description": "UWP Playback Engine",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-Universal-Windows-Platform-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 467018072,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 2547494826,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-nomlQhBCjnUduKeglarYsw==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "webgl",
+              "slug": "6000.6.6f1-windows-x86_64-webgl",
+              "name": "Web Build Support",
+              "description": "Web Playback Engine",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-WebGL-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 1120637360,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 6027813323,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-AQ26wbiyu9RuNEpIegNFHg==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "windows-il2cpp",
+              "slug": "6000.6.6f1-windows-x86_64-windows-il2cpp",
+              "name": "Windows Build Support (IL2CPP)",
+              "description": "Windows Playback Engine (IL2CPP Scripting Backend)",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-Windows-IL2CPP-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 271231328,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 1120380376,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-vaCrNvqtzixppY2DVEMzgg==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "windows-server",
+              "slug": "6000.6.6f1-windows-x86_64-windows-server",
+              "name": "Windows Dedicated Server Build Support",
+              "description": "Windows Server Playback Engine",
+              "category": "PLATFORM",
+              "url": "https://download.unity3d.com/download_unity/d20c9ac777da/TargetSupportInstaller/UnitySetup-Windows-Server-Support-for-Editor-6000.6.6f1.exe",
+              "type": "EXE",
+              "downloadSize": {
+                "value": 472604800,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 1796698892,
+                "unit": "BYTE"
+              },
+              "required": false,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-OPwqKVLgJ6fyXuLyCSMXzA==",
+              "subModules": [],
+              "destination": "{UNITY_PATH}"
+            },
+            {
+              "id": "language-ja",
+              "slug": "6000.6.6f1-windows-x86_64-language-ja",
+              "name": "\u65e5\u672c\u8a9e",
+              "description": "\u65e5\u672c\u8a9e",
+              "category": "LANGUAGE_PACK",
+              "url": "https://new-translate.unity3d.jp/v1/live/54/6000.6/ja",
+              "type": "PO",
+              "downloadSize": {
+                "value": 2936241,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 2936241,
+                "unit": "BYTE"
+              },
+              "required": true,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-MzI2ZTdjNTZiODJkODA3MmU5ZGE3MDNhMzA3ZGJkYmU=",
+              "subModules": [],
+              "destination": "{UNITY_PATH}/Editor/Data/Localization"
+            },
+            {
+              "id": "language-ko",
+              "slug": "6000.6.6f1-windows-x86_64-language-ko",
+              "name": "\ud55c\uad6d\uc5b4",
+              "description": "\ud55c\uad6d\uc5b4",
+              "category": "LANGUAGE_PACK",
+              "url": "https://new-translate.unity3d.jp/v1/live/54/6000.6/ko",
+              "type": "PO",
+              "downloadSize": {
+                "value": 2777994,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 2777994,
+                "unit": "BYTE"
+              },
+              "required": true,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-MzZmYzdkZjU0MTlhMjA4NWE3MjA0YWI3MjUzMTJkYTY=",
+              "subModules": [],
+              "destination": "{UNITY_PATH}/Editor/Data/Localization"
+            },
+            {
+              "id": "language-zh-hant",
+              "slug": "6000.6.6f1-windows-x86_64-language-zh-hant",
+              "name": "\u7e41\u9ad4\u4e2d\u6587",
+              "description": "\u7e41\u9ad4\u4e2d\u6587",
+              "category": "LANGUAGE_PACK",
+              "url": "https://new-translate.unity3d.jp/v1/live/54/6000.6/zh-hant",
+              "type": "PO",
+              "downloadSize": {
+                "value": 2558536,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 2558536,
+                "unit": "BYTE"
+              },
+              "required": true,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-ODM5OWU1ZjI0NjM3MzQ2ZmYxYWFlOWVkNDRjZmUyNzI=",
+              "subModules": [],
+              "destination": "{UNITY_PATH}/Editor/Data/Localization"
+            },
+            {
+              "id": "language-zh-hans",
+              "slug": "6000.6.6f1-windows-x86_64-language-zh-hans",
+              "name": "\u7b80\u4f53\u4e2d\u6587",
+              "description": "\u7b80\u4f53\u4e2d\u6587",
+              "category": "LANGUAGE_PACK",
+              "url": "https://new-translate.unity3d.jp/v1/live/54/6000.6/zh-hans",
+              "type": "PO",
+              "downloadSize": {
+                "value": 2560890,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 2560890,
+                "unit": "BYTE"
+              },
+              "required": true,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "md5-ZGM1MGE4YWIwZGRlNTIxMWE2ZDAwYmRkNjkyZDk4M2M=",
+              "subModules": [],
+              "destination": "{UNITY_PATH}/Editor/Data/Localization"
+            },
+            {
+              "id": "documentation",
+              "slug": "6000.6.6f1-windows-x86_64-documentation",
+              "name": "Documentation",
+              "description": "Offline Documentation",
+              "category": "DOCUMENTATION",
+              "url": "https://cloudmedia-docs.unity3d.com/docscloudstorage/6000.6/UnityDocumentation.zip",
+              "type": "ZIP",
+              "downloadSize": {
+                "value": 470250280,
+                "unit": "BYTE"
+              },
+              "installedSize": {
+                "value": 959310571,
+                "unit": "BYTE"
+              },
+              "required": true,
+              "hidden": false,
+              "preSelected": false,
+              "noHeadlessEditorSupport": false,
+              "integrity": "",
+              "subModules": [],
+              "destination": "{UNITY_PATH}/Editor/Data"
+            }
+          ],
+          "integrity": "md5-An8Rc46h/ahoQ8YOZ6/N6Q=="
+        }
+      ],
+      "skuFamily": "CLASSIC",
+      "recommended": false,
+      "unityHubDeepLink": "unityhub://6000.6.6f1/d20c9ac777da",
+      "shortRevision": "d20c9ac777da",
+      "thirdPartyNotices": [
+        {
+          "originalFileName": "Build-Support-Android-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_Android_IL_2_CPP_6000_6_6f1_362f61a319/Build_Support_Android_IL_2_CPP_6000_6_6f1_362f61a319.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-EmbeddedLinux-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_Embedded_Linux_IL_2_CPP_6000_6_6f1_694f093612/Build_Support_Embedded_Linux_IL_2_CPP_6000_6_6f1_694f093612.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-Linux-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_Linux_IL_2_CPP_6000_6_6f1_0dd6d8c28c/Build_Support_Linux_IL_2_CPP_6000_6_6f1_0dd6d8c28c.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-Linux-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_Linux_Mono_6000_6_6f1_e2a6a9fd25/Build_Support_Linux_Mono_6000_6_6f1_e2a6a9fd25.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-VisionOS-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_Vision_OS_IL_2_CPP_6000_6_6f1_703841845d/Build_Support_Vision_OS_IL_2_CPP_6000_6_6f1_703841845d.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-Windows-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_Windows_IL_2_CPP_6000_6_6f1_477d6420b9/Build_Support_Windows_IL_2_CPP_6000_6_6f1_477d6420b9.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-Windows-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_Windows_Mono_6000_6_6f1_7a32168904/Build_Support_Windows_Mono_6000_6_6f1_7a32168904.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-Windows-UWP-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_Windows_UWP_Mono_6000_6_6f1_8cbacc9491/Build_Support_Windows_UWP_Mono_6000_6_6f1_8cbacc9491.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-Windows-WebGL-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_Windows_Web_GL_IL_2_CPP_6000_6_6f1_c1722389b7/Build_Support_Windows_Web_GL_IL_2_CPP_6000_6_6f1_c1722389b7.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-iOS-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_i_OS_IL_2_CPP_6000_6_6f1_0f98d4507a/Build_Support_i_OS_IL_2_CPP_6000_6_6f1_0f98d4507a.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-macOS-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_mac_OS_IL_2_CPP_6000_6_6f1_18b8ec912a/Build_Support_mac_OS_IL_2_CPP_6000_6_6f1_18b8ec912a.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-macOS-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_mac_OS_Mono_6000_6_6f1_b216b30e5f/Build_Support_mac_OS_Mono_6000_6_6f1_b216b30e5f.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Build-Support-tvOS-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Build_Support_tv_OS_IL_2_CPP_6000_6_6f1_91bc443457/Build_Support_tv_OS_IL_2_CPP_6000_6_6f1_91bc443457.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-Android-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_Android_IL_2_CPP_6000_6_6f1_741df25ede/Player_Android_IL_2_CPP_6000_6_6f1_741df25ede.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-EmbeddedLinux-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_Embedded_Linux_IL_2_CPP_6000_6_6f1_802d1e8e5b/Player_Embedded_Linux_IL_2_CPP_6000_6_6f1_802d1e8e5b.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-Linux-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_Linux_IL_2_CPP_6000_6_6f1_f6299290fe/Player_Linux_IL_2_CPP_6000_6_6f1_f6299290fe.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-Linux-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_Linux_Mono_6000_6_6f1_8f5ba6547f/Player_Linux_Mono_6000_6_6f1_8f5ba6547f.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-VisionOS-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_Vision_OS_IL_2_CPP_6000_6_6f1_302c4db7de/Player_Vision_OS_IL_2_CPP_6000_6_6f1_302c4db7de.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-Windows-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_Windows_IL_2_CPP_6000_6_6f1_e95b9cadc9/Player_Windows_IL_2_CPP_6000_6_6f1_e95b9cadc9.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-Windows-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_Windows_Mono_6000_6_6f1_6aa5d517f7/Player_Windows_Mono_6000_6_6f1_6aa5d517f7.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-Windows-UWP-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_Windows_UWP_Mono_6000_6_6f1_7eca813a1b/Player_Windows_UWP_Mono_6000_6_6f1_7eca813a1b.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-Windows-WebGL-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_Windows_Web_GL_IL_2_CPP_6000_6_6f1_2c707ca8c8/Player_Windows_Web_GL_IL_2_CPP_6000_6_6f1_2c707ca8c8.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-iOS-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_i_OS_IL_2_CPP_6000_6_6f1_39fecd4cd1/Player_i_OS_IL_2_CPP_6000_6_6f1_39fecd4cd1.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-macOS-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_mac_OS_IL_2_CPP_6000_6_6f1_47e63a2221/Player_mac_OS_IL_2_CPP_6000_6_6f1_47e63a2221.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-macOS-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_mac_OS_Mono_6000_6_6f1_c395474de7/Player_mac_OS_Mono_6000_6_6f1_c395474de7.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Player-tvOS-IL2CPP-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Player_tv_OS_IL_2_CPP_6000_6_6f1_91729f2f5c/Player_tv_OS_IL_2_CPP_6000_6_6f1_91729f2f5c.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Editor-Linux-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Editor_Linux_Mono_6000_6_6f1_c1ad54e582/Editor_Linux_Mono_6000_6_6f1_c1ad54e582.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Editor-Windows-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Editor_Windows_Mono_6000_6_6f1_a1cf303273/Editor_Windows_Mono_6000_6_6f1_a1cf303273.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Editor-macOS-Arm64-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Editor_mac_OS_Arm64_Mono_6000_6_6f1_b2472a8136/Editor_mac_OS_Arm64_Mono_6000_6_6f1_b2472a8136.pdf",
+          "type": "PDF"
+        },
+        {
+          "originalFileName": "Editor-macOS-Mono-6000.6.6f1.pdf",
+          "url": "https://storage.googleapis.com/live-platform-resources-prd/templates/assets/Editor_mac_OS_Mono_6000_6_6f1_c3496d823c/Editor_mac_OS_Mono_6000_6_6f1_c3496d823c.pdf",
+          "type": "PDF"
+        }
+      ],
+      "stream": "SUPPORTED"
+    }
+  ]
+}

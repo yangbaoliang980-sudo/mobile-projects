@@ -1,0 +1,5288 @@
+{
+  "format": "P19-NATIVE-FIXTURES/0.1.0",
+  "scope": "ORIGINAL_P14_P15_WITH_SCRIPTED_P16_P17",
+  "initial": {
+    "format": "P19-HUD-FRAME/0.1.0-proposal",
+    "snapshot": {
+      "battle_id": "fixture:P19-battle",
+      "boss_states": [],
+      "card_instances": [
+        {
+          "card_id": "MOCK_P03_CARD_STRIKE",
+          "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+          "owner_unit_id": "hero_a"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_STRIKE",
+          "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+          "owner_unit_id": "hero_a"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_BARRIER",
+          "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+          "owner_unit_id": "hero_b"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_BARRIER",
+          "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+          "owner_unit_id": "hero_b"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_RECOVER",
+          "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+          "owner_unit_id": "hero_c"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_EMBER",
+          "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+          "owner_unit_id": "hero_c"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_A_EDGE",
+          "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+          "owner_unit_id": "hero_a"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_B_WALL",
+          "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+          "owner_unit_id": "hero_b"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_C_MEND",
+          "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+          "owner_unit_id": "hero_c"
+        }
+      ],
+      "content_version": "fixture:P03-runtime-v1",
+      "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+      "dto_type": "BattleSnapshot",
+      "energy": 3,
+      "last_event_seq": 16,
+      "outcome": "ONGOING",
+      "phase": "PLAYER_READY",
+      "revision": 1,
+      "rng": {
+        "algorithm": "xorshift32-v1",
+        "draw_count": 8,
+        "initial_seed": 2,
+        "state": 1401905590
+      },
+      "rules_version": "P02-BATTLE-0.1.0-draft",
+      "turn_number": 1,
+      "units": [
+        {
+          "definition_id": "MOCK_P03_CHAR_A",
+          "hp": 10,
+          "max_hp": 10,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 0,
+          "statuses": [],
+          "unit_id": "hero_a"
+        },
+        {
+          "definition_id": "MOCK_P03_CHAR_B",
+          "hp": 10,
+          "max_hp": 10,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 1,
+          "statuses": [],
+          "unit_id": "hero_b"
+        },
+        {
+          "definition_id": "MOCK_P03_CHAR_C",
+          "hp": 10,
+          "max_hp": 10,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 2,
+          "statuses": [],
+          "unit_id": "hero_c"
+        },
+        {
+          "definition_id": "fixture:enemy",
+          "hp": 18,
+          "max_hp": 18,
+          "shield": 0,
+          "side": "ENEMY",
+          "slot": 0,
+          "statuses": [],
+          "unit_id": "enemy1"
+        }
+      ],
+      "zones": {
+        "discard": [],
+        "draw": [
+          "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+          "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+          "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+          "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+        ],
+        "exhaust": [],
+        "hand": [
+          "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+          "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+          "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+          "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+          "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+        ]
+      }
+    },
+    "context": {
+      "format": "P19-HUD-CONTEXT/0.1.0-proposal",
+      "source_kind": "ISOLATED_FIXTURE_ONLY",
+      "battle_id": "fixture:P19-battle",
+      "revision": 1,
+      "snapshot_sha256": "f9b44c77849181e91fab11a66efa6b238217911f6f523fbbf43310a807f31679",
+      "cards": [
+        {
+          "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+          "actor_id": "hero_a",
+          "name": "试验·锋刃专属",
+          "category": "ATTACK",
+          "cost": 2,
+          "description": "基础伤害 6",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "enemy1"
+            ]
+          ]
+        },
+        {
+          "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+          "actor_id": "hero_c",
+          "name": "试验·治愈专属",
+          "category": "HEAL",
+          "cost": 2,
+          "description": "恢复 7",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "hero_a"
+            ],
+            [
+              "hero_b"
+            ],
+            [
+              "hero_c"
+            ]
+          ]
+        },
+        {
+          "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+          "actor_id": "hero_a",
+          "name": "试验·斩击",
+          "category": "ATTACK",
+          "cost": 1,
+          "description": "基础伤害 4",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "enemy1"
+            ]
+          ]
+        },
+        {
+          "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+          "actor_id": "hero_b",
+          "name": "试验·防护",
+          "category": "DEFENSE",
+          "cost": 1,
+          "description": "护盾 4",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "hero_a"
+            ],
+            [
+              "hero_b"
+            ],
+            [
+              "hero_c"
+            ]
+          ]
+        },
+        {
+          "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+          "actor_id": "hero_c",
+          "name": "试验·灼印",
+          "category": "STATUS",
+          "cost": 1,
+          "description": "状态基础量 2",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "enemy1"
+            ]
+          ]
+        }
+      ],
+      "intents": [
+        {
+          "actor_id": "enemy1",
+          "expected_revision": 1,
+          "target_ids": [
+            "hero_a"
+          ],
+          "provenance": "SCRIPTED_TEST_ONLY",
+          "label": "固定攻击",
+          "skill_id": "fixture:enemy-fixed-hit",
+          "base_amount": 1,
+          "hit_count": 1,
+          "damage_label": "BASE_DAMAGE_NOT_HP_LOSS"
+        }
+      ],
+      "unit_labels": [
+        {
+          "unit_id": "hero_a",
+          "name": "锋刃位 A"
+        },
+        {
+          "unit_id": "hero_b",
+          "name": "守护位 B"
+        },
+        {
+          "unit_id": "hero_c",
+          "name": "治愈位 C"
+        },
+        {
+          "unit_id": "enemy1",
+          "name": "演练敌方"
+        }
+      ]
+    },
+    "recent_batches": [
+      {
+        "battle_id": "fixture:P19-battle",
+        "command_id": "fixture:host:SYSTEM_START:0",
+        "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+        "dto_type": "BattleCommitBatch",
+        "events": [
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "command_sha256": "5e4b83b11ed600df1aa9bf52da18f96e5270f0b58e13e246bb1acc55ea396da2"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_ACCEPTED",
+            "revision": 1,
+            "seq": 1
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "to_index": 0,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 2
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "to_index": 1,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 3
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "to_index": 2,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 4
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "to_index": 3,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 5
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "to_index": 4,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 6
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "to_index": 5,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 7
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "to_index": 6,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 8
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "to_index": 7,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 9
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "to_index": 0,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 10
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "to_index": 1,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 11
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "to_index": 2,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 12
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "to_index": 3,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 13
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "to_index": 4,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 14
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "turn_number": 1
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "PLAYER_TURN_STARTED",
+            "revision": 1,
+            "seq": 15
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "revision": 1
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_COMMITTED",
+            "revision": 1,
+            "seq": 16
+          }
+        ],
+        "previous_revision": 0,
+        "snapshot": {
+          "battle_id": "fixture:P19-battle",
+          "boss_states": [],
+          "card_instances": [
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_RECOVER",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_EMBER",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_A_EDGE",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_B_WALL",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_C_MEND",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "owner_unit_id": "hero_c"
+            }
+          ],
+          "content_version": "fixture:P03-runtime-v1",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleSnapshot",
+          "energy": 3,
+          "last_event_seq": 16,
+          "outcome": "ONGOING",
+          "phase": "PLAYER_READY",
+          "revision": 1,
+          "rng": {
+            "algorithm": "xorshift32-v1",
+            "draw_count": 8,
+            "initial_seed": 2,
+            "state": 1401905590
+          },
+          "rules_version": "P02-BATTLE-0.1.0-draft",
+          "turn_number": 1,
+          "units": [
+            {
+              "definition_id": "MOCK_P03_CHAR_A",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "hero_a"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_B",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 1,
+              "statuses": [],
+              "unit_id": "hero_b"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_C",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 2,
+              "statuses": [],
+              "unit_id": "hero_c"
+            },
+            {
+              "definition_id": "fixture:enemy",
+              "hp": 18,
+              "max_hp": 18,
+              "shield": 0,
+              "side": "ENEMY",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "enemy1"
+            }
+          ],
+          "zones": {
+            "discard": [],
+            "draw": [
+              "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+            ],
+            "exhaust": [],
+            "hand": [
+              "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+            ]
+          }
+        }
+      }
+    ],
+    "scope": "ISOLATED_CONTRACT_FIXTURE_REAL_P14_P15_SCRIPTED_P16_P17"
+  },
+  "play_command": {
+    "battle_id": "fixture:P19-battle",
+    "command_id": "fixture:p19:play",
+    "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+    "dto_type": "BattleCommand",
+    "expected_revision": 1,
+    "kind": "PLAY_CARD",
+    "payload": {
+      "actor_id": "hero_a",
+      "card_instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+      "target_ids": [
+        "enemy1"
+      ]
+    }
+  },
+  "play_reply": {
+    "battle_id": "fixture:P19-battle",
+    "code": "OK",
+    "command_id": "fixture:p19:play",
+    "commit": {
+      "battle_id": "fixture:P19-battle",
+      "command_id": "fixture:p19:play",
+      "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+      "dto_type": "BattleCommitBatch",
+      "events": [
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:play",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "command_sha256": "104244581cd8a7e46d69c55af4e20f56170ce30bd14ba413cb9faea8612fc47f"
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "COMMAND_ACCEPTED",
+          "revision": 2,
+          "seq": 17
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:play",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "amount": 2,
+            "energy_after": 1
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "ENERGY_SPENT",
+          "revision": 2,
+          "seq": 18
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:play",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "from_zone": "hand",
+            "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+            "to_index": 0,
+            "to_zone": "discard"
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "CARD_MOVED",
+          "revision": 2,
+          "seq": 19
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:play",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "effect_index": 0,
+            "source_unit_id": "hero_a",
+            "target_unit_ids": [
+              "enemy1"
+            ]
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "EFFECT_STARTED",
+          "revision": 2,
+          "seq": 20
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:play",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "absorbed": 0,
+            "hp_after": 12,
+            "hp_loss": 6,
+            "overkill": 0,
+            "raw": 6,
+            "shield_after": 0,
+            "source_unit_id": "hero_a",
+            "target_unit_id": "enemy1"
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "DAMAGE_APPLIED",
+          "revision": 2,
+          "seq": 21
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:play",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "revision": 2
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "COMMAND_COMMITTED",
+          "revision": 2,
+          "seq": 22
+        }
+      ],
+      "previous_revision": 1,
+      "snapshot": {
+        "battle_id": "fixture:P19-battle",
+        "boss_states": [],
+        "card_instances": [
+          {
+            "card_id": "MOCK_P03_CARD_STRIKE",
+            "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+            "owner_unit_id": "hero_a"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_STRIKE",
+            "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+            "owner_unit_id": "hero_a"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_BARRIER",
+            "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+            "owner_unit_id": "hero_b"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_BARRIER",
+            "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+            "owner_unit_id": "hero_b"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_RECOVER",
+            "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+            "owner_unit_id": "hero_c"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_EMBER",
+            "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+            "owner_unit_id": "hero_c"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_A_EDGE",
+            "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+            "owner_unit_id": "hero_a"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_B_WALL",
+            "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+            "owner_unit_id": "hero_b"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_C_MEND",
+            "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+            "owner_unit_id": "hero_c"
+          }
+        ],
+        "content_version": "fixture:P03-runtime-v1",
+        "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+        "dto_type": "BattleSnapshot",
+        "energy": 1,
+        "last_event_seq": 22,
+        "outcome": "ONGOING",
+        "phase": "PLAYER_READY",
+        "revision": 2,
+        "rng": {
+          "algorithm": "xorshift32-v1",
+          "draw_count": 8,
+          "initial_seed": 2,
+          "state": 1401905590
+        },
+        "rules_version": "P02-BATTLE-0.1.0-draft",
+        "turn_number": 1,
+        "units": [
+          {
+            "definition_id": "MOCK_P03_CHAR_A",
+            "hp": 10,
+            "max_hp": 10,
+            "shield": 0,
+            "side": "PLAYER",
+            "slot": 0,
+            "statuses": [],
+            "unit_id": "hero_a"
+          },
+          {
+            "definition_id": "MOCK_P03_CHAR_B",
+            "hp": 10,
+            "max_hp": 10,
+            "shield": 0,
+            "side": "PLAYER",
+            "slot": 1,
+            "statuses": [],
+            "unit_id": "hero_b"
+          },
+          {
+            "definition_id": "MOCK_P03_CHAR_C",
+            "hp": 10,
+            "max_hp": 10,
+            "shield": 0,
+            "side": "PLAYER",
+            "slot": 2,
+            "statuses": [],
+            "unit_id": "hero_c"
+          },
+          {
+            "definition_id": "fixture:enemy",
+            "hp": 12,
+            "max_hp": 18,
+            "shield": 0,
+            "side": "ENEMY",
+            "slot": 0,
+            "statuses": [],
+            "unit_id": "enemy1"
+          }
+        ],
+        "zones": {
+          "discard": [
+            "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba"
+          ],
+          "draw": [
+            "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+            "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+            "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+            "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+          ],
+          "exhaust": [],
+          "hand": [
+            "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+            "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+            "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+            "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+          ]
+        }
+      }
+    },
+    "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+    "dto_type": "BattleReply",
+    "observed_revision": 2,
+    "result": "COMMITTED"
+  },
+  "after_play": {
+    "format": "P19-HUD-FRAME/0.1.0-proposal",
+    "snapshot": {
+      "battle_id": "fixture:P19-battle",
+      "boss_states": [],
+      "card_instances": [
+        {
+          "card_id": "MOCK_P03_CARD_STRIKE",
+          "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+          "owner_unit_id": "hero_a"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_STRIKE",
+          "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+          "owner_unit_id": "hero_a"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_BARRIER",
+          "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+          "owner_unit_id": "hero_b"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_BARRIER",
+          "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+          "owner_unit_id": "hero_b"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_RECOVER",
+          "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+          "owner_unit_id": "hero_c"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_EMBER",
+          "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+          "owner_unit_id": "hero_c"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_A_EDGE",
+          "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+          "owner_unit_id": "hero_a"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_B_WALL",
+          "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+          "owner_unit_id": "hero_b"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_C_MEND",
+          "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+          "owner_unit_id": "hero_c"
+        }
+      ],
+      "content_version": "fixture:P03-runtime-v1",
+      "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+      "dto_type": "BattleSnapshot",
+      "energy": 1,
+      "last_event_seq": 22,
+      "outcome": "ONGOING",
+      "phase": "PLAYER_READY",
+      "revision": 2,
+      "rng": {
+        "algorithm": "xorshift32-v1",
+        "draw_count": 8,
+        "initial_seed": 2,
+        "state": 1401905590
+      },
+      "rules_version": "P02-BATTLE-0.1.0-draft",
+      "turn_number": 1,
+      "units": [
+        {
+          "definition_id": "MOCK_P03_CHAR_A",
+          "hp": 10,
+          "max_hp": 10,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 0,
+          "statuses": [],
+          "unit_id": "hero_a"
+        },
+        {
+          "definition_id": "MOCK_P03_CHAR_B",
+          "hp": 10,
+          "max_hp": 10,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 1,
+          "statuses": [],
+          "unit_id": "hero_b"
+        },
+        {
+          "definition_id": "MOCK_P03_CHAR_C",
+          "hp": 10,
+          "max_hp": 10,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 2,
+          "statuses": [],
+          "unit_id": "hero_c"
+        },
+        {
+          "definition_id": "fixture:enemy",
+          "hp": 12,
+          "max_hp": 18,
+          "shield": 0,
+          "side": "ENEMY",
+          "slot": 0,
+          "statuses": [],
+          "unit_id": "enemy1"
+        }
+      ],
+      "zones": {
+        "discard": [
+          "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba"
+        ],
+        "draw": [
+          "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+          "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+          "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+          "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+        ],
+        "exhaust": [],
+        "hand": [
+          "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+          "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+          "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+          "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+        ]
+      }
+    },
+    "context": {
+      "format": "P19-HUD-CONTEXT/0.1.0-proposal",
+      "source_kind": "ISOLATED_FIXTURE_ONLY",
+      "battle_id": "fixture:P19-battle",
+      "revision": 2,
+      "snapshot_sha256": "95bc28c5cf84f9b300b2514ba84c9693df754de1dbe0b9c39d03ec84e2eaf57d",
+      "cards": [
+        {
+          "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+          "actor_id": "hero_c",
+          "name": "试验·治愈专属",
+          "category": "HEAL",
+          "cost": 2,
+          "description": "恢复 7",
+          "enabled": false,
+          "reason_code": "ENERGY_INSUFFICIENT",
+          "allowed_target_sets": []
+        },
+        {
+          "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+          "actor_id": "hero_a",
+          "name": "试验·斩击",
+          "category": "ATTACK",
+          "cost": 1,
+          "description": "基础伤害 4",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "enemy1"
+            ]
+          ]
+        },
+        {
+          "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+          "actor_id": "hero_b",
+          "name": "试验·防护",
+          "category": "DEFENSE",
+          "cost": 1,
+          "description": "护盾 4",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "hero_a"
+            ],
+            [
+              "hero_b"
+            ],
+            [
+              "hero_c"
+            ]
+          ]
+        },
+        {
+          "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+          "actor_id": "hero_c",
+          "name": "试验·灼印",
+          "category": "STATUS",
+          "cost": 1,
+          "description": "状态基础量 2",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "enemy1"
+            ]
+          ]
+        }
+      ],
+      "intents": [
+        {
+          "actor_id": "enemy1",
+          "expected_revision": 2,
+          "target_ids": [
+            "hero_a"
+          ],
+          "provenance": "SCRIPTED_TEST_ONLY",
+          "label": "固定攻击",
+          "skill_id": "fixture:enemy-fixed-hit",
+          "base_amount": 1,
+          "hit_count": 1,
+          "damage_label": "BASE_DAMAGE_NOT_HP_LOSS"
+        }
+      ],
+      "unit_labels": [
+        {
+          "unit_id": "hero_a",
+          "name": "锋刃位 A"
+        },
+        {
+          "unit_id": "hero_b",
+          "name": "守护位 B"
+        },
+        {
+          "unit_id": "hero_c",
+          "name": "治愈位 C"
+        },
+        {
+          "unit_id": "enemy1",
+          "name": "演练敌方"
+        }
+      ]
+    },
+    "recent_batches": [
+      {
+        "battle_id": "fixture:P19-battle",
+        "command_id": "fixture:host:SYSTEM_START:0",
+        "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+        "dto_type": "BattleCommitBatch",
+        "events": [
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "command_sha256": "5e4b83b11ed600df1aa9bf52da18f96e5270f0b58e13e246bb1acc55ea396da2"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_ACCEPTED",
+            "revision": 1,
+            "seq": 1
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "to_index": 0,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 2
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "to_index": 1,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 3
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "to_index": 2,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 4
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "to_index": 3,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 5
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "to_index": 4,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 6
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "to_index": 5,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 7
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "to_index": 6,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 8
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "to_index": 7,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 9
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "to_index": 0,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 10
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "to_index": 1,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 11
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "to_index": 2,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 12
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "to_index": 3,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 13
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "to_index": 4,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 14
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "turn_number": 1
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "PLAYER_TURN_STARTED",
+            "revision": 1,
+            "seq": 15
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "revision": 1
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_COMMITTED",
+            "revision": 1,
+            "seq": 16
+          }
+        ],
+        "previous_revision": 0,
+        "snapshot": {
+          "battle_id": "fixture:P19-battle",
+          "boss_states": [],
+          "card_instances": [
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_RECOVER",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_EMBER",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_A_EDGE",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_B_WALL",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_C_MEND",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "owner_unit_id": "hero_c"
+            }
+          ],
+          "content_version": "fixture:P03-runtime-v1",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleSnapshot",
+          "energy": 3,
+          "last_event_seq": 16,
+          "outcome": "ONGOING",
+          "phase": "PLAYER_READY",
+          "revision": 1,
+          "rng": {
+            "algorithm": "xorshift32-v1",
+            "draw_count": 8,
+            "initial_seed": 2,
+            "state": 1401905590
+          },
+          "rules_version": "P02-BATTLE-0.1.0-draft",
+          "turn_number": 1,
+          "units": [
+            {
+              "definition_id": "MOCK_P03_CHAR_A",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "hero_a"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_B",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 1,
+              "statuses": [],
+              "unit_id": "hero_b"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_C",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 2,
+              "statuses": [],
+              "unit_id": "hero_c"
+            },
+            {
+              "definition_id": "fixture:enemy",
+              "hp": 18,
+              "max_hp": 18,
+              "shield": 0,
+              "side": "ENEMY",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "enemy1"
+            }
+          ],
+          "zones": {
+            "discard": [],
+            "draw": [
+              "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+            ],
+            "exhaust": [],
+            "hand": [
+              "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+            ]
+          }
+        }
+      },
+      {
+        "battle_id": "fixture:P19-battle",
+        "command_id": "fixture:p19:play",
+        "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+        "dto_type": "BattleCommitBatch",
+        "events": [
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "command_sha256": "104244581cd8a7e46d69c55af4e20f56170ce30bd14ba413cb9faea8612fc47f"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_ACCEPTED",
+            "revision": 2,
+            "seq": 17
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "amount": 2,
+              "energy_after": 1
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "ENERGY_SPENT",
+            "revision": 2,
+            "seq": 18
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "hand",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "to_index": 0,
+              "to_zone": "discard"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 2,
+            "seq": 19
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "effect_index": 0,
+              "source_unit_id": "hero_a",
+              "target_unit_ids": [
+                "enemy1"
+              ]
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "EFFECT_STARTED",
+            "revision": 2,
+            "seq": 20
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "absorbed": 0,
+              "hp_after": 12,
+              "hp_loss": 6,
+              "overkill": 0,
+              "raw": 6,
+              "shield_after": 0,
+              "source_unit_id": "hero_a",
+              "target_unit_id": "enemy1"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "DAMAGE_APPLIED",
+            "revision": 2,
+            "seq": 21
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "revision": 2
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_COMMITTED",
+            "revision": 2,
+            "seq": 22
+          }
+        ],
+        "previous_revision": 1,
+        "snapshot": {
+          "battle_id": "fixture:P19-battle",
+          "boss_states": [],
+          "card_instances": [
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_RECOVER",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_EMBER",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_A_EDGE",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_B_WALL",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_C_MEND",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "owner_unit_id": "hero_c"
+            }
+          ],
+          "content_version": "fixture:P03-runtime-v1",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleSnapshot",
+          "energy": 1,
+          "last_event_seq": 22,
+          "outcome": "ONGOING",
+          "phase": "PLAYER_READY",
+          "revision": 2,
+          "rng": {
+            "algorithm": "xorshift32-v1",
+            "draw_count": 8,
+            "initial_seed": 2,
+            "state": 1401905590
+          },
+          "rules_version": "P02-BATTLE-0.1.0-draft",
+          "turn_number": 1,
+          "units": [
+            {
+              "definition_id": "MOCK_P03_CHAR_A",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "hero_a"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_B",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 1,
+              "statuses": [],
+              "unit_id": "hero_b"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_C",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 2,
+              "statuses": [],
+              "unit_id": "hero_c"
+            },
+            {
+              "definition_id": "fixture:enemy",
+              "hp": 12,
+              "max_hp": 18,
+              "shield": 0,
+              "side": "ENEMY",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "enemy1"
+            }
+          ],
+          "zones": {
+            "discard": [
+              "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba"
+            ],
+            "draw": [
+              "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+            ],
+            "exhaust": [],
+            "hand": [
+              "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+            ]
+          }
+        }
+      }
+    ],
+    "scope": "ISOLATED_CONTRACT_FIXTURE_REAL_P14_P15_SCRIPTED_P16_P17"
+  },
+  "duplicate_reply": {
+    "battle_id": "fixture:P19-battle",
+    "code": "DUPLICATE_NO_OP",
+    "command_id": "fixture:p19:play",
+    "commit": null,
+    "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+    "dto_type": "BattleReply",
+    "observed_revision": 2,
+    "result": "DUPLICATE_NO_OP"
+  },
+  "invalid_command": {
+    "battle_id": "fixture:P19-battle",
+    "command_id": "fixture:p19:invalid",
+    "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+    "dto_type": "BattleCommand",
+    "expected_revision": 0,
+    "kind": "END_TURN",
+    "payload": {}
+  },
+  "rejected_reply": {
+    "battle_id": "fixture:P19-battle",
+    "code": "REVISION_CONFLICT",
+    "command_id": "fixture:p19:invalid",
+    "commit": null,
+    "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+    "dto_type": "BattleReply",
+    "observed_revision": 2,
+    "result": "REJECTED"
+  },
+  "end_command": {
+    "battle_id": "fixture:P19-battle",
+    "command_id": "fixture:p19:end",
+    "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+    "dto_type": "BattleCommand",
+    "expected_revision": 2,
+    "kind": "END_TURN",
+    "payload": {}
+  },
+  "end_reply": {
+    "battle_id": "fixture:P19-battle",
+    "code": "OK",
+    "command_id": "fixture:p19:end",
+    "commit": {
+      "battle_id": "fixture:P19-battle",
+      "command_id": "fixture:p19:end",
+      "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+      "dto_type": "BattleCommitBatch",
+      "events": [
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:end",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "command_sha256": "95a3105323ab3d3e7985f9ade551267e7fe0333f7db48c4764d8629bcf86c98d"
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "COMMAND_ACCEPTED",
+          "revision": 3,
+          "seq": 23
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:end",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "from_zone": "hand",
+            "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+            "to_index": 1,
+            "to_zone": "discard"
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "CARD_MOVED",
+          "revision": 3,
+          "seq": 24
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:end",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "from_zone": "hand",
+            "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+            "to_index": 2,
+            "to_zone": "discard"
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "CARD_MOVED",
+          "revision": 3,
+          "seq": 25
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:end",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "from_zone": "hand",
+            "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+            "to_index": 3,
+            "to_zone": "discard"
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "CARD_MOVED",
+          "revision": 3,
+          "seq": 26
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:end",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "from_zone": "hand",
+            "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+            "to_index": 4,
+            "to_zone": "discard"
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "CARD_MOVED",
+          "revision": 3,
+          "seq": 27
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:end",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "side": "PLAYER",
+            "turn_number": 1
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "TURN_ENDED",
+          "revision": 3,
+          "seq": 28
+        },
+        {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:end",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "data": {
+            "revision": 3
+          },
+          "dto_type": "BattleEvent",
+          "event_type": "COMMAND_COMMITTED",
+          "revision": 3,
+          "seq": 29
+        }
+      ],
+      "previous_revision": 2,
+      "snapshot": {
+        "battle_id": "fixture:P19-battle",
+        "boss_states": [],
+        "card_instances": [
+          {
+            "card_id": "MOCK_P03_CARD_STRIKE",
+            "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+            "owner_unit_id": "hero_a"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_STRIKE",
+            "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+            "owner_unit_id": "hero_a"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_BARRIER",
+            "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+            "owner_unit_id": "hero_b"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_BARRIER",
+            "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+            "owner_unit_id": "hero_b"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_RECOVER",
+            "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+            "owner_unit_id": "hero_c"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_EMBER",
+            "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+            "owner_unit_id": "hero_c"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_A_EDGE",
+            "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+            "owner_unit_id": "hero_a"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_B_WALL",
+            "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+            "owner_unit_id": "hero_b"
+          },
+          {
+            "card_id": "MOCK_P03_CARD_C_MEND",
+            "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+            "owner_unit_id": "hero_c"
+          }
+        ],
+        "content_version": "fixture:P03-runtime-v1",
+        "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+        "dto_type": "BattleSnapshot",
+        "energy": 1,
+        "last_event_seq": 29,
+        "outcome": "ONGOING",
+        "phase": "ENEMY_READY",
+        "revision": 3,
+        "rng": {
+          "algorithm": "xorshift32-v1",
+          "draw_count": 8,
+          "initial_seed": 2,
+          "state": 1401905590
+        },
+        "rules_version": "P02-BATTLE-0.1.0-draft",
+        "turn_number": 1,
+        "units": [
+          {
+            "definition_id": "MOCK_P03_CHAR_A",
+            "hp": 10,
+            "max_hp": 10,
+            "shield": 0,
+            "side": "PLAYER",
+            "slot": 0,
+            "statuses": [],
+            "unit_id": "hero_a"
+          },
+          {
+            "definition_id": "MOCK_P03_CHAR_B",
+            "hp": 10,
+            "max_hp": 10,
+            "shield": 0,
+            "side": "PLAYER",
+            "slot": 1,
+            "statuses": [],
+            "unit_id": "hero_b"
+          },
+          {
+            "definition_id": "MOCK_P03_CHAR_C",
+            "hp": 10,
+            "max_hp": 10,
+            "shield": 0,
+            "side": "PLAYER",
+            "slot": 2,
+            "statuses": [],
+            "unit_id": "hero_c"
+          },
+          {
+            "definition_id": "fixture:enemy",
+            "hp": 12,
+            "max_hp": 18,
+            "shield": 0,
+            "side": "ENEMY",
+            "slot": 0,
+            "statuses": [],
+            "unit_id": "enemy1"
+          }
+        ],
+        "zones": {
+          "discard": [
+            "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+            "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+            "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+            "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+            "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+          ],
+          "draw": [
+            "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+            "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+            "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+            "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+          ],
+          "exhaust": [],
+          "hand": []
+        }
+      }
+    },
+    "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+    "dto_type": "BattleReply",
+    "observed_revision": 3,
+    "result": "COMMITTED"
+  },
+  "next_turn": {
+    "format": "P19-HUD-FRAME/0.1.0-proposal",
+    "snapshot": {
+      "battle_id": "fixture:P19-battle",
+      "boss_states": [],
+      "card_instances": [
+        {
+          "card_id": "MOCK_P03_CARD_STRIKE",
+          "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+          "owner_unit_id": "hero_a"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_STRIKE",
+          "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+          "owner_unit_id": "hero_a"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_BARRIER",
+          "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+          "owner_unit_id": "hero_b"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_BARRIER",
+          "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+          "owner_unit_id": "hero_b"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_RECOVER",
+          "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+          "owner_unit_id": "hero_c"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_EMBER",
+          "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+          "owner_unit_id": "hero_c"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_A_EDGE",
+          "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+          "owner_unit_id": "hero_a"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_B_WALL",
+          "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+          "owner_unit_id": "hero_b"
+        },
+        {
+          "card_id": "MOCK_P03_CARD_C_MEND",
+          "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+          "owner_unit_id": "hero_c"
+        }
+      ],
+      "content_version": "fixture:P03-runtime-v1",
+      "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+      "dto_type": "BattleSnapshot",
+      "energy": 3,
+      "last_event_seq": 47,
+      "outcome": "ONGOING",
+      "phase": "PLAYER_READY",
+      "revision": 5,
+      "rng": {
+        "algorithm": "xorshift32-v1",
+        "draw_count": 12,
+        "initial_seed": 2,
+        "state": 4285479485
+      },
+      "rules_version": "P02-BATTLE-0.1.0-draft",
+      "turn_number": 2,
+      "units": [
+        {
+          "definition_id": "MOCK_P03_CHAR_A",
+          "hp": 9,
+          "max_hp": 10,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 0,
+          "statuses": [],
+          "unit_id": "hero_a"
+        },
+        {
+          "definition_id": "MOCK_P03_CHAR_B",
+          "hp": 10,
+          "max_hp": 10,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 1,
+          "statuses": [],
+          "unit_id": "hero_b"
+        },
+        {
+          "definition_id": "MOCK_P03_CHAR_C",
+          "hp": 10,
+          "max_hp": 10,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 2,
+          "statuses": [],
+          "unit_id": "hero_c"
+        },
+        {
+          "definition_id": "fixture:enemy",
+          "hp": 12,
+          "max_hp": 18,
+          "shield": 0,
+          "side": "ENEMY",
+          "slot": 0,
+          "statuses": [],
+          "unit_id": "enemy1"
+        }
+      ],
+      "zones": {
+        "discard": [],
+        "draw": [
+          "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+          "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+          "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+          "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+        ],
+        "exhaust": [],
+        "hand": [
+          "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+          "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+          "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+          "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+          "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba"
+        ]
+      }
+    },
+    "context": {
+      "format": "P19-HUD-CONTEXT/0.1.0-proposal",
+      "source_kind": "ISOLATED_FIXTURE_ONLY",
+      "battle_id": "fixture:P19-battle",
+      "revision": 5,
+      "snapshot_sha256": "a02e78de6c82bffdee6d9397dc079dba47e1bf67b89e340017de357e85691c13",
+      "cards": [
+        {
+          "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+          "actor_id": "hero_c",
+          "name": "试验·疗愈",
+          "category": "HEAL",
+          "cost": 1,
+          "description": "恢复 5",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "hero_a"
+            ],
+            [
+              "hero_b"
+            ],
+            [
+              "hero_c"
+            ]
+          ]
+        },
+        {
+          "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+          "actor_id": "hero_b",
+          "name": "试验·铁壁专属",
+          "category": "DEFENSE",
+          "cost": 2,
+          "description": "护盾 6",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "hero_a"
+            ],
+            [
+              "hero_b"
+            ],
+            [
+              "hero_c"
+            ]
+          ]
+        },
+        {
+          "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+          "actor_id": "hero_b",
+          "name": "试验·防护",
+          "category": "DEFENSE",
+          "cost": 1,
+          "description": "护盾 4",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "hero_a"
+            ],
+            [
+              "hero_b"
+            ],
+            [
+              "hero_c"
+            ]
+          ]
+        },
+        {
+          "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+          "actor_id": "hero_a",
+          "name": "试验·斩击",
+          "category": "ATTACK",
+          "cost": 1,
+          "description": "基础伤害 4",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "enemy1"
+            ]
+          ]
+        },
+        {
+          "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+          "actor_id": "hero_a",
+          "name": "试验·锋刃专属",
+          "category": "ATTACK",
+          "cost": 2,
+          "description": "基础伤害 6",
+          "enabled": true,
+          "reason_code": "OK",
+          "allowed_target_sets": [
+            [
+              "enemy1"
+            ]
+          ]
+        }
+      ],
+      "intents": [
+        {
+          "actor_id": "enemy1",
+          "expected_revision": 5,
+          "target_ids": [
+            "hero_a"
+          ],
+          "provenance": "SCRIPTED_TEST_ONLY",
+          "label": "固定攻击",
+          "skill_id": "fixture:enemy-fixed-hit",
+          "base_amount": 1,
+          "hit_count": 1,
+          "damage_label": "BASE_DAMAGE_NOT_HP_LOSS"
+        }
+      ],
+      "unit_labels": [
+        {
+          "unit_id": "hero_a",
+          "name": "锋刃位 A"
+        },
+        {
+          "unit_id": "hero_b",
+          "name": "守护位 B"
+        },
+        {
+          "unit_id": "hero_c",
+          "name": "治愈位 C"
+        },
+        {
+          "unit_id": "enemy1",
+          "name": "演练敌方"
+        }
+      ]
+    },
+    "recent_batches": [
+      {
+        "battle_id": "fixture:P19-battle",
+        "command_id": "fixture:host:SYSTEM_START:0",
+        "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+        "dto_type": "BattleCommitBatch",
+        "events": [
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "command_sha256": "5e4b83b11ed600df1aa9bf52da18f96e5270f0b58e13e246bb1acc55ea396da2"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_ACCEPTED",
+            "revision": 1,
+            "seq": 1
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "to_index": 0,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 2
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "to_index": 1,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 3
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "to_index": 2,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 4
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "to_index": 3,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 5
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "to_index": 4,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 6
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "to_index": 5,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 7
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "to_index": 6,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 8
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "to_index": 7,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 9
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "to_index": 0,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 10
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "to_index": 1,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 11
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "to_index": 2,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 12
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "to_index": 3,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 13
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "to_index": 4,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 1,
+            "seq": 14
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "turn_number": 1
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "PLAYER_TURN_STARTED",
+            "revision": 1,
+            "seq": 15
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "revision": 1
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_COMMITTED",
+            "revision": 1,
+            "seq": 16
+          }
+        ],
+        "previous_revision": 0,
+        "snapshot": {
+          "battle_id": "fixture:P19-battle",
+          "boss_states": [],
+          "card_instances": [
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_RECOVER",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_EMBER",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_A_EDGE",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_B_WALL",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_C_MEND",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "owner_unit_id": "hero_c"
+            }
+          ],
+          "content_version": "fixture:P03-runtime-v1",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleSnapshot",
+          "energy": 3,
+          "last_event_seq": 16,
+          "outcome": "ONGOING",
+          "phase": "PLAYER_READY",
+          "revision": 1,
+          "rng": {
+            "algorithm": "xorshift32-v1",
+            "draw_count": 8,
+            "initial_seed": 2,
+            "state": 1401905590
+          },
+          "rules_version": "P02-BATTLE-0.1.0-draft",
+          "turn_number": 1,
+          "units": [
+            {
+              "definition_id": "MOCK_P03_CHAR_A",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "hero_a"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_B",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 1,
+              "statuses": [],
+              "unit_id": "hero_b"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_C",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 2,
+              "statuses": [],
+              "unit_id": "hero_c"
+            },
+            {
+              "definition_id": "fixture:enemy",
+              "hp": 18,
+              "max_hp": 18,
+              "shield": 0,
+              "side": "ENEMY",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "enemy1"
+            }
+          ],
+          "zones": {
+            "discard": [],
+            "draw": [
+              "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+            ],
+            "exhaust": [],
+            "hand": [
+              "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+            ]
+          }
+        }
+      },
+      {
+        "battle_id": "fixture:P19-battle",
+        "command_id": "fixture:p19:play",
+        "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+        "dto_type": "BattleCommitBatch",
+        "events": [
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "command_sha256": "104244581cd8a7e46d69c55af4e20f56170ce30bd14ba413cb9faea8612fc47f"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_ACCEPTED",
+            "revision": 2,
+            "seq": 17
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "amount": 2,
+              "energy_after": 1
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "ENERGY_SPENT",
+            "revision": 2,
+            "seq": 18
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "hand",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "to_index": 0,
+              "to_zone": "discard"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 2,
+            "seq": 19
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "effect_index": 0,
+              "source_unit_id": "hero_a",
+              "target_unit_ids": [
+                "enemy1"
+              ]
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "EFFECT_STARTED",
+            "revision": 2,
+            "seq": 20
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "absorbed": 0,
+              "hp_after": 12,
+              "hp_loss": 6,
+              "overkill": 0,
+              "raw": 6,
+              "shield_after": 0,
+              "source_unit_id": "hero_a",
+              "target_unit_id": "enemy1"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "DAMAGE_APPLIED",
+            "revision": 2,
+            "seq": 21
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "revision": 2
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_COMMITTED",
+            "revision": 2,
+            "seq": 22
+          }
+        ],
+        "previous_revision": 1,
+        "snapshot": {
+          "battle_id": "fixture:P19-battle",
+          "boss_states": [],
+          "card_instances": [
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_RECOVER",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_EMBER",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_A_EDGE",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_B_WALL",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_C_MEND",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "owner_unit_id": "hero_c"
+            }
+          ],
+          "content_version": "fixture:P03-runtime-v1",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleSnapshot",
+          "energy": 1,
+          "last_event_seq": 22,
+          "outcome": "ONGOING",
+          "phase": "PLAYER_READY",
+          "revision": 2,
+          "rng": {
+            "algorithm": "xorshift32-v1",
+            "draw_count": 8,
+            "initial_seed": 2,
+            "state": 1401905590
+          },
+          "rules_version": "P02-BATTLE-0.1.0-draft",
+          "turn_number": 1,
+          "units": [
+            {
+              "definition_id": "MOCK_P03_CHAR_A",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "hero_a"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_B",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 1,
+              "statuses": [],
+              "unit_id": "hero_b"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_C",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 2,
+              "statuses": [],
+              "unit_id": "hero_c"
+            },
+            {
+              "definition_id": "fixture:enemy",
+              "hp": 12,
+              "max_hp": 18,
+              "shield": 0,
+              "side": "ENEMY",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "enemy1"
+            }
+          ],
+          "zones": {
+            "discard": [
+              "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba"
+            ],
+            "draw": [
+              "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+            ],
+            "exhaust": [],
+            "hand": [
+              "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+            ]
+          }
+        }
+      },
+      {
+        "battle_id": "fixture:P19-battle",
+        "command_id": "fixture:p19:end",
+        "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+        "dto_type": "BattleCommitBatch",
+        "events": [
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:end",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "command_sha256": "95a3105323ab3d3e7985f9ade551267e7fe0333f7db48c4764d8629bcf86c98d"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_ACCEPTED",
+            "revision": 3,
+            "seq": 23
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:end",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "hand",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "to_index": 1,
+              "to_zone": "discard"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 3,
+            "seq": 24
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:end",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "hand",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "to_index": 2,
+              "to_zone": "discard"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 3,
+            "seq": 25
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:end",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "hand",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "to_index": 3,
+              "to_zone": "discard"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 3,
+            "seq": 26
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:end",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "hand",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "to_index": 4,
+              "to_zone": "discard"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 3,
+            "seq": 27
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:end",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "side": "PLAYER",
+              "turn_number": 1
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "TURN_ENDED",
+            "revision": 3,
+            "seq": 28
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:end",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "revision": 3
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_COMMITTED",
+            "revision": 3,
+            "seq": 29
+          }
+        ],
+        "previous_revision": 2,
+        "snapshot": {
+          "battle_id": "fixture:P19-battle",
+          "boss_states": [],
+          "card_instances": [
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_RECOVER",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_EMBER",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_A_EDGE",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_B_WALL",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_C_MEND",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "owner_unit_id": "hero_c"
+            }
+          ],
+          "content_version": "fixture:P03-runtime-v1",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleSnapshot",
+          "energy": 1,
+          "last_event_seq": 29,
+          "outcome": "ONGOING",
+          "phase": "ENEMY_READY",
+          "revision": 3,
+          "rng": {
+            "algorithm": "xorshift32-v1",
+            "draw_count": 8,
+            "initial_seed": 2,
+            "state": 1401905590
+          },
+          "rules_version": "P02-BATTLE-0.1.0-draft",
+          "turn_number": 1,
+          "units": [
+            {
+              "definition_id": "MOCK_P03_CHAR_A",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "hero_a"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_B",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 1,
+              "statuses": [],
+              "unit_id": "hero_b"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_C",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 2,
+              "statuses": [],
+              "unit_id": "hero_c"
+            },
+            {
+              "definition_id": "fixture:enemy",
+              "hp": 12,
+              "max_hp": 18,
+              "shield": 0,
+              "side": "ENEMY",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "enemy1"
+            }
+          ],
+          "zones": {
+            "discard": [
+              "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+            ],
+            "draw": [
+              "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+            ],
+            "exhaust": [],
+            "hand": []
+          }
+        }
+      },
+      {
+        "battle_id": "fixture:P19-battle",
+        "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+        "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+        "dto_type": "BattleCommitBatch",
+        "events": [
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "command_sha256": "03a6f2ab73ea45b6732a66e2f24fdbb979021e9b4c98b8aa0fb0e0b312a7326f"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_ACCEPTED",
+            "revision": 4,
+            "seq": 30
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "effect_index": 0,
+              "source_unit_id": "enemy1",
+              "target_unit_ids": [
+                "hero_a"
+              ]
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "EFFECT_STARTED",
+            "revision": 4,
+            "seq": 31
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "absorbed": 0,
+              "hp_after": 9,
+              "hp_loss": 1,
+              "overkill": 0,
+              "raw": 1,
+              "shield_after": 0,
+              "source_unit_id": "enemy1",
+              "target_unit_id": "hero_a"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "DAMAGE_APPLIED",
+            "revision": 4,
+            "seq": 32
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "side": "ENEMY",
+              "turn_number": 1
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "TURN_ENDED",
+            "revision": 4,
+            "seq": 33
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "revision": 4
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_COMMITTED",
+            "revision": 4,
+            "seq": 34
+          }
+        ],
+        "previous_revision": 3,
+        "snapshot": {
+          "battle_id": "fixture:P19-battle",
+          "boss_states": [],
+          "card_instances": [
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_RECOVER",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_EMBER",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_A_EDGE",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_B_WALL",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_C_MEND",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "owner_unit_id": "hero_c"
+            }
+          ],
+          "content_version": "fixture:P03-runtime-v1",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleSnapshot",
+          "energy": 1,
+          "last_event_seq": 34,
+          "outcome": "ONGOING",
+          "phase": "PLAYER_TURN_PENDING",
+          "revision": 4,
+          "rng": {
+            "algorithm": "xorshift32-v1",
+            "draw_count": 8,
+            "initial_seed": 2,
+            "state": 1401905590
+          },
+          "rules_version": "P02-BATTLE-0.1.0-draft",
+          "turn_number": 2,
+          "units": [
+            {
+              "definition_id": "MOCK_P03_CHAR_A",
+              "hp": 9,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "hero_a"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_B",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 1,
+              "statuses": [],
+              "unit_id": "hero_b"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_C",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 2,
+              "statuses": [],
+              "unit_id": "hero_c"
+            },
+            {
+              "definition_id": "fixture:enemy",
+              "hp": 12,
+              "max_hp": 18,
+              "shield": 0,
+              "side": "ENEMY",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "enemy1"
+            }
+          ],
+          "zones": {
+            "discard": [
+              "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+            ],
+            "draw": [
+              "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+            ],
+            "exhaust": [],
+            "hand": []
+          }
+        }
+      },
+      {
+        "battle_id": "fixture:P19-battle",
+        "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+        "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+        "dto_type": "BattleCommitBatch",
+        "events": [
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "command_sha256": "facbffcedc4d7eb8a814428721e3baf85fc0c030d3abceb336e9d0214e1d60b1"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_ACCEPTED",
+            "revision": 5,
+            "seq": 35
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "to_index": 0,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 5,
+            "seq": 36
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "to_index": 1,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 5,
+            "seq": 37
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "to_index": 2,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 5,
+            "seq": 38
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+              "to_index": 3,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 5,
+            "seq": 39
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "discard",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "to_index": 0,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 5,
+            "seq": 40
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "discard",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "to_index": 1,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 5,
+            "seq": 41
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "discard",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "to_index": 2,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 5,
+            "seq": 42
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "discard",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "to_index": 3,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 5,
+            "seq": 43
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "discard",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "to_index": 4,
+              "to_zone": "draw"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 5,
+            "seq": 44
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "from_zone": "draw",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "to_index": 4,
+              "to_zone": "hand"
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "CARD_MOVED",
+            "revision": 5,
+            "seq": 45
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "turn_number": 2
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "PLAYER_TURN_STARTED",
+            "revision": 5,
+            "seq": 46
+          },
+          {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "data": {
+              "revision": 5
+            },
+            "dto_type": "BattleEvent",
+            "event_type": "COMMAND_COMMITTED",
+            "revision": 5,
+            "seq": 47
+          }
+        ],
+        "previous_revision": 4,
+        "snapshot": {
+          "battle_id": "fixture:P19-battle",
+          "boss_states": [],
+          "card_instances": [
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_STRIKE",
+              "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_BARRIER",
+              "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_RECOVER",
+              "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_EMBER",
+              "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+              "owner_unit_id": "hero_c"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_A_EDGE",
+              "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+              "owner_unit_id": "hero_a"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_B_WALL",
+              "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "owner_unit_id": "hero_b"
+            },
+            {
+              "card_id": "MOCK_P03_CARD_C_MEND",
+              "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "owner_unit_id": "hero_c"
+            }
+          ],
+          "content_version": "fixture:P03-runtime-v1",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleSnapshot",
+          "energy": 3,
+          "last_event_seq": 47,
+          "outcome": "ONGOING",
+          "phase": "PLAYER_READY",
+          "revision": 5,
+          "rng": {
+            "algorithm": "xorshift32-v1",
+            "draw_count": 12,
+            "initial_seed": 2,
+            "state": 4285479485
+          },
+          "rules_version": "P02-BATTLE-0.1.0-draft",
+          "turn_number": 2,
+          "units": [
+            {
+              "definition_id": "MOCK_P03_CHAR_A",
+              "hp": 9,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "hero_a"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_B",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 1,
+              "statuses": [],
+              "unit_id": "hero_b"
+            },
+            {
+              "definition_id": "MOCK_P03_CHAR_C",
+              "hp": 10,
+              "max_hp": 10,
+              "shield": 0,
+              "side": "PLAYER",
+              "slot": 2,
+              "statuses": [],
+              "unit_id": "hero_c"
+            },
+            {
+              "definition_id": "fixture:enemy",
+              "hp": 12,
+              "max_hp": 18,
+              "shield": 0,
+              "side": "ENEMY",
+              "slot": 0,
+              "statuses": [],
+              "unit_id": "enemy1"
+            }
+          ],
+          "zones": {
+            "discard": [],
+            "draw": [
+              "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+              "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+              "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+              "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+            ],
+            "exhaust": [],
+            "hand": [
+              "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+              "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+              "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+              "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+              "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba"
+            ]
+          }
+        }
+      }
+    ],
+    "scope": "ISOLATED_CONTRACT_FIXTURE_REAL_P14_P15_SCRIPTED_P16_P17"
+  },
+  "p16_preview": {
+    "format": "P19-HUD-FRAME/0.1.0-proposal",
+    "snapshot": {
+      "battle_id": "fixture:p16",
+      "boss_states": [],
+      "card_instances": [],
+      "content_version": "P06-ENEMY-0.1.0-proposal",
+      "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+      "dto_type": "BattleSnapshot",
+      "energy": 3,
+      "last_event_seq": 10,
+      "outcome": "ONGOING",
+      "phase": "PLAYER_READY",
+      "revision": 0,
+      "rng": {
+        "algorithm": "xorshift32-v1",
+        "draw_count": 0,
+        "initial_seed": 20261028,
+        "state": 20261028
+      },
+      "rules_version": "P02-BATTLE-0.1.0-draft",
+      "turn_number": 1,
+      "units": [
+        {
+          "definition_id": "fixture:hero:1",
+          "hp": 50,
+          "max_hp": 50,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 0,
+          "statuses": [],
+          "unit_id": "H1"
+        },
+        {
+          "definition_id": "fixture:hero:2",
+          "hp": 50,
+          "max_hp": 50,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 1,
+          "statuses": [],
+          "unit_id": "H2"
+        },
+        {
+          "definition_id": "fixture:hero:3",
+          "hp": 50,
+          "max_hp": 50,
+          "shield": 0,
+          "side": "PLAYER",
+          "slot": 2,
+          "statuses": [],
+          "unit_id": "H3"
+        },
+        {
+          "definition_id": "MOCK_P06_ENEMY_001",
+          "hp": 24,
+          "max_hp": 24,
+          "shield": 0,
+          "side": "ENEMY",
+          "slot": 0,
+          "statuses": [],
+          "unit_id": "E1"
+        }
+      ],
+      "zones": {
+        "discard": [],
+        "draw": [],
+        "exhaust": [],
+        "hand": []
+      }
+    },
+    "context": {
+      "format": "P19-HUD-CONTEXT/0.1.0-proposal",
+      "source_kind": "ISOLATED_FIXTURE_ONLY",
+      "battle_id": "fixture:p16",
+      "revision": 0,
+      "snapshot_sha256": "e903971f2f9b742ffd4b39b515f50fd96771919f9494cd57d45da91d7b045980",
+      "cards": [],
+      "intents": [
+        {
+          "actor_id": "E1",
+          "expected_revision": 0,
+          "target_ids": [
+            "H1"
+          ],
+          "provenance": "P16_PREVIEW_CANDIDATE_ONLY",
+          "label": "STRIKE",
+          "skill_id": "MOCK_P06_SKILL_N_STRIKE",
+          "base_amount": 8,
+          "hit_count": 1,
+          "damage_label": "BASE_DAMAGE_NOT_HP_LOSS"
+        }
+      ]
+    },
+    "p16_original_view": {
+      "action": {
+        "base_amount_per_hit": 8,
+        "future_release_base_amount": 0,
+        "hit_count": 1,
+        "intent_dictionary_id": "MOCK_P06_INTENT_N_STRIKE",
+        "kind": "STRIKE",
+        "skill_id": "MOCK_P06_SKILL_N_STRIKE",
+        "target_ids": [
+          "H1"
+        ]
+      },
+      "actor_id": "E1",
+      "battle_id": "fixture:p16",
+      "damage_label": "BASE_DAMAGE_NOT_HP_LOSS",
+      "deviation_reason": "NONE",
+      "enemy_slot": 1,
+      "expected_revision": 0,
+      "intent_token": "intent:da0fa2e3d8849546495917c828469d5e944a3138bc7152df0675b5b2718245ec",
+      "next_forecast": {
+        "certainty": "CONDITIONAL_AFTER_P14_COMMIT_REQUIRES_NEW_SNAPSHOT",
+        "skill_id": "MOCK_P06_SKILL_N_STRIKE",
+        "state_id": "N_STRIKE",
+        "target_ids": null
+      },
+      "observed_outcome": "ONGOING",
+      "phase_changed": false,
+      "phase_epoch": 0,
+      "phase_id": "NONE",
+      "presentation_affects_logic": false,
+      "preview_only": true,
+      "reason": "NONE",
+      "removed_target_ids": [],
+      "requires_owner_commit": true,
+      "slot_consumed": false,
+      "slot_consumption_proposed": false,
+      "summon_proposals": [],
+      "version": "P16-INTENT-VIEW/0.1.0-proposal"
+    },
+    "p16_announcement": {
+      "action": {
+        "base_amount_per_hit": 8,
+        "future_release_base_amount": 0,
+        "hit_count": 1,
+        "intent_dictionary_id": "MOCK_P06_INTENT_N_STRIKE",
+        "kind": "STRIKE",
+        "skill_id": "MOCK_P06_SKILL_N_STRIKE",
+        "target_ids": [
+          "H1"
+        ]
+      },
+      "actor_id": "E1",
+      "battle_id": "fixture:p16",
+      "behavior_semantic_sha256": "3b4a6e6a9bef7e7f667f44c40b36104a1566eda802a7208d09a67e0f7e0602de",
+      "content_sha256": "bb2586b8fe86ff66810aca4304f675e72c418b4267717eff71a2e17feaff90e7",
+      "content_version": "P06-ENEMY-0.1.0-proposal",
+      "enemy_slot": 1,
+      "graph_sha256": "cf1e96d39a371ef4775a86e2505973968a2580be58a205739e4d5847d5972eaf",
+      "guard_reason": "NONE",
+      "intent_token": "intent:da0fa2e3d8849546495917c828469d5e944a3138bc7152df0675b5b2718245ec",
+      "phase_epoch": 0,
+      "schema_version": "P16-ANNOUNCEMENT/0.1.0-proposal",
+      "source_event_seq": 10,
+      "source_revision": 0,
+      "source_snapshot_sha256": "e903971f2f9b742ffd4b39b515f50fd96771919f9494cd57d45da91d7b045980",
+      "state_id": "N_STRIKE",
+      "turn_number": 1
+    },
+    "scope": "P16_CANDIDATE_CONSUMPTION_NOT_OWNER_COMMIT"
+  },
+  "execution": {
+    "before_sha256": "48a99540eebe2959d588bbe968f8f61b17d1bff02380150982cc41d006951807",
+    "after_play_sha256": "59239f9d36195f43353347ff147b06b0760793605960d9e00d03b4914bbe4b54",
+    "duplicate_state_unchanged": true,
+    "history": [
+      {
+        "channel": "TRUSTED_TEST_HOST",
+        "command": {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:host:SYSTEM_START:0",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleCommand",
+          "expected_revision": 0,
+          "kind": "SYSTEM_START",
+          "payload": {}
+        },
+        "reply": {
+          "battle_id": "fixture:P19-battle",
+          "code": "OK",
+          "command_id": "fixture:host:SYSTEM_START:0",
+          "commit": {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_START:0",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "dto_type": "BattleCommitBatch",
+            "events": [
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "command_sha256": "5e4b83b11ed600df1aa9bf52da18f96e5270f0b58e13e246bb1acc55ea396da2"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "COMMAND_ACCEPTED",
+                "revision": 1,
+                "seq": 1
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "to_index": 0,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 2
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "to_index": 1,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 3
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "to_index": 2,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 4
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "to_index": 3,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 5
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+                  "to_index": 4,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 6
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "to_index": 5,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 7
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "to_index": 6,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 8
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "to_index": 7,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 9
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "to_index": 0,
+                  "to_zone": "hand"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 10
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "to_index": 1,
+                  "to_zone": "hand"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 11
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "to_index": 2,
+                  "to_zone": "hand"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 12
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "to_index": 3,
+                  "to_zone": "hand"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 13
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+                  "to_index": 4,
+                  "to_zone": "hand"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 1,
+                "seq": 14
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "turn_number": 1
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "PLAYER_TURN_STARTED",
+                "revision": 1,
+                "seq": 15
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_START:0",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "revision": 1
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "COMMAND_COMMITTED",
+                "revision": 1,
+                "seq": 16
+              }
+            ],
+            "previous_revision": 0,
+            "snapshot": {
+              "battle_id": "fixture:P19-battle",
+              "boss_states": [],
+              "card_instances": [
+                {
+                  "card_id": "MOCK_P03_CARD_STRIKE",
+                  "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_STRIKE",
+                  "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_BARRIER",
+                  "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_BARRIER",
+                  "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_RECOVER",
+                  "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "owner_unit_id": "hero_c"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_EMBER",
+                  "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+                  "owner_unit_id": "hero_c"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_A_EDGE",
+                  "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_B_WALL",
+                  "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_C_MEND",
+                  "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "owner_unit_id": "hero_c"
+                }
+              ],
+              "content_version": "fixture:P03-runtime-v1",
+              "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+              "dto_type": "BattleSnapshot",
+              "energy": 3,
+              "last_event_seq": 16,
+              "outcome": "ONGOING",
+              "phase": "PLAYER_READY",
+              "revision": 1,
+              "rng": {
+                "algorithm": "xorshift32-v1",
+                "draw_count": 8,
+                "initial_seed": 2,
+                "state": 1401905590
+              },
+              "rules_version": "P02-BATTLE-0.1.0-draft",
+              "turn_number": 1,
+              "units": [
+                {
+                  "definition_id": "MOCK_P03_CHAR_A",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 0,
+                  "statuses": [],
+                  "unit_id": "hero_a"
+                },
+                {
+                  "definition_id": "MOCK_P03_CHAR_B",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 1,
+                  "statuses": [],
+                  "unit_id": "hero_b"
+                },
+                {
+                  "definition_id": "MOCK_P03_CHAR_C",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 2,
+                  "statuses": [],
+                  "unit_id": "hero_c"
+                },
+                {
+                  "definition_id": "fixture:enemy",
+                  "hp": 18,
+                  "max_hp": 18,
+                  "shield": 0,
+                  "side": "ENEMY",
+                  "slot": 0,
+                  "statuses": [],
+                  "unit_id": "enemy1"
+                }
+              ],
+              "zones": {
+                "discard": [],
+                "draw": [
+                  "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+                ],
+                "exhaust": [],
+                "hand": [
+                  "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+                ]
+              }
+            }
+          },
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleReply",
+          "observed_revision": 1,
+          "result": "COMMITTED"
+        }
+      },
+      {
+        "channel": "UI_USER_COMMAND",
+        "command": {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:play",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleCommand",
+          "expected_revision": 1,
+          "kind": "PLAY_CARD",
+          "payload": {
+            "actor_id": "hero_a",
+            "card_instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+            "target_ids": [
+              "enemy1"
+            ]
+          }
+        },
+        "reply": {
+          "battle_id": "fixture:P19-battle",
+          "code": "OK",
+          "command_id": "fixture:p19:play",
+          "commit": {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:play",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "dto_type": "BattleCommitBatch",
+            "events": [
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:play",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "command_sha256": "104244581cd8a7e46d69c55af4e20f56170ce30bd14ba413cb9faea8612fc47f"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "COMMAND_ACCEPTED",
+                "revision": 2,
+                "seq": 17
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:play",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "amount": 2,
+                  "energy_after": 1
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "ENERGY_SPENT",
+                "revision": 2,
+                "seq": 18
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:play",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "hand",
+                  "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "to_index": 0,
+                  "to_zone": "discard"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 2,
+                "seq": 19
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:play",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "effect_index": 0,
+                  "source_unit_id": "hero_a",
+                  "target_unit_ids": [
+                    "enemy1"
+                  ]
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "EFFECT_STARTED",
+                "revision": 2,
+                "seq": 20
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:play",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "absorbed": 0,
+                  "hp_after": 12,
+                  "hp_loss": 6,
+                  "overkill": 0,
+                  "raw": 6,
+                  "shield_after": 0,
+                  "source_unit_id": "hero_a",
+                  "target_unit_id": "enemy1"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "DAMAGE_APPLIED",
+                "revision": 2,
+                "seq": 21
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:play",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "revision": 2
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "COMMAND_COMMITTED",
+                "revision": 2,
+                "seq": 22
+              }
+            ],
+            "previous_revision": 1,
+            "snapshot": {
+              "battle_id": "fixture:P19-battle",
+              "boss_states": [],
+              "card_instances": [
+                {
+                  "card_id": "MOCK_P03_CARD_STRIKE",
+                  "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_STRIKE",
+                  "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_BARRIER",
+                  "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_BARRIER",
+                  "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_RECOVER",
+                  "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "owner_unit_id": "hero_c"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_EMBER",
+                  "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+                  "owner_unit_id": "hero_c"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_A_EDGE",
+                  "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_B_WALL",
+                  "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_C_MEND",
+                  "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "owner_unit_id": "hero_c"
+                }
+              ],
+              "content_version": "fixture:P03-runtime-v1",
+              "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+              "dto_type": "BattleSnapshot",
+              "energy": 1,
+              "last_event_seq": 22,
+              "outcome": "ONGOING",
+              "phase": "PLAYER_READY",
+              "revision": 2,
+              "rng": {
+                "algorithm": "xorshift32-v1",
+                "draw_count": 8,
+                "initial_seed": 2,
+                "state": 1401905590
+              },
+              "rules_version": "P02-BATTLE-0.1.0-draft",
+              "turn_number": 1,
+              "units": [
+                {
+                  "definition_id": "MOCK_P03_CHAR_A",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 0,
+                  "statuses": [],
+                  "unit_id": "hero_a"
+                },
+                {
+                  "definition_id": "MOCK_P03_CHAR_B",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 1,
+                  "statuses": [],
+                  "unit_id": "hero_b"
+                },
+                {
+                  "definition_id": "MOCK_P03_CHAR_C",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 2,
+                  "statuses": [],
+                  "unit_id": "hero_c"
+                },
+                {
+                  "definition_id": "fixture:enemy",
+                  "hp": 12,
+                  "max_hp": 18,
+                  "shield": 0,
+                  "side": "ENEMY",
+                  "slot": 0,
+                  "statuses": [],
+                  "unit_id": "enemy1"
+                }
+              ],
+              "zones": {
+                "discard": [
+                  "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba"
+                ],
+                "draw": [
+                  "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+                ],
+                "exhaust": [],
+                "hand": [
+                  "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+                ]
+              }
+            }
+          },
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleReply",
+          "observed_revision": 2,
+          "result": "COMMITTED"
+        },
+        "before_sha256": "48a99540eebe2959d588bbe968f8f61b17d1bff02380150982cc41d006951807",
+        "after_sha256": "59239f9d36195f43353347ff147b06b0760793605960d9e00d03b4914bbe4b54"
+      },
+      {
+        "channel": "UI_USER_COMMAND",
+        "command": {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:play",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleCommand",
+          "expected_revision": 1,
+          "kind": "PLAY_CARD",
+          "payload": {
+            "actor_id": "hero_a",
+            "card_instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+            "target_ids": [
+              "enemy1"
+            ]
+          }
+        },
+        "reply": {
+          "battle_id": "fixture:P19-battle",
+          "code": "DUPLICATE_NO_OP",
+          "command_id": "fixture:p19:play",
+          "commit": null,
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleReply",
+          "observed_revision": 2,
+          "result": "DUPLICATE_NO_OP"
+        },
+        "before_sha256": "59239f9d36195f43353347ff147b06b0760793605960d9e00d03b4914bbe4b54",
+        "after_sha256": "59239f9d36195f43353347ff147b06b0760793605960d9e00d03b4914bbe4b54"
+      },
+      {
+        "channel": "UI_USER_COMMAND",
+        "command": {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:invalid",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleCommand",
+          "expected_revision": 0,
+          "kind": "END_TURN",
+          "payload": {}
+        },
+        "reply": {
+          "battle_id": "fixture:P19-battle",
+          "code": "REVISION_CONFLICT",
+          "command_id": "fixture:p19:invalid",
+          "commit": null,
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleReply",
+          "observed_revision": 2,
+          "result": "REJECTED"
+        },
+        "before_sha256": "59239f9d36195f43353347ff147b06b0760793605960d9e00d03b4914bbe4b54",
+        "after_sha256": "59239f9d36195f43353347ff147b06b0760793605960d9e00d03b4914bbe4b54"
+      },
+      {
+        "channel": "UI_USER_COMMAND",
+        "command": {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:p19:end",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleCommand",
+          "expected_revision": 2,
+          "kind": "END_TURN",
+          "payload": {}
+        },
+        "reply": {
+          "battle_id": "fixture:P19-battle",
+          "code": "OK",
+          "command_id": "fixture:p19:end",
+          "commit": {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:p19:end",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "dto_type": "BattleCommitBatch",
+            "events": [
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:end",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "command_sha256": "95a3105323ab3d3e7985f9ade551267e7fe0333f7db48c4764d8629bcf86c98d"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "COMMAND_ACCEPTED",
+                "revision": 3,
+                "seq": 23
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:end",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "hand",
+                  "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "to_index": 1,
+                  "to_zone": "discard"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 3,
+                "seq": 24
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:end",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "hand",
+                  "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "to_index": 2,
+                  "to_zone": "discard"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 3,
+                "seq": 25
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:end",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "hand",
+                  "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "to_index": 3,
+                  "to_zone": "discard"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 3,
+                "seq": 26
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:end",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "hand",
+                  "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+                  "to_index": 4,
+                  "to_zone": "discard"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 3,
+                "seq": 27
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:end",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "side": "PLAYER",
+                  "turn_number": 1
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "TURN_ENDED",
+                "revision": 3,
+                "seq": 28
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:p19:end",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "revision": 3
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "COMMAND_COMMITTED",
+                "revision": 3,
+                "seq": 29
+              }
+            ],
+            "previous_revision": 2,
+            "snapshot": {
+              "battle_id": "fixture:P19-battle",
+              "boss_states": [],
+              "card_instances": [
+                {
+                  "card_id": "MOCK_P03_CARD_STRIKE",
+                  "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_STRIKE",
+                  "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_BARRIER",
+                  "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_BARRIER",
+                  "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_RECOVER",
+                  "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "owner_unit_id": "hero_c"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_EMBER",
+                  "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+                  "owner_unit_id": "hero_c"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_A_EDGE",
+                  "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_B_WALL",
+                  "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_C_MEND",
+                  "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "owner_unit_id": "hero_c"
+                }
+              ],
+              "content_version": "fixture:P03-runtime-v1",
+              "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+              "dto_type": "BattleSnapshot",
+              "energy": 1,
+              "last_event_seq": 29,
+              "outcome": "ONGOING",
+              "phase": "ENEMY_READY",
+              "revision": 3,
+              "rng": {
+                "algorithm": "xorshift32-v1",
+                "draw_count": 8,
+                "initial_seed": 2,
+                "state": 1401905590
+              },
+              "rules_version": "P02-BATTLE-0.1.0-draft",
+              "turn_number": 1,
+              "units": [
+                {
+                  "definition_id": "MOCK_P03_CHAR_A",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 0,
+                  "statuses": [],
+                  "unit_id": "hero_a"
+                },
+                {
+                  "definition_id": "MOCK_P03_CHAR_B",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 1,
+                  "statuses": [],
+                  "unit_id": "hero_b"
+                },
+                {
+                  "definition_id": "MOCK_P03_CHAR_C",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 2,
+                  "statuses": [],
+                  "unit_id": "hero_c"
+                },
+                {
+                  "definition_id": "fixture:enemy",
+                  "hp": 12,
+                  "max_hp": 18,
+                  "shield": 0,
+                  "side": "ENEMY",
+                  "slot": 0,
+                  "statuses": [],
+                  "unit_id": "enemy1"
+                }
+              ],
+              "zones": {
+                "discard": [
+                  "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+                ],
+                "draw": [
+                  "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+                ],
+                "exhaust": [],
+                "hand": []
+              }
+            }
+          },
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleReply",
+          "observed_revision": 3,
+          "result": "COMMITTED"
+        },
+        "before_sha256": "59239f9d36195f43353347ff147b06b0760793605960d9e00d03b4914bbe4b54",
+        "after_sha256": "ff61d7240b34ca197d60d904fb693f13c5070d71ef998c068545f6b277e106a3"
+      },
+      {
+        "channel": "TRUSTED_TEST_HOST",
+        "command": {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleCommand",
+          "expected_revision": 3,
+          "kind": "SYSTEM_ENEMY_ACTION",
+          "payload": {}
+        },
+        "reply": {
+          "battle_id": "fixture:P19-battle",
+          "code": "OK",
+          "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+          "commit": {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "dto_type": "BattleCommitBatch",
+            "events": [
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "command_sha256": "03a6f2ab73ea45b6732a66e2f24fdbb979021e9b4c98b8aa0fb0e0b312a7326f"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "COMMAND_ACCEPTED",
+                "revision": 4,
+                "seq": 30
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "effect_index": 0,
+                  "source_unit_id": "enemy1",
+                  "target_unit_ids": [
+                    "hero_a"
+                  ]
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "EFFECT_STARTED",
+                "revision": 4,
+                "seq": 31
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "absorbed": 0,
+                  "hp_after": 9,
+                  "hp_loss": 1,
+                  "overkill": 0,
+                  "raw": 1,
+                  "shield_after": 0,
+                  "source_unit_id": "enemy1",
+                  "target_unit_id": "hero_a"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "DAMAGE_APPLIED",
+                "revision": 4,
+                "seq": 32
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "side": "ENEMY",
+                  "turn_number": 1
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "TURN_ENDED",
+                "revision": 4,
+                "seq": 33
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENEMY_ACTION:3",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "revision": 4
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "COMMAND_COMMITTED",
+                "revision": 4,
+                "seq": 34
+              }
+            ],
+            "previous_revision": 3,
+            "snapshot": {
+              "battle_id": "fixture:P19-battle",
+              "boss_states": [],
+              "card_instances": [
+                {
+                  "card_id": "MOCK_P03_CARD_STRIKE",
+                  "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_STRIKE",
+                  "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_BARRIER",
+                  "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_BARRIER",
+                  "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_RECOVER",
+                  "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "owner_unit_id": "hero_c"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_EMBER",
+                  "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+                  "owner_unit_id": "hero_c"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_A_EDGE",
+                  "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_B_WALL",
+                  "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_C_MEND",
+                  "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "owner_unit_id": "hero_c"
+                }
+              ],
+              "content_version": "fixture:P03-runtime-v1",
+              "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+              "dto_type": "BattleSnapshot",
+              "energy": 1,
+              "last_event_seq": 34,
+              "outcome": "ONGOING",
+              "phase": "PLAYER_TURN_PENDING",
+              "revision": 4,
+              "rng": {
+                "algorithm": "xorshift32-v1",
+                "draw_count": 8,
+                "initial_seed": 2,
+                "state": 1401905590
+              },
+              "rules_version": "P02-BATTLE-0.1.0-draft",
+              "turn_number": 2,
+              "units": [
+                {
+                  "definition_id": "MOCK_P03_CHAR_A",
+                  "hp": 9,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 0,
+                  "statuses": [],
+                  "unit_id": "hero_a"
+                },
+                {
+                  "definition_id": "MOCK_P03_CHAR_B",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 1,
+                  "statuses": [],
+                  "unit_id": "hero_b"
+                },
+                {
+                  "definition_id": "MOCK_P03_CHAR_C",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 2,
+                  "statuses": [],
+                  "unit_id": "hero_c"
+                },
+                {
+                  "definition_id": "fixture:enemy",
+                  "hp": 12,
+                  "max_hp": 18,
+                  "shield": 0,
+                  "side": "ENEMY",
+                  "slot": 0,
+                  "statuses": [],
+                  "unit_id": "enemy1"
+                }
+              ],
+              "zones": {
+                "discard": [
+                  "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+                ],
+                "draw": [
+                  "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28"
+                ],
+                "exhaust": [],
+                "hand": []
+              }
+            }
+          },
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleReply",
+          "observed_revision": 4,
+          "result": "COMMITTED"
+        }
+      },
+      {
+        "channel": "TRUSTED_TEST_HOST",
+        "command": {
+          "battle_id": "fixture:P19-battle",
+          "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleCommand",
+          "expected_revision": 4,
+          "kind": "SYSTEM_ENTER_PLAYER_TURN",
+          "payload": {}
+        },
+        "reply": {
+          "battle_id": "fixture:P19-battle",
+          "code": "OK",
+          "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+          "commit": {
+            "battle_id": "fixture:P19-battle",
+            "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+            "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+            "dto_type": "BattleCommitBatch",
+            "events": [
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "command_sha256": "facbffcedc4d7eb8a814428721e3baf85fc0c030d3abceb336e9d0214e1d60b1"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "COMMAND_ACCEPTED",
+                "revision": 5,
+                "seq": 35
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "to_index": 0,
+                  "to_zone": "hand"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 5,
+                "seq": 36
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "to_index": 1,
+                  "to_zone": "hand"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 5,
+                "seq": 37
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "to_index": 2,
+                  "to_zone": "hand"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 5,
+                "seq": 38
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+                  "to_index": 3,
+                  "to_zone": "hand"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 5,
+                "seq": 39
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "discard",
+                  "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "to_index": 0,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 5,
+                "seq": 40
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "discard",
+                  "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "to_index": 1,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 5,
+                "seq": 41
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "discard",
+                  "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "to_index": 2,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 5,
+                "seq": 42
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "discard",
+                  "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "to_index": 3,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 5,
+                "seq": 43
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "discard",
+                  "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+                  "to_index": 4,
+                  "to_zone": "draw"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 5,
+                "seq": 44
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "from_zone": "draw",
+                  "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "to_index": 4,
+                  "to_zone": "hand"
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "CARD_MOVED",
+                "revision": 5,
+                "seq": 45
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "turn_number": 2
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "PLAYER_TURN_STARTED",
+                "revision": 5,
+                "seq": 46
+              },
+              {
+                "battle_id": "fixture:P19-battle",
+                "command_id": "fixture:host:SYSTEM_ENTER_PLAYER_TURN:4",
+                "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+                "data": {
+                  "revision": 5
+                },
+                "dto_type": "BattleEvent",
+                "event_type": "COMMAND_COMMITTED",
+                "revision": 5,
+                "seq": 47
+              }
+            ],
+            "previous_revision": 4,
+            "snapshot": {
+              "battle_id": "fixture:P19-battle",
+              "boss_states": [],
+              "card_instances": [
+                {
+                  "card_id": "MOCK_P03_CARD_STRIKE",
+                  "instance_id": "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_STRIKE",
+                  "instance_id": "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_BARRIER",
+                  "instance_id": "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_BARRIER",
+                  "instance_id": "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_RECOVER",
+                  "instance_id": "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "owner_unit_id": "hero_c"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_EMBER",
+                  "instance_id": "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7",
+                  "owner_unit_id": "hero_c"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_A_EDGE",
+                  "instance_id": "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba",
+                  "owner_unit_id": "hero_a"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_B_WALL",
+                  "instance_id": "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "owner_unit_id": "hero_b"
+                },
+                {
+                  "card_id": "MOCK_P03_CARD_C_MEND",
+                  "instance_id": "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "owner_unit_id": "hero_c"
+                }
+              ],
+              "content_version": "fixture:P03-runtime-v1",
+              "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+              "dto_type": "BattleSnapshot",
+              "energy": 3,
+              "last_event_seq": 47,
+              "outcome": "ONGOING",
+              "phase": "PLAYER_READY",
+              "revision": 5,
+              "rng": {
+                "algorithm": "xorshift32-v1",
+                "draw_count": 12,
+                "initial_seed": 2,
+                "state": 4285479485
+              },
+              "rules_version": "P02-BATTLE-0.1.0-draft",
+              "turn_number": 2,
+              "units": [
+                {
+                  "definition_id": "MOCK_P03_CHAR_A",
+                  "hp": 9,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 0,
+                  "statuses": [],
+                  "unit_id": "hero_a"
+                },
+                {
+                  "definition_id": "MOCK_P03_CHAR_B",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 1,
+                  "statuses": [],
+                  "unit_id": "hero_b"
+                },
+                {
+                  "definition_id": "MOCK_P03_CHAR_C",
+                  "hp": 10,
+                  "max_hp": 10,
+                  "shield": 0,
+                  "side": "PLAYER",
+                  "slot": 2,
+                  "statuses": [],
+                  "unit_id": "hero_c"
+                },
+                {
+                  "definition_id": "fixture:enemy",
+                  "hp": 12,
+                  "max_hp": 18,
+                  "shield": 0,
+                  "side": "ENEMY",
+                  "slot": 0,
+                  "statuses": [],
+                  "unit_id": "enemy1"
+                }
+              ],
+              "zones": {
+                "discard": [],
+                "draw": [
+                  "p15inst:270cf2cd23fa7f0b4384e176f8de4e159589ce03c56fc35b71f3fd09cd282f22",
+                  "p15inst:104524016d0bdc9f50099b44635dc57978f43e4a5f7afc0245793314e8483fcd",
+                  "p15inst:ddc212f11a64d3061bb5056fa2a0e9cbd2520d10f98260b33dc1c113764a33d2",
+                  "p15inst:37024c2386628e0261a19b5c07c4ac10324ddeae917a2f920f2b3f0eed3b70c7"
+                ],
+                "exhaust": [],
+                "hand": [
+                  "p15inst:224dbfe474747cd98fba279753c4edaa4c21126a75f219d824ecb10ef626bfa4",
+                  "p15inst:6e30eae32ddb0d076ff6de4d55ba66e363516d754216e3b40c5d3d5eeef41875",
+                  "p15inst:b577d574b86c5bef8f5f9ef048385e0b1d8aed37473f5932f26319483cd50379",
+                  "p15inst:b45d056884a69731e11dbe752a4c10efda2e8d124cb9a2bd78d16acf1355ae28",
+                  "p15inst:43aa3b29a681f8245a1322d96cdc3b80783ca4b0023e4e61f5ea94738e240aba"
+                ]
+              }
+            }
+          },
+          "contract_version": "YLTT-INTERNAL/0.1.0-isolated",
+          "dto_type": "BattleReply",
+          "observed_revision": 5,
+          "result": "COMMITTED"
+        }
+      }
+    ]
+  }
+}

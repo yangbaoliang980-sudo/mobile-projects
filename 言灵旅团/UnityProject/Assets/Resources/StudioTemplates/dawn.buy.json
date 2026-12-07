@@ -1,0 +1,244 @@
+{
+  "id": "dawn.buy",
+  "title": "黎明界 · 购买确认",
+  "presentation": "popup",
+  "fields": [
+    "name",
+    "effect",
+    "icon",
+    "balance",
+    "notice",
+    "canBuy",
+    "exists",
+    "sold",
+    "affordable",
+    "shopResult",
+    "id"
+  ],
+  "actions": [
+    "buy.execute",
+    "buy.cancel"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "kind": "fill",
+      "label": "背景遮罩",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "shade"
+    },
+    {
+      "id": "window",
+      "kind": "native",
+      "label": "确认框外框",
+      "rect": [
+        245,
+        125,
+        710,
+        570
+      ],
+      "component": "dawn-window",
+      "text": "购买确认"
+    },
+    {
+      "id": "icon",
+      "kind": "native",
+      "label": "商品图标",
+      "rect": [
+        280,
+        211,
+        139,
+        139
+      ],
+      "component": "dawn-relic",
+      "text": {
+        "field": "icon"
+      },
+      "visible": {
+        "field": "exists"
+      }
+    },
+    {
+      "id": "name",
+      "kind": "text",
+      "label": "商品名称",
+      "rect": [
+        440,
+        206,
+        475,
+        54
+      ],
+      "text": {
+        "field": "name"
+      },
+      "size": 27,
+      "align": "left"
+    },
+    {
+      "id": "effect",
+      "kind": "text",
+      "label": "商品描述",
+      "rect": [
+        440,
+        270,
+        475,
+        140
+      ],
+      "text": {
+        "field": "effect"
+      },
+      "size": 22,
+      "align": "top-left"
+    },
+    {
+      "id": "balance",
+      "kind": "text",
+      "label": "金币变化",
+      "rect": [
+        280,
+        432,
+        640,
+        52
+      ],
+      "text": {
+        "field": "balance"
+      },
+      "size": 27
+    },
+    {
+      "id": "notice",
+      "kind": "text",
+      "label": "购买状态",
+      "rect": [
+        280,
+        495,
+        640,
+        40
+      ],
+      "text": {
+        "field": "notice"
+      },
+      "size": 21,
+      "color": "sky"
+    },
+    {
+      "id": "cancel",
+      "kind": "button",
+      "label": "取消",
+      "rect": [
+        285,
+        583,
+        270,
+        62
+      ],
+      "text": "取消",
+      "action": "buy.cancel"
+    },
+    {
+      "id": "confirm",
+      "kind": "button",
+      "label": "购买",
+      "rect": [
+        645,
+        583,
+        270,
+        62
+      ],
+      "text": "购买",
+      "action": "buy.execute",
+      "enabled": {
+        "field": "canBuy"
+      },
+      "primary": true
+    }
+  ],
+  "states": [
+    {
+      "id": "available",
+      "label": "可购买",
+      "priority": 10,
+      "when": {
+        "field": "canBuy",
+        "eq": true
+      },
+      "patch": {}
+    },
+    {
+      "id": "insufficient",
+      "label": "金币不足",
+      "priority": 20,
+      "when": {
+        "field": "affordable",
+        "eq": false
+      },
+      "patch": {
+        "balance": {
+          "color": "rose"
+        },
+        "notice": {
+          "color": "rose"
+        }
+      }
+    },
+    {
+      "id": "sold-out",
+      "label": "已售罄",
+      "priority": 30,
+      "when": {
+        "field": "sold",
+        "eq": true
+      },
+      "patch": {
+        "notice": {
+          "color": "rose"
+        }
+      }
+    },
+    {
+      "id": "missing",
+      "label": "商品已下架",
+      "priority": 40,
+      "when": {
+        "field": "exists",
+        "eq": false
+      },
+      "patch": {
+        "name": {
+          "text": "商品已下架"
+        },
+        "confirm": {
+          "enabled": false
+        },
+        "icon": {
+          "visible": false
+        }
+      }
+    },
+    {
+      "id": "failed",
+      "label": "提交失败",
+      "priority": 50,
+      "when": {
+        "field": "shopResult",
+        "eq": "failed"
+      },
+      "patch": {
+        "notice": {
+          "color": "rose"
+        }
+      }
+    }
+  ],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Return": "confirm",
+    "KeypadEnter": "confirm",
+    "Escape": "cancel"
+  }
+}

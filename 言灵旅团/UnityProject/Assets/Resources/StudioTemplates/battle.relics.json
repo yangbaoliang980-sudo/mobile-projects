@@ -1,0 +1,207 @@
+{
+  "id": "battle.relics",
+  "title": "战斗 · 遗物与系列加成",
+  "presentation": "popup",
+  "actions": [
+    "battle-relics.active",
+    "battle-relics.recent",
+    "battle-relics.close"
+  ],
+  "fields": [
+    "lines",
+    "emptyText",
+    "empty"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "背景遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#0a0f1fb8"
+    },
+    {
+      "id": "panel",
+      "label": "遗物效果底板",
+      "kind": "native",
+      "rect": [
+        180,
+        70,
+        840,
+        660
+      ],
+      "component": "study-plate",
+      "text": ""
+    },
+    {
+      "id": "banner",
+      "label": "标题底板",
+      "kind": "fill",
+      "rect": [
+        183,
+        73,
+        834,
+        51
+      ],
+      "color": "sky"
+    },
+    {
+      "id": "title",
+      "label": "标题",
+      "kind": "text",
+      "rect": [
+        183,
+        73,
+        834,
+        51
+      ],
+      "text": "遗物与系列加成 · 本局生效",
+      "size": 26,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "active",
+      "label": "生效加成",
+      "kind": "button",
+      "rect": [
+        208,
+        142,
+        380,
+        48
+      ],
+      "text": "生效加成",
+      "action": "battle-relics.active",
+      "style": "hud"
+    },
+    {
+      "id": "recent",
+      "label": "最近行动触发",
+      "kind": "button",
+      "rect": [
+        612,
+        142,
+        380,
+        48
+      ],
+      "text": "最近行动触发",
+      "action": "battle-relics.recent",
+      "style": "hud"
+    },
+    {
+      "id": "lines",
+      "label": "遗物详细信息",
+      "kind": "list",
+      "rect": [
+        208,
+        207,
+        784,
+        405
+      ],
+      "items": {
+        "field": "lines"
+      },
+      "cell": [
+        758,
+        74
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "result-panel",
+          "label": "说明行底板",
+          "kind": "fill",
+          "rect": {
+            "field": "plate"
+          },
+          "color": "#e3ebf7"
+        },
+        {
+          "id": "result",
+          "label": "加成、触发与对象",
+          "kind": "text",
+          "rect": {
+            "field": "lineRect"
+          },
+          "text": {
+            "field": "line"
+          },
+          "size": 19,
+          "color": "navy",
+          "align": "top-left"
+        }
+      ],
+      "overflow": "scroll",
+      "itemPosition": {
+        "field": "position"
+      },
+      "scrollHeight": {
+        "field": "height"
+      }
+    },
+    {
+      "id": "empty-message",
+      "label": "无遗物或无触发",
+      "kind": "text",
+      "rect": [
+        218,
+        227,
+        730,
+        90
+      ],
+      "text": {
+        "field": "emptyText"
+      },
+      "size": 23,
+      "color": "navy",
+      "align": "center",
+      "visible": {
+        "field": "empty"
+      }
+    },
+    {
+      "id": "rules",
+      "label": "学习结算说明",
+      "kind": "text",
+      "rect": [
+        208,
+        616,
+        784,
+        40
+      ],
+      "text": "加成随手动学习行动生效；四卡与 UB 的学习条件不变。",
+      "size": 18,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "close",
+      "label": "关闭",
+      "kind": "button",
+      "rect": [
+        450,
+        665,
+        300,
+        48
+      ],
+      "text": "关闭",
+      "action": "battle-relics.close",
+      "style": "hud"
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "close"
+  }
+}

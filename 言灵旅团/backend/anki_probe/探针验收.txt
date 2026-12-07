@@ -1,0 +1,19 @@
+P10-S04-PROBE-001｜本机 Anki 原生复习能力实测
+
+结论：PASS（Anki 26.09.3 单资料库原生四键、Undo、同卡重答、重启与备份恢复测试）。正式来源世代识别 BLOCKED；全部真实观测样本 QUARANTINED，本探针实际发奖为 0。
+
+实际输入：D:\文档\anki\app_packages 中安装的完整桌面运行时；Qt 6.11.2；Windows。aqt._run 初始化了同一发行版主窗口、原生 reviewer、Qt WebEngine 和真实 Rust Collection。以匹配的独立 CPython 3.13 启动应用运行时，Qt 窗口使用 offscreen 后端。不是人的手动点击；驱动在实际显示的按钮 DOM 上执行 click()，并触发主窗口的原生 Undo QAction。第一次发牌后原生回调由应用自动发出。没有通过手工调用 Hook、直接调用 answer_card、或直接写 SQLite 构造这些评分。测试创建八张纯合成 Basic 卡片，所有数据库与插件仅位于各次测试的临时 base；没有打开用户个人资料库。
+
+交付与证据
+• observer/__init__.py 为独立观察插件，YLTT-P10-Observer.ankiaddon 是该源码与 manifest 的 Anki 安装格式。只在带 yl-s04-test.json 标记的测试 base 记录 JSONL；观察器读取 revlog，不写入牌、队列、调度或收益。driver.py 是单独的测试操作程序，不含在插件中。
+• evidence/probe-observations.json 为固定供 P12/UI 验证的首次样本。evidence/observed-native.jsonl 是对应原始 Hook 日志，摘要内包含其 SHA-256。记录 1/2/3/4（Again/Hard/Good/Easy）、一次 Undo 与同卡重答 3。Easy 的 revlog.id=1793534310203，Undo 后该行消失，重新评 Good 时为 1793534312032。查询键使用真实 revlog.id；实验目录随机标识不是生产世代证明。
+• evidence/driver-enabled.jsonl、driver-control.jsonl、driver-restart.jsonl 和 driver-restored.jsonl 分别记录启用/停用插件的真实 UI 操作、跨进程重开及从 .colpkg 恢复后的查询。只有 cid、评分和调度结果等合成记录，未导出个人词条。备份由原生 create_backup 生成，在此前的第3次评分后制作，经原生 RustBackend.import_collection_package 恢复到新的隔离副本。刚才的后续重答行在恢复后消失，3 个已还原行保留原 id，本地 marker 却完全相同；插件当前不能自动证明备份恢复后该给哪个来源世代发奖。
+• 首次测试已取得端到端原始记录，但驱动在 Qt 清理阶段异常退出（控制/重启退出码120），日志保留。换用原生 unloadProfileAndExit 并恢复 Python 标准流后，从全新测试库完整重跑。evidence/clean-run/commands.json 中六个子进程退出码均为0；verification.json 记录逐项断言。clean-run 的独立复测使用新生成的 id，供检查流程，不替换首批样本。
+• clean-run/reviewer-enabled.png 是实际评分页截屏。两组从同一初始资料库克隆，测试启用和未安装插件时的 cid/ease/ivl/lastIvl/type 逐次完全一致；这项证据覆盖该牌组的四键与重答序列。日志的 GPU/字体等警告来自离屏平台。目标物理显示、更多牌型/跨设备同步未在本项验收。
+• 原岗位 P10_S04_Probe_Report_V0.1.zip 对照见上游来源.tsv 与 evidence/upstream-quarantine.json。该历史包只有能力报告、静态探针和隔离策略，真实样本为 0；本轮增补真实 Anki 测试与独立 observer。不是正式 S05 outbox、正式事件身份或驱动学习经济的安装包。
+
+复测（在 anki_probe 文件夹执行，输出路径必须尚不存在）
+& 'D:\拓展使用\Anki魔法RPG-Unity\.devtools\python313\python.exe' -B -X utf8 run_probe.py --anki-packages 'D:\文档\anki\app_packages' --output evidence/my-fresh-run
+换设备时将解释器与 app_packages 参数替换为与目标 Anki 安装匹配的路径。每次使用新的临时目录，避免覆盖既有备份和日志。观察插件及测试脚本只含本地运算；断网可复现。
+
+交接 P12/P11/P21/P35：本轮导入固定6条记录后可展示真实来源与撤销关联，钱包必须维持原值。生产放行还需建立可证明的资料库世代/跨恢复与复制对账、持久事件身份与乱序 Undo 恢复，以及批准的 P08 奖励政策，之后重新在正式版本上独立验收。不要把一个 revlog.id 当作跨资料库全局身份。

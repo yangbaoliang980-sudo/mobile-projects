@@ -1,0 +1,202 @@
+{
+  "format": "P04-CHARACTER-LIFECYCLE-FIXTURE",
+  "format_version": "0.1.0-test-only",
+  "description": "Not an engine save file and not an Anki event or actual P17/P21 persistence test",
+  "expected_p03_fixture_mapped_party": [
+    "MOCK_P03_CHAR_A",
+    "MOCK_P03_CHAR_B",
+    "MOCK_P03_CHAR_C"
+  ],
+  "initial_reference_state": {
+    "owned_character_ids": [],
+    "party_ordered_ids": [],
+    "character_progress": {},
+    "wallet": {
+      "MOCK_P04_TRAINING_TOKEN": 0
+    },
+    "revision": 0
+  },
+  "commands": [
+    {
+      "command_id": "FIXTURE_CMD_001",
+      "action": "ACQUIRE",
+      "target": "MOCK_P04_CHAR_001",
+      "event_identity": "FIXTURE_STAGE_CLEAR_CHAR_001"
+    },
+    {
+      "command_id": "FIXTURE_CMD_002",
+      "action": "ACQUIRE",
+      "target": "MOCK_P04_CHAR_002",
+      "event_identity": "FIXTURE_STAGE_CLEAR_CHAR_002"
+    },
+    {
+      "command_id": "FIXTURE_CMD_003",
+      "action": "ACQUIRE",
+      "target": "MOCK_P04_CHAR_003",
+      "event_identity": "FIXTURE_STAGE_CLEAR_CHAR_003"
+    },
+    {
+      "command_id": "FIXTURE_CMD_004",
+      "action": "GRANT_TOKEN",
+      "delta": 15,
+      "event_identity": "FIXTURE_STAGE_CLEAR_TOKEN_001"
+    },
+    {
+      "command_id": "FIXTURE_CMD_005",
+      "action": "GRANT_XP",
+      "target": "MOCK_P04_CHAR_001",
+      "delta": 10,
+      "event_identity": "FIXTURE_STAGE_CLEAR_XP_001"
+    },
+    {
+      "command_id": "FIXTURE_CMD_006",
+      "action": "GRANT_XP",
+      "target": "MOCK_P04_CHAR_002",
+      "delta": 25,
+      "event_identity": "FIXTURE_STAGE_CLEAR_XP_002"
+    },
+    {
+      "command_id": "FIXTURE_CMD_007",
+      "action": "GRANT_XP",
+      "target": "MOCK_P04_CHAR_003",
+      "delta": 10,
+      "event_identity": "FIXTURE_STAGE_CLEAR_XP_003"
+    },
+    {
+      "command_id": "FIXTURE_CMD_008",
+      "action": "SET_PARTY",
+      "ordered_ids": [
+        "MOCK_P04_CHAR_001",
+        "MOCK_P04_CHAR_002",
+        "MOCK_P04_CHAR_003"
+      ]
+    },
+    {
+      "command_id": "FIXTURE_CMD_009",
+      "action": "UPGRADE_LEVEL",
+      "target": "MOCK_P04_CHAR_001",
+      "from_level": 1,
+      "to_level": 2,
+      "wallet_spend": 4
+    },
+    {
+      "command_id": "FIXTURE_CMD_010",
+      "action": "UPGRADE_LEVEL",
+      "target": "MOCK_P04_CHAR_002",
+      "from_level": 1,
+      "to_level": 2,
+      "wallet_spend": 4
+    },
+    {
+      "command_id": "FIXTURE_CMD_011",
+      "action": "UPGRADE_LEVEL",
+      "target": "MOCK_P04_CHAR_002",
+      "from_level": 2,
+      "to_level": 3,
+      "wallet_spend": 6
+    },
+    {
+      "command_id": "FIXTURE_CMD_012",
+      "action": "SERIALIZE_JSON_ROUNDTRIP_ASSERT",
+      "kind": "LOCAL_JSON_IN_MEMORY",
+      "not_real_application_restart": true
+    }
+  ],
+  "expected_after_mutations_before_serialization": {
+    "owned_character_ids": [
+      "MOCK_P04_CHAR_001",
+      "MOCK_P04_CHAR_002",
+      "MOCK_P04_CHAR_003"
+    ],
+    "party_ordered_ids": [
+      "MOCK_P04_CHAR_001",
+      "MOCK_P04_CHAR_002",
+      "MOCK_P04_CHAR_003"
+    ],
+    "character_progress": {
+      "MOCK_P04_CHAR_001": {
+        "level": 2,
+        "xp_total": 10,
+        "skill_rank": 1
+      },
+      "MOCK_P04_CHAR_002": {
+        "level": 3,
+        "xp_total": 25,
+        "skill_rank": 1
+      },
+      "MOCK_P04_CHAR_003": {
+        "level": 1,
+        "xp_total": 10,
+        "skill_rank": 1
+      }
+    },
+    "wallet": {
+      "MOCK_P04_TRAINING_TOKEN": 1
+    },
+    "revision": 11
+  },
+  "expected_after_json_encode_decode": {
+    "owned_character_ids": [
+      "MOCK_P04_CHAR_001",
+      "MOCK_P04_CHAR_002",
+      "MOCK_P04_CHAR_003"
+    ],
+    "party_ordered_ids": [
+      "MOCK_P04_CHAR_001",
+      "MOCK_P04_CHAR_002",
+      "MOCK_P04_CHAR_003"
+    ],
+    "character_progress": {
+      "MOCK_P04_CHAR_001": {
+        "level": 2,
+        "xp_total": 10,
+        "skill_rank": 1
+      },
+      "MOCK_P04_CHAR_002": {
+        "level": 3,
+        "xp_total": 25,
+        "skill_rank": 1
+      },
+      "MOCK_P04_CHAR_003": {
+        "level": 1,
+        "xp_total": 10,
+        "skill_rank": 1
+      }
+    },
+    "wallet": {
+      "MOCK_P04_TRAINING_TOKEN": 1
+    },
+    "revision": 11
+  },
+  "derived_stats_after": {
+    "MOCK_P04_CHAR_001": {
+      "max_hp": 108,
+      "attack": 21,
+      "defense": 6,
+      "support": 4
+    },
+    "MOCK_P04_CHAR_002": {
+      "max_hp": 168,
+      "attack": 10,
+      "defense": 23,
+      "support": 6
+    },
+    "MOCK_P04_CHAR_003": {
+      "max_hp": 108,
+      "attack": 7,
+      "defense": 7,
+      "support": 17
+    }
+  },
+  "wallet_ledger_fixture": {
+    "grant": 15,
+    "spend_by_commands": {
+      "FIXTURE_CMD_009": 4,
+      "FIXTURE_CMD_010": 4,
+      "FIXTURE_CMD_011": 6
+    },
+    "expected_remaining": 1,
+    "currency": "MOCK_P04_TRAINING_TOKEN"
+  },
+  "serialization_test_meaning": "json.dumps+json.loads in validation process ONLY; real app restart + atomic disk persistence is P17/P21 and NOT_RUN"
+}

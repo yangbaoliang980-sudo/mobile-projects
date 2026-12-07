@@ -1,0 +1,293 @@
+{
+  "id": "battle.menu",
+  "title": "战斗 · 菜单",
+  "presentation": "popup",
+  "actions": [
+    "battle-menu.speed",
+    "battle-menu.settings",
+    "battle-menu.resume",
+    "battle-menu.save",
+    "battle-menu.request-exit"
+  ],
+  "fields": [
+    "stage",
+    "units",
+    "speed",
+    "ready"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#0a0f1f9e"
+    },
+    {
+      "id": "surface",
+      "label": "弹窗底板",
+      "kind": "native",
+      "rect": [
+        282,
+        154,
+        636,
+        486
+      ],
+      "component": "study-plate",
+      "text": ""
+    },
+    {
+      "id": "title-strip",
+      "label": "标题条",
+      "kind": "fill",
+      "rect": [
+        285,
+        157,
+        630,
+        51
+      ],
+      "color": "sky"
+    },
+    {
+      "id": "title",
+      "label": "标题",
+      "kind": "text",
+      "rect": [
+        285,
+        157,
+        630,
+        51
+      ],
+      "text": "战斗菜单",
+      "size": 26,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "stage",
+      "label": "当前关卡",
+      "kind": "text",
+      "rect": [
+        307,
+        218,
+        586,
+        32
+      ],
+      "text": {
+        "field": "stage"
+      },
+      "size": 19,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "team-label",
+      "label": "当前队伍",
+      "kind": "text",
+      "rect": [
+        309,
+        260,
+        582,
+        28
+      ],
+      "text": "当前队伍",
+      "size": 18,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "team",
+      "label": "在场队员",
+      "kind": "list",
+      "rect": [
+        334,
+        299,
+        545,
+        155
+      ],
+      "items": {
+        "field": "units"
+      },
+      "cell": [
+        109,
+        155
+      ],
+      "columns": 5,
+      "gap": [
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "face",
+          "label": "角色头像",
+          "kind": "native",
+          "rect": [
+            0,
+            0,
+            94,
+            94
+          ],
+          "component": "dawn-member",
+          "text": {
+            "field": "character"
+          }
+        },
+        {
+          "id": "life",
+          "label": "生命值",
+          "kind": "native",
+          "rect": [
+            0,
+            97,
+            94,
+            12
+          ],
+          "component": "battle-life-gauge",
+          "text": {
+            "field": "life"
+          }
+        },
+        {
+          "id": "charge",
+          "label": "UB 能量",
+          "kind": "native",
+          "rect": [
+            0,
+            112,
+            94,
+            12
+          ],
+          "component": "battle-energy-gauge",
+          "text": {
+            "field": "charge"
+          }
+        },
+        {
+          "id": "name",
+          "label": "角色名",
+          "kind": "text",
+          "rect": [
+            -3,
+            130,
+            100,
+            25
+          ],
+          "text": {
+            "field": "name"
+          },
+          "size": 15,
+          "color": "navy",
+          "align": "center"
+        }
+      ],
+      "itemPosition": {
+        "field": "position"
+      }
+    },
+    {
+      "id": "settings-label",
+      "label": "战斗设置",
+      "kind": "text",
+      "rect": [
+        309,
+        461,
+        582,
+        25
+      ],
+      "text": "战斗设置",
+      "size": 18,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "speed",
+      "label": "改变演出速度",
+      "kind": "button",
+      "rect": [
+        326,
+        496,
+        264,
+        45
+      ],
+      "text": {
+        "field": "speed"
+      },
+      "action": "battle-menu.speed",
+      "style": "hud"
+    },
+    {
+      "id": "settings",
+      "label": "设置与帮助",
+      "kind": "button",
+      "rect": [
+        610,
+        496,
+        264,
+        45
+      ],
+      "text": "设置与帮助",
+      "action": "battle-menu.settings",
+      "style": "hud"
+    },
+    {
+      "id": "resume",
+      "label": "继续战斗",
+      "kind": "button",
+      "rect": [
+        306,
+        566,
+        185,
+        49
+      ],
+      "text": "继续战斗",
+      "action": "battle-menu.resume",
+      "style": "hud"
+    },
+    {
+      "id": "save",
+      "label": "保存并回营",
+      "kind": "button",
+      "rect": [
+        505,
+        566,
+        185,
+        49
+      ],
+      "text": "保存并回营",
+      "action": "battle-menu.save",
+      "style": "hud",
+      "enabled": {
+        "field": "ready"
+      }
+    },
+    {
+      "id": "exit",
+      "label": "放弃本场",
+      "kind": "button",
+      "rect": [
+        704,
+        566,
+        185,
+        49
+      ],
+      "text": "放弃本场",
+      "action": "battle-menu.request-exit",
+      "style": "hud",
+      "enabled": {
+        "field": "ready"
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "resume"
+  }
+}

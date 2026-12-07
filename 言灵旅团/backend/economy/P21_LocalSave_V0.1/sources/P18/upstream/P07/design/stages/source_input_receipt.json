@@ -1,0 +1,268 @@
+{
+  "format_version": "P07-SOURCE-RECEIPT/0.1.0",
+  "task_id": "P07-S07-STAGES-001",
+  "sources": [
+    {
+      "source_id": "SRC-V6",
+      "source_path": "input_readonly/github/v6_report.txt",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/v6_freeze.txt",
+      "actual_bytes": 226868,
+      "sha256": "4008473917142fdf7cdc440ac278e63804bb50e450b9dbce6f598a951e1e782d",
+      "source_version": "V6.0",
+      "producer_owner": "V6",
+      "source_commit": "8c370d731c323f86ff19642f4cc73f818498f641",
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "FROZEN_ROLE_SPEC_NOT_RUNTIME",
+      "source_archive_sha256": null
+    },
+    {
+      "source_id": "SRC-P01-REQ",
+      "source_path": "input_readonly/139034e2179fbe35/spec/product/requirements_baseline_v6.txt",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p01_requirements_baseline_v6.txt",
+      "actual_bytes": 6715,
+      "sha256": "1d08c3efed7532205eaff97f0aa0726b70eb0635fcc41a04090785afcd1adac1",
+      "source_version": "P01-S00-V0.1",
+      "producer_owner": "P01",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "139034e2179fbe35c4ac5f3240b0df435b03b9a70f5507263ee97b7e8b022a89"
+    },
+    {
+      "source_id": "SRC-P01-TRACE",
+      "source_path": "input_readonly/139034e2179fbe35/spec/product/requirements_traceability.tsv",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p01_requirements_traceability.tsv",
+      "actual_bytes": 17235,
+      "sha256": "912173b7e7469d7c124714d7908f5d82313cb950954ca7bb4c1883d4d4ae168c",
+      "source_version": "P01-REQ-V0.1",
+      "producer_owner": "P01",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "139034e2179fbe35c4ac5f3240b0df435b03b9a70f5507263ee97b7e8b022a89"
+    },
+    {
+      "source_id": "SRC-P01-DEC",
+      "source_path": "input_readonly/139034e2179fbe35/planning/decisions/decisions_pending.tsv",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p01_decisions_pending.tsv",
+      "actual_bytes": 3021,
+      "sha256": "3acc747185cb78215d30a54c9b855f4d7e34987c9fd46ed6f323752740e498c4",
+      "source_version": "P01-S00-V0.1",
+      "producer_owner": "P01",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "139034e2179fbe35c4ac5f3240b0df435b03b9a70f5507263ee97b7e8b022a89"
+    },
+    {
+      "source_id": "SRC-P01-SCOPE",
+      "source_path": "input_readonly/139034e2179fbe35/spec/product/prd_scope_v0.md",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p01_prd_scope_v0.md",
+      "actual_bytes": 2828,
+      "sha256": "1904ac7aba65b22a09589fa4f6ffff693806c96abe9add54edf6606399f67d7f",
+      "source_version": "P01-S00-V0.1",
+      "producer_owner": "P01",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "139034e2179fbe35c4ac5f3240b0df435b03b9a70f5507263ee97b7e8b022a89"
+    },
+    {
+      "source_id": "SRC-P02-RULE",
+      "source_path": "input_readonly/969c7e7688f795aa/spec/battle/state_machine/battle_state_machine.md",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p02_battle_state_machine.md",
+      "actual_bytes": 15376,
+      "sha256": "384767d480d3d6aaf802dbfa9fef78cb8aabee8c7e047c271bb677a459aaf02d",
+      "source_version": "P02-BATTLE-0.1.0-draft",
+      "producer_owner": "P02",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "969c7e7688f795aaea80abddc0c4ed949f5f6b9d8588c2e787a0f9da1fb06501"
+    },
+    {
+      "source_id": "SRC-P04-CHAR",
+      "source_path": "input_readonly/8a6c28d2eb87a495/content/characters/character_skeleton.json",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p04_character_skeleton.json",
+      "actual_bytes": 8047,
+      "sha256": "39a7728a53165c9ef8953fa5b232efe900a5d1a4a6fd40ffe038581ea6c39515",
+      "source_version": "P04-SKELETON-0.1.0-draft",
+      "producer_owner": "P04",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "8a6c28d2eb87a4955ec702f57180c365cef19366d64295923ed8b9a0294382bc"
+    },
+    {
+      "source_id": "SRC-P04-COST",
+      "source_path": "input_readonly/8a6c28d2eb87a495/content/characters/progression_costs.tsv",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p04_progression_costs.tsv",
+      "actual_bytes": 5346,
+      "sha256": "5c872fb5ac0a0834ecdfe270a6dd81a42c10aaecf8d58559b822b1fcdc4df41f",
+      "source_version": "P04-SKELETON-0.1.0-draft",
+      "producer_owner": "P04",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "8a6c28d2eb87a4955ec702f57180c365cef19366d64295923ed8b9a0294382bc"
+    },
+    {
+      "source_id": "SRC-P04-SEMANTICS",
+      "source_path": "input_readonly/8a6c28d2eb87a495/design/characters/progression_semantics.md",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p04_progression_semantics.md",
+      "actual_bytes": 2249,
+      "sha256": "952eb1956a611d9ae8484f0db6649076dfb5667186766d0b3f4e0674de6d592c",
+      "source_version": "P04-SKELETON-0.1.0-draft",
+      "producer_owner": "P04",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "8a6c28d2eb87a4955ec702f57180c365cef19366d64295923ed8b9a0294382bc"
+    },
+    {
+      "source_id": "SRC-P05-PARAM",
+      "source_path": "input_readonly/98592b1b16bd8e03/content/balance/balance_parameters.tsv",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p05_balance_parameters.tsv",
+      "actual_bytes": 25009,
+      "sha256": "3adc64a511570385fcce3bc082bcbe0dda7d721425191d51c692b775fa715487",
+      "source_version": "P05-BALANCE-0.1.0-provisional",
+      "producer_owner": "P05",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "98592b1b16bd8e03029ab5da24d5edc66d4d996fc14b5f1ef796e027fac1b18b"
+    },
+    {
+      "source_id": "SRC-P05-BUDGET",
+      "source_path": "input_readonly/98592b1b16bd8e03/content/balance/stage_resource_budget.tsv",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p05_stage_resource_budget.tsv",
+      "actual_bytes": 1381,
+      "sha256": "d4849f7f8237eec1d359ae06d7a0689b3500552ed17dbd1bb67213b5f4f225d9",
+      "source_version": "P05-BALANCE-0.1.0-provisional",
+      "producer_owner": "P05",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "98592b1b16bd8e03029ab5da24d5edc66d4d996fc14b5f1ef796e027fac1b18b"
+    },
+    {
+      "source_id": "SRC-P05-RFC",
+      "source_path": "input_readonly/98592b1b16bd8e03/design/balance/interface_rfc_blockers.md",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p05_interface_rfc_blockers.md",
+      "actual_bytes": 4088,
+      "sha256": "6ba91ea29b4adef4da2e59dfb2f8d52ea3feaddc7b697eff7c4a4d3ed554358a",
+      "source_version": "P05-BALANCE-0.1.0-provisional",
+      "producer_owner": "P05",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "98592b1b16bd8e03029ab5da24d5edc66d4d996fc14b5f1ef796e027fac1b18b"
+    },
+    {
+      "source_id": "SRC-P06-SPEC",
+      "source_path": "input_readonly/0a2912acc81c594b/content/enemies/enemy_specs.json",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p06_enemy_specs.json",
+      "actual_bytes": 25799,
+      "sha256": "bb2586b8fe86ff66810aca4304f675e72c418b4267717eff71a2e17feaff90e7",
+      "source_version": "P06-ENEMY-0.1.0-proposal",
+      "producer_owner": "P06",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "0a2912acc81c594bba6fb93bd631ef77c412769adb2ad68f553914a44e1c1ce7"
+    },
+    {
+      "source_id": "SRC-P06-BOSS",
+      "source_path": "input_readonly/0a2912acc81c594b/content/enemies/boss_phase_graph.json",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p06_boss_phase_graph.json",
+      "actual_bytes": 6305,
+      "sha256": "cf1e96d39a371ef4775a86e2505973968a2580be58a205739e4d5847d5972eaf",
+      "source_version": "P06-ENEMY-0.1.0-proposal",
+      "producer_owner": "P06",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "0a2912acc81c594bba6fb93bd631ef77c412769adb2ad68f553914a44e1c1ce7"
+    },
+    {
+      "source_id": "SRC-P06-BUDGET",
+      "source_path": "input_readonly/0a2912acc81c594b/design/enemies/budget_trace.tsv",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p06_budget_trace.tsv",
+      "actual_bytes": 837,
+      "sha256": "6351399de200a3072fab1f85a2a3c0dc9f2470f3bf507312a851d03a325d9c73",
+      "source_version": "P06-ENEMY-0.1.0-proposal",
+      "producer_owner": "P06",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "0a2912acc81c594bba6fb93bd631ef77c412769adb2ad68f553914a44e1c1ce7"
+    },
+    {
+      "source_id": "SRC-P06-RFC",
+      "source_path": "input_readonly/0a2912acc81c594b/design/enemies/interface_rfc_and_blockers.md",
+      "snapshot_path": "design/stages/evidence/readonly_upstream/p06_interface_rfc_and_blockers.md",
+      "actual_bytes": 7783,
+      "sha256": "c6467953c7857c3ed49f4f4fa02236ad6e2095c751d486f2b58dbce0652b66e4",
+      "source_version": "P06-ENEMY-0.1.0-proposal",
+      "producer_owner": "P06",
+      "source_commit": null,
+      "verification": "BYTES_SHA256_VERIFIED",
+      "approval_status": "PROPOSAL_NOT_PRODUCTION",
+      "source_archive_sha256": "0a2912acc81c594bba6fb93bd631ef77c412769adb2ad68f553914a44e1c1ce7"
+    }
+  ],
+  "missing_inputs": [
+    {
+      "source_id": "SRC-P08-POLICY",
+      "owner": "P08",
+      "artifact": "versioned Anki-stage reward boundary / PolicyRecord",
+      "status": "BLOCKED",
+      "sha256": null
+    },
+    {
+      "source_id": "SRC-P13-MAPPING",
+      "owner": "P13",
+      "artifact": "actual_path_mapping.json + engine base commit + write authorization + DTO versions",
+      "status": "BLOCKED",
+      "sha256": null
+    },
+    {
+      "source_id": "SRC-P22-REGISTRY",
+      "owner": "P22",
+      "artifact": "content_id_registry.tsv + stage/reward Schema + approved aliases",
+      "status": "BLOCKED",
+      "sha256": null
+    },
+    {
+      "source_id": "SRC-P34-TARGET",
+      "owner": "P34",
+      "artifact": "target engine / OS / Anki version environment fingerprint",
+      "status": "BLOCKED",
+      "sha256": null
+    }
+  ],
+  "chat_source": {
+    "kind": "CURRENT_USER_MESSAGE",
+    "raw_bytes_available": false,
+    "sha256": null,
+    "note": "No invented hash for chat prose; current user explicitly authorizes P07 isolated work and forbids integration and new subroles."
+  },
+  "readonly_original_archives": [
+    {
+      "relative_path": "design/stages/evidence/readonly_archives/received_relay_materials.zip",
+      "actual_bytes": 1279557,
+      "sha256": "1b174d40f030b4421bb49758896027e609b9cdd1b0e7d5f63f685a04b43c8882",
+      "producer_owner": "USER_RELAY_P01_P05",
+      "modify_whitelist": "NONE_READONLY_SOURCE",
+      "format": "application/zip"
+    },
+    {
+      "relative_path": "design/stages/evidence/readonly_archives/P06_Enemy_Delivery_V0.1.zip",
+      "actual_bytes": 168593,
+      "sha256": "0a2912acc81c594bba6fb93bd631ef77c412769adb2ad68f553914a44e1c1ce7",
+      "producer_owner": "P06",
+      "modify_whitelist": "NONE_READONLY_SOURCE",
+      "format": "application/zip"
+    }
+  ]
+}

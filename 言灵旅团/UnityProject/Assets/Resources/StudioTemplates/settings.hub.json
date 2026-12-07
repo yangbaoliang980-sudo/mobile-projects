@@ -1,0 +1,806 @@
+{
+  "id": "settings.hub",
+  "title": "设置 · 六类设置",
+  "presentation": "page",
+  "actions": [
+    "settings.category",
+    "settings.close",
+    "settings.cards",
+    "settings.shortcuts",
+    "settings.fast-study",
+    "settings.bgm",
+    "settings.effects",
+    "settings.sample",
+    "settings.study-layout",
+    "settings.duel-study-layout",
+    "settings.board-choice",
+    "settings.copy-build",
+    "settings.storage",
+    "settings.credits"
+  ],
+  "fields": [
+    "menu",
+    "categoryTitle",
+    "category",
+    "ankiNote",
+    "canConfigure",
+    "ankiLinks",
+    "fastLabel",
+    "bgmLabel",
+    "effectsLabel",
+    "inBattle",
+    "heroes",
+    "buildDetails",
+    "copyLabel",
+    "backupNote"
+  ],
+  "nodes": [
+    {
+      "id": "background",
+      "label": "全屏设置背景",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#213b59fa"
+    },
+    {
+      "id": "surface",
+      "label": "设置底板",
+      "kind": "panel",
+      "rect": [
+        36,
+        35,
+        1128,
+        720
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "title",
+      "label": "标题",
+      "kind": "text",
+      "rect": [
+        64,
+        48,
+        1040,
+        52
+      ],
+      "text": "设置",
+      "size": 32,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "category-list",
+      "label": "左侧设置分类",
+      "kind": "list",
+      "rect": [
+        65,
+        130,
+        260,
+        462
+      ],
+      "items": {
+        "field": "menu"
+      },
+      "cell": [
+        260,
+        57
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        20
+      ],
+      "children": [
+        {
+          "id": "category-item",
+          "label": "切换分类",
+          "kind": "button",
+          "rect": [
+            0,
+            0,
+            260,
+            57
+          ],
+          "text": {
+            "field": "name"
+          },
+          "action": "settings.category",
+          "style": "hud"
+        }
+      ]
+    },
+    {
+      "id": "separator",
+      "label": "分隔线",
+      "kind": "fill",
+      "rect": [
+        351,
+        123,
+        2,
+        536
+      ],
+      "color": "gold"
+    },
+    {
+      "id": "category-title",
+      "label": "当前分类标题",
+      "kind": "text",
+      "rect": [
+        380,
+        120,
+        690,
+        46
+      ],
+      "text": {
+        "field": "categoryTitle"
+      },
+      "size": 26,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "anki",
+      "label": "词卡与学习",
+      "kind": "group",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "anki-note",
+          "label": "牌组说明",
+          "kind": "text",
+          "rect": [
+            385,
+            179,
+            680,
+            62
+          ],
+          "text": {
+            "field": "ankiNote"
+          },
+          "size": 18,
+          "color": "sky",
+          "align": "left"
+        },
+        {
+          "id": "anki-list",
+          "label": "词卡设置入口",
+          "kind": "list",
+          "rect": [
+            385,
+            255,
+            680,
+            352
+          ],
+          "items": {
+            "field": "ankiLinks"
+          },
+          "cell": [
+            680,
+            75
+          ],
+          "columns": 1,
+          "gap": [
+            0,
+            13
+          ],
+          "children": [
+            {
+              "id": "anki-link",
+              "label": "打开词卡设置",
+              "kind": "button",
+              "rect": [
+                0,
+                0,
+                680,
+                41
+              ],
+              "text": {
+                "field": "name"
+              },
+              "action": "settings.cards",
+              "style": "hud",
+              "enabled": {
+                "field": "canConfigure"
+              }
+            },
+            {
+              "id": "anki-link-description",
+              "label": "入口说明",
+              "kind": "text",
+              "rect": [
+                10,
+                43,
+                660,
+                32
+              ],
+              "text": {
+                "field": "description"
+              },
+              "size": 16,
+              "color": "sky",
+              "align": "left"
+            }
+          ]
+        }
+      ],
+      "visible": false
+    },
+    {
+      "id": "hotkeys",
+      "label": "快捷键设置",
+      "kind": "group",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "hotkey-rules",
+          "label": "快捷键说明",
+          "kind": "text",
+          "rect": [
+            385,
+            190,
+            680,
+            112
+          ],
+          "text": "分别设置四张卡片的上滑与下滑按键，\n以及撤回、返回 / 战斗菜单。\n支持单键及 Ctrl / Shift / Alt 组合键。",
+          "size": 21,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "hotkey-open",
+          "label": "打开快捷键设置",
+          "kind": "button",
+          "rect": [
+            385,
+            345,
+            680,
+            58
+          ],
+          "text": "打开快捷键设置",
+          "action": "settings.shortcuts",
+          "style": "hud"
+        },
+        {
+          "id": "rating-note",
+          "label": "评分说明",
+          "kind": "text",
+          "rect": [
+            385,
+            430,
+            680,
+            82
+          ],
+          "text": "评分键都只作用于屏上词卡。\n默认先翻面，答案可停留，确认后才提交评分。",
+          "size": 18,
+          "color": "sky",
+          "align": "left"
+        },
+        {
+          "id": "fast-toggle",
+          "label": "评分模式",
+          "kind": "button",
+          "rect": [
+            385,
+            535,
+            680,
+            46
+          ],
+          "text": {
+            "field": "fastLabel"
+          },
+          "action": "settings.fast-study",
+          "style": "hud"
+        }
+      ],
+      "visible": false
+    },
+    {
+      "id": "audio",
+      "label": "音效与音乐",
+      "kind": "group",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "bgm-toggle",
+          "label": "背景音乐开关",
+          "kind": "button",
+          "rect": [
+            385,
+            185,
+            680,
+            51
+          ],
+          "text": {
+            "field": "bgmLabel"
+          },
+          "action": "settings.bgm",
+          "style": "hud"
+        },
+        {
+          "id": "bgm-volume",
+          "label": "背景音乐音量",
+          "kind": "native",
+          "rect": [
+            390,
+            251,
+            525,
+            73
+          ],
+          "component": "settings-slider",
+          "text": "BgmVolume"
+        },
+        {
+          "id": "effects-toggle",
+          "label": "学习与战斗音效开关",
+          "kind": "button",
+          "rect": [
+            385,
+            349,
+            680,
+            51
+          ],
+          "text": {
+            "field": "effectsLabel"
+          },
+          "action": "settings.effects",
+          "style": "hud"
+        },
+        {
+          "id": "effects-volume",
+          "label": "学习与战斗音量",
+          "kind": "native",
+          "rect": [
+            390,
+            415,
+            525,
+            73
+          ],
+          "component": "settings-slider",
+          "text": "EffectsVolume"
+        },
+        {
+          "id": "sample",
+          "label": "试听",
+          "kind": "button",
+          "rect": [
+            930,
+            444,
+            135,
+            45
+          ],
+          "text": "试听",
+          "action": "settings.sample",
+          "style": "hud"
+        },
+        {
+          "id": "audio-note",
+          "label": "声音说明",
+          "kind": "text",
+          "rect": [
+            385,
+            516,
+            680,
+            71
+          ],
+          "text": "翻面有短提示，答案展开后保持安静。\n评分入账、受击与领奖各有独立提示音。",
+          "size": 18,
+          "color": "sky",
+          "align": "left"
+        }
+      ],
+      "visible": false
+    },
+    {
+      "id": "timing",
+      "label": "卡片与战斗节奏",
+      "kind": "group",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "back-seconds",
+          "label": "背面停留",
+          "kind": "native",
+          "rect": [
+            390,
+            195,
+            670,
+            72
+          ],
+          "component": "settings-slider",
+          "text": "CardBackSeconds"
+        },
+        {
+          "id": "final-seconds",
+          "label": "末张提交前停留",
+          "kind": "native",
+          "rect": [
+            390,
+            305,
+            670,
+            72
+          ],
+          "component": "settings-slider",
+          "text": "FinalCardPause"
+        },
+        {
+          "id": "motion-speed",
+          "label": "战斗演出速度",
+          "kind": "native",
+          "rect": [
+            390,
+            415,
+            670,
+            72
+          ],
+          "component": "settings-slider",
+          "text": "BattleMotionSpeed"
+        },
+        {
+          "id": "study-layout",
+          "label": "学习框尺寸与整页预览",
+          "kind": "button",
+          "rect": [
+            385,
+            525,
+            680,
+            45
+          ],
+          "text": "冒险学习框尺寸与整页预览",
+          "action": "settings.study-layout",
+          "style": "hud"
+        },
+        {
+          "id": "duel-study-layout",
+          "label": "卡牌对决学习框尺寸",
+          "kind": "button",
+          "rect": [385, 580, 680, 45],
+          "text": "卡牌对决学习框尺寸与战场预览",
+          "action": "settings.duel-study-layout",
+          "style": "hud"
+        },
+        {
+          "id": "timing-note",
+          "label": "设置生效说明",
+          "kind": "text",
+          "rect": [
+            385,
+            640,
+            680,
+            65
+          ],
+          "text": "立即生效，自动保存。\n卡片正反面的内容与字段请在「词卡与学习」中设置。",
+          "size": 18,
+          "color": "sky",
+          "align": "left"
+        }
+      ],
+      "visible": false
+    },
+    {
+      "id": "board",
+      "label": "主页看板",
+      "kind": "group",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "board-note",
+          "label": "看板说明",
+          "kind": "text",
+          "rect": [
+            385,
+            180,
+            680,
+            45
+          ],
+          "text": "选择下次启动时展示的看板角色",
+          "size": 20,
+          "color": "sky",
+          "align": "left"
+        },
+        {
+          "id": "board-list",
+          "label": "可选看板角色",
+          "kind": "list",
+          "rect": [
+            385,
+            245,
+            660,
+            350
+          ],
+          "items": {
+            "field": "heroes"
+          },
+          "cell": [
+            165,
+            175
+          ],
+          "columns": 4,
+          "gap": [
+            0,
+            0
+          ],
+          "children": [
+            {
+              "id": "board-portrait",
+              "label": "角色头像",
+              "kind": "native",
+              "rect": [
+                20,
+                0,
+                105,
+                112
+              ],
+              "component": "dawn-member",
+              "text": {
+                "field": "character"
+              }
+            },
+            {
+              "id": "board-choice",
+              "label": "更换看板角色",
+              "kind": "button",
+              "rect": [
+                2,
+                115,
+                142,
+                43
+              ],
+              "text": {
+                "field": "name"
+              },
+              "action": "settings.board-choice",
+              "style": "hud",
+              "enabled": {
+                "field": "canConfigure"
+              }
+            }
+          ]
+        },
+        {
+          "id": "board-blocked",
+          "label": "战斗中限制",
+          "kind": "text",
+          "rect": [
+            385,
+            620,
+            680,
+            30
+          ],
+          "text": "返回营地后可更换看板角色。",
+          "size": 17,
+          "color": "sky",
+          "align": "center",
+          "visible": {
+            "field": "inBattle"
+          }
+        }
+      ],
+      "visible": false
+    },
+    {
+      "id": "storage",
+      "label": "存档与关于",
+      "kind": "group",
+      "rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "build-details",
+          "label": "版本信息",
+          "kind": "text",
+          "rect": [
+            385,
+            185,
+            680,
+            138
+          ],
+          "text": {
+            "field": "buildDetails"
+          },
+          "size": 20,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "copy-build",
+          "label": "复制构建信息",
+          "kind": "button",
+          "rect": [
+            385,
+            334,
+            680,
+            52
+          ],
+          "text": {
+            "field": "copyLabel"
+          },
+          "action": "settings.copy-build",
+          "style": "hud"
+        },
+        {
+          "id": "backup",
+          "label": "存档管理 · 备份 / 恢复",
+          "kind": "button",
+          "rect": [
+            385,
+            445,
+            680,
+            58
+          ],
+          "text": "存档管理 · 备份 / 恢复",
+          "action": "settings.storage",
+          "style": "hud",
+          "enabled": {
+            "field": "canConfigure"
+          }
+        },
+        {
+          "id": "backup-note",
+          "label": "存档说明",
+          "kind": "text",
+          "rect": [
+            385,
+            509,
+            680,
+            43
+          ],
+          "text": {
+            "field": "backupNote"
+          },
+          "size": 18,
+          "color": "sky",
+          "align": "left"
+        },
+        {
+          "id": "credits",
+          "label": "素材署名",
+          "kind": "button",
+          "rect": [
+            385,
+            570,
+            680,
+            58
+          ],
+          "text": "素材署名",
+          "action": "settings.credits",
+          "style": "hud"
+        }
+      ],
+      "visible": false
+    },
+    {
+      "id": "close",
+      "label": "关闭设置",
+      "kind": "button",
+      "rect": [
+        835,
+        684,
+        260,
+        46
+      ],
+      "text": "关闭设置",
+      "action": "settings.close",
+      "style": "hud"
+    }
+  ],
+  "states": [
+    {
+      "id": "anki",
+      "label": "词卡与学习",
+      "when": {
+        "field": "category",
+        "eq": 0
+      },
+      "patch": {
+        "anki": {
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": "hotkeys",
+      "label": "快捷键设置",
+      "when": {
+        "field": "category",
+        "eq": 1
+      },
+      "patch": {
+        "hotkeys": {
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": "audio",
+      "label": "音效与音乐",
+      "when": {
+        "field": "category",
+        "eq": 2
+      },
+      "patch": {
+        "audio": {
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": "timing",
+      "label": "卡片与战斗节奏",
+      "when": {
+        "field": "category",
+        "eq": 3
+      },
+      "patch": {
+        "timing": {
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": "board",
+      "label": "主页看板",
+      "when": {
+        "field": "category",
+        "eq": 4
+      },
+      "patch": {
+        "board": {
+          "visible": true
+        }
+      }
+    },
+    {
+      "id": "storage",
+      "label": "存档与关于",
+      "when": {
+        "field": "category",
+        "eq": 5
+      },
+      "patch": {
+        "storage": {
+          "visible": true
+        }
+      }
+    }
+  ],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "close"
+  }
+}

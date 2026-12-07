@@ -1,0 +1,680 @@
+{
+  "id": "dawn.landing",
+  "title": "黎明界 · 远征首页",
+  "presentation": "page",
+  "actions": [
+    "dawn-landing.back",
+    "dawn-landing.about",
+    "dawn-landing.history",
+    "dawn-landing.route",
+    "dawn-landing.guild",
+    "dawn-landing.previous",
+    "dawn-landing.permanent",
+    "dawn-landing.alpha",
+    "dawn-landing.objectives",
+    "dawn-landing.rewards",
+    "dawn-landing.relics",
+    "dawn-landing.warehouse"
+  ],
+  "fields": [
+    "resources",
+    "routeLabel",
+    "hasRoutes",
+    "guide",
+    "guideName",
+    "ticketsText",
+    "hasPrevious",
+    "readyObjectives"
+  ],
+  "nodes": [
+    {
+      "id": "back",
+      "label": "‹",
+      "kind": "button",
+      "rect": [
+        16,
+        18,
+        66,
+        48
+      ],
+      "text": "‹",
+      "action": "dawn-landing.back",
+      "style": "tile"
+    },
+    {
+      "id": "title",
+      "label": "黎明界名称",
+      "kind": "text",
+      "rect": [
+        91,
+        15,
+        305,
+        52
+      ],
+      "text": "黎明界 · 迷宫远征",
+      "size": 27,
+      "color": "white",
+      "align": "left"
+    },
+    {
+      "id": "resources",
+      "label": "积分、碎片和金币",
+      "kind": "list",
+      "rect": [
+        421,
+        22,
+        603,
+        37
+      ],
+      "items": {
+        "field": "resources"
+      },
+      "cell": [
+        193,
+        37
+      ],
+      "columns": 3,
+      "gap": [
+        8,
+        0
+      ],
+      "children": [
+        {
+          "id": "balance-plate",
+          "label": "资源底板",
+          "kind": "panel",
+          "rect": [
+            0,
+            0,
+            193,
+            37
+          ],
+          "color": "#f7fafff0"
+        },
+        {
+          "id": "balance-label",
+          "label": "资源类型",
+          "kind": "text",
+          "rect": [
+            7,
+            0,
+            78,
+            37
+          ],
+          "text": {
+            "field": "label"
+          },
+          "size": 15,
+          "color": "sky",
+          "align": "left"
+        },
+        {
+          "id": "balance",
+          "label": "资源数量",
+          "kind": "text",
+          "rect": [
+            82,
+            0,
+            101,
+            37
+          ],
+          "text": {
+            "field": "balance"
+          },
+          "size": 22,
+          "color": "navy",
+          "align": "right"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "label": "玩法",
+      "kind": "button",
+      "rect": [
+        1035,
+        18,
+        67,
+        48
+      ],
+      "text": "玩法",
+      "action": "dawn-landing.about",
+      "style": "tile"
+    },
+    {
+      "id": "records",
+      "label": "记录",
+      "kind": "button",
+      "rect": [
+        1110,
+        18,
+        73,
+        48
+      ],
+      "text": "记录",
+      "action": "dawn-landing.history",
+      "style": "tile"
+    },
+    {
+      "id": "guide-portrait",
+      "label": "向导动态立绘",
+      "kind": "native",
+      "rect": [
+        -75,
+        96,
+        680,
+        800
+      ],
+      "component": "home-motion",
+      "text": ""
+    },
+    {
+      "id": "route",
+      "label": "切换远征路线",
+      "kind": "button",
+      "rect": [
+        21,
+        97,
+        271,
+        42
+      ],
+      "text": {
+        "field": "routeLabel"
+      },
+      "action": "dawn-landing.route",
+      "style": "tile",
+      "visible": {
+        "field": "hasRoutes"
+      }
+    },
+    {
+      "id": "guide-plate",
+      "label": "向导消息底板",
+      "kind": "panel",
+      "rect": [
+        65,
+        492,
+        340,
+        153
+      ],
+      "color": "#fffffff0"
+    },
+    {
+      "id": "guide-header",
+      "label": "向导名字底板",
+      "kind": "fill",
+      "rect": [
+        73,
+        500,
+        324,
+        31
+      ],
+      "color": "#e06196"
+    },
+    {
+      "id": "guide-name",
+      "label": "向导名字",
+      "kind": "text",
+      "rect": [
+        85,
+        500,
+        300,
+        31
+      ],
+      "text": {
+        "field": "guideName"
+      },
+      "size": 19,
+      "color": "white",
+      "align": "left"
+    },
+    {
+      "id": "guide-copy",
+      "label": "出发说明",
+      "kind": "text",
+      "rect": [
+        84,
+        539,
+        303,
+        95
+      ],
+      "text": {
+        "field": "guide"
+      },
+      "size": 20,
+      "color": "navy",
+      "align": "top-left"
+    },
+    {
+      "id": "departure-card",
+      "label": "出发卡片",
+      "kind": "panel",
+      "rect": [
+        630,
+        112,
+        245,
+        418
+      ],
+      "color": "#f0f7fff0"
+    },
+    {
+      "id": "departure-actor-1",
+      "label": "初始伙伴一",
+      "kind": "native",
+      "rect": [
+        565,
+        156,
+        270,
+        225
+      ],
+      "component": "dawn-actor",
+      "text": "1"
+    },
+    {
+      "id": "departure-actor-2",
+      "label": "初始伙伴二",
+      "kind": "native",
+      "rect": [
+        660,
+        132,
+        294,
+        245
+      ],
+      "component": "dawn-actor",
+      "text": "3"
+    },
+    {
+      "id": "departure-caption",
+      "label": "出发信息底板",
+      "kind": "fill",
+      "rect": [
+        639,
+        401,
+        227,
+        120
+      ],
+      "color": "#ffffffe8"
+    },
+    {
+      "id": "depart-name",
+      "label": "出发标题",
+      "kind": "text",
+      "rect": [
+        640,
+        410,
+        225,
+        59
+      ],
+      "text": "出发",
+      "size": 35,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "passports",
+      "label": "持有护照",
+      "kind": "text",
+      "rect": [
+        640,
+        471,
+        225,
+        40
+      ],
+      "text": {
+        "field": "ticketsText"
+      },
+      "size": 20,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "depart",
+      "label": "选择同行公会",
+      "kind": "button",
+      "rect": [
+        630,
+        112,
+        245,
+        418
+      ],
+      "text": "选择同行公会",
+      "action": "dawn-landing.guild",
+      "style": "hub-hit"
+    },
+    {
+      "id": "last-departure",
+      "label": "沿用上次出发",
+      "kind": "button",
+      "rect": [
+        425,
+        521,
+        184,
+        49
+      ],
+      "text": "沿用上次出发",
+      "action": "dawn-landing.previous",
+      "style": "tile",
+      "visible": {
+        "field": "hasPrevious"
+      }
+    },
+    {
+      "id": "permanent-card",
+      "label": "商店底板",
+      "kind": "panel",
+      "rect": [
+        630,
+        548,
+        245,
+        89
+      ],
+      "color": "#f2f7ffeb"
+    },
+    {
+      "id": "permanent-icon",
+      "label": "商店图标",
+      "kind": "native",
+      "rect": [
+        642,
+        558,
+        69,
+        69
+      ],
+      "component": "home-stamp",
+      "text": "strength"
+    },
+    {
+      "id": "permanent-caption",
+      "label": "商店标题",
+      "kind": "text",
+      "rect": [
+        724,
+        548,
+        141,
+        89
+      ],
+      "text": "商店",
+      "size": 24,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "permanent",
+      "label": "商店",
+      "kind": "button",
+      "rect": [
+        630,
+        548,
+        245,
+        89
+      ],
+      "text": "商店",
+      "action": "dawn-landing.permanent",
+      "style": "hub-hit"
+    },
+    {
+      "id": "alpha-card",
+      "label": "阿尔法强化底板",
+      "kind": "panel",
+      "rect": [
+        894,
+        112,
+        280,
+        181
+      ],
+      "color": "#f2f7ffeb"
+    },
+    {
+      "id": "alpha-icon",
+      "label": "阿尔法强化图标",
+      "kind": "native",
+      "rect": [
+        906,
+        153.5,
+        98,
+        98
+      ],
+      "component": "home-stamp",
+      "text": "training"
+    },
+    {
+      "id": "alpha-caption",
+      "label": "阿尔法强化标题",
+      "kind": "text",
+      "rect": [
+        1017,
+        112,
+        147,
+        181
+      ],
+      "text": "阿尔法强化",
+      "size": 24,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "alpha",
+      "label": "阿尔法强化",
+      "kind": "button",
+      "rect": [
+        894,
+        112,
+        280,
+        181
+      ],
+      "text": "阿尔法强化",
+      "action": "dawn-landing.alpha",
+      "style": "hub-hit"
+    },
+    {
+      "id": "objectives-card",
+      "label": "远征任务底板",
+      "kind": "panel",
+      "rect": [
+        894,
+        311,
+        280,
+        95
+      ],
+      "color": "#f2f7ffeb"
+    },
+    {
+      "id": "objectives-icon",
+      "label": "远征任务图标",
+      "kind": "native",
+      "rect": [
+        906,
+        321,
+        75,
+        75
+      ],
+      "component": "home-stamp",
+      "text": "journal"
+    },
+    {
+      "id": "objectives-caption",
+      "label": "远征任务标题",
+      "kind": "text",
+      "rect": [
+        994,
+        311,
+        170,
+        95
+      ],
+      "text": "远征任务",
+      "size": 24,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "objectives",
+      "label": "远征任务",
+      "kind": "button",
+      "rect": [
+        894,
+        311,
+        280,
+        95
+      ],
+      "text": "远征任务",
+      "action": "dawn-landing.objectives",
+      "style": "hub-hit"
+    },
+    {
+      "id": "rewards-card",
+      "label": "奖励一览底板",
+      "kind": "panel",
+      "rect": [
+        894,
+        424,
+        280,
+        95
+      ],
+      "color": "#f2f7ffeb"
+    },
+    {
+      "id": "rewards-icon",
+      "label": "奖励一览图标",
+      "kind": "native",
+      "rect": [
+        906,
+        434,
+        75,
+        75
+      ],
+      "component": "home-stamp",
+      "text": "shield"
+    },
+    {
+      "id": "rewards-caption",
+      "label": "奖励一览标题",
+      "kind": "text",
+      "rect": [
+        994,
+        424,
+        170,
+        95
+      ],
+      "text": "奖励一览",
+      "size": 24,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "rewards",
+      "label": "奖励一览",
+      "kind": "button",
+      "rect": [
+        894,
+        424,
+        280,
+        95
+      ],
+      "text": "奖励一览",
+      "action": "dawn-landing.rewards",
+      "style": "hub-hit"
+    },
+    {
+      "id": "relics-card",
+      "label": "遗物图鉴底板",
+      "kind": "panel",
+      "rect": [
+        894,
+        537,
+        280,
+        100
+      ],
+      "color": "#f2f7ffeb"
+    },
+    {
+      "id": "relics-icon",
+      "label": "遗物图鉴图标",
+      "kind": "native",
+      "rect": [
+        906,
+        547,
+        80,
+        80
+      ],
+      "component": "home-stamp",
+      "text": "book"
+    },
+    {
+      "id": "relics-caption",
+      "label": "遗物图鉴标题",
+      "kind": "text",
+      "rect": [
+        999,
+        537,
+        165,
+        100
+      ],
+      "text": "遗物图鉴",
+      "size": 24,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "relics",
+      "label": "遗物图鉴",
+      "kind": "button",
+      "rect": [
+        894,
+        537,
+        280,
+        100
+      ],
+      "text": "遗物图鉴",
+      "action": "dawn-landing.relics",
+      "style": "hub-hit"
+    },
+    {
+      "id": "mission-badge",
+      "label": "可领任务数量",
+      "kind": "native",
+      "rect": [
+        1144,
+        302,
+        28,
+        24
+      ],
+      "component": "home-counter",
+      "text": {
+        "field": "readyObjectives"
+      }
+    },
+    {
+      "id": "warehouse",
+      "label": "仓库与记录",
+      "kind": "button",
+      "rect": [
+        423,
+        584,
+        184,
+        47
+      ],
+      "text": "仓库与记录",
+      "action": "dawn-landing.warehouse",
+      "style": "tile"
+    },
+    {
+      "id": "dock",
+      "label": "全局底部导航",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "component": "dawn-navigation",
+      "text": ""
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "back"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "android",
+    "file": "D:\\\u62d3\u5c55\u4f7f\u7528\\\u8a00\u7075\u65c5\u56e2-iOS\u5de5\u4f5c\u533a\\android\\downloads\\UnitySetup-Android-Support-for-Editor-6000.6.6f1.exe",
+    "integrity": "md5-im3WnaEYQebz7FHaM48v3A==",
+    "verified": true
+  },
+  {
+    "id": "android-ndk-r27c",
+    "file": "D:\\\u62d3\u5c55\u4f7f\u7528\\\u8a00\u7075\u65c5\u56e2-iOS\u5de5\u4f5c\u533a\\android\\downloads\\android-ndk-r27c-windows.zip",
+    "integrity": "sha384-HGDUOJ/0s7njhyEL4LKqVy++Y+mob+86+pa3xWDruHelhQsq2SfAimv6p4BxHtLh",
+    "verified": true
+  }
+]

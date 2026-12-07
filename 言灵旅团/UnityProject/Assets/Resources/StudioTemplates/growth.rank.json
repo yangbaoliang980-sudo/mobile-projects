@@ -1,0 +1,399 @@
+{
+  "id": "growth.rank",
+  "title": "角色培养 · Rank 晋升",
+  "presentation": "page",
+  "actions": [
+    "training.rank-slot",
+    "training.equipment",
+    "training.confirm"
+  ],
+  "fields": [
+    "title",
+    "current",
+    "next",
+    "slotCount",
+    "slots",
+    "rows",
+    "hasRows",
+    "status",
+    "confirmLabel",
+    "canConfirm"
+  ],
+  "nodes": [
+    {
+      "id": "surface",
+      "label": "强化内容底板",
+      "kind": "native",
+      "rect": [
+        582,
+        145,
+        592,
+        545
+      ],
+      "component": "growth-surface",
+      "text": ""
+    },
+    {
+      "id": "title",
+      "label": "强化标题",
+      "kind": "text",
+      "rect": [
+        609,
+        162,
+        535,
+        38
+      ],
+      "text": {
+        "field": "title"
+      },
+      "size": 25,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "title-rule",
+      "label": "分隔线",
+      "kind": "fill",
+      "rect": [
+        609,
+        207,
+        535,
+        1
+      ],
+      "color": "#b3c7d9"
+    },
+    {
+      "id": "rank-before",
+      "label": "当前 Rank",
+      "kind": "text",
+      "rect": [
+        633,
+        225,
+        220,
+        58
+      ],
+      "text": {
+        "field": "current"
+      },
+      "size": 32,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "arrow",
+      "label": "阶段变化箭头",
+      "kind": "text",
+      "rect": [
+        843,
+        225,
+        65,
+        58
+      ],
+      "text": "→",
+      "size": 30,
+      "color": "gold",
+      "align": "center"
+    },
+    {
+      "id": "rank-after",
+      "label": "晋升后 Rank",
+      "kind": "text",
+      "rect": [
+        908,
+        225,
+        220,
+        58
+      ],
+      "text": {
+        "field": "next"
+      },
+      "size": 32,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "slot-count",
+      "label": "已穿戴数量",
+      "kind": "text",
+      "rect": [
+        610,
+        284,
+        535,
+        34
+      ],
+      "text": {
+        "field": "slotCount"
+      },
+      "size": 20,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "equipment-slots",
+      "label": "六个装备槽",
+      "kind": "list",
+      "rect": [
+        620,
+        324,
+        522,
+        110
+      ],
+      "items": {
+        "field": "slots"
+      },
+      "cell": [
+        87,
+        110
+      ],
+      "columns": 6,
+      "gap": [
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "slot-art",
+          "label": "当前装备图标",
+          "kind": "native",
+          "rect": [
+            0,
+            0,
+            75,
+            78
+          ],
+          "component": "training-slot",
+          "text": {
+            "field": "itemId"
+          }
+        },
+        {
+          "id": "slot-name",
+          "label": "装备或入手提示",
+          "kind": "text",
+          "rect": [
+            -5,
+            77,
+            85,
+            28
+          ],
+          "text": {
+            "field": "label"
+          },
+          "size": 13,
+          "color": "sky",
+          "align": "center"
+        },
+        {
+          "id": "inspect-slot",
+          "label": "选择空槽",
+          "kind": "button",
+          "rect": [
+            0,
+            0,
+            75,
+            78
+          ],
+          "text": "选择空槽",
+          "action": "training.rank-slot",
+          "style": "transparent",
+          "visible": {
+            "field": "canInspect"
+          }
+        }
+      ],
+      "itemStates": [
+        {
+          "id": "missing",
+          "label": "未装备",
+          "when": {
+            "not": {
+              "field": "worn"
+            }
+          },
+          "patch": {
+            "slot-name": {
+              "color": "#a3312e"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-preview",
+      "label": "无下一阶属性",
+      "kind": "text",
+      "rect": [
+        610,
+        433,
+        535,
+        32
+      ],
+      "text": "当前状态没有下一阶属性预览",
+      "size": 17,
+      "color": "sky",
+      "align": "center",
+      "visible": {
+        "not": {
+          "field": "hasRows"
+        }
+      }
+    },
+    {
+      "id": "preview-rows",
+      "label": "属性变化",
+      "kind": "list",
+      "rect": [
+        610,
+        433,
+        535,
+        148
+      ],
+      "items": {
+        "field": "rows"
+      },
+      "cell": [
+        535,
+        29
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        5
+      ],
+      "children": [
+        {
+          "id": "label-plate",
+          "label": "标签底板",
+          "kind": "fill",
+          "rect": [
+            0,
+            0,
+            145,
+            29
+          ],
+          "color": "sky"
+        },
+        {
+          "id": "row-label",
+          "label": "属性名称",
+          "kind": "text",
+          "rect": [
+            7,
+            0,
+            131,
+            29
+          ],
+          "text": {
+            "field": "label"
+          },
+          "size": 17,
+          "color": "white",
+          "align": "left"
+        },
+        {
+          "id": "row-value",
+          "label": "强化前后属性",
+          "kind": "text",
+          "rect": [
+            152,
+            0,
+            263,
+            29
+          ],
+          "text": {
+            "field": "value"
+          },
+          "size": 20,
+          "color": "navy",
+          "align": "right"
+        },
+        {
+          "id": "row-delta",
+          "label": "变化量",
+          "kind": "text",
+          "rect": [
+            420,
+            0,
+            112,
+            29
+          ],
+          "text": {
+            "field": "delta"
+          },
+          "size": 19,
+          "color": "sky",
+          "align": "right"
+        }
+      ],
+      "itemStates": [
+        {
+          "id": "positive",
+          "label": "属性增长",
+          "when": {
+            "field": "positive"
+          },
+          "patch": {
+            "row-delta": {
+              "color": "#26854d"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "label": "当前条件",
+      "kind": "text",
+      "rect": [
+        608,
+        541,
+        539,
+        42
+      ],
+      "text": {
+        "field": "status"
+      },
+      "size": 17,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "back",
+      "label": "返回装备",
+      "kind": "button",
+      "rect": [
+        610,
+        604,
+        250,
+        58
+      ],
+      "text": "返回装备",
+      "action": "training.equipment",
+      "style": "tile"
+    },
+    {
+      "id": "confirm",
+      "label": "强化确认",
+      "kind": "button",
+      "rect": [
+        884,
+        604,
+        262,
+        58
+      ],
+      "text": {
+        "field": "confirmLabel"
+      },
+      "action": "training.confirm",
+      "style": "tile",
+      "enabled": {
+        "field": "canConfirm"
+      },
+      "primary": true
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

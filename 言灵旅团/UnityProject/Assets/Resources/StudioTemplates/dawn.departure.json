@@ -1,0 +1,290 @@
+{
+  "id": "dawn.departure",
+  "title": "黎明界 · 公会出发确认",
+  "presentation": "popup",
+  "actions": [
+    "departure.cancel",
+    "departure.next-difficulty",
+    "departure.begin"
+  ],
+  "fields": [
+    "summary",
+    "relics",
+    "passport",
+    "canDepart",
+    "reuse",
+    "reuseText",
+    "difficultyText",
+    "beginLabel"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "背景遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#000000b3"
+    },
+    {
+      "id": "sheet",
+      "label": "公会确认外框",
+      "kind": "panel",
+      "rect": [
+        64,
+        76,
+        1072,
+        650
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "title-background",
+      "label": "标题底板",
+      "kind": "fill",
+      "rect": [
+        73,
+        85,
+        1054,
+        51
+      ],
+      "color": "sky"
+    },
+    {
+      "id": "title",
+      "label": "标题",
+      "kind": "text",
+      "rect": [
+        90,
+        85,
+        1020,
+        51
+      ],
+      "text": "同行公会确认",
+      "size": 28,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "departure-summary",
+      "label": "护照与奖励规则",
+      "kind": "text",
+      "rect": [
+        110,
+        150,
+        980,
+        85
+      ],
+      "text": {
+        "field": "summary"
+      },
+      "size": 21,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "relics-subtitle",
+      "label": "开局加成",
+      "kind": "text",
+      "rect": [
+        110,
+        239,
+        980,
+        42
+      ],
+      "text": "出发时获得的遗物加成",
+      "size": 22,
+      "color": "sky",
+      "align": "left"
+    },
+    {
+      "id": "guild-relics",
+      "label": "公会初始遗物",
+      "kind": "list",
+      "rect": [
+        180,
+        292,
+        840,
+        210
+      ],
+      "items": {
+        "field": "relics"
+      },
+      "cell": [
+        405,
+        210
+      ],
+      "columns": 2,
+      "gap": [
+        30,
+        0
+      ],
+      "children": [
+        {
+          "id": "relic-plate",
+          "label": "遗物底板",
+          "kind": "panel",
+          "rect": [
+            0,
+            0,
+            405,
+            210
+          ],
+          "color": "#e6f2ff"
+        },
+        {
+          "id": "relic-name",
+          "label": "遗物名称",
+          "kind": "text",
+          "rect": [
+            15,
+            12,
+            375,
+            44
+          ],
+          "text": {
+            "field": "name"
+          },
+          "size": 25,
+          "color": "navy",
+          "align": "center"
+        },
+        {
+          "id": "relic-description",
+          "label": "遗物说明",
+          "kind": "text",
+          "rect": [
+            22,
+            66,
+            361,
+            117
+          ],
+          "text": {
+            "field": "description"
+          },
+          "size": 22,
+          "color": "navy",
+          "align": "top-left"
+        }
+      ]
+    },
+    {
+      "id": "passport",
+      "label": "护照数量变化",
+      "kind": "text",
+      "rect": [
+        170,
+        531,
+        860,
+        52
+      ],
+      "text": {
+        "field": "passport"
+      },
+      "size": 27,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "previous-party",
+      "label": "上次参与角色",
+      "kind": "text",
+      "rect": [
+        440,
+        598,
+        320,
+        79
+      ],
+      "text": {
+        "field": "reuseText"
+      },
+      "size": 17,
+      "color": "navy",
+      "align": "center",
+      "visible": {
+        "field": "reuse"
+      }
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        158,
+        626,
+        255,
+        60
+      ],
+      "text": "取消",
+      "action": "departure.cancel",
+      "style": "tile"
+    },
+    {
+      "id": "difficulty",
+      "label": "更改难度",
+      "kind": "button",
+      "rect": [
+        467,
+        626,
+        265,
+        60
+      ],
+      "text": {
+        "field": "difficultyText"
+      },
+      "action": "departure.next-difficulty",
+      "style": "tile",
+      "visible": {
+        "not": {
+          "field": "reuse"
+        }
+      }
+    },
+    {
+      "id": "begin",
+      "label": "出发",
+      "kind": "button",
+      "rect": [
+        786,
+        626,
+        255,
+        60
+      ],
+      "text": {
+        "field": "beginLabel"
+      },
+      "action": "departure.begin",
+      "style": "tile",
+      "enabled": {
+        "field": "canDepart"
+      },
+      "primary": true
+    }
+  ],
+  "states": [
+    {
+      "id": "no-passport",
+      "label": "护照不足",
+      "when": {
+        "not": {
+          "field": "canDepart"
+        }
+      },
+      "patch": {
+        "passport": {
+          "color": "rose"
+        }
+      }
+    }
+  ],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel",
+    "Return": "begin"
+  }
+}

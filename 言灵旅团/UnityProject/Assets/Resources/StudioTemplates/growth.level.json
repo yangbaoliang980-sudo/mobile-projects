@@ -1,0 +1,172 @@
+{
+  "id": "growth.level",
+  "title": "角色培养 · 等级强化",
+  "presentation": "page",
+  "actions": [
+    "training.use-experience"
+  ],
+  "fields": [
+    "options",
+    "footer",
+    "canUse"
+  ],
+  "nodes": [
+    {
+      "id": "surface",
+      "label": "等级强化底板",
+      "kind": "native",
+      "rect": [
+        582,
+        145,
+        592,
+        545
+      ],
+      "component": "growth-surface",
+      "text": ""
+    },
+    {
+      "id": "experience-options",
+      "label": "可用经验选项",
+      "kind": "list",
+      "rect": [
+        596,
+        158,
+        561,
+        470
+      ],
+      "items": {
+        "field": "options"
+      },
+      "cell": [
+        532,
+        138
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        8
+      ],
+      "children": [
+        {
+          "id": "option-card",
+          "label": "训练资源卡",
+          "kind": "native",
+          "rect": [
+            0,
+            0,
+            532,
+            138
+          ],
+          "component": "growth-surface",
+          "text": ""
+        },
+        {
+          "id": "icon",
+          "label": "训练经验图标",
+          "kind": "image",
+          "rect": [
+            12,
+            19,
+            90,
+            86
+          ],
+          "resource": "QuestIcons/hub-level",
+          "fit": "contain"
+        },
+        {
+          "id": "name",
+          "label": "训练经验类型",
+          "kind": "text",
+          "rect": [
+            112,
+            10,
+            260,
+            30
+          ],
+          "text": {
+            "field": "label"
+          },
+          "size": 23,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "value",
+          "label": "经验额度",
+          "kind": "text",
+          "rect": [
+            112,
+            49,
+            263,
+            28
+          ],
+          "text": {
+            "field": "value"
+          },
+          "size": 19,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "cost",
+          "label": "兑换费用",
+          "kind": "text",
+          "rect": [
+            112,
+            87,
+            263,
+            28
+          ],
+          "text": {
+            "field": "price"
+          },
+          "size": 16,
+          "color": "sky",
+          "align": "left"
+        },
+        {
+          "id": "use",
+          "label": "使用",
+          "kind": "button",
+          "rect": [
+            382,
+            53,
+            137,
+            60
+          ],
+          "text": {
+            "field": "button"
+          },
+          "action": "training.use-experience",
+          "style": "tile",
+          "primary": true,
+          "enabled": {
+            "field": "canUse"
+          }
+        }
+      ],
+      "overflow": "scroll"
+    },
+    {
+      "id": "footer",
+      "label": "训练代币或等级上限",
+      "kind": "text",
+      "rect": [
+        609,
+        637,
+        536,
+        33
+      ],
+      "text": {
+        "field": "footer"
+      },
+      "size": 17,
+      "color": "navy",
+      "align": "left"
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

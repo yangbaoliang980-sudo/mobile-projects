@@ -1,0 +1,18 @@
+{
+  "task_id": "P21-S05-S06-S07-SAVE-001",
+  "P21_own_IC19": "AUTHORED_AND_AUTHOR_TESTED_ISOLATED",
+  "upstream_shapes": "UNCHANGED_ORIGINAL_BYTES",
+  "peer_acceptance": {
+    "P11": "PREPARED_NOT_ACKNOWLEDGED",
+    "P12": "PREPARED_NOT_ACKNOWLEDGED",
+    "P13": "PREPARED_NOT_ACKNOWLEDGED",
+    "P17": "PREPARED_NOT_ACKNOWLEDGED",
+    "P18": "PREPARED_NOT_ACKNOWLEDGED",
+    "P20": "PREPARED_NOT_ACKNOWLEDGED"
+  },
+  "P32": "NOT_RUN",
+  "P33": "NOT_RUN",
+  "P35": "NOT_RUN",
+  "production": "BLOCKED",
+  "cross_module_merge": "NOT_PERFORMED"
+}

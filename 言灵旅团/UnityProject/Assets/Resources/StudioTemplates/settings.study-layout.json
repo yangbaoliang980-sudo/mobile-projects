@@ -1,0 +1,507 @@
+{
+  "id": "settings.study-layout",
+  "title": "设置 · 学习框尺寸预览",
+  "presentation": "popup",
+  "actions": [
+    "study-layout.rows",
+    "study-layout.columns",
+    "study-layout.party",
+    "study-layout.flip",
+    "study-layout.cancel",
+    "study-layout.save"
+  ],
+  "fields": [
+    "height",
+    "width",
+    "dimensions",
+    "partyLabel",
+    "party",
+    "sampleShell",
+    "sampleBody",
+    "sampleContent",
+    "sampleTitle",
+    "flipRect",
+    "sampleFooter",
+    "sampleFooterRect",
+    "fontAndPadding",
+    "error",
+    "partyArea",
+    "partyGuide",
+    "sampleTitleRect"
+  ],
+  "nodes": [
+    {
+      "id": "battle-example",
+      "label": "关卡背景",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "component": "battle-background",
+      "text": "1-3"
+    },
+    {
+      "id": "configuration-panel",
+      "label": "配置底板",
+      "kind": "panel",
+      "rect": [
+        20,
+        16,
+        1160,
+        305
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "title",
+      "label": "标题",
+      "kind": "text",
+      "rect": [
+        40,
+        23,
+        1100,
+        36
+      ],
+      "text": "学习框尺寸预览 · 与实际战斗相同比例",
+      "size": 27,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "height",
+      "label": "行数说明",
+      "kind": "text",
+      "rect": [
+        40,
+        67,
+        390,
+        30
+      ],
+      "text": {
+        "field": "height"
+      },
+      "size": 19,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "height-minus",
+      "label": "−",
+      "kind": "button",
+      "rect": [
+        430,
+        65,
+        42,
+        32
+      ],
+      "text": "−",
+      "action": "study-layout.rows",
+      "style": "hud",
+      "argument": -1
+    },
+    {
+      "id": "height-plus",
+      "label": "+",
+      "kind": "button",
+      "rect": [
+        480,
+        65,
+        42,
+        32
+      ],
+      "text": "+",
+      "action": "study-layout.rows",
+      "style": "hud",
+      "argument": 1
+    },
+    {
+      "id": "width",
+      "label": "每行容量",
+      "kind": "text",
+      "rect": [
+        570,
+        67,
+        430,
+        30
+      ],
+      "text": {
+        "field": "width"
+      },
+      "size": 19,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "width-minus",
+      "label": "−",
+      "kind": "button",
+      "rect": [
+        1010,
+        65,
+        42,
+        32
+      ],
+      "text": "−",
+      "action": "study-layout.columns",
+      "style": "hud",
+      "argument": -1
+    },
+    {
+      "id": "width-plus",
+      "label": "+",
+      "kind": "button",
+      "rect": [
+        1060,
+        65,
+        42,
+        32
+      ],
+      "text": "+",
+      "action": "study-layout.columns",
+      "style": "hud",
+      "argument": 1
+    },
+    {
+      "id": "dimensions",
+      "label": "屏幕像素与容量",
+      "kind": "text",
+      "rect": [
+        40,
+        107,
+        1090,
+        30
+      ],
+      "text": {
+        "field": "dimensions"
+      },
+      "size": 18,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "sample-label",
+      "label": "最长字段试排",
+      "kind": "text",
+      "rect": [
+        40,
+        144,
+        580,
+        28
+      ],
+      "text": "粘贴最长字段试排（留空显示行列参照）",
+      "size": 17,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "sample",
+      "label": "试排文字",
+      "kind": "input",
+      "rect": [
+        40,
+        176,
+        700,
+        76
+      ],
+      "text": "",
+      "multiline": true,
+      "maxLength": 240
+    },
+    {
+      "id": "party-size",
+      "label": "角色区人数",
+      "kind": "text",
+      "rect": [
+        765,
+        144,
+        350,
+        28
+      ],
+      "text": {
+        "field": "partyLabel"
+      },
+      "size": 18,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "party-1",
+      "label": "1",
+      "kind": "button",
+      "rect": [
+        765,
+        181,
+        60,
+        38
+      ],
+      "text": "1",
+      "action": "study-layout.party",
+      "style": "hud",
+      "argument": 1
+    },
+    {
+      "id": "party-2",
+      "label": "2",
+      "kind": "button",
+      "rect": [
+        835,
+        181,
+        60,
+        38
+      ],
+      "text": "2",
+      "action": "study-layout.party",
+      "style": "hud",
+      "argument": 2
+    },
+    {
+      "id": "party-3",
+      "label": "3",
+      "kind": "button",
+      "rect": [
+        905,
+        181,
+        60,
+        38
+      ],
+      "text": "3",
+      "action": "study-layout.party",
+      "style": "hud",
+      "argument": 3
+    },
+    {
+      "id": "party-4",
+      "label": "4",
+      "kind": "button",
+      "rect": [
+        975,
+        181,
+        60,
+        38
+      ],
+      "text": "4",
+      "action": "study-layout.party",
+      "style": "hud",
+      "argument": 4
+    },
+    {
+      "id": "party-5",
+      "label": "5",
+      "kind": "button",
+      "rect": [
+        1045,
+        181,
+        60,
+        38
+      ],
+      "text": "5",
+      "action": "study-layout.party",
+      "style": "hud",
+      "argument": 5
+    },
+    {
+      "id": "type-settings",
+      "label": "字号与间距",
+      "kind": "text",
+      "rect": [
+        40,
+        263,
+        260,
+        38
+      ],
+      "text": {
+        "field": "fontAndPadding"
+      },
+      "size": 16,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "font-size",
+      "label": "字号滑块",
+      "kind": "native",
+      "rect": [
+        300,
+        280,
+        140,
+        20
+      ],
+      "component": "study-layout-slider",
+      "text": "font"
+    },
+    {
+      "id": "padding",
+      "label": "内边距滑块",
+      "kind": "native",
+      "rect": [
+        470,
+        280,
+        140,
+        20
+      ],
+      "component": "study-layout-slider",
+      "text": "padding"
+    },
+    {
+      "id": "cancel",
+      "label": "取消 / 返回",
+      "kind": "button",
+      "rect": [
+        765,
+        260,
+        155,
+        40
+      ],
+      "text": "取消 / 返回",
+      "action": "study-layout.cancel",
+      "style": "hud"
+    },
+    {
+      "id": "save",
+      "label": "保存并应用",
+      "kind": "button",
+      "rect": [
+        938,
+        260,
+        190,
+        40
+      ],
+      "text": "保存并应用",
+      "action": "study-layout.save",
+      "style": "hud"
+    },
+    {
+      "id": "party-footprint",
+      "label": "角色区参照底色",
+      "kind": "fill",
+      "rect": {
+        "field": "partyArea"
+      },
+      "color": "#24406659"
+    },
+    {
+      "id": "party-guide",
+      "label": "角色区说明",
+      "kind": "text",
+      "rect": {
+        "field": "partyGuide"
+      },
+      "text": "角色区 · 以五人所需区域为参照",
+      "size": 18,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "party-preview",
+      "label": "角色位置预览",
+      "kind": "native",
+      "rect": {
+        "field": "partyArea"
+      },
+      "component": "study-layout-party",
+      "text": ""
+    },
+    {
+      "id": "card-shell",
+      "label": "学习卡底板",
+      "kind": "panel",
+      "rect": {
+        "field": "sampleShell"
+      },
+      "color": "ivory"
+    },
+    {
+      "id": "card-title",
+      "label": "学习卡标题",
+      "kind": "text",
+      "rect": {
+        "field": "sampleTitleRect"
+      },
+      "text": {
+        "field": "sampleTitle"
+      },
+      "size": 21,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "card-content-background",
+      "label": "字段底色",
+      "kind": "fill",
+      "rect": {
+        "field": "sampleBody"
+      },
+      "color": "#ebedf5"
+    },
+    {
+      "id": "card-content",
+      "label": "字段文字",
+      "kind": "native",
+      "rect": {
+        "field": "sampleContent"
+      },
+      "component": "study-layout-sample",
+      "text": ""
+    },
+    {
+      "id": "flip",
+      "label": "切换正面 / 反面",
+      "kind": "button",
+      "rect": {
+        "field": "flipRect"
+      },
+      "text": "切换正面 / 反面",
+      "action": "study-layout.flip",
+      "style": "hud"
+    },
+    {
+      "id": "card-footer",
+      "label": "行数与溢出提示",
+      "kind": "text",
+      "rect": {
+        "field": "sampleFooterRect"
+      },
+      "text": {
+        "field": "sampleFooter"
+      },
+      "size": 15,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "save-error",
+      "label": "保存失败原因",
+      "kind": "text",
+      "rect": [
+        40,
+        325,
+        1120,
+        35
+      ],
+      "text": {
+        "field": "error"
+      },
+      "size": 18,
+      "color": "rose",
+      "align": "center"
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel"
+  },
+  "tabOrder": [
+    "sample",
+    "height-minus",
+    "height-plus",
+    "width-minus",
+    "width-plus",
+    "save",
+    "cancel"
+  ]
+}

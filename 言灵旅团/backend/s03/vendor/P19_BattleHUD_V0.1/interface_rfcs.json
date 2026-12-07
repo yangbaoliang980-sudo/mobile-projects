@@ -1,0 +1,190 @@
+{
+  "format": "P19-INTERFACE-RFCS/0.1.0",
+  "task_id": "P19-S03-HUD-001",
+  "delivery_version": "P19-HUD/0.1.0-isolated",
+  "owner": "P19",
+  "status": "PREPARED_NOT_SUBMITTED",
+  "items": [
+    {
+      "rfc_id": "RFC-P19-001",
+      "rfc_version": "0.1.0-proposal",
+      "owners": [
+        "P13"
+      ],
+      "title": "Actual path and engine host binding",
+      "base_sources": [
+        {
+          "path": "upstream/P13/architecture/actual_path_mapping.json",
+          "size_bytes": 16790,
+          "sha256": "388113be16ac8cd4aa84e49cf2a563c2c12f738a528a0d81ba434f5ec61b1d6f"
+        }
+      ],
+      "requested_contract_decisions": [
+        "Map screens/widgets/tests to actual repo/base commit",
+        "Provide read-only snapshot+command host API and version"
+      ],
+      "compatibility_and_scope": "No formal source is overwritten. P19 prototype remains isolated.",
+      "status": "PREPARED_NOT_SUBMITTED",
+      "related_interfaces": [
+        "IC-08",
+        "IC-12",
+        "IC-21",
+        "IC-23"
+      ],
+      "owner_acceptance": null
+    },
+    {
+      "rfc_id": "RFC-P19-002",
+      "rfc_version": "0.1.0-proposal",
+      "owners": [
+        "P13",
+        "P15"
+      ],
+      "title": "Read-only card display and affordance projection",
+      "base_sources": [
+        {
+          "path": "upstream/P13/contracts/internal/internal_dto.schema.json",
+          "size_bytes": 93217,
+          "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac"
+        },
+        {
+          "path": "upstream/P15/deck_runtime/planner.py",
+          "size_bytes": 9275,
+          "sha256": "7024680cc00a0db9bd8a2c1a8df67d412c8fec9305b0ed17df4008f0e0409e9f"
+        },
+        {
+          "path": "upstream/P15/handoff/P15_API.md",
+          "size_bytes": 8358,
+          "sha256": "d1b514d82574597ec72a419745117f6403bcab260ee8222d7110ac4f4d6d6cb9"
+        }
+      ],
+      "requested_contract_decisions": [
+        "Owner provides exact display cost, enabled/reason and ordered allowed_target_sets",
+        "Bind to battle/revision/snapshot hash and content version",
+        "Keep candidate fee changes exclusively in P15 and commits exclusively in P14"
+      ],
+      "compatibility_and_scope": "Context proposal exists only outside closed shared DTO; no live rule reimplementation.",
+      "status": "PREPARED_NOT_SUBMITTED",
+      "related_interfaces": [
+        "IC-08",
+        "IC-12",
+        "IC-21",
+        "IC-23"
+      ],
+      "owner_acceptance": null
+    },
+    {
+      "rfc_id": "RFC-P19-003",
+      "rfc_version": "0.1.0-proposal",
+      "owners": [
+        "P13",
+        "P14",
+        "P16"
+      ],
+      "title": "Committed enemy intent projection",
+      "base_sources": [
+        {
+          "path": "upstream/P13/contracts/internal/internal_dto.schema.json",
+          "size_bytes": 93217,
+          "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac"
+        },
+        {
+          "path": "upstream/P16/enemy_intent_schema.json",
+          "size_bytes": 4072,
+          "sha256": "f94c7c28362bbe5a5e8b109a2f7bef369b39118358b73964e69b1161033fe5d7"
+        },
+        {
+          "path": "upstream/P16/P16_API.md",
+          "size_bytes": 10229,
+          "sha256": "daaccd6c4904dbc80b706d4e861e3b38ae50a6f294fc7b3aedbac60187d4062b"
+        }
+      ],
+      "requested_contract_decisions": [
+        "Expose owner-committed intent, cancellation/phase revision and target identity",
+        "Agree lifecycle when entry damage, death or Boss phase invalidates preview",
+        "Distinguish base amount from resolved actual HP loss"
+      ],
+      "compatibility_and_scope": "P19 currently shows labeled script/candidate intent only; authoritative intent acceptance BLOCKED.",
+      "status": "PREPARED_NOT_SUBMITTED",
+      "related_interfaces": [
+        "IC-08",
+        "IC-12",
+        "IC-21",
+        "IC-23"
+      ],
+      "owner_acceptance": null
+    },
+    {
+      "rfc_id": "RFC-P19-004",
+      "rfc_version": "0.1.0-proposal",
+      "owners": [
+        "P23",
+        "P29",
+        "P13"
+      ],
+      "title": "Presentation bridge and anchor acceptance",
+      "base_sources": [
+        {
+          "path": "upstream/V6/v6_roles.txt",
+          "size_bytes": 178461,
+          "sha256": "8f1bbafd1175e853a19e164789991942d78932bb43f1853dc8e16ba376997e5f"
+        },
+        {
+          "path": "upstream/P13/contracts/internal/internal_dto.schema.json",
+          "size_bytes": 93217,
+          "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac"
+        }
+      ],
+      "requested_contract_decisions": [
+        "Accept numeric rect anchors and frozen event envelope version",
+        "Keep P19 final numeric fields outside driver control",
+        "Provide epoch cancellation and nonblocking driver evidence"
+      ],
+      "compatibility_and_scope": "No received P23/P29 artifact base exists; base refs are V6/shared events, not invented owner acceptance.",
+      "status": "PREPARED_NOT_SUBMITTED",
+      "related_interfaces": [
+        "IC-08",
+        "IC-12",
+        "IC-21",
+        "IC-23"
+      ],
+      "owner_acceptance": null
+    },
+    {
+      "rfc_id": "RFC-P19-005",
+      "rfc_version": "0.1.0-proposal",
+      "owners": [
+        "P13",
+        "P14",
+        "P21"
+      ],
+      "title": "Unknown-command query and restart recovery",
+      "base_sources": [
+        {
+          "path": "upstream/P13/contracts/internal/internal_dto.schema.json",
+          "size_bytes": 93217,
+          "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac"
+        },
+        {
+          "path": "upstream/P14/battle_core/core.py",
+          "size_bytes": 14017,
+          "sha256": "224674206028f783afb0e91b6ec816b1755ec1edb02e2a297c1308ec35298e78"
+        }
+      ],
+      "requested_contract_decisions": [
+        "Specify query/retry same-ID semantics across process restarts",
+        "Define durable result retention and monotonic state continuity",
+        "Provide recovery evidence before enabling formal persisted pending input"
+      ],
+      "compatibility_and_scope": "Current pending command is page memory only; unknown status blocks new input.",
+      "status": "PREPARED_NOT_SUBMITTED",
+      "related_interfaces": [
+        "IC-08",
+        "IC-12",
+        "IC-21",
+        "IC-23"
+      ],
+      "owner_acceptance": null
+    }
+  ]
+}

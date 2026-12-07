@@ -1,0 +1,24 @@
+Android engine probe (synthetic fixture only; not the complete game).
+
+Anki Python source: version 26.09.3, upstream commit
+29bb700b951e3f0c0cb69b77c0180fc1fe33e6ba
+https://github.com/ankitects/anki/tree/29bb700b951e3f0c0cb69b77c0180fc1fe33e6ba
+AGPL-3.0-or-later and component licenses: see Anki-LICENSE.txt and upstream.
+Local source and modifications are in engine-probe/app/src/main/python.
+The only vendored Anki source edit is an explicit Android API identity check
+in anki/_backend.py. The JNI adapter is anki/_rsbridge.py.
+The desktop native Windows extension is excluded.
+
+Android Rust backend: io.github.david-allison:anki-backend-android:0.1.76-anki26.09.3
+Kotlin/protobuf API: io.github.david-allison:anki-backend-core:0.1.76-anki26.09.3
+https://github.com/ankidroid/Anki-Android-Backend
+GPL-3.0-or-later wrapper; upstream Anki and included component licenses apply.
+Pinned published API sources are retained in downloads/*-sources.jar.
+Rust and web dependency notices are provided by the AAR in assets/backend.
+
+Chaquopy 17.2.0: https://github.com/chaquo/chaquopy
+Python 3.13 runtime, dependencies pinned in app/build.gradle.
+
+Build locally with build_probe.ps1 after prepare_tools.py and prepare_gradle.py.
+This private local test artifact is not a public game distribution.
+Full game distribution licensing/asset review remains an unresolved release gate.

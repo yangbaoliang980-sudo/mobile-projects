@@ -1,0 +1,16 @@
+任务 P29-S03-ANIMATION-PLAYER-001，修订 P32-DEF-001、P32-DEF-002。
+开发 P29。下游 EXT-INTEGRATOR 与 P19 对接展示，P32 独立复测，P35 审查。此处记录为 P29 作者执行。
+
+原版本 P29-BATTLE-ANIMATION-PLAYER/0.1.0-isolated，本次修订 0.1.1-isolated。
+锁定的资源仓提交 0e3110bcbe45e38360c18bb27f05dbd39e6c7dd4。
+实测输入 evidence/P32_QA_Automation_V0.1.zip SHA-256 3af676707abf50630a436b0bd66dc7e3a6332640f77fe668d8a83ae43d5cb312。
+输入位于包内 P32_QA_Automation_V0.1/target_fixture/runtime/animation/battle_animation_player.py，SHA-256 b381d15bc21f069e9b6e8f6d4910656705789f76f7c64780a694df68867a7bc9。P29 原始岗位答复 answer.md 的 SHA-256 为 ed1608177ae718296f0f977060fae8b374c26106a5243455e9bcb3e31a1142d2。
+输出 battle_animation_player.py SHA-256 0b575dd4d8ba75cf5f213499a60e6f3addb65d19e1dc98003d1c9f938c548302。
+
+从交付根目录导入 from p29.battle_animation_player import BattleAnimationPlayer。初始化 recover_from_snapshot(snapshot, next_seq, epoch) 时提供 battle_id 和下一条表现事件序号。consume(event) 返回 QUEUED 后，通过 drain() 获取纯表现 Command 列表。set_mode 使用 normal、fast、reduced 或 none。输出保留 RESULT_LOG 中的权威事件事实。调用方负责校验 P19 envelope 与 P14 批次的来源、事件语义和可视坐标；P29 既不接触业务命令端口，也不维护战斗结算。
+
+连续调用 skip_epoch 时，保留已入队事实并只发一次 CANCEL_DECORATION。跳过后的同周期事件仍提供结果日志，新快照恢复后才重新播放装饰。原程序允许 True 通过整数测试，现在在字典、类型化事件和恢复入口拒绝布尔计数器。
+
+Python 3.12 下在本目录执行 python -B verify_player.py。该入口提取固定原包，在临时目录测试原件，随后只替换待测播放器，以相同用例复测。执行 python -B -m unittest -v test_lifecycle 可复核跳过后的事件与恢复边界。
+evidence/before-P29.log 原 14 项通过；evidence/before-P32.log 原 5 项通过、2 项失败，退出码 1。evidence/after-P29.log 和 evidence/after-P32.log 为修订版的 14 项与 7 项通过。evidence/after-lifecycle.log 为新增的 2 项边界用例通过。运行环境为 Windows / Python 3.12.15。
+这份模块回执仅覆盖事件消费与装饰命令输出；界面实际渲染、同局对照、独立签审由对应接收方分别记录。

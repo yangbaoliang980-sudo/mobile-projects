@@ -1,0 +1,11 @@
+{
+  "source_sha256": "2d47a90e641dc96dde650091015d51e16ad76c7d84388b2e8e7aaa3b4e2461af",
+  "browser": "156.0.4314.58",
+  "layer": "60_front_hair",
+  "modified_opacity": 0.55,
+  "render_dimensions": [
+    512,
+    768
+  ],
+  "changed_pixels": 5640
+}

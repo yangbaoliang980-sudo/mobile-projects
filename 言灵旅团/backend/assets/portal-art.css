@@ -1,0 +1,36 @@
+:root{--accent:#e4c486}body{background:#102a32}#screen{position:relative;isolation:isolate;min-height:510px}#screen .hero-figure{position:absolute;right:8%;bottom:0;height:90%;margin:0;z-index:-1}.hero-figure img{width:100%;height:100%;object-fit:contain}.hero-figure figcaption{position:absolute;bottom:5px;left:15%;background:#142c32dd;color:#e7cf96;padding:6px 18px;border:1px solid #8f896b;border-radius:20px;font-size:12px}.character-sheet>p,.character-sheet>button{max-width:58%}.roster .tile[data-art]{position:relative;overflow:hidden;min-height:230px;align-content:end;padding:14px 25px;background:#29464c}.roster .tile[data-art]:before{display:none}.roster-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}.roster .tile[data-art]{isolation:isolate;color:#fff;text-shadow:0 1px 4px #10252d}.roster .tile[data-art]:after{content:"";position:absolute;inset:65% 0 0;z-index:-1;background:linear-gradient(transparent,#132b32)}#screen[data-page=U01]{text-align:left;padding-top:90px}.title-hero{right:10%;height:100%!important;width:48%}#screen[data-page=U01] h1:after{font-size:60px}#screen[data-page=U01] p{max-width:45%}.intro-roster .hero-figure{opacity:.6}
+body{background:linear-gradient(90deg,#0d252ce8,#163039b0),url('/assets/scenes/camp.png') center/cover fixed;font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+#screen{background:linear-gradient(110deg,#102b32eb,#183b40c9);border:1px solid #cfb57c70;box-shadow:0 20px 70px #07181f55}
+#screen[data-page=U01]{background:linear-gradient(90deg,#142d38df,#183b4040),url('/assets/scenes/camp.png') center/cover;text-align:left}
+#screen[data-page=U01] h1{font-size:0}
+#screen[data-page=U01] h1:after{font-size:clamp(36px,5vw,64px)}
+#screen .roster .tile[data-art]{width:220px;min-height:240px;align-content:end;padding-bottom:20px;border-radius:70px 70px 8px 8px;overflow:hidden;transition:border-color .18s,transform .18s}
+#screen .roster .tile[data-art]:hover{transform:translateY(-4px)}
+.roster-art{object-position:top}
+#screen[data-page=U05]{background:linear-gradient(90deg,#143139b0,#142d3855),url('/assets/scenes/camp.png') center/cover}
+.map-road{width:100%;height:52px;color:#e2be79}
+#screen[data-page=U05] .tile{min-height:140px;background:#102b32e8;min-width:250px}
+#screen[data-page=U05] .row{justify-content:space-around;margin:10px 0 24px}
+#screen[data-page=U05] .tile[data-locked=true]{filter:grayscale(.8);border-style:dashed}
+.stage-art{float:right;width:33%;max-height:310px;object-fit:contain;pointer-events:none}
+#screen[data-page=U10],#screen[data-page=U12]{border-top:3px solid #e2be79;background:radial-gradient(ellipse at top right,#9a813450,transparent 70%),#142e36ed}
+#screen[data-page=U11]{border-top:3px solid #b98197;background:radial-gradient(ellipse at top right,#73354f50,transparent 70%),#142e36ed}
+#screen[data-page=U15] button,#screen[data-page=U17] button{border-left:3px solid #96bca9}
+button{min-height:38px;border-color:#a8b5a280;transition:background .15s,border-color .15s}
+button:hover:not(:disabled){background-color:#49675e;border-color:#e2be79}
+button:active:not(:disabled){transform:translateY(1px)}
+button:disabled{opacity:.5;filter:saturate(.2)}
+button:focus-visible{outline:3px solid #f4d18a;outline-offset:3px}
+button.primary:hover{color:#fff7dc}
+nav{background:#102b32ee;border-color:#c1ab7766}header{background:#102b3288}
+dialog{border-radius:12px;box-shadow:0 20px 100px #030b11}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+body[data-motion=none] *,body[data-motion=reduced] *{transition:none!important;animation:none!important}
+@media(min-width:1600px){#screen{min-height:650px}.hero-figure{height:96%}#screen .roster .tile[data-art]{min-height:330px;width:260px}}
+.map-enemy{display:block;margin:auto;width:90px;height:85px;object-fit:contain}
+.intro-roster{position:absolute;right:3%;top:20%;width:50%;height:75%;display:flex}
+.intro-roster .hero-figure{position:relative;right:auto;width:33%;height:100%;margin:0}
+.intro-roster figcaption{display:none}
+#screen[data-page=U02]>p{max-width:48%}
+.stage-art{position:absolute;right:5%;top:25%;height:60%;z-index:-1}
+#screen .intro-roster .hero-figure{position:relative;right:auto;bottom:auto;width:33.33%;height:100%;margin:0;opacity:1;z-index:0}

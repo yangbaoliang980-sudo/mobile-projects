@@ -1,0 +1,20 @@
+field_path	data_type	presence	semantic	owner_and_gate
+character_id	string	REQUIRED	unique P04 local mock identifier	P04 candidate; P22 registry BLOCKED
+display_name	string	REQUIRED	original placeholder name (not approved art)	P04
+official_name_approved	bool	REQUIRED	false for all samples	P01 pending
+role_code	enum ATTACK/DEFENSE/HEAL	REQUIRED	three observable prototype archetypes	P04
+position_hint	string	REQUIRED	advisory display only, not a combat row restriction	P04/P13 pending
+max_level_fixture	integer	REQUIRED	5 for isolated tests only	P05 pending
+base_stats	map[str,int]	REQUIRED	positive hp, integer stats	P04 fixture
+per_level_growth	map[str,int]	REQUIRED	same key set, no floats	P04 fixture
+derived_stat_formula	string	REQUIRED	level 1 -> base; linear integer	P04 fixture; P13 adaptation pending
+skill.local_skill_id	string	REQUIRED	unique local skill record	P22 pending
+skill.p03_fixture_skill_id	string	REQUIRED	must equal P03 catalog for mapped mock slot	P03 input; P22 pending
+skill.skill_rank_initial	integer	REQUIRED	initial 1	P04 fixture
+skill.skill_rank_max_fixture	integer	REQUIRED	maximum 3 fixture	P05 pending
+p03_fixture_compatibility.p03_slot_character_id	string	REQUIRED	one-to-one bridge to A/B/C; D unmapped	P03/P22 pending
+p03_fixture_compatibility.signature_card_id	string	REQUIRED	must match P03 signature card	P03 input
+art.asset_id	nullable string	OPTIONAL	null indicates not delivered; no fake placeholder	P26 owner
+unapproved_extensions.*	bool	REQUIRED	all false, pending DEC-009	P01/USER pending
+runtime_ownership	external to catalog	EXCLUDED	do not store player-owned state inside static catalog	P17/P21
+runtime_wallet_balance	external to catalog	EXCLUDED	no character catalog currency updates	P17/P21

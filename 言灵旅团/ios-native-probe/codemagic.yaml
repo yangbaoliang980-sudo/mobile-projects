@@ -1,0 +1,12 @@
+workflows:
+  anki-native-dependency-probe:
+    name: Anki native dependency probe - no private game data
+    instance_type: mac_mini_m2
+    max_build_duration: 90
+    environment:
+      xcode: latest
+    scripts:
+      - name: Run source-only native dependency experiment
+        script: bash probe-macos.sh
+    artifacts:
+      - reports/**

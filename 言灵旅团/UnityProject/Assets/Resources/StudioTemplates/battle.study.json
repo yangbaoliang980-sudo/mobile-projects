@@ -1,0 +1,531 @@
+{
+  "id": "battle.study",
+  "title": "战斗 · 学习卡",
+  "fields": [
+    "shell",
+    "actorRect",
+    "headRect",
+    "bodyRect",
+    "contentRect",
+    "leftRect",
+    "rightRect",
+    "flipRect",
+    "expandRect",
+    "hintRect",
+    "shortRect",
+    "recoverRect",
+    "cardTitle",
+    "hint",
+    "pageLabel",
+    "faceLabel",
+    "previousPage",
+    "nextPage",
+    "open",
+    "long",
+    "actor",
+    "canFlip",
+    "canRate",
+    "shortAction",
+    "canRecover",
+    "stalled",
+    "sentry",
+    "canUndo",
+    "showSkip",
+    "canSwipe",
+    "recoverLabel"
+  ],
+  "actions": [
+    "study.flip",
+    "study.open",
+    "study.close",
+    "study.previous",
+    "study.next",
+    "study.good",
+    "study.forget",
+    "study.undo",
+    "study.short",
+    "study.recover",
+    "study.refresh",
+    "study.settings",
+    "study.skip"
+  ],
+  "nodes": [
+    {
+      "id": "shell",
+      "kind": "native",
+      "label": "学习卡底板",
+      "rect": {
+        "field": "shell"
+      },
+      "component": "study-shell"
+    },
+    {
+      "id": "actor",
+      "kind": "native",
+      "label": "行动者头像",
+      "rect": {
+        "field": "actorRect"
+      },
+      "component": "study-actor",
+      "visible": {
+        "field": "actor"
+      }
+    },
+    {
+      "id": "title",
+      "kind": "text",
+      "label": "角色与学习进度",
+      "rect": {
+        "field": "headRect"
+      },
+      "text": {
+        "field": "cardTitle"
+      },
+      "size": 19,
+      "align": "left"
+    },
+    {
+      "id": "card-body",
+      "kind": "fill",
+      "label": "词卡内容底板",
+      "rect": {
+        "field": "bodyRect"
+      },
+      "color": "studyBody"
+    },
+    {
+      "id": "card-face",
+      "kind": "native",
+      "label": "当前词卡正文",
+      "rect": {
+        "field": "contentRect"
+      },
+      "component": "study-face"
+    },
+    {
+      "id": "card-tap",
+      "kind": "gesture",
+      "label": "词卡点击和上下滑动",
+      "rect": {
+        "field": "bodyRect"
+      },
+      "text": "点击题面翻面",
+      "visible": {
+        "field": "canSwipe"
+      },
+      "gestures": {
+        "tap": "study.flip",
+        "up": "study.good",
+        "down": "study.forget"
+      }
+    },
+    {
+      "id": "flip",
+      "kind": "button",
+      "label": "翻面 · 空格或点击题面",
+      "rect": {
+        "field": "flipRect"
+      },
+      "text": "翻面 · 空格或点击题面",
+      "action": "study.flip",
+      "style": "hud",
+      "visible": {
+        "field": "canFlip"
+      }
+    },
+    {
+      "id": "forget",
+      "kind": "button",
+      "label": "忘记",
+      "rect": {
+        "field": "leftRect"
+      },
+      "text": "忘记",
+      "action": "study.forget",
+      "style": "rating-forget",
+      "visible": {
+        "field": "canRate"
+      }
+    },
+    {
+      "id": "good",
+      "kind": "button",
+      "label": "良好",
+      "rect": {
+        "field": "rightRect"
+      },
+      "text": "良好",
+      "action": "study.good",
+      "style": "rating-good",
+      "visible": {
+        "field": "canRate"
+      }
+    },
+    {
+      "id": "short",
+      "kind": "button",
+      "label": "短行动 · 1 张",
+      "rect": {
+        "field": "shortRect"
+      },
+      "text": "短行动 · 1 张",
+      "action": "study.short",
+      "style": "hud",
+      "visible": {
+        "field": "shortAction"
+      }
+    },
+    {
+      "id": "sentry",
+      "kind": "button",
+      "label": "继续友方第 3 次行动",
+      "rect": {
+        "field": "flipRect"
+      },
+      "text": "继续友方第 3 次行动",
+      "action": "study.recover",
+      "style": "hud",
+      "visible": {
+        "field": "sentry"
+      }
+    },
+    {
+      "id": "refresh",
+      "kind": "button",
+      "label": "检查新到期词卡",
+      "rect": {
+        "field": "leftRect"
+      },
+      "text": "检查新到期词卡",
+      "action": "study.refresh",
+      "style": "hud",
+      "visible": {
+        "field": "stalled"
+      }
+    },
+    {
+      "id": "settings",
+      "kind": "button",
+      "label": "保存并去词卡设置",
+      "rect": {
+        "field": "rightRect"
+      },
+      "text": "保存并去词卡设置",
+      "action": "study.settings",
+      "style": "hud",
+      "visible": {
+        "field": "stalled"
+      }
+    },
+    {
+      "id": "hint",
+      "kind": "text",
+      "label": "学习提示",
+      "rect": {
+        "field": "hintRect"
+      },
+      "text": {
+        "field": "hint"
+      },
+      "size": 14
+    },
+    {
+      "id": "undo",
+      "kind": "button",
+      "label": "撤回",
+      "rect": [
+        20,
+        530,
+        210,
+        34
+      ],
+      "text": "撤回",
+      "action": "study.undo",
+      "style": "hud",
+      "visible": {
+        "field": "canUndo"
+      }
+    },
+    {
+      "id": "recover",
+      "kind": "button",
+      "label": "核对战况 · 继续行动",
+      "rect": {
+        "field": "recoverRect"
+      },
+      "text": {
+        "field": "recoverLabel"
+      },
+      "action": "study.recover",
+      "style": "hud",
+      "visible": {
+        "field": "canRecover"
+      }
+    },
+    {
+      "id": "skip",
+      "kind": "button",
+      "label": "跳过演出",
+      "rect": [
+        230,
+        530,
+        140,
+        34
+      ],
+      "text": "跳过演出",
+      "action": "study.skip",
+      "style": "hud",
+      "visible": {
+        "field": "showSkip"
+      }
+    },
+    {
+      "id": "expand",
+      "kind": "button",
+      "label": "展开词卡",
+      "rect": {
+        "field": "expandRect"
+      },
+      "text": "展开词卡",
+      "action": "study.open",
+      "style": "hud",
+      "visible": {
+        "field": "long"
+      }
+    },
+    {
+      "id": "shade",
+      "kind": "fill",
+      "label": "阅读遮罩",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "studyShade",
+      "visible": false
+    },
+    {
+      "id": "reader-plate",
+      "kind": "native",
+      "label": "展开阅读底板",
+      "rect": [
+        190,
+        110,
+        820,
+        580
+      ],
+      "component": "study-plate",
+      "visible": false
+    },
+    {
+      "id": "reader-title",
+      "kind": "text",
+      "label": "词卡面",
+      "rect": [
+        218,
+        128,
+        498,
+        44
+      ],
+      "text": {
+        "field": "faceLabel"
+      },
+      "size": 24,
+      "align": "left",
+      "visible": false
+    },
+    {
+      "id": "collapse",
+      "kind": "button",
+      "label": "返回词卡",
+      "rect": [
+        762,
+        128,
+        220,
+        44
+      ],
+      "text": "返回词卡",
+      "action": "study.close",
+      "style": "hud",
+      "visible": false
+    },
+    {
+      "id": "reader-body",
+      "kind": "native",
+      "label": "分页正文",
+      "rect": [
+        217,
+        191,
+        766,
+        414
+      ],
+      "component": "study-page",
+      "visible": false
+    },
+    {
+      "id": "previous",
+      "kind": "button",
+      "label": "上一页",
+      "rect": [
+        240,
+        617,
+        175,
+        45
+      ],
+      "text": "上一页",
+      "action": "study.previous",
+      "style": "hud",
+      "visible": false
+    },
+    {
+      "id": "page-number",
+      "kind": "text",
+      "label": "页码",
+      "rect": [
+        460,
+        617,
+        280,
+        45
+      ],
+      "text": {
+        "field": "pageLabel"
+      },
+      "size": 19,
+      "visible": false
+    },
+    {
+      "id": "next",
+      "kind": "button",
+      "label": "下一页",
+      "rect": [
+        785,
+        617,
+        175,
+        45
+      ],
+      "text": "下一页",
+      "action": "study.next",
+      "style": "hud",
+      "visible": false
+    }
+  ],
+  "states": [
+    {
+      "id": "collapsed",
+      "label": "收起",
+      "priority": 10,
+      "when": {
+        "field": "open",
+        "eq": false
+      },
+      "patch": {}
+    },
+    {
+      "id": "expanded",
+      "label": "展开",
+      "priority": 20,
+      "when": {
+        "field": "open",
+        "eq": true
+      },
+      "patch": {
+        "shell": {
+          "visible": false
+        },
+        "actor": {
+          "visible": false
+        },
+        "title": {
+          "visible": false
+        },
+        "card-body": {
+          "visible": false
+        },
+        "card-face": {
+          "visible": false
+        },
+        "card-tap": {
+          "visible": false
+        },
+        "flip": {
+          "visible": false
+        },
+        "forget": {
+          "visible": false
+        },
+        "good": {
+          "visible": false
+        },
+        "short": {
+          "visible": false
+        },
+        "sentry": {
+          "visible": false
+        },
+        "refresh": {
+          "visible": false
+        },
+        "settings": {
+          "visible": false
+        },
+        "hint": {
+          "visible": false
+        },
+        "undo": {
+          "visible": false
+        },
+        "recover": {
+          "visible": false
+        },
+        "skip": {
+          "visible": false
+        },
+        "expand": {
+          "visible": false
+        },
+        "shade": {
+          "visible": true
+        },
+        "reader-plate": {
+          "visible": true
+        },
+        "reader-title": {
+          "visible": true
+        },
+        "collapse": {
+          "visible": true
+        },
+        "reader-body": {
+          "visible": true
+        },
+        "page-number": {
+          "visible": true
+        },
+        "previous": {
+          "visible": true,
+          "enabled": {
+            "field": "previousPage"
+          }
+        },
+        "next": {
+          "visible": true,
+          "enabled": {
+            "field": "nextPage"
+          }
+        }
+      }
+    }
+  ],
+  "widths": {
+    "narrow": {},
+    "wide": {}
+  },
+  "combinations": {},
+  "keys": {
+    "Escape": "collapse",
+    "LeftArrow": "previous",
+    "RightArrow": "next"
+  }
+}

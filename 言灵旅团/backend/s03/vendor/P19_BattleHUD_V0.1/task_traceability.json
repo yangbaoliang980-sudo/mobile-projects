@@ -1,0 +1,233 @@
+{
+  "format": "P19-TASK-TRACEABILITY/0.1.0",
+  "task_id": "P19-S03-HUD-001",
+  "delivery_version": "P19-HUD/0.1.0-isolated",
+  "owner": "P19",
+  "baseline": {
+    "path": "upstream/P01/requirements_traceability.tsv",
+    "size_bytes": 17235,
+    "sha256": "912173b7e7469d7c124714d7908f5d82313cb950954ca7bb4c1883d4d4ae168c"
+  },
+  "role_basis": {
+    "path": "upstream/V6/v6_roles.txt",
+    "size_bytes": 178461,
+    "sha256": "8f1bbafd1175e853a19e164789991942d78932bb43f1853dc8e16ba376997e5f"
+  },
+  "stage": "S03 minimum HUD; S08 formal UI integration BLOCKED",
+  "interfaces": [
+    "IC-08",
+    "IC-12",
+    "IC-21",
+    "IC-23"
+  ],
+  "requirements": [
+    {
+      "requirement_id": "REQ-003",
+      "original_requirement": "各启动岗位交付实体程序、素材、数据和测试证据而非纯方案。",
+      "original_owner": "P01",
+      "P19_scope_status": "P19_IMPLEMENTED_AUTHOR_TESTED",
+      "P19_evidence_scope": "Actual source/test files and byte receipts; independent gate NOT_RUN.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-005",
+      "original_requirement": "战斗采用三人编队，角色独立定位、属性、技能与卡牌关联。",
+      "original_owner": "P04",
+      "P19_scope_status": "P19_VIEW_IMPLEMENTED",
+      "P19_evidence_scope": "Three slots display owner data, no P17 growth/team-rule implementation.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-006",
+      "original_requirement": "战斗为回合制出牌，至少涵盖攻击、防御、治疗、增益类型。",
+      "original_owner": "P02",
+      "P19_scope_status": "P19_COMMAND_VIEW_IMPLEMENTED",
+      "P19_evidence_scope": "Displays owner cards and sends PLAY_CARD/END_TURN only.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-007",
+      "original_requirement": "怪物/BOSS以卡面出现，不采用传统横版跑动战斗。",
+      "original_owner": "P23",
+      "P19_scope_status": "P19_CONTAINER_IMPLEMENTED_ART_BLOCKED",
+      "P19_evidence_scope": "Enemy card containers and snapshot HP; no formal artwork.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-008",
+      "original_requirement": "出牌撞击伴随受击震动、闪白、伤害数字及血条变化。",
+      "original_owner": "P29",
+      "P19_scope_status": "P19_STATIC_BINDING_IMPLEMENTED_P29_BLOCKED",
+      "P19_evidence_scope": "Actual damage text/final HP and bridge complete; real motion/hit controller NOT_RUN.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-009",
+      "original_requirement": "敌方需要行动意图、技能与Boss阶段机制。",
+      "original_owner": "P06",
+      "P19_scope_status": "CANDIDATE_DISPLAY_ONLY_PRODUCTION_BLOCKED",
+      "P19_evidence_scope": "P16 preview consumption tested; committed intent/continuous AI not integrated.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-013",
+      "original_requirement": "优先玩法/角色画面；不投入3D场景、全骨骼、PvP与开放世界。",
+      "original_owner": "P01",
+      "P19_scope_status": "SCOPE_RESPECTED",
+      "P19_evidence_scope": "No 3D/PvP/skeletal/open world module authored.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-016",
+      "original_requirement": "Mock可用于隔离研发，但不得当作真实联动。",
+      "original_owner": "P13",
+      "P19_scope_status": "ISOLATION_EXPLICIT",
+      "P19_evidence_scope": "Versioned fixture sidecar and original owner code; no production claim.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-023",
+      "original_requirement": "S03需可独立测试的卡牌战斗竖切。",
+      "original_owner": "P19",
+      "P19_scope_status": "P19_COMPONENT_TESTED_FULL_VERTICAL_SLICE_BLOCKED",
+      "P19_evidence_scope": "Browser component with test host runs; official S03 multi-role integration absent.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-024",
+      "original_requirement": "禁动画不改变结算。",
+      "original_owner": "P29",
+      "P19_scope_status": "P19_IMPLEMENTED_AUTHOR_TESTED",
+      "P19_evidence_scope": "Skipping/losing presentation never computes or changes battle results.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-029",
+      "original_requirement": "外部整合人员未来由用户指定；不得由43岗代替。",
+      "original_owner": "P01",
+      "P19_scope_status": "EXT_INTEGRATION_NOT_PERFORMED",
+      "P19_evidence_scope": "No final source merge or deployment.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-030",
+      "original_requirement": "测试PASS须真运行；未运行NOT_RUN，关键证据缺失BLOCKED。",
+      "original_owner": "P35",
+      "P19_scope_status": "STATUS_DISCLOSED",
+      "P19_evidence_scope": "PASS only actual author runs; BLOCKED/NOT_RUN retained.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-032",
+      "original_requirement": "每个岗位完整提供源码或可编辑素材、接口、集成说明供下游接收。",
+      "original_owner": "P01",
+      "P19_scope_status": "P19_HANDOFF_PREPARED",
+      "P19_evidence_scope": "Source hashes/versions, files, docs and pending downstream receipts.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-035",
+      "original_requirement": "UI需要源码/设计资产并记录与真实游戏数据的绑定。",
+      "original_owner": "P19",
+      "P19_scope_status": "P19_UI_SOURCE_DELIVERED",
+      "P19_evidence_scope": "Executable UI plus state binding mapping.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-036",
+      "original_requirement": "程序岗位源码和测试优先于伪代码。",
+      "original_owner": "P14",
+      "P19_scope_status": "P19_SOURCE_AND_TESTS_DELIVERED",
+      "P19_evidence_scope": "Actual JS/Python code and executable tests.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    },
+    {
+      "requirement_id": "REQ-038",
+      "original_requirement": "S00-S03优先可独立测试模块，不把未集成算整游戏。",
+      "original_owner": "P35",
+      "P19_scope_status": "NO_FULL_GAME_COMPLETION_CLAIM",
+      "P19_evidence_scope": "Independent gates, Anki, real engine/full-game E2E NOT_RUN.",
+      "evidence": [
+        "battle_hud_state_binding.json",
+        "verification_status.json",
+        "evidence/runs/author_all_final/",
+        "evidence/browser_final/"
+      ]
+    }
+  ]
+}

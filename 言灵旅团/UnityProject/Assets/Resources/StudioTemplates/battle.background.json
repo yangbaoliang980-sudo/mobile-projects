@@ -1,0 +1,30 @@
+{
+  "id": "battle.background",
+  "title": "战斗 · 关卡背景",
+  "presentation": "page",
+  "actions": [],
+  "fields": [
+    "stage"
+  ],
+  "nodes": [
+    {
+      "id": "background",
+      "label": "当前关卡背景",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "component": "battle-background",
+      "text": {
+        "field": "stage"
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

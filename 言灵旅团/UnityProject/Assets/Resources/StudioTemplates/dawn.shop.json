@@ -1,0 +1,445 @@
+{
+  "id": "dawn.shop",
+  "title": "黎明界 · 遗迹商店",
+  "breakpoint": 1000,
+  "fields": [
+    "money",
+    "heading",
+    "stock",
+    "stockState",
+    "refreshLabel",
+    "refreshCount",
+    "title",
+    "area",
+    "canReturn"
+  ],
+  "itemFields": [
+    "id",
+    "name",
+    "description",
+    "icon",
+    "price",
+    "buyLabel",
+    "sold",
+    "canInspect",
+    "state"
+  ],
+  "actions": [
+    "shop.inspect",
+    "shop.map",
+    "shop.members",
+    "shop.relics",
+    "shop.refresh",
+    "shop.leave",
+    "shop.back",
+    "shop.overview",
+    "shop.return",
+    "shop.info"
+  ],
+  "nodes": [
+    {
+      "id": "nav-back",
+      "kind": "button",
+      "label": "返回",
+      "rect": [
+        18,
+        18,
+        110,
+        48
+      ],
+      "text": "返回",
+      "action": "shop.back"
+    },
+    {
+      "id": "nav-title",
+      "kind": "text",
+      "label": "远征标题",
+      "rect": [
+        138,
+        16,
+        270,
+        50
+      ],
+      "text": {
+        "field": "title"
+      },
+      "size": 24,
+      "align": "left",
+      "color": "white"
+    },
+    {
+      "id": "nav-overview",
+      "kind": "button",
+      "label": "总览",
+      "rect": [
+        416,
+        18,
+        84,
+        48
+      ],
+      "text": "总览",
+      "action": "shop.overview",
+      "visible": {
+        "field": "canReturn"
+      }
+    },
+    {
+      "id": "nav-return",
+      "kind": "button",
+      "label": "归还",
+      "rect": [
+        508,
+        18,
+        84,
+        48
+      ],
+      "text": "归还",
+      "action": "shop.return",
+      "visible": {
+        "field": "canReturn"
+      }
+    },
+    {
+      "id": "nav-resource",
+      "kind": "text",
+      "label": "区域与资源",
+      "rect": [
+        600,
+        20,
+        430,
+        44
+      ],
+      "text": {
+        "field": "area"
+      },
+      "size": 19,
+      "align": "right",
+      "color": "mazeLight"
+    },
+    {
+      "id": "nav-info",
+      "kind": "button",
+      "label": "说明",
+      "rect": [
+        1042,
+        18,
+        140,
+        48
+      ],
+      "text": "说明",
+      "action": "shop.info"
+    },
+    {
+      "id": "window",
+      "kind": "native",
+      "label": "商店外框",
+      "rect": [
+        40,
+        100,
+        1120,
+        590
+      ],
+      "component": "dawn-window",
+      "text": "遗迹商店"
+    },
+    {
+      "id": "money",
+      "kind": "text",
+      "label": "金币与提示",
+      "rect": [
+        65,
+        160,
+        1070,
+        38
+      ],
+      "text": {
+        "field": "heading"
+      },
+      "size": 22,
+      "align": "left"
+    },
+    {
+      "id": "stock",
+      "kind": "list",
+      "label": "商品货架",
+      "rect": [
+        70,
+        211,
+        1060,
+        440
+      ],
+      "items": {
+        "field": "stock"
+      },
+      "columns": 3,
+      "cell": [
+        342,
+        199
+      ],
+      "gap": [
+        14,
+        17
+      ],
+      "children": [
+        {
+          "id": "item-plate",
+          "kind": "panel",
+          "label": "商品底板",
+          "rect": [
+            0,
+            0,
+            342,
+            199
+          ],
+          "color": "white",
+          "fitCell": true
+        },
+        {
+          "id": "item-icon",
+          "kind": "native",
+          "label": "遗物图标",
+          "rect": [
+            12,
+            16,
+            107,
+            107
+          ],
+          "component": "dawn-relic",
+          "text": {
+            "field": "icon"
+          }
+        },
+        {
+          "id": "item-name",
+          "kind": "text",
+          "label": "商品名称",
+          "rect": [
+            130,
+            12,
+            198,
+            38
+          ],
+          "text": {
+            "field": "name"
+          },
+          "size": 21,
+          "align": "left"
+        },
+        {
+          "id": "item-description",
+          "kind": "text",
+          "label": "商品说明",
+          "rect": [
+            130,
+            55,
+            198,
+            76
+          ],
+          "text": {
+            "field": "description"
+          },
+          "size": 17,
+          "align": "top-left"
+        },
+        {
+          "id": "item-buy",
+          "kind": "button",
+          "label": "查看商品",
+          "rect": [
+            16,
+            137,
+            310,
+            46
+          ],
+          "text": {
+            "field": "buyLabel"
+          },
+          "action": "shop.inspect",
+          "enabled": {
+            "field": "canInspect"
+          }
+        }
+      ],
+      "itemStates": [
+        {
+          "id": "sold-out",
+          "label": "售罄",
+          "when": {
+            "field": "sold",
+            "eq": true
+          },
+          "patch": {
+            "item-plate": {
+              "color": "sold"
+            },
+            "item-buy": {
+              "text": "SOLD OUT",
+              "enabled": false
+            }
+          }
+        }
+      ],
+      "itemOverrides": {}
+    },
+    {
+      "id": "dock-map",
+      "kind": "button",
+      "label": "地图",
+      "rect": [
+        40,
+        710,
+        100,
+        58
+      ],
+      "text": "地图",
+      "action": "shop.map"
+    },
+    {
+      "id": "dock-members",
+      "kind": "button",
+      "label": "角色",
+      "rect": [
+        150,
+        710,
+        100,
+        58
+      ],
+      "text": "角色",
+      "action": "shop.members"
+    },
+    {
+      "id": "dock-relics",
+      "kind": "button",
+      "label": "遗物",
+      "rect": [
+        260,
+        710,
+        100,
+        58
+      ],
+      "text": "遗物",
+      "action": "shop.relics"
+    },
+    {
+      "id": "stock-refresh",
+      "kind": "button",
+      "label": "刷新货架",
+      "rect": [
+        380,
+        710,
+        260,
+        58
+      ],
+      "text": {
+        "field": "refreshLabel"
+      },
+      "action": "shop.refresh"
+    },
+    {
+      "id": "refresh-count",
+      "kind": "text",
+      "label": "刷新次数",
+      "rect": [
+        650,
+        714,
+        180,
+        48
+      ],
+      "text": {
+        "field": "refreshCount"
+      },
+      "size": 18,
+      "color": "mazeLight"
+    },
+    {
+      "id": "leave",
+      "kind": "button",
+      "label": "离开商店",
+      "rect": [
+        835,
+        710,
+        300,
+        58
+      ],
+      "text": "离开商店",
+      "action": "shop.leave",
+      "primary": true
+    }
+  ],
+  "states": [
+    {
+      "id": "available",
+      "label": "全部可购买",
+      "priority": 10,
+      "when": {
+        "field": "stockState",
+        "eq": "available"
+      },
+      "patch": {}
+    },
+    {
+      "id": "partial",
+      "label": "部分售罄",
+      "priority": 20,
+      "when": {
+        "field": "stockState",
+        "eq": "partial"
+      },
+      "patch": {}
+    },
+    {
+      "id": "sold-out",
+      "label": "全部售罄",
+      "priority": 30,
+      "when": {
+        "field": "stockState",
+        "eq": "sold-out"
+      },
+      "patch": {}
+    }
+  ],
+  "widths": {
+    "narrow": {
+      "stock": {
+        "columns": 2,
+        "cell": [
+          510,
+          143
+        ],
+        "gap": [
+          18,
+          10
+        ]
+      },
+      "item-name": {
+        "rect": [
+          132,
+          8,
+          355,
+          33
+        ]
+      },
+      "item-description": {
+        "rect": [
+          132,
+          45,
+          355,
+          48
+        ]
+      },
+      "item-buy": {
+        "rect": [
+          132,
+          98,
+          355,
+          35
+        ]
+      }
+    },
+    "wide": {}
+  },
+  "combinations": {},
+  "keys": {
+    "Escape": "nav-back"
+  }
+}

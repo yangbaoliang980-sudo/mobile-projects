@@ -1,0 +1,110 @@
+{
+  "id": "dawn.guide",
+  "title": "黎明界 · 路线引导",
+  "presentation": "popup",
+  "fields": [
+    "guide",
+    "hasSteps"
+  ],
+  "actions": [
+    "guide.close",
+    "guide.next",
+    "guide.skip"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "背景遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "shade"
+    },
+    {
+      "id": "window",
+      "label": "路线引导",
+      "kind": "native",
+      "rect": [
+        260,
+        180,
+        680,
+        430
+      ],
+      "component": "dawn-window",
+      "text": "路线引导"
+    },
+    {
+      "id": "guide",
+      "label": "当前引导内容",
+      "kind": "text",
+      "rect": [
+        300,
+        260,
+        600,
+        210
+      ],
+      "text": {
+        "field": "guide"
+      },
+      "size": 24
+    },
+    {
+      "id": "close",
+      "label": "关闭",
+      "kind": "button",
+      "rect": [
+        290,
+        520,
+        185,
+        57
+      ],
+      "text": "关闭",
+      "action": "guide.close"
+    },
+    {
+      "id": "continue",
+      "label": "下一步",
+      "kind": "button",
+      "rect": [
+        505,
+        520,
+        185,
+        57
+      ],
+      "text": "下一步",
+      "action": "guide.next",
+      "primary": true,
+      "visible": {
+        "field": "hasSteps"
+      }
+    },
+    {
+      "id": "skip",
+      "label": "结束引导",
+      "kind": "button",
+      "rect": [
+        715,
+        520,
+        185,
+        57
+      ],
+      "text": "结束引导",
+      "action": "guide.skip",
+      "visible": {
+        "field": "hasSteps"
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "close",
+    "Return": "continue",
+    "KeypadEnter": "continue"
+  }
+}

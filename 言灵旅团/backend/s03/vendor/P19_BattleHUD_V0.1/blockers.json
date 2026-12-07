@@ -1,0 +1,279 @@
+{
+  "format": "P19-BLOCKERS/0.1.0",
+  "task_id": "P19-S03-HUD-001",
+  "delivery_version": "P19-HUD/0.1.0-isolated",
+  "owner": "P19",
+  "overall": "PRODUCTION_INTEGRATION_BLOCKED",
+  "items": [
+    {
+      "id": "BLK-P19-001",
+      "status": "BLOCKED",
+      "responsible_owners": [
+        "P13"
+      ],
+      "gate": "PRODUCTION_PATH_MAPPING",
+      "missing_artifacts": [
+        "actual repository",
+        "fixed base commit",
+        "three actual P19 paths",
+        "write whitelist"
+      ],
+      "observed_evidence": [
+        {
+          "path": "upstream/P13/architecture/actual_path_mapping.json",
+          "size_bytes": 16790,
+          "sha256": "388113be16ac8cd4aa84e49cf2a563c2c12f738a528a0d81ba434f5ec61b1d6f"
+        }
+      ],
+      "reason": "All 3 P19 actual paths null; write_allowed=false. New isolated work does not authorize production writes.",
+      "independent_work_completed": "P19 isolated source, state binding, defensive input handling, static fallback, reproducible author tests and receipts"
+    },
+    {
+      "id": "BLK-P19-002",
+      "status": "BLOCKED",
+      "responsible_owners": [
+        "P13",
+        "P34"
+      ],
+      "gate": "TARGET_ENGINE_AND_DEVICE",
+      "missing_artifacts": [
+        "engine version/project",
+        "OS and architecture",
+        "target device and input environment",
+        "reproducible build entry"
+      ],
+      "observed_evidence": [
+        {
+          "path": "upstream/P13/architecture/actual_path_mapping.json",
+          "size_bytes": 16790,
+          "sha256": "388113be16ac8cd4aa84e49cf2a563c2c12f738a528a0d81ba434f5ec61b1d6f"
+        },
+        {
+          "path": "upstream/P13/architecture/target_environment_requirements.json",
+          "size_bytes": 1143,
+          "sha256": "af8d551266351579a34f83bdb9c2093bcb098a2097a3ca7ee83dd7dd5b9ecbda"
+        }
+      ],
+      "reason": "Browser author environment is observed; no authorized target engine or Windows device evidence received.",
+      "independent_work_completed": "P19 isolated source, state binding, defensive input handling, static fallback, reproducible author tests and receipts"
+    },
+    {
+      "id": "BLK-P19-003",
+      "status": "BLOCKED",
+      "responsible_owners": [
+        "P23"
+      ],
+      "gate": "APPROVED_INTERACTION_AND_ANCHORS",
+      "missing_artifacts": [
+        "fixed interaction draft",
+        "target resolution/scaling",
+        "anchor IDs and positions",
+        "review acceptance"
+      ],
+      "observed_evidence": [
+        {
+          "path": "upstream/V6/v6_roles.txt",
+          "size_bytes": 178461,
+          "sha256": "8f1bbafd1175e853a19e164789991942d78932bb43f1853dc8e16ba376997e5f"
+        }
+      ],
+      "reason": "P19 prototype layout/anchors implemented for review; upstream P23 acceptance absent.",
+      "independent_work_completed": "P19 isolated source, state binding, defensive input handling, static fallback, reproducible author tests and receipts"
+    },
+    {
+      "id": "BLK-P19-004",
+      "status": "BLOCKED",
+      "responsible_owners": [
+        "P24",
+        "P25",
+        "P37"
+      ],
+      "gate": "FORMAL_UI_ASSETS",
+      "missing_artifacts": [
+        "portrait/card/frame/icon assets",
+        "editable sources as applicable",
+        "asset manifest/hash/license",
+        "style/compliance acceptance"
+      ],
+      "observed_evidence": [
+        {
+          "path": "upstream/V6/v6_roles.txt",
+          "size_bytes": 178461,
+          "sha256": "8f1bbafd1175e853a19e164789991942d78932bb43f1853dc8e16ba376997e5f"
+        }
+      ],
+      "reason": "A/B/C portraits and numbered enemy are explicit placeholders; font license preserved, independent review NOT_RUN.",
+      "independent_work_completed": "P19 isolated source, state binding, defensive input handling, static fallback, reproducible author tests and receipts"
+    },
+    {
+      "id": "BLK-P19-005",
+      "status": "BLOCKED",
+      "responsible_owners": [
+        "P29",
+        "P23"
+      ],
+      "gate": "ANIMATION_DRIVER",
+      "missing_artifacts": [
+        "accepted presentation adapter version",
+        "driver implementation",
+        "cancel/epoch tests",
+        "anchor acceptance"
+      ],
+      "observed_evidence": [
+        {
+          "path": "upstream/V6/v6_roles.txt",
+          "size_bytes": 178461,
+          "sha256": "8f1bbafd1175e853a19e164789991942d78932bb43f1853dc8e16ba376997e5f"
+        },
+        {
+          "path": "upstream/P13/contracts/internal/internal_dto.schema.json",
+          "size_bytes": 93217,
+          "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac"
+        }
+      ],
+      "reason": "Public bridge and static fallback complete; no real hit/card-motion controller received.",
+      "independent_work_completed": "P19 isolated source, state binding, defensive input handling, static fallback, reproducible author tests and receipts"
+    },
+    {
+      "id": "BLK-P19-006",
+      "status": "BLOCKED",
+      "responsible_owners": [
+        "P13",
+        "P15"
+      ],
+      "gate": "CARD_DISPLAY_AND_AFFORDANCE_VIEW",
+      "missing_artifacts": [
+        "versioned read-only card view",
+        "cost/legality/targets bound to snapshot",
+        "owner acceptance"
+      ],
+      "observed_evidence": [
+        {
+          "path": "upstream/P13/contracts/internal/internal_dto.schema.json",
+          "size_bytes": 93217,
+          "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac"
+        },
+        {
+          "path": "upstream/P15/deck_runtime/planner.py",
+          "size_bytes": 9275,
+          "sha256": "7024680cc00a0db9bd8a2c1a8df67d412c8fec9305b0ed17df4008f0e0409e9f"
+        }
+      ],
+      "reason": "Original snapshot has no card cost or affordance fields. Isolated sidecar is not a production DTO.",
+      "independent_work_completed": "P19 isolated source, state binding, defensive input handling, static fallback, reproducible author tests and receipts"
+    },
+    {
+      "id": "BLK-P19-007",
+      "status": "BLOCKED",
+      "responsible_owners": [
+        "P13",
+        "P14",
+        "P16"
+      ],
+      "gate": "COMMITTED_INTENT_VIEW",
+      "missing_artifacts": [
+        "authoritatively committed enemy intent",
+        "same snapshot revision/hash binding",
+        "cancel/phase/retarget semantics"
+      ],
+      "observed_evidence": [
+        {
+          "path": "upstream/P13/contracts/internal/internal_dto.schema.json",
+          "size_bytes": 93217,
+          "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac"
+        },
+        {
+          "path": "upstream/P16/enemy_intent_schema.json",
+          "size_bytes": 4072,
+          "sha256": "f94c7c28362bbe5a5e8b109a2f7bef369b39118358b73964e69b1161033fe5d7"
+        }
+      ],
+      "reason": "P16 preview is requires_owner_commit candidate. Formal intent/snapshot consistency cannot be signed off.",
+      "independent_work_completed": "P19 isolated source, state binding, defensive input handling, static fallback, reproducible author tests and receipts"
+    },
+    {
+      "id": "BLK-P19-008",
+      "status": "BLOCKED",
+      "responsible_owners": [
+        "P13",
+        "P14",
+        "P21"
+      ],
+      "gate": "PERSISTENT_UNKNOWN_COMMAND_RECOVERY",
+      "missing_artifacts": [
+        "authoritative result lookup",
+        "retention and replay guarantee",
+        "restart continuity/pending command handling"
+      ],
+      "observed_evidence": [
+        {
+          "path": "upstream/P13/contracts/internal/internal_dto.schema.json",
+          "size_bytes": 93217,
+          "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac"
+        },
+        {
+          "path": "upstream/P14/battle_core/core.py",
+          "size_bytes": 14017,
+          "sha256": "224674206028f783afb0e91b6ec816b1755ec1edb02e2a297c1308ec35298e78"
+        }
+      ],
+      "reason": "Same-page retry validated; browser reload or host process restart is not durable recovery.",
+      "independent_work_completed": "P19 isolated source, state binding, defensive input handling, static fallback, reproducible author tests and receipts"
+    },
+    {
+      "id": "BLK-P19-009",
+      "status": "BLOCKED",
+      "responsible_owners": [
+        "P01",
+        "P22",
+        "P34"
+      ],
+      "gate": "RELEASE_INPUT_BASELINE",
+      "missing_artifacts": [
+        "approved S03/MVP scope",
+        "formal content versions and budget",
+        "actual integration activation"
+      ],
+      "observed_evidence": [
+        {
+          "path": "upstream/P01/requirements_baseline_v6.txt",
+          "size_bytes": 6715,
+          "sha256": "1d08c3efed7532205eaff97f0aa0726b70eb0635fcc41a04090785afcd1adac1"
+        },
+        {
+          "path": "upstream/P01/requirements_traceability.tsv",
+          "size_bytes": 17235,
+          "sha256": "912173b7e7469d7c124714d7908f5d82313cb950954ca7bb4c1883d4d4ae168c"
+        }
+      ],
+      "reason": "Upstream isolated content is test data. Initial roster/enemy/card counts are not promoted to approved scope.",
+      "independent_work_completed": "P19 isolated source, state binding, defensive input handling, static fallback, reproducible author tests and receipts"
+    },
+    {
+      "id": "BLK-P19-010",
+      "status": "BLOCKED",
+      "responsible_owners": [
+        "P32",
+        "P33",
+        "P35",
+        "USER/EXT-INTEGRATOR"
+      ],
+      "gate": "INDEPENDENT_ACCEPTANCE_AND_INTEGRATION",
+      "missing_artifacts": [
+        "P32 independent results",
+        "P33 target manual evidence",
+        "P35 independent gate",
+        "user-appointed integrator"
+      ],
+      "observed_evidence": [
+        {
+          "path": "upstream/V6/v6_roles.txt",
+          "size_bytes": 178461,
+          "sha256": "8f1bbafd1175e853a19e164789991942d78932bb43f1853dc8e16ba376997e5f"
+        }
+      ],
+      "reason": "P19 author checks cannot substitute independent acceptance or authorize final integration.",
+      "independent_work_completed": "P19 isolated source, state binding, defensive input handling, static fallback, reproducible author tests and receipts"
+    }
+  ]
+}

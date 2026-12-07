@@ -1,0 +1,10 @@
+{
+  "format_version": "P17-EQUIPMENT-FIXTURE/0.1.0",
+  "scope": "SYNTHETIC_TEST_ONLY_NOT_DEC009_APPROVAL",
+  "provenance": "P17 author-created mechanical test vectors; no P04 equipment definitions or prices have been approved.",
+  "definitions": [
+    {"definition_id":"TEST_P17_BLADE","slot":"weapon","required_level":1,"bonuses":{"max_hp":0,"attack":3,"defense":0,"support":0},"allowed_roles":[]},
+    {"definition_id":"TEST_P17_CHARM","slot":"charm","required_level":2,"bonuses":{"max_hp":5,"attack":0,"defense":2,"support":4},"allowed_roles":[]},
+    {"definition_id":"TEST_P17_HEAL_CHARM","slot":"charm","required_level":1,"bonuses":{"max_hp":0,"attack":0,"defense":0,"support":2},"allowed_roles":["HEAL"]}
+  ]
+}

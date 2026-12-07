@@ -1,0 +1,331 @@
+{
+  "id": "growth.confirm.level",
+  "title": "角色培养 · 经验使用确认",
+  "presentation": "popup",
+  "actions": [
+    "experience.quantity",
+    "experience.cancel",
+    "experience.apply"
+  ],
+  "fields": [
+    "summary",
+    "name",
+    "quantity",
+    "showQuantity",
+    "canDecrease",
+    "canIncrease",
+    "xp",
+    "stats",
+    "cost",
+    "balance",
+    "hint",
+    "reason",
+    "canApply",
+    "ready"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#060c17ad"
+    },
+    {
+      "id": "frame",
+      "label": "确认底板",
+      "kind": "native",
+      "rect": [
+        242,
+        105,
+        716,
+        586
+      ],
+      "component": "growth-surface",
+      "text": ""
+    },
+    {
+      "id": "title",
+      "label": "确认标题",
+      "kind": "native",
+      "rect": [
+        250,
+        113,
+        700,
+        46
+      ],
+      "component": "growth-ribbon",
+      "text": "等级强化 · 使用确认"
+    },
+    {
+      "id": "summary",
+      "label": "等级变化",
+      "kind": "text",
+      "rect": [
+        274,
+        174,
+        652,
+        40
+      ],
+      "text": {
+        "field": "summary"
+      },
+      "size": 26,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "name",
+      "label": "经验类型",
+      "kind": "text",
+      "rect": [
+        274,
+        221,
+        652,
+        35
+      ],
+      "text": {
+        "field": "name"
+      },
+      "size": 23,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "minus",
+      "label": "−",
+      "kind": "button",
+      "rect": [
+        300,
+        261,
+        100,
+        40
+      ],
+      "text": "−",
+      "action": "experience.quantity",
+      "style": "confirm-tile",
+      "argument": -1,
+      "visible": {
+        "field": "showQuantity"
+      },
+      "enabled": {
+        "field": "canDecrease"
+      }
+    },
+    {
+      "id": "quantity",
+      "label": "使用份数",
+      "kind": "text",
+      "rect": [
+        420,
+        261,
+        360,
+        40
+      ],
+      "text": {
+        "field": "quantity"
+      },
+      "size": 20,
+      "color": "navy",
+      "align": "center",
+      "visible": {
+        "field": "showQuantity"
+      }
+    },
+    {
+      "id": "plus",
+      "label": "＋",
+      "kind": "button",
+      "rect": [
+        800,
+        261,
+        100,
+        40
+      ],
+      "text": "＋",
+      "action": "experience.quantity",
+      "style": "confirm-tile",
+      "argument": 1,
+      "visible": {
+        "field": "showQuantity"
+      },
+      "enabled": {
+        "field": "canIncrease"
+      }
+    },
+    {
+      "id": "xp",
+      "label": "经验变化",
+      "kind": "text",
+      "rect": [
+        278,
+        311,
+        644,
+        32
+      ],
+      "text": {
+        "field": "xp"
+      },
+      "size": 20,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "stats",
+      "label": "三项主要属性",
+      "kind": "list",
+      "rect": [
+        278,
+        352,
+        654,
+        35
+      ],
+      "items": {
+        "field": "stats"
+      },
+      "cell": [
+        210,
+        35
+      ],
+      "columns": 3,
+      "gap": [
+        8,
+        0
+      ],
+      "children": [
+        {
+          "id": "stat",
+          "label": "强化前后数值",
+          "kind": "text",
+          "rect": [
+            0,
+            0,
+            210,
+            35
+          ],
+          "text": {
+            "field": "value"
+          },
+          "size": 18,
+          "color": "navy",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "label": "兑换与强化费用",
+      "kind": "text",
+      "rect": [
+        278,
+        400,
+        644,
+        33
+      ],
+      "text": {
+        "field": "cost"
+      },
+      "size": 20,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "balance",
+      "label": "训练代币余额",
+      "kind": "text",
+      "rect": [
+        278,
+        439,
+        644,
+        30
+      ],
+      "text": {
+        "field": "balance"
+      },
+      "size": 19,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "hint",
+      "label": "溢出和升级提示",
+      "kind": "text",
+      "rect": [
+        278,
+        480,
+        644,
+        52
+      ],
+      "text": {
+        "field": "hint"
+      },
+      "size": 17,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "reason",
+      "label": "禁止操作原因",
+      "kind": "text",
+      "rect": [
+        278,
+        537,
+        644,
+        32
+      ],
+      "text": {
+        "field": "reason"
+      },
+      "size": 19,
+      "color": "rose",
+      "align": "center"
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        292,
+        603,
+        263,
+        57
+      ],
+      "text": "取消",
+      "action": "experience.cancel",
+      "style": "confirm-tile",
+      "enabled": {
+        "field": "ready"
+      }
+    },
+    {
+      "id": "apply",
+      "label": "确认使用",
+      "kind": "button",
+      "rect": [
+        645,
+        603,
+        263,
+        57
+      ],
+      "text": "确认使用",
+      "action": "experience.apply",
+      "style": "confirm-tile",
+      "primary": true,
+      "enabled": {
+        "field": "canApply"
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel",
+    "Return": "apply"
+  }
+}

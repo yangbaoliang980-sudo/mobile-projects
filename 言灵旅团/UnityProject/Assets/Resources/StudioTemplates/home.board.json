@@ -1,0 +1,324 @@
+{
+  "id": "home.board",
+  "title": "主页 · 看板管理",
+  "presentation": "popup",
+  "actions": [
+    "board.close",
+    "board.pick",
+    "board.remove",
+    "board.reorder",
+    "board.save"
+  ],
+  "fields": [
+    "slots",
+    "busy",
+    "ready",
+    "status",
+    "saveLabel"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#060915bf"
+    },
+    {
+      "id": "surface",
+      "label": "弹窗底板",
+      "kind": "panel",
+      "rect": [
+        34,
+        52,
+        1132,
+        688
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "header",
+      "label": "标题条",
+      "kind": "fill",
+      "rect": [
+        42,
+        60,
+        1116,
+        51
+      ],
+      "color": "sky"
+    },
+    {
+      "id": "title",
+      "label": "标题",
+      "kind": "text",
+      "rect": [
+        55,
+        61,
+        1090,
+        49
+      ],
+      "text": "自定义主页",
+      "size": 26,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "instructions",
+      "label": "应用说明",
+      "kind": "text",
+      "rect": [
+        69,
+        121,
+        1060,
+        36
+      ],
+      "text": "设置主页左右切换的看板。更改将在「保存主页」后生效。",
+      "size": 19,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "slots",
+      "label": "五个看板槽位",
+      "kind": "list",
+      "rect": [
+        64,
+        174,
+        1085,
+        465
+      ],
+      "items": {
+        "field": "slots"
+      },
+      "cell": [
+        205,
+        465
+      ],
+      "columns": 5,
+      "gap": [
+        12,
+        0
+      ],
+      "children": [
+        {
+          "id": "slot-card",
+          "label": "槽位底板",
+          "kind": "panel",
+          "rect": [
+            0,
+            0,
+            205,
+            413
+          ],
+          "color": "paper"
+        },
+        {
+          "id": "slot-title",
+          "label": "槽位名",
+          "kind": "text",
+          "rect": [
+            5,
+            7,
+            195,
+            38
+          ],
+          "text": {
+            "field": "slotTitle"
+          },
+          "size": 22,
+          "color": "navy",
+          "align": "center"
+        },
+        {
+          "id": "slot-art-background",
+          "label": "立绘底色",
+          "kind": "fill",
+          "rect": [
+            8,
+            55,
+            189,
+            190
+          ],
+          "color": "#d9e8ef"
+        },
+        {
+          "id": "slot-portrait",
+          "label": "动态立绘",
+          "kind": "native",
+          "rect": [
+            8,
+            55,
+            189,
+            190
+          ],
+          "component": "home-motion-clip",
+          "text": {
+            "field": "character"
+          },
+          "visible": {
+            "field": "occupied"
+          }
+        },
+        {
+          "id": "empty",
+          "label": "空槽提示",
+          "kind": "text",
+          "rect": [
+            8,
+            115,
+            189,
+            60
+          ],
+          "text": "未设置",
+          "size": 22,
+          "color": "navy",
+          "align": "center",
+          "visible": {
+            "not": {
+              "field": "occupied"
+            }
+          }
+        },
+        {
+          "id": "slot-name",
+          "label": "角色名字",
+          "kind": "text",
+          "rect": [
+            4,
+            250,
+            197,
+            35
+          ],
+          "text": {
+            "field": "name"
+          },
+          "size": 20,
+          "color": "navy",
+          "align": "center"
+        },
+        {
+          "id": "replace",
+          "label": "更换",
+          "kind": "button",
+          "rect": [
+            13,
+            293,
+            179,
+            43
+          ],
+          "text": "更换",
+          "action": "board.pick",
+          "style": "tile",
+          "enabled": {
+            "field": "ready"
+          }
+        },
+        {
+          "id": "remove",
+          "label": "移除",
+          "kind": "button",
+          "rect": [
+            13,
+            346,
+            179,
+            43
+          ],
+          "text": "移除",
+          "action": "board.remove",
+          "style": "tile",
+          "enabled": {
+            "field": "canRemove"
+          }
+        },
+        {
+          "id": "order",
+          "label": "调整顺序",
+          "kind": "button",
+          "rect": [
+            13,
+            425,
+            179,
+            40
+          ],
+          "text": {
+            "field": "orderLabel"
+          },
+          "action": "board.reorder",
+          "style": "tile",
+          "primary": {
+            "field": "moving"
+          },
+          "enabled": {
+            "field": "ready"
+          }
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "label": "编辑状态",
+      "kind": "text",
+      "rect": [
+        73,
+        666,
+        490,
+        50
+      ],
+      "text": {
+        "field": "status"
+      },
+      "size": 18,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        595,
+        665,
+        240,
+        54
+      ],
+      "text": "取消",
+      "action": "board.close",
+      "style": "tile",
+      "enabled": {
+        "field": "ready"
+      }
+    },
+    {
+      "id": "save",
+      "label": "保存主页",
+      "kind": "button",
+      "rect": [
+        871,
+        665,
+        240,
+        54
+      ],
+      "text": {
+        "field": "saveLabel"
+      },
+      "action": "board.save",
+      "style": "tile",
+      "primary": true,
+      "enabled": {
+        "field": "ready"
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel"
+  }
+}

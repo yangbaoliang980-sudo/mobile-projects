@@ -1,0 +1,127 @@
+{
+  "id": "dawn.return-confirm",
+  "title": "黎明界 · 远征归还确认",
+  "presentation": "popup",
+  "fields": [
+    "summary",
+    "reward",
+    "showReward",
+    "notice"
+  ],
+  "actions": [
+    "return.cancel",
+    "return.apply"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "背景遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "shade"
+    },
+    {
+      "id": "window",
+      "label": "结束远征确认",
+      "kind": "native",
+      "rect": [
+        280,
+        170,
+        640,
+        460
+      ],
+      "component": "dawn-window",
+      "text": "结束远征确认"
+    },
+    {
+      "id": "summary",
+      "label": "结算摘要",
+      "kind": "text",
+      "rect": [
+        315,
+        245,
+        570,
+        70
+      ],
+      "text": {
+        "field": "summary"
+      },
+      "size": 25
+    },
+    {
+      "id": "reward",
+      "label": "奖励明细",
+      "kind": "text",
+      "rect": [
+        320,
+        328,
+        560,
+        90
+      ],
+      "text": {
+        "field": "reward"
+      },
+      "size": 24,
+      "color": "sky",
+      "visible": {
+        "field": "showReward"
+      }
+    },
+    {
+      "id": "notice",
+      "label": "归还规则",
+      "kind": "text",
+      "rect": [
+        320,
+        435,
+        560,
+        52
+      ],
+      "text": {
+        "field": "notice"
+      },
+      "size": 21,
+      "color": "rose"
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        320,
+        536,
+        250,
+        57
+      ],
+      "text": "取消",
+      "action": "return.cancel"
+    },
+    {
+      "id": "confirm",
+      "label": "归还",
+      "kind": "button",
+      "rect": [
+        630,
+        536,
+        250,
+        57
+      ],
+      "text": "归还",
+      "action": "return.apply",
+      "primary": true
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel",
+    "Return": "confirm",
+    "KeypadEnter": "confirm"
+  }
+}

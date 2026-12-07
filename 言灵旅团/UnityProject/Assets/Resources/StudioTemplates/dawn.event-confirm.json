@@ -1,0 +1,128 @@
+{
+  "id": "dawn.event-confirm",
+  "title": "黎明界 · 事件选择确认",
+  "presentation": "popup",
+  "fields": [
+    "summary",
+    "notice",
+    "affordable",
+    "confirmLabel"
+  ],
+  "actions": [
+    "event.cancel",
+    "event.apply"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "背景遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "shade"
+    },
+    {
+      "id": "window",
+      "label": "事件选择确认",
+      "kind": "native",
+      "rect": [
+        270,
+        160,
+        660,
+        490
+      ],
+      "component": "dawn-window",
+      "text": "事件选择确认"
+    },
+    {
+      "id": "summary",
+      "label": "选项与资源预览",
+      "kind": "text",
+      "rect": [
+        310,
+        235,
+        580,
+        274
+      ],
+      "text": {
+        "field": "summary"
+      },
+      "size": 23
+    },
+    {
+      "id": "notice",
+      "label": "确认后果",
+      "kind": "text",
+      "rect": [
+        310,
+        507,
+        580,
+        36
+      ],
+      "text": {
+        "field": "notice"
+      },
+      "size": 19,
+      "color": "sky"
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        310,
+        560,
+        250,
+        58
+      ],
+      "text": "取消",
+      "action": "event.cancel"
+    },
+    {
+      "id": "confirm",
+      "label": "确认选择",
+      "kind": "button",
+      "rect": [
+        640,
+        560,
+        250,
+        58
+      ],
+      "text": {
+        "field": "confirmLabel"
+      },
+      "action": "event.apply",
+      "primary": true,
+      "enabled": {
+        "field": "affordable"
+      }
+    }
+  ],
+  "states": [
+    {
+      "id": "insufficient",
+      "label": "金币不足",
+      "when": {
+        "not": {
+          "field": "affordable"
+        }
+      },
+      "patch": {
+        "notice": {
+          "color": "rose"
+        }
+      }
+    }
+  ],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel",
+    "Return": "confirm",
+    "KeypadEnter": "confirm"
+  }
+}

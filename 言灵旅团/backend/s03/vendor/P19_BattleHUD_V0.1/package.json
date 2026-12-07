@@ -1,0 +1,9 @@
+{
+  "name": "yltt-p19-battle-hud-isolated",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node tests/battle_ui_unit/all_tests.mjs"},
+  "engines": {"node": ">=20"},
+  "description": "P19 isolated HUD component; not production engine integration"
+}

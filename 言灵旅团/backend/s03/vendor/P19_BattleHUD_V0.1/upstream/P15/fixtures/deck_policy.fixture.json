@@ -1,0 +1,19 @@
+{
+  "notice": "P15 author test policy only. Values, common ownership and refresh are not approved production gameplay or zero-study-day grants.",
+  "version": "P15-FIXTURES/0.1.0-isolated",
+  "common_owner_slots": [0, 0, 1, 1, 2, 2],
+  "policy": {
+    "version": "fixture:P15-deck-policy-v1",
+    "rules_version": "P02-BATTLE-0.1.0-draft",
+    "content_version": "fixture:P03-runtime-v1",
+    "initial_draw": 5,
+    "turn_draw": 5,
+    "hand_limit": 10,
+    "shuffle_initial": true,
+    "recycle_discard": true,
+    "end_turn": "DISCARD_ALL",
+    "entry_energy_mode": "SET",
+    "entry_energy": 3,
+    "energy_cap": 3
+  }
+}

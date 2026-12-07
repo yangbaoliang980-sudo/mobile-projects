@@ -1,0 +1,521 @@
+{
+  "format": "P19-DOWNSTREAM-RECEIPTS/0.1.0",
+  "task_id": "P19-S03-HUD-001",
+  "status": "PREPARED_NOT_ACKNOWLEDGED",
+  "no_messages_sent": true,
+  "notes": "Each recipient needs the complete archive. The selected file hashes below are review entry points, not an incomplete replacement of source dependencies.",
+  "recipients": [
+    {
+      "recipient": "P23",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 6522,
+          "sha256": "8099880dc8682a7646f3978930f6083d00a16c7b3b1741e7784271c64685daad"
+        },
+        {
+          "path": "control_state_table.tsv",
+          "size_bytes": 2926,
+          "sha256": "18021e5c259771c69c87222c5070973c1aede6e1c6c0f7daac82374ecb42e9d8"
+        },
+        {
+          "path": "battle_hud_state_binding.json",
+          "size_bytes": 15083,
+          "sha256": "379db6eadbd96d8eaac68a8d5c5e8f60446de1679f95fa50379ed91dbd076efd"
+        },
+        {
+          "path": "presentation_adapter_spec.md",
+          "size_bytes": 3605,
+          "sha256": "8e943b391165d1d7466fe75803ddd5fe678f15df03720a2aec6f284cd1e47c22"
+        },
+        {
+          "path": "ui/battle/screens/index.html",
+          "size_bytes": 4579,
+          "sha256": "e809e8d38945003e4236079985df03ad826f44a5497c94618d899ccfcedd1f4b"
+        },
+        {
+          "path": "ui/battle/screens/battle.css",
+          "size_bytes": 14022,
+          "sha256": "6604bd34ab1492f40cac6eaecce4f8e46dd41f48b9d1bf2a30787eaf07e0b662"
+        },
+        {
+          "path": "evidence/browser_final/P19_HUD_initial.png",
+          "size_bytes": 567243,
+          "sha256": "43983d0568dd7678bbf156fbdb5378ceeb090ac3a50272cd0786c4cea019f494"
+        },
+        {
+          "path": "evidence/browser_final/P19_HUD_1280.png",
+          "size_bytes": 441243,
+          "sha256": "0187306ef56f7957b422e7aac855f5d6bb5b98572700ee947e0f692c1733b01b"
+        }
+      ]
+    },
+    {
+      "recipient": "P29",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "presentation_adapter_spec.md",
+          "size_bytes": 3605,
+          "sha256": "8e943b391165d1d7466fe75803ddd5fe678f15df03720a2aec6f284cd1e47c22"
+        },
+        {
+          "path": "ui/battle/widgets/presentation_adapter.mjs",
+          "size_bytes": 2370,
+          "sha256": "b779eb8fcef4616d6e1e148d5f733aae990c334c0c5bdf4d50b5267a96f9612c"
+        },
+        {
+          "path": "tests/battle_ui_unit/presentation.test.mjs",
+          "size_bytes": 3945,
+          "sha256": "eb2aa89e0484246c504655cc44167b7bb31424f02642e4f7bbb9be4973cdd52c"
+        },
+        {
+          "path": "battle_hud_state_binding.json",
+          "size_bytes": 15083,
+          "sha256": "379db6eadbd96d8eaac68a8d5c5e8f60446de1679f95fa50379ed91dbd076efd"
+        },
+        {
+          "path": "interface_rfcs.json",
+          "size_bytes": 6409,
+          "sha256": "2c7f60d4d3e3d5add1c5b947279412786f604beb5ac814c3d3478ce72d9c3f74"
+        }
+      ]
+    },
+    {
+      "recipient": "P32",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 6522,
+          "sha256": "8099880dc8682a7646f3978930f6083d00a16c7b3b1741e7784271c64685daad"
+        },
+        {
+          "path": "battle_command_tests.py",
+          "size_bytes": 523,
+          "sha256": "b5fc19a4d9094987fac7d8cd3c21267f6422583bb6a348796a91b6cf4a722151"
+        },
+        {
+          "path": "verification_status.json",
+          "size_bytes": 4032,
+          "sha256": "fcba194e98ca8c2ea18734875b913ef550cf1792d2bd7dd2481b674d2f6bda6d"
+        },
+        {
+          "path": "tests/battle_ui_unit/browser_tests.mjs",
+          "size_bytes": 12542,
+          "sha256": "8fb084f8cb162ef2757454ec84a7cf1a7ac5549f85b50fca8d9aa078b27ae872"
+        },
+        {
+          "path": "source_input_receipt.json",
+          "size_bytes": 46268,
+          "sha256": "59d2a499b395822e67e12c8d1a4c0e032f69cbf050d9d368ef115fbb34a409f7"
+        },
+        {
+          "path": "defect_log.json",
+          "size_bytes": 5844,
+          "sha256": "13b14689b27057baae8de1e69ab56a5150723b82d9a78e75fa7daefe9b68e090"
+        },
+        {
+          "path": "evidence/runs/author_all_final/run_receipt.json",
+          "size_bytes": 517,
+          "sha256": "519f89032164aea0afd2f30681e6343bbb6cefed43613ca81ebd727a3824d98f"
+        },
+        {
+          "path": "evidence/browser_final/browser_results.json",
+          "size_bytes": 17348,
+          "sha256": "91e7d81960c37f97874a82a03c466fb8794357777a3dee116b560b699a514874"
+        }
+      ]
+    },
+    {
+      "recipient": "P33",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 6522,
+          "sha256": "8099880dc8682a7646f3978930f6083d00a16c7b3b1741e7784271c64685daad"
+        },
+        {
+          "path": "run_ui.py",
+          "size_bytes": 206,
+          "sha256": "8b803095f88406804ffebf471a7149925f3d10e3636c9ae02400c8248f78b165"
+        },
+        {
+          "path": "start_ui.cmd",
+          "size_bytes": 177,
+          "sha256": "d66f38632f831c783e555e352fa8d56e09017a8ec5bcccb47942da3aef38b6a4"
+        },
+        {
+          "path": "control_state_table.tsv",
+          "size_bytes": 2926,
+          "sha256": "18021e5c259771c69c87222c5070973c1aede6e1c6c0f7daac82374ecb42e9d8"
+        },
+        {
+          "path": "integration_handoff.md",
+          "size_bytes": 4828,
+          "sha256": "54bde6e881cd388fa91edabeab2711de58e0e9530367a86c4529b25c15964343"
+        },
+        {
+          "path": "evidence/browser_final/P19_HUD_disconnected.png",
+          "size_bytes": 579526,
+          "sha256": "13839b574920dbfac17e5c75e5bdc37cb844ed3e5166c45a0505ae65cfe3e076"
+        },
+        {
+          "path": "evidence/browser_final/P19_HUD_victory.png",
+          "size_bytes": 584081,
+          "sha256": "b7f4d0b7b959d1b2dd366197f2eeb58183151a3bf125e0e71a6fabd1466c8098"
+        }
+      ]
+    },
+    {
+      "recipient": "P39",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 6522,
+          "sha256": "8099880dc8682a7646f3978930f6083d00a16c7b3b1741e7784271c64685daad"
+        },
+        {
+          "path": "integration_handoff.md",
+          "size_bytes": 4828,
+          "sha256": "54bde6e881cd388fa91edabeab2711de58e0e9530367a86c4529b25c15964343"
+        },
+        {
+          "path": "tools/preflight.py",
+          "size_bytes": 2406,
+          "sha256": "8133c3166535c49e8d048948e640d105c28cccf2ed64f5f579b5f9205a80bde4"
+        },
+        {
+          "path": "tools/verify_delivery.py",
+          "size_bytes": 3302,
+          "sha256": "c1565c97c522fc82cf73d90a5b4eb9989457ffd47936effd1899a0af0cd11272"
+        },
+        {
+          "path": "actual_path_request.json",
+          "size_bytes": 2854,
+          "sha256": "c3da82fd8dec987b89aeebefbdb5f3737f9f4b1d9add22990267478b97c0d794"
+        },
+        {
+          "path": "package.json",
+          "size_bytes": 285,
+          "sha256": "114deb88877b9b4147bbeedf439d4ed165465b023942cecd12804614508068b3"
+        }
+      ]
+    },
+    {
+      "recipient": "P13",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "actual_path_request.json",
+          "size_bytes": 2854,
+          "sha256": "c3da82fd8dec987b89aeebefbdb5f3737f9f4b1d9add22990267478b97c0d794"
+        },
+        {
+          "path": "P19_API.md",
+          "size_bytes": 6432,
+          "sha256": "55ab3bcd09cea7206f4084b7c2cfa6dc538a52f3bc0270f9353ad8a975168b7c"
+        },
+        {
+          "path": "battle_hud_state_binding.json",
+          "size_bytes": 15083,
+          "sha256": "379db6eadbd96d8eaac68a8d5c5e8f60446de1679f95fa50379ed91dbd076efd"
+        },
+        {
+          "path": "interface_rfcs.json",
+          "size_bytes": 6409,
+          "sha256": "2c7f60d4d3e3d5add1c5b947279412786f604beb5ac814c3d3478ce72d9c3f74"
+        },
+        {
+          "path": "contract_acceptance.json",
+          "size_bytes": 2062,
+          "sha256": "2dccc5cf7364a891b205c0cf7ed1e6c94ba5384280873739c362a42a8f33717b"
+        }
+      ]
+    },
+    {
+      "recipient": "P14",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "P19_API.md",
+          "size_bytes": 6432,
+          "sha256": "55ab3bcd09cea7206f4084b7c2cfa6dc538a52f3bc0270f9353ad8a975168b7c"
+        },
+        {
+          "path": "interface_rfcs.json",
+          "size_bytes": 6409,
+          "sha256": "2c7f60d4d3e3d5add1c5b947279412786f604beb5ac814c3d3478ce72d9c3f74"
+        },
+        {
+          "path": "battle_hud_state_binding.json",
+          "size_bytes": 15083,
+          "sha256": "379db6eadbd96d8eaac68a8d5c5e8f60446de1679f95fa50379ed91dbd076efd"
+        },
+        {
+          "path": "tests/battle_ui_unit/test_native_contract.py",
+          "size_bytes": 6516,
+          "sha256": "b1048cb8889d48462e921583094ef10369837640a1f670deb23053ea78241fdf"
+        }
+      ]
+    },
+    {
+      "recipient": "P15",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "P19_API.md",
+          "size_bytes": 6432,
+          "sha256": "55ab3bcd09cea7206f4084b7c2cfa6dc538a52f3bc0270f9353ad8a975168b7c"
+        },
+        {
+          "path": "interface_rfcs.json",
+          "size_bytes": 6409,
+          "sha256": "2c7f60d4d3e3d5add1c5b947279412786f604beb5ac814c3d3478ce72d9c3f74"
+        },
+        {
+          "path": "tests/battle_ui_unit/native_fixture.py",
+          "size_bytes": 7792,
+          "sha256": "1582dabc683832a09ecdefc0a093e02656a275e19955a5959c9f8edda4447021"
+        },
+        {
+          "path": "tests/battle_ui_unit/test_native_contract.py",
+          "size_bytes": 6516,
+          "sha256": "b1048cb8889d48462e921583094ef10369837640a1f670deb23053ea78241fdf"
+        }
+      ]
+    },
+    {
+      "recipient": "P16",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "P19_API.md",
+          "size_bytes": 6432,
+          "sha256": "55ab3bcd09cea7206f4084b7c2cfa6dc538a52f3bc0270f9353ad8a975168b7c"
+        },
+        {
+          "path": "interface_rfcs.json",
+          "size_bytes": 6409,
+          "sha256": "2c7f60d4d3e3d5add1c5b947279412786f604beb5ac814c3d3478ce72d9c3f74"
+        },
+        {
+          "path": "contract_acceptance.json",
+          "size_bytes": 2062,
+          "sha256": "2dccc5cf7364a891b205c0cf7ed1e6c94ba5384280873739c362a42a8f33717b"
+        },
+        {
+          "path": "tests/battle_ui_unit/test_native_contract.py",
+          "size_bytes": 6516,
+          "sha256": "b1048cb8889d48462e921583094ef10369837640a1f670deb23053ea78241fdf"
+        }
+      ]
+    },
+    {
+      "recipient": "P21",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "P19_API.md",
+          "size_bytes": 6432,
+          "sha256": "55ab3bcd09cea7206f4084b7c2cfa6dc538a52f3bc0270f9353ad8a975168b7c"
+        },
+        {
+          "path": "interface_rfcs.json",
+          "size_bytes": 6409,
+          "sha256": "2c7f60d4d3e3d5add1c5b947279412786f604beb5ac814c3d3478ce72d9c3f74"
+        },
+        {
+          "path": "blockers.json",
+          "size_bytes": 10161,
+          "sha256": "2d5b6682eea4fdba7e1288dc298b57c9e5b24728d764dbe2edc91597c43619b9"
+        }
+      ]
+    },
+    {
+      "recipient": "P24",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 6522,
+          "sha256": "8099880dc8682a7646f3978930f6083d00a16c7b3b1741e7784271c64685daad"
+        },
+        {
+          "path": "third_party_notices.md",
+          "size_bytes": 1516,
+          "sha256": "9b992c6808ea646a1a6dbf74f448f792e89c1d3c80b308435e0a3ef86e1a5db6"
+        },
+        {
+          "path": "evidence/browser_final/P19_HUD_initial.png",
+          "size_bytes": 567243,
+          "sha256": "43983d0568dd7678bbf156fbdb5378ceeb090ac3a50272cd0786c4cea019f494"
+        }
+      ]
+    },
+    {
+      "recipient": "P25",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "third_party_notices.md",
+          "size_bytes": 1516,
+          "sha256": "9b992c6808ea646a1a6dbf74f448f792e89c1d3c80b308435e0a3ef86e1a5db6"
+        },
+        {
+          "path": "evidence/browser_final/P19_HUD_initial.png",
+          "size_bytes": 567243,
+          "sha256": "43983d0568dd7678bbf156fbdb5378ceeb090ac3a50272cd0786c4cea019f494"
+        },
+        {
+          "path": "evidence/browser_final/P19_HUD_1280.png",
+          "size_bytes": 441243,
+          "sha256": "0187306ef56f7957b422e7aac855f5d6bb5b98572700ee947e0f692c1733b01b"
+        }
+      ]
+    },
+    {
+      "recipient": "P37",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "third_party_notices.md",
+          "size_bytes": 1516,
+          "sha256": "9b992c6808ea646a1a6dbf74f448f792e89c1d3c80b308435e0a3ef86e1a5db6"
+        },
+        {
+          "path": "evidence/dependencies/font_receipt.json",
+          "size_bytes": 866,
+          "sha256": "c4c798fc40df31485c6c233bdfd19bbf0724e7c204ba6b889e640da7acac1f5e"
+        },
+        {
+          "path": "ui/battle/widgets/fonts/LICENSE",
+          "size_bytes": 4314,
+          "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+        }
+      ]
+    },
+    {
+      "recipient": "P35",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "verification_status.json",
+          "size_bytes": 4032,
+          "sha256": "fcba194e98ca8c2ea18734875b913ef550cf1792d2bd7dd2481b674d2f6bda6d"
+        },
+        {
+          "path": "defect_log.json",
+          "size_bytes": 5844,
+          "sha256": "13b14689b27057baae8de1e69ab56a5150723b82d9a78e75fa7daefe9b68e090"
+        },
+        {
+          "path": "blockers.json",
+          "size_bytes": 10161,
+          "sha256": "2d5b6682eea4fdba7e1288dc298b57c9e5b24728d764dbe2edc91597c43619b9"
+        },
+        {
+          "path": "source_input_receipt.json",
+          "size_bytes": 46268,
+          "sha256": "59d2a499b395822e67e12c8d1a4c0e032f69cbf050d9d368ef115fbb34a409f7"
+        },
+        {
+          "path": "evidence/final_source_binding.json",
+          "size_bytes": 901,
+          "sha256": "4710559e7a99b60e3fb0fa0e78ccd516a0a209fae7bfbfecb3b396d6bd68b4b4"
+        },
+        {
+          "path": "evidence/intake/final_input_integrity.json",
+          "size_bytes": 1780398,
+          "sha256": "1374fa99745386a300b723bc5eeeb725f37ec73dcd1b15d9e6c0095692fa10c6"
+        },
+        {
+          "path": "evidence/runs/author_all_final/run_receipt.json",
+          "size_bytes": 517,
+          "sha256": "519f89032164aea0afd2f30681e6343bbb6cefed43613ca81ebd727a3824d98f"
+        },
+        {
+          "path": "evidence/runs/browser_final/run_receipt.json",
+          "size_bytes": 550,
+          "sha256": "a0126b96bcc1a50a69022469bd323bc64819311f69794fd3035a1a1519fafcd9"
+        }
+      ]
+    },
+    {
+      "recipient": "P01",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "README.md",
+          "size_bytes": 6522,
+          "sha256": "8099880dc8682a7646f3978930f6083d00a16c7b3b1741e7784271c64685daad"
+        },
+        {
+          "path": "task_traceability.json",
+          "size_bytes": 8873,
+          "sha256": "9ca272ebaa29041507e485426f0516ce0550c5b18bfa9cd8339d6e5c5df66ba3"
+        },
+        {
+          "path": "blockers.json",
+          "size_bytes": 10161,
+          "sha256": "2d5b6682eea4fdba7e1288dc298b57c9e5b24728d764dbe2edc91597c43619b9"
+        }
+      ]
+    },
+    {
+      "recipient": "P34",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "blockers.json",
+          "size_bytes": 10161,
+          "sha256": "2d5b6682eea4fdba7e1288dc298b57c9e5b24728d764dbe2edc91597c43619b9"
+        },
+        {
+          "path": "actual_path_request.json",
+          "size_bytes": 2854,
+          "sha256": "c3da82fd8dec987b89aeebefbdb5f3737f9f4b1d9add22990267478b97c0d794"
+        },
+        {
+          "path": "evidence/environment/runtime.json",
+          "size_bytes": 566,
+          "sha256": "6579a3eaf1b059af0c4ad014737225b1a5800d876d5d115ca1acbe3f1a35cf75"
+        }
+      ]
+    },
+    {
+      "recipient": "EXT-INTEGRATOR_PENDING_USER_APPOINTMENT",
+      "status": "PREPARED_NOT_ACKNOWLEDGED",
+      "files": [
+        {
+          "path": "integration_handoff.md",
+          "size_bytes": 4828,
+          "sha256": "54bde6e881cd388fa91edabeab2711de58e0e9530367a86c4529b25c15964343"
+        },
+        {
+          "path": "P19_API.md",
+          "size_bytes": 6432,
+          "sha256": "55ab3bcd09cea7206f4084b7c2cfa6dc538a52f3bc0270f9353ad8a975168b7c"
+        },
+        {
+          "path": "actual_path_request.json",
+          "size_bytes": 2854,
+          "sha256": "c3da82fd8dec987b89aeebefbdb5f3737f9f4b1d9add22990267478b97c0d794"
+        },
+        {
+          "path": "blockers.json",
+          "size_bytes": 10161,
+          "sha256": "2d5b6682eea4fdba7e1288dc298b57c9e5b24728d764dbe2edc91597c43619b9"
+        },
+        {
+          "path": "contract_acceptance.json",
+          "size_bytes": 2062,
+          "sha256": "2dccc5cf7364a891b205c0cf7ed1e6c94ba5384280873739c362a42a8f33717b"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": "growth.sp",
+  "title": "角色培养 · 专武 SP",
+  "presentation": "page",
+  "actions": [
+    "training.unique-tab",
+    "training.sources",
+    "training.confirm"
+  ],
+  "fields": [
+    "title",
+    "character",
+    "conditions",
+    "effect",
+    "confirmLabel",
+    "canConfirm"
+  ],
+  "nodes": [
+    {
+      "id": "surface",
+      "label": "强化内容底板",
+      "kind": "native",
+      "rect": [
+        582,
+        145,
+        592,
+        545
+      ],
+      "component": "growth-surface",
+      "text": ""
+    },
+    {
+      "id": "title",
+      "label": "强化标题",
+      "kind": "text",
+      "rect": [
+        609,
+        162,
+        535,
+        38
+      ],
+      "text": {
+        "field": "title"
+      },
+      "size": 25,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "title-rule",
+      "label": "分隔线",
+      "kind": "fill",
+      "rect": [
+        609,
+        207,
+        535,
+        1
+      ],
+      "color": "#b3c7d9"
+    },
+    {
+      "id": "unique-sp-art",
+      "label": "专武 SP 图标",
+      "kind": "native",
+      "rect": [
+        830,
+        222,
+        95,
+        98
+      ],
+      "component": "training-unique-sp",
+      "text": {
+        "field": "character"
+      }
+    },
+    {
+      "id": "requirements",
+      "label": "前置与材料要求",
+      "kind": "list",
+      "rect": [
+        610,
+        333,
+        528,
+        170
+      ],
+      "items": {
+        "field": "conditions"
+      },
+      "cell": [
+        528,
+        28
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        6
+      ],
+      "children": [
+        {
+          "id": "label-plate",
+          "label": "条件标签底板",
+          "kind": "fill",
+          "rect": [
+            0,
+            0,
+            148,
+            28
+          ],
+          "color": "sky"
+        },
+        {
+          "id": "condition-name",
+          "label": "要求项目",
+          "kind": "text",
+          "rect": [
+            5,
+            0,
+            138,
+            28
+          ],
+          "text": {
+            "field": "label"
+          },
+          "size": 17,
+          "color": "white",
+          "align": "left"
+        },
+        {
+          "id": "condition-value",
+          "label": "达标状态",
+          "kind": "text",
+          "rect": [
+            160,
+            0,
+            368,
+            28
+          ],
+          "text": {
+            "field": "value"
+          },
+          "size": 19,
+          "color": "navy",
+          "align": "right"
+        }
+      ],
+      "itemStates": [
+        {
+          "id": "missing",
+          "label": "未达标",
+          "when": {
+            "not": {
+              "field": "passed"
+            }
+          },
+          "patch": {
+            "condition-value": {
+              "color": "rose"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "effect",
+      "label": "SP 强化效果",
+      "kind": "text",
+      "rect": [
+        618,
+        514,
+        520,
+        68
+      ],
+      "text": {
+        "field": "effect"
+      },
+      "size": 17,
+      "color": "navy",
+      "align": "top-left"
+    },
+    {
+      "id": "unique",
+      "label": "返回专武",
+      "kind": "button",
+      "rect": [
+        610,
+        604,
+        121,
+        58
+      ],
+      "text": "返回专武",
+      "action": "training.unique-tab",
+      "style": "tile"
+    },
+    {
+      "id": "sources",
+      "label": "材料来源",
+      "kind": "button",
+      "rect": [
+        741,
+        604,
+        121,
+        58
+      ],
+      "text": "材料来源",
+      "action": "training.sources",
+      "style": "tile"
+    },
+    {
+      "id": "confirm",
+      "label": "强化确认",
+      "kind": "button",
+      "rect": [
+        884,
+        604,
+        262,
+        58
+      ],
+      "text": {
+        "field": "confirmLabel"
+      },
+      "action": "training.confirm",
+      "style": "tile",
+      "enabled": {
+        "field": "canConfirm"
+      },
+      "primary": true
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

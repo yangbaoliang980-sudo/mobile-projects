@@ -1,0 +1,886 @@
+[
+  {
+    "package_path": "sources/P18/stage_runtime/__init__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/stage_runtime/__init__.py",
+    "size_bytes": 540,
+    "sha256": "640c7464ca503e3b225123de2e21e096dbd494627da736b32cccedfd8598b4a5",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/stage_runtime/__main__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/stage_runtime/__main__.py",
+    "size_bytes": 226,
+    "sha256": "6afc7481c820bed3f4ab10cfe611dfc062cd29cf5a14e70443a206feb2ad2caf",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/stage_runtime/common.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/stage_runtime/common.py",
+    "size_bytes": 2761,
+    "sha256": "0816f5d85f62386f0322e0e389b183d67f901554cf080a4d00eb110838400c8b",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/stage_runtime/content.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/stage_runtime/content.py",
+    "size_bytes": 10784,
+    "sha256": "fde50cc7c15fb9bf6689db1f9e0d59360d9417458460be4d527023ac3091a6cf",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/stage_runtime/ports.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/stage_runtime/ports.py",
+    "size_bytes": 1381,
+    "sha256": "67a14a1e37baee9214a8c13a29463d6dadcba9edc6eae826efdea6e14b0be9ea",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/stage_runtime/projection.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/stage_runtime/projection.py",
+    "size_bytes": 3376,
+    "sha256": "eee49f368604cc1049b84e373d7bae6edf6310d4560c3d2e58fb8fdee0bee3df",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/stage_runtime/service.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/stage_runtime/service.py",
+    "size_bytes": 24862,
+    "sha256": "a39b772994d0796b112b621828d1c712c3957ca67f4095bbb87870982b7e3bad",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/stage_runtime/state.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/stage_runtime/state.py",
+    "size_bytes": 10584,
+    "sha256": "65603ce4823172b5f3276e057d8d84fd71eddcee209ddf6dbb313835a8cc8ea7",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/stage_runtime/transactions.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/stage_runtime/transactions.py",
+    "size_bytes": 4866,
+    "sha256": "f583cf6da8b5758fcec6a8c89c864bd8fdda037d15e223c5bbf4542ccd7ce9ce",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P05/README.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P05/README.md",
+    "size_bytes": 5273,
+    "sha256": "b712135554aaa9180dd352776cbab99b3d0884a8b42650f56bc38ba83735c0dd",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P05/content/balance/balance_parameters.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P05/content/balance/balance_parameters.tsv",
+    "size_bytes": 25009,
+    "sha256": "3adc64a511570385fcce3bc082bcbe0dda7d721425191d51c692b775fa715487",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P05/content/balance/stage_resource_budget.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P05/content/balance/stage_resource_budget.tsv",
+    "size_bytes": 1381,
+    "sha256": "d4849f7f8237eec1d359ae06d7a0689b3500552ed17dbd1bb67213b5f4f225d9",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P05/design/balance/interface_rfc_blockers.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P05/design/balance/interface_rfc_blockers.md",
+    "size_bytes": 4088,
+    "sha256": "6ba91ea29b4adef4da2e59dfb2f8d52ea3feaddc7b697eff7c4a4d3ed554358a",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P06/content/enemies/boss_phase_graph.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P06/content/enemies/boss_phase_graph.json",
+    "size_bytes": 6305,
+    "sha256": "cf1e96d39a371ef4775a86e2505973968a2580be58a205739e4d5847d5972eaf",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P06/content/enemies/enemy_specs.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P06/content/enemies/enemy_specs.json",
+    "size_bytes": 25799,
+    "sha256": "bb2586b8fe86ff66810aca4304f675e72c418b4267717eff71a2e17feaff90e7",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P07/README.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P07/README.md",
+    "size_bytes": 8199,
+    "sha256": "058b30724a8d5000b058d58e917fd0472ee7dffcba7f108b7209902dd653f3c1",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P07/content/stages/stage_content_catalog.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P07/content/stages/stage_content_catalog.json",
+    "size_bytes": 3717,
+    "sha256": "818726891190817d890e55b6b20e90426294be8da38414ec42527e4b63655f34",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P07/content/stages/stage_graph.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P07/content/stages/stage_graph.json",
+    "size_bytes": 12644,
+    "sha256": "7bb2dd80ec85fb236240d580380ed406c6673dd3badab32191daf29a6257d7f4",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P07/content/stages/stage_retry_cases.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P07/content/stages/stage_retry_cases.json",
+    "size_bytes": 170850,
+    "sha256": "98e5bbf9097947f7b918da10a89344fd1b7d3ad7a231512dd46bb2855f15c7d8",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P07/content/stages/stage_rewards.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P07/content/stages/stage_rewards.tsv",
+    "size_bytes": 2597,
+    "sha256": "397a5d02985da3f0f4b769450e29907e1b6da9f4e0b6cfb36e441e4ed8d40827",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P07/content/stages/stage_table.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P07/content/stages/stage_table.tsv",
+    "size_bytes": 767,
+    "sha256": "2e5d14c8f9a59189e0fc2f9e84e73b175cf24c0dfda07364e5b5ca08da59c651",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P07/design/stages/content_format.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P07/design/stages/content_format.md",
+    "size_bytes": 4463,
+    "sha256": "e11c531ee9373bccd3b1159e97e79b7862244afa562ffe3ea18b5d0f8bbceacc",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P07/design/stages/first_clear_policy.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P07/design/stages/first_clear_policy.md",
+    "size_bytes": 10814,
+    "sha256": "af618365ca6a875489589dfe20c9ae4be2c11f1569edb0251fc9e0c3eff3be1f",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P07/design/stages/interface_rfc_and_blockers.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P07/design/stages/interface_rfc_and_blockers.md",
+    "size_bytes": 5238,
+    "sha256": "77a835355414a01de665f6ba66b2588c89a67e83fcfc1c1211961ed8be50d59b",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P07/design/stages/source_input_receipt.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P07/design/stages/source_input_receipt.json",
+    "size_bytes": 12378,
+    "sha256": "96ad46a2e2e55327505b7419ae187cf63d5acf26045cbe4f28ba383408f3f588",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/architecture/actual_path_mapping.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/architecture/actual_path_mapping.json",
+    "size_bytes": 16790,
+    "sha256": "388113be16ac8cd4aa84e49cf2a563c2c12f738a528a0d81ba434f5ec61b1d6f",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/architecture/authorization_basis.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/architecture/authorization_basis.json",
+    "size_bytes": 845,
+    "sha256": "762315a605d10d9436553d55a4cf21ab511c787c94f294852fce22b37feffe8a",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/architecture/do_not_touch.txt",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/architecture/do_not_touch.txt",
+    "size_bytes": 962,
+    "sha256": "dc77710b4b37366294fa79433d44d264233b0022672e16c4d28d9eb14851c8de",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/architecture/target_environment_requirements.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/architecture/target_environment_requirements.json",
+    "size_bytes": 1143,
+    "sha256": "af8d551266351579a34f83bdb9c2093bcb098a2097a3ca7ee83dd7dd5b9ecbda",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/contracts/internal/contract_semantics.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/contracts/internal/contract_semantics.md",
+    "size_bytes": 8986,
+    "sha256": "842b32e63bca527c2304484e25e2cac8027e306e932c326dd088658dbd36e20a",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/contracts/internal/internal_api_contracts.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/contracts/internal/internal_api_contracts.json",
+    "size_bytes": 5900,
+    "sha256": "43abff6b119067ee8cb6267acffa4615df54b23066f98a771b0a966b6c3791f5",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/contracts/internal/internal_dto.schema.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/contracts/internal/internal_dto.schema.json",
+    "size_bytes": 93217,
+    "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/runtime/framework/yltt_framework/__init__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/runtime/framework/yltt_framework/__init__.py",
+    "size_bytes": 133,
+    "sha256": "32581bd293c63c47536b8ba2276b638ff7629babdee1c9e728b4ee88f64bed34",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/runtime/framework/yltt_framework/codec.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/runtime/framework/yltt_framework/codec.py",
+    "size_bytes": 3173,
+    "sha256": "1899350dd7494e507b77b6f61f36c9bd458d1865911dd8e2da3994e816942808",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/runtime/framework/yltt_framework/contracts.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/runtime/framework/yltt_framework/contracts.py",
+    "size_bytes": 10957,
+    "sha256": "d21a9d90a7ba888b2f525454316c79c0ee04e363842f0a9e9d9536de2d8b962a",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/runtime/framework/yltt_framework/demo.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/runtime/framework/yltt_framework/demo.py",
+    "size_bytes": 2073,
+    "sha256": "e5dd755afe0669d47e3aa3cbd462ed0c4bcb2c34b7c8fddd6b8f94c9f6150b55",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/runtime/framework/yltt_framework/host.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/runtime/framework/yltt_framework/host.py",
+    "size_bytes": 3979,
+    "sha256": "6e4ee4e128816ed4e8e33e9f87f2afa312f08edbb7714e6202f46dd08ecf55e8",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/runtime/framework/yltt_framework/path_guard.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/runtime/framework/yltt_framework/path_guard.py",
+    "size_bytes": 1229,
+    "sha256": "832c2b36c2a0e2cb9ceaad3ef6277d91ca39ffc94b7b81d39740e0da38f62e94",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/runtime/framework/yltt_framework/ports.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/runtime/framework/yltt_framework/ports.py",
+    "size_bytes": 3699,
+    "sha256": "c0a76aaa46d94ad35d72a5b9c3baba5264ad7221fdee1828846a30ebe1e6fa46",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/runtime/framework/yltt_framework/sequence.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/runtime/framework/yltt_framework/sequence.py",
+    "size_bytes": 2594,
+    "sha256": "499e6bb9b0e24e8134560e1a99d00c4cf52fada55fa36550c40fc41b84db8185",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P13/runtime/framework/yltt_framework/testing.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P13/runtime/framework/yltt_framework/testing.py",
+    "size_bytes": 1333,
+    "sha256": "8864a3891d6d453c35c1eed68a0fa6294146296492b6d0b6a7e24078a2992d5f",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/P17_API.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/P17_API.md",
+    "size_bytes": 16158,
+    "sha256": "6c161c9941a507d7790ba39290356a1b568d5fece4e73ef4289651d141da7a88",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/actual_path_request.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/actual_path_request.json",
+    "size_bytes": 2538,
+    "sha256": "b7b704c827d347fb9d98492ef3c2ece8943a48d34b500f1edb76700634434598",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/character_party_runtime/__init__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/character_party_runtime/__init__.py",
+    "size_bytes": 827,
+    "sha256": "ced917d4b0a46f1068e65b591a84370ea20bba7facf398c4aeb3ca3f641701fb",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/character_party_runtime/__main__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/character_party_runtime/__main__.py",
+    "size_bytes": 267,
+    "sha256": "b943ca485bdda41185269ec0fe63f61a2c2691a2c9424cfbf4dfb469f48885ac",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/character_party_runtime/_upstream.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/character_party_runtime/_upstream.py",
+    "size_bytes": 315,
+    "sha256": "033f69664bf580fef1904b900b947b1b0fefca7d535d90afe45b0b411370623e",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/character_party_runtime/common.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/character_party_runtime/common.py",
+    "size_bytes": 3275,
+    "sha256": "9b57db958d3fa7cf22e9e7d9635158ddf9758246af9240d7e135b696693062ff",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/character_party_runtime/content.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/character_party_runtime/content.py",
+    "size_bytes": 6575,
+    "sha256": "a3c04837bbe7d645f219c911a9e4482aa1f3a32f801b06347a1090e540cfc651",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/character_party_runtime/service.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/character_party_runtime/service.py",
+    "size_bytes": 12341,
+    "sha256": "e82a0c6dbcbee2a87880e3af2e64b5697a71c3ad61926ed50c5754480b03d1fa",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/character_party_runtime/state.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/character_party_runtime/state.py",
+    "size_bytes": 5734,
+    "sha256": "a2301a5520065be600a320654038302cb0d70c78928a7f8bc73a28cfd53e21df",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/fixtures/equipment_test_only.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/fixtures/equipment_test_only.json",
+    "size_bytes": 718,
+    "sha256": "34953c7c212e8b09bd0a6ff1e0b33679b682051372d6d5510dd3fca493842c83",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/integration_handoff.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/integration_handoff.md",
+    "size_bytes": 7380,
+    "sha256": "8fea69e44da3420fb0a3f4007fd223a2ecf284807b33796dec9f8114db703de0",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/interface_rfcs.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/interface_rfcs.json",
+    "size_bytes": 5790,
+    "sha256": "c5643230f3c1e845962ca746942ab1ca1895a358928c70962afb0d564845992e",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/runtime/__init__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/runtime/__init__.py",
+    "size_bytes": 64,
+    "sha256": "6adc52896d28b1d4d934984cd9f6e055ec4a9fa44853b5161be492f02c7a420b",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/runtime/meta/__init__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/runtime/meta/__init__.py",
+    "size_bytes": 71,
+    "sha256": "1d5feef434470f57721caa89f153bb727d74167e08c2869b5f5cd156102161f0",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/runtime/meta/characters/__init__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/runtime/meta/characters/__init__.py",
+    "size_bytes": 35,
+    "sha256": "1478d7b1ddd4b5e70fd076373f5f0c96d18e15686dac7ea2149a97b95205945a",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/runtime/meta/characters/rules.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/runtime/meta/characters/rules.py",
+    "size_bytes": 6452,
+    "sha256": "1763fbaa672af4170459f543263fed88199986064f69b17de416f4529957377d",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/runtime/meta/party/__init__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/runtime/meta/party/__init__.py",
+    "size_bytes": 36,
+    "sha256": "29727e5f11bfa86313e7a86af9b6c8d299f0d9a02e749228a70615d136c2a106",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/runtime/meta/party/projection.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/runtime/meta/party/projection.py",
+    "size_bytes": 2766,
+    "sha256": "a25783dfc2a1e739d846ca5a39f6de29dcff06a54ddf4e515ef9e29043713c02",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/runtime/meta/wallet/__init__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/runtime/meta/wallet/__init__.py",
+    "size_bytes": 79,
+    "sha256": "9dcffbdcb1b52d499448a1312f8a433773679095b6dc1a2552810c36124b26cd",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/runtime/meta/wallet/rules.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/runtime/meta/wallet/rules.py",
+    "size_bytes": 15201,
+    "sha256": "b89f4e330c79887a6391b87fbfcfec3d6f147b63862c4da00f5de07293ac7616",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/source_input_receipt.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/source_input_receipt.json",
+    "size_bytes": 38762,
+    "sha256": "199cf48d8823397bc9e4786f197f32f6ad8f9f80a3ca5597ee40b9ace9f99afc",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P04/content/characters/character_cases.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P04/content/characters/character_cases.tsv",
+    "size_bytes": 2587,
+    "sha256": "ff3185d7d03e3d50daedef580eb45e74b6f1eda5e3a83859c3082048c3b6d8f0",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P04/content/characters/character_deck_contribution.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P04/content/characters/character_deck_contribution.tsv",
+    "size_bytes": 1611,
+    "sha256": "2d4d3e09557d801749d44a24c1da405351e28fcadf0c23be52f0c07088daa06a",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P04/content/characters/character_field_dictionary.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P04/content/characters/character_field_dictionary.tsv",
+    "size_bytes": 1741,
+    "sha256": "640471c552b1d900c14f9d892768cca5563b90478ed4fe1410387dbfc0e83809",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P04/content/characters/character_lifecycle_fixtures.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P04/content/characters/character_lifecycle_fixtures.json",
+    "size_bytes": 4902,
+    "sha256": "4579277dcb1034a5a6a0ffa76149c828a9eac88417c85b29a6d848c72b4e8eb8",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P04/content/characters/character_skeleton.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P04/content/characters/character_skeleton.json",
+    "size_bytes": 8047,
+    "sha256": "39a7728a53165c9ef8953fa5b232efe900a5d1a4a6fd40ffe038581ea6c39515",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P04/content/characters/progression_costs.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P04/content/characters/progression_costs.tsv",
+    "size_bytes": 5346,
+    "sha256": "5c872fb5ac0a0834ecdfe270a6dd81a42c10aaecf8d58559b822b1fcdc4df41f",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P04/content/characters/validate_character_content.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P04/content/characters/validate_character_content.py",
+    "size_bytes": 27396,
+    "sha256": "04342bec8624246d163e7891c37de9eb52ee783c75c0fac5886d37c6f42d3c1a",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P13/contracts/internal/internal_dto.schema.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P13/contracts/internal/internal_dto.schema.json",
+    "size_bytes": 93217,
+    "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P13/runtime/framework/yltt_framework/__init__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P13/runtime/framework/yltt_framework/__init__.py",
+    "size_bytes": 133,
+    "sha256": "32581bd293c63c47536b8ba2276b638ff7629babdee1c9e728b4ee88f64bed34",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P13/runtime/framework/yltt_framework/codec.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P13/runtime/framework/yltt_framework/codec.py",
+    "size_bytes": 3173,
+    "sha256": "1899350dd7494e507b77b6f61f36c9bd458d1865911dd8e2da3994e816942808",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P13/runtime/framework/yltt_framework/contracts.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P13/runtime/framework/yltt_framework/contracts.py",
+    "size_bytes": 10957,
+    "sha256": "d21a9d90a7ba888b2f525454316c79c0ee04e363842f0a9e9d9536de2d8b962a",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P13/runtime/framework/yltt_framework/demo.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P13/runtime/framework/yltt_framework/demo.py",
+    "size_bytes": 2073,
+    "sha256": "e5dd755afe0669d47e3aa3cbd462ed0c4bcb2c34b7c8fddd6b8f94c9f6150b55",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P13/runtime/framework/yltt_framework/host.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P13/runtime/framework/yltt_framework/host.py",
+    "size_bytes": 3979,
+    "sha256": "6e4ee4e128816ed4e8e33e9f87f2afa312f08edbb7714e6202f46dd08ecf55e8",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P13/runtime/framework/yltt_framework/path_guard.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P13/runtime/framework/yltt_framework/path_guard.py",
+    "size_bytes": 1229,
+    "sha256": "832c2b36c2a0e2cb9ceaad3ef6277d91ca39ffc94b7b81d39740e0da38f62e94",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P13/runtime/framework/yltt_framework/ports.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P13/runtime/framework/yltt_framework/ports.py",
+    "size_bytes": 3699,
+    "sha256": "c0a76aaa46d94ad35d72a5b9c3baba5264ad7221fdee1828846a30ebe1e6fa46",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P13/runtime/framework/yltt_framework/sequence.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P13/runtime/framework/yltt_framework/sequence.py",
+    "size_bytes": 2594,
+    "sha256": "499e6bb9b0e24e8134560e1a99d00c4cf52fada55fa36550c40fc41b84db8185",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/sources/P13/runtime/framework/yltt_framework/testing.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/sources/P13/runtime/framework/yltt_framework/testing.py",
+    "size_bytes": 1333,
+    "sha256": "8864a3891d6d453c35c1eed68a0fa6294146296492b6d0b6a7e24078a2992d5f",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P17/wallet_delta_contract.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P17/wallet_delta_contract.json",
+    "size_bytes": 4832,
+    "sha256": "d0a84fbadd57cd04270a4c86c57e55c3229ea4c0f87d17a3c1bf2dc1fc2512ff",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P01/planning/decisions/decisions_pending.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P01/planning/decisions/decisions_pending.tsv",
+    "size_bytes": 3021,
+    "sha256": "3acc747185cb78215d30a54c9b855f4d7e34987c9fd46ed6f323752740e498c4",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P01/planning/handoffs/role_activation_register.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P01/planning/handoffs/role_activation_register.tsv",
+    "size_bytes": 5628,
+    "sha256": "5bbb4eb565b2f6dd06bb68a0908b22e7b561061cb1c8afbd8c07dfac0cf6e862",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P01/spec/product/prd_scope_v0.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P01/spec/product/prd_scope_v0.md",
+    "size_bytes": 2828,
+    "sha256": "1904ac7aba65b22a09589fa4f6ffff693806c96abe9add54edf6606399f67d7f",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P01/spec/product/requirements_baseline_v6.txt",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P01/spec/product/requirements_baseline_v6.txt",
+    "size_bytes": 6715,
+    "sha256": "1d08c3efed7532205eaff97f0aa0726b70eb0635fcc41a04090785afcd1adac1",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/P01/spec/product/requirements_traceability.tsv",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/P01/spec/product/requirements_traceability.tsv",
+    "size_bytes": 17235,
+    "sha256": "912173b7e7469d7c124714d7908f5d82313cb950954ca7bb4c1883d4d4ae168c",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/V6/v6_freeze.txt",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/V6/v6_freeze.txt",
+    "size_bytes": 226868,
+    "sha256": "4008473917142fdf7cdc440ac278e63804bb50e450b9dbce6f598a951e1e782d",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/upstream/V6/v6_roles.txt",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/upstream/V6/v6_roles.txt",
+    "size_bytes": 178461,
+    "sha256": "8f1bbafd1175e853a19e164789991942d78932bb43f1853dc8e16ba376997e5f",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/P18_API.md",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/P18_API.md",
+    "size_bytes": 13324,
+    "sha256": "4720d87035024d6c6532ed1e0ca182118cbfb32b9e965d889ba35e2666a21889",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/stage_runtime_contract.json",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/stage_runtime_contract.json",
+    "size_bytes": 5466,
+    "sha256": "97e07602c832f2fa22b3cf30f153eef1b51262123cb6c2825b30be512d4798f3",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/tests/support/__init__.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/tests/support/__init__.py",
+    "size_bytes": 80,
+    "sha256": "bad812e5bf0a47a182b90623793bf00aaa76b7408b4a5d2afd1486653d366f75",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/tests/support/authority.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/tests/support/authority.py",
+    "size_bytes": 5723,
+    "sha256": "c051037df814927ea95908af19bb22ba6ee59b0fa69dd0ee75c6115966ce9c36",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/tests/support/memory_model.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/tests/support/memory_model.py",
+    "size_bytes": 3678,
+    "sha256": "b3141bdd232f881da23ef4e568756eb22fbcd8e2b5cb589ac4aed82cfa9a04d7",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P18/tests/support/p17_port.py",
+    "source_local_path": "expanded/4657f199c36cc7ef/P18_StageRuntime_V0.1/tests/support/p17_port.py",
+    "size_bytes": 3124,
+    "sha256": "b3cf7ab86608abaeb7152566102ba9ea7be32846228406a57906022b9acd9a2e",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/ledger_runtime/__init__.py",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/ledger_runtime/__init__.py",
+    "size_bytes": 285,
+    "sha256": "c017e174406e1e519830dc2b4b6051cd1883e7a76b33c251bbecb239ebf43abe",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/ledger_runtime/__main__.py",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/ledger_runtime/__main__.py",
+    "size_bytes": 2208,
+    "sha256": "de5ec9437a760f9e342a3a1578ec59703d48d3f075e14540092ed1c72318e88c",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/ledger_runtime/audit.py",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/ledger_runtime/audit.py",
+    "size_bytes": 5670,
+    "sha256": "e47ae26b1324da05ab514973dcbff4feab90881de34a020c653a84da96254fc0",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/ledger_runtime/ports.py",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/ledger_runtime/ports.py",
+    "size_bytes": 1847,
+    "sha256": "17862e953fd47296ac0cbe0fa9962f0ed8f7e3e203e02100c670872b6772d4d5",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/ledger_runtime/service.py",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/ledger_runtime/service.py",
+    "size_bytes": 24128,
+    "sha256": "093b4312366d103081d6c55eeca1e278f8499c95acbc512cc8d700776aa4c7dd",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/ledger_runtime/types.py",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/ledger_runtime/types.py",
+    "size_bytes": 7051,
+    "sha256": "8fce4bba2296326913c23fe10bb77ff145ce85cd38f6a5c7c7e7581ea9b7a149",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/sources/P08/compensation_arithmetic_cases.json",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/sources/P08/compensation_arithmetic_cases.json",
+    "size_bytes": 7297,
+    "sha256": "110e0c9e29ffd940ba13a0ef5d53d0649a87b2ad5da81f3b89eab973a18eb1ea",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/sources/P08/formal_prerequisites.json",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/sources/P08/formal_prerequisites.json",
+    "size_bytes": 4723,
+    "sha256": "0d682957a5913ddefb57e266337338f46753bb88f622d49bdb7818312353b3b6",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/sources/P08/four_rating_policy_matrix.tsv",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/sources/P08/four_rating_policy_matrix.tsv",
+    "size_bytes": 18719,
+    "sha256": "75d5637641998a27259de410662c642c2bbb40935fc8e5cdf1a3b8eb010e8c45",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/sources/P08/interface_rfc.md",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/sources/P08/interface_rfc.md",
+    "size_bytes": 3756,
+    "sha256": "b8bd20b65b1e976c1ee7a7a75b0784d7cfe4ef9bfe229bdf29c16d786a48912e",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/sources/P08/policy_cases.json",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/sources/P08/policy_cases.json",
+    "size_bytes": 40755,
+    "sha256": "3c34dae65d5cb91a1a656cb572d5ffda78a823daa1fae96062a08db1c2f9a1b4",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/sources/P08/policy_record.proposal.json",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/sources/P08/policy_record.proposal.json",
+    "size_bytes": 2259,
+    "sha256": "4a542def68680155ea6beb855dd310c93664c7ee1c2c7dea4fde89f26957b6cf",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/sources/P08/quarantine_resolution_policy.md",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/sources/P08/quarantine_resolution_policy.md",
+    "size_bytes": 7026,
+    "sha256": "cfaf7395ab7121053273390076f2a12a6520a678f429fe8f7b65255481ecf34d",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/sources/P08/study_policy_draft.md",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/sources/P08/study_policy_draft.md",
+    "size_bytes": 18083,
+    "sha256": "5ec407f7cd01f281034a56d44ca667f5b1f9719b580102b2d1e4e30d1fbe722e",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/sources/P08/undo_compensation_options.md",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/sources/P08/undo_compensation_options.md",
+    "size_bytes": 8519,
+    "sha256": "2900f3cb73d56fc12a415f5f83dc0541661aa6ca1f1d07fa0613eeed8e09508c",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/README.md",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/README.md",
+    "size_bytes": 6108,
+    "sha256": "eb9febc0c075efb36110924af6b530d1787c87a25323dcaed9cf69a4e0228897",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/interface_rfc.md",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/interface_rfc.md",
+    "size_bytes": 6099,
+    "sha256": "f611928abe0e0fbea38e2003f1b8355b10c546dc0269d393492ead74cff96063",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/study_ledger_state_machine.md",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/study_ledger_state_machine.md",
+    "size_bytes": 13833,
+    "sha256": "1a9941910b04afc3fb4480a01ed5588be5c05b0a63e281c277bcc2d18c71334f",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/formal_prerequisites.json",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/formal_prerequisites.json",
+    "size_bytes": 2451,
+    "sha256": "6aa337e0a9d224129e2253796d657baad0504addea829c599a9420c334854d5b",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/tests/support/__init__.py",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/tests/support/__init__.py",
+    "size_bytes": 79,
+    "sha256": "0f6f48522cd42681f183cab729709533001a5ac8d360c5351145a62006694896",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/tests/support/simulated_ports.py",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/tests/support/simulated_ports.py",
+    "size_bytes": 7541,
+    "sha256": "8062f11a0ff60f2bd9c48b145aefa1757634a5b0659adaccb8ad27c2354a4102",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P11/tests/support/sqlite_atomic_model.py",
+    "source_local_path": "expanded/54185f5093f1e7ce/P11_StudyLedger_V0.1/tests/support/sqlite_atomic_model.py",
+    "size_bytes": 10504,
+    "sha256": "e307630cdb2d0fd13340a4a3d1d8807d55f9188bfb59a57a457d69c9ce443093",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P19/P19_API.md",
+    "source_local_path": "expanded/bab95fd7337b10da/P19_BattleHUD_V0.1/P19_API.md",
+    "size_bytes": 6432,
+    "sha256": "55ab3bcd09cea7206f4084b7c2cfa6dc538a52f3bc0270f9353ad8a975168b7c",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P19/integration_handoff.md",
+    "source_local_path": "expanded/bab95fd7337b10da/P19_BattleHUD_V0.1/integration_handoff.md",
+    "size_bytes": 4828,
+    "sha256": "54bde6e881cd388fa91edabeab2711de58e0e9530367a86c4529b25c15964343",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P19/presentation_adapter_spec.md",
+    "source_local_path": "expanded/bab95fd7337b10da/P19_BattleHUD_V0.1/presentation_adapter_spec.md",
+    "size_bytes": 3605,
+    "sha256": "8e943b391165d1d7466fe75803ddd5fe678f15df03720a2aec6f284cd1e47c22",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P19/actual_path_request.json",
+    "source_local_path": "expanded/bab95fd7337b10da/P19_BattleHUD_V0.1/actual_path_request.json",
+    "size_bytes": 2854,
+    "sha256": "c3da82fd8dec987b89aeebefbdb5f3737f9f4b1d9add22990267478b97c0d794",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P19/verification_status.json",
+    "source_local_path": "expanded/bab95fd7337b10da/P19_BattleHUD_V0.1/verification_status.json",
+    "size_bytes": 4032,
+    "sha256": "fcba194e98ca8c2ea18734875b913ef550cf1792d2bd7dd2481b674d2f6bda6d",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P19/source_input_receipt.json",
+    "source_local_path": "expanded/bab95fd7337b10da/P19_BattleHUD_V0.1/source_input_receipt.json",
+    "size_bytes": 46268,
+    "sha256": "59d2a499b395822e67e12c8d1a4c0e032f69cbf050d9d368ef115fbb34a409f7",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/P19/third_party_notices.md",
+    "source_local_path": "expanded/bab95fd7337b10da/P19_BattleHUD_V0.1/third_party_notices.md",
+    "size_bytes": 1516,
+    "sha256": "9b992c6808ea646a1a6dbf74f448f792e89c1d3c80b308435e0a3ef86e1a5db6",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "ui/meta/assets/fonts/LICENSE",
+    "source_local_path": "expanded/bab95fd7337b10da/P19_BattleHUD_V0.1/ui/battle/widgets/fonts/LICENSE",
+    "size_bytes": 4314,
+    "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "ui/meta/assets/fonts/package.json",
+    "source_local_path": "expanded/bab95fd7337b10da/P19_BattleHUD_V0.1/ui/battle/widgets/fonts/package.json",
+    "size_bytes": 1488,
+    "sha256": "a22447ff56bc45bccdce140e3a5bc36f39de6750f8b54e3b7306ffe24613cc4a",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "ui/meta/assets/fonts/noto-sans-sc-chinese-simplified-400-normal.woff2",
+    "source_local_path": "expanded/bab95fd7337b10da/P19_BattleHUD_V0.1/ui/battle/widgets/fonts/noto-sans-sc-chinese-simplified-400-normal.woff2",
+    "size_bytes": 1142552,
+    "sha256": "95e3633b6a98f764ba3adfb54504a0cd4799328c009adf9081d6c1850f9c4c78",
+    "modification": "NONE_ORIGINAL_BYTES"
+  },
+  {
+    "package_path": "sources/V6/v6_roles_github.txt",
+    "source_local_path": "v6_roles_github.txt",
+    "size_bytes": 178461,
+    "sha256": "8f1bbafd1175e853a19e164789991942d78932bb43f1853dc8e16ba376997e5f",
+    "modification": "NONE_ORIGINAL_BYTES",
+    "github_blob_sha": "5b892ce93a38aa900fcec95d890e57f809a9c562",
+    "github_url": "https://github.com/yangbaoliang980-sudo/juesedemo-2026-10-27-01b55988-26e9-4763-a710-e5ba81986b3c/blob/8c370d731c323f86ff19642f4cc73f818498f641/role-relay/524b4bc8-b32f-433f-88cf-1271e40396f6/roles/r6590e554-90db-462b-8f89-26ab2b25d4ea--%E7%AC%AC%E5%85%AD%E8%BD%AE%EF%BD%9C%E6%9C%80%E7%BB%88%E7%A0%94%E5%8F%91%E7%BB%84%E7%BB%87%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%B2%97%E4%BD%8D%E8%81%8C%E8%B4%A3%E5%86%BB%E7%BB%93%E5%AE%98/runs/01b55988-26e9-4763-a710-e5ba81986b3c/round-0001/7218fc2f-4ec6-4448-9fc0-b2b26fad06f6/files/documents/%E7%AC%AC%E5%85%AD%E8%BD%AE_%E5%85%A8%E9%83%A8%E5%B2%97%E4%BD%8D%E8%81%8C%E8%B4%A3_%E5%8F%AF%E5%A4%8D%E5%88%B6%E7%89%88V6.0.txt"
+  }
+]

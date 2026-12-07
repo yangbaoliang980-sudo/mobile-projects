@@ -1,0 +1,149 @@
+{
+  "format_version": "P08-FORMAL-PREFLIGHT/0.1.0",
+  "task_id": "P08-S04-S05-POLICY-001",
+  "formal_award_status": "BLOCKED",
+  "production_authorized": false,
+  "checks": [
+    {
+      "id": "P08-BLK-01",
+      "owner": "P13",
+      "required_artifacts": "actual_path_mapping.json; do_not_touch.txt; 真实工程固定commit; 写入白名单; internal_api_contracts.json",
+      "purpose": "正式工程写入/内部DTO",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-02",
+      "owner": "P09",
+      "required_artifacts": "pos_mapping_rules.json; unknown_fallback_cases.tsv; anki_field_observations.md，实际路径/版本/SHA均未取得",
+      "purpose": "分类合同与UNKNOWN正式资源",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-03",
+      "owner": "P10",
+      "required_artifacts": "能力报告实际路径待报; probe_log_redacted.txt; addon_manifest.json; 真实四键/Undo/redo/旧备份脱敏样例及身份限制",
+      "purpose": "S04能力与自动授奖",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-04",
+      "owner": "P01",
+      "required_artifacts": "DEC-001/DEC-002/DEC-003/DEC-011对应用户书面PolicyRecord，原文/版本/生效范围/SHA未取得",
+      "purpose": "经济与权益政策批准",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-05",
+      "owner": "P05",
+      "required_artifacts": "正式学习预算、封顶/舍入/资源价值/存储上限接收回执；现有仅provisional影子参数",
+      "purpose": "经济参数冻结",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-06",
+      "owner": "P12",
+      "required_artifacts": "ipc_schema.json; protocol_version_matrix.tsv及目标版接收回执",
+      "purpose": "IC-14/18正式契约",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-07",
+      "owner": "P17",
+      "required_artifacts": "钱包来源分摊与允许消耗合同，版本/哈希/案例未取得",
+      "purpose": "未消费可回收量与混合来源",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-08",
+      "owner": "P21",
+      "required_artifacts": "IC-17/19原子事务、世代/恢复水位及提交回执合同",
+      "purpose": "真实发奖/撤销事务",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-09",
+      "owner": "P22",
+      "required_artifacts": "正式resource/category ID注册表与校验Schema",
+      "purpose": "正式内容引用",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-10",
+      "owner": "P34",
+      "required_artifacts": "目标OS/引擎/Anki精确版/插件版/时区策略环境指纹",
+      "purpose": "真机目标",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-11",
+      "owner": "P35",
+      "required_artifacts": "独立SPEC门禁及后续UNIT/CONTRACT/RUNTIME/E2E分级回执",
+      "purpose": "独立验收",
+      "status": "NOT_RUN",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-12",
+      "owner": "P32",
+      "required_artifacts": "真实模块固定提交及独立单元/契约/故障注入原始结果",
+      "purpose": "独立自动化",
+      "status": "NOT_RUN",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-13",
+      "owner": "P33",
+      "required_artifacts": "同目标构建的四键/撤销/已消费/离线/重启人工旅程记录",
+      "purpose": "人工验收",
+      "status": "NOT_RUN",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    },
+    {
+      "id": "P08-BLK-14",
+      "owner": "P01",
+      "required_artifacts": "EXT-INTEGRATOR用户指定与范围授权",
+      "purpose": "跨模块整合",
+      "status": "BLOCKED",
+      "verified_receipt": null,
+      "version": null,
+      "sha256": null
+    }
+  ],
+  "probe_scope": "DELIVERY_EVIDENCE_ONLY_NO_MACHINE_OR_LEDGER_PROBE"
+}

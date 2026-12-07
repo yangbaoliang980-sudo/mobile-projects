@@ -1,0 +1,244 @@
+{
+  "id": "settings.hotkeys",
+  "title": "设置 · 快捷键设置",
+  "presentation": "popup",
+  "actions": [
+    "shortcuts.pick",
+    "shortcuts.clear",
+    "shortcuts.reset",
+    "shortcuts.cancel",
+    "shortcuts.save",
+    "shortcuts.cancel-input"
+  ],
+  "fields": [
+    "bindings",
+    "message",
+    "capturing"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "背景",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#0f1a33f5"
+    },
+    {
+      "id": "panel",
+      "label": "快捷键设置底板",
+      "kind": "native",
+      "rect": [
+        190,
+        45,
+        820,
+        710
+      ],
+      "component": "study-plate",
+      "text": ""
+    },
+    {
+      "id": "title",
+      "label": "标题",
+      "kind": "text",
+      "rect": [
+        210,
+        58,
+        780,
+        45
+      ],
+      "text": "设置 › 快捷键设置",
+      "size": 27,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "hint",
+      "label": "录入说明",
+      "kind": "text",
+      "rect": [
+        220,
+        105,
+        760,
+        52
+      ],
+      "text": "旧卡位按键在单卡界面均作用于屏上这张。\n点击按键后输入单键或 Ctrl / Shift / Alt 组合键。",
+      "size": 16,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "binding-list",
+      "label": "快捷键列表",
+      "kind": "list",
+      "rect": [
+        230,
+        170,
+        735,
+        430
+      ],
+      "items": {
+        "field": "bindings"
+      },
+      "cell": [
+        735,
+        36
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        7
+      ],
+      "children": [
+        {
+          "id": "name",
+          "label": "操作名",
+          "kind": "text",
+          "rect": [
+            0,
+            0,
+            340,
+            36
+          ],
+          "text": {
+            "field": "name"
+          },
+          "size": 18,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "pick",
+          "label": "录入快捷键",
+          "kind": "button",
+          "rect": [
+            340,
+            0,
+            290,
+            36
+          ],
+          "text": {
+            "field": "binding"
+          },
+          "action": "shortcuts.pick",
+          "style": "hud"
+        },
+        {
+          "id": "clear",
+          "label": "清除",
+          "kind": "button",
+          "rect": [
+            645,
+            0,
+            90,
+            36
+          ],
+          "text": "清除",
+          "action": "shortcuts.clear",
+          "style": "hud"
+        }
+      ]
+    },
+    {
+      "id": "message",
+      "label": "修改反馈",
+      "kind": "text",
+      "rect": [
+        225,
+        606,
+        750,
+        42
+      ],
+      "text": {
+        "field": "message"
+      },
+      "size": 15,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "cancel-input",
+      "label": "取消录入",
+      "kind": "button",
+      "rect": [
+        430,
+        651,
+        340,
+        38
+      ],
+      "text": "取消录入",
+      "action": "shortcuts.cancel-input",
+      "style": "hud",
+      "visible": {
+        "field": "capturing"
+      }
+    },
+    {
+      "id": "reset",
+      "label": "恢复默认",
+      "kind": "button",
+      "rect": [
+        225,
+        680,
+        225,
+        45
+      ],
+      "text": "恢复默认",
+      "action": "shortcuts.reset",
+      "style": "hud",
+      "visible": {
+        "not": {
+          "field": "capturing"
+        }
+      }
+    },
+    {
+      "id": "cancel",
+      "label": "取消 / 返回",
+      "kind": "button",
+      "rect": [
+        485,
+        680,
+        225,
+        45
+      ],
+      "text": "取消 / 返回",
+      "action": "shortcuts.cancel",
+      "style": "hud",
+      "visible": {
+        "not": {
+          "field": "capturing"
+        }
+      }
+    },
+    {
+      "id": "save",
+      "label": "保存设置",
+      "kind": "button",
+      "rect": [
+        745,
+        680,
+        225,
+        45
+      ],
+      "text": "保存设置",
+      "action": "shortcuts.save",
+      "style": "hud",
+      "visible": {
+        "not": {
+          "field": "capturing"
+        }
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel"
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "id": "growth.blossom",
+  "title": "角色培养 · 才能开花",
+  "presentation": "page",
+  "actions": [
+    "training.sources",
+    "training.confirm"
+  ],
+  "fields": [
+    "title",
+    "character",
+    "costLabel",
+    "amount",
+    "rows",
+    "hasRows",
+    "status",
+    "confirmLabel",
+    "canConfirm"
+  ],
+  "nodes": [
+    {
+      "id": "surface",
+      "label": "强化内容底板",
+      "kind": "native",
+      "rect": [
+        582,
+        145,
+        592,
+        545
+      ],
+      "component": "growth-surface",
+      "text": ""
+    },
+    {
+      "id": "title",
+      "label": "强化标题",
+      "kind": "text",
+      "rect": [
+        609,
+        162,
+        535,
+        38
+      ],
+      "text": {
+        "field": "title"
+      },
+      "size": 25,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "title-rule",
+      "label": "分隔线",
+      "kind": "fill",
+      "rect": [
+        609,
+        207,
+        535,
+        1
+      ],
+      "color": "#b3c7d9"
+    },
+    {
+      "id": "portrait",
+      "label": "角色头像",
+      "kind": "native",
+      "rect": [
+        819,
+        225,
+        116,
+        124
+      ],
+      "component": "dawn-member",
+      "text": {
+        "field": "character"
+      }
+    },
+    {
+      "id": "cost",
+      "label": "记忆碎片需求",
+      "kind": "text",
+      "rect": [
+        655,
+        356,
+        450,
+        30
+      ],
+      "text": {
+        "field": "costLabel"
+      },
+      "size": 21,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "progress",
+      "label": "材料进度",
+      "kind": "meter",
+      "rect": [
+        724,
+        394,
+        310,
+        10
+      ],
+      "value": {
+        "field": "amount"
+      },
+      "color": "gold"
+    },
+    {
+      "id": "no-preview",
+      "label": "无下一阶属性",
+      "kind": "text",
+      "rect": [
+        610,
+        427,
+        535,
+        32
+      ],
+      "text": "当前状态没有下一阶属性预览",
+      "size": 17,
+      "color": "sky",
+      "align": "center",
+      "visible": {
+        "not": {
+          "field": "hasRows"
+        }
+      }
+    },
+    {
+      "id": "preview-rows",
+      "label": "属性变化",
+      "kind": "list",
+      "rect": [
+        610,
+        427,
+        535,
+        148
+      ],
+      "items": {
+        "field": "rows"
+      },
+      "cell": [
+        535,
+        29
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        5
+      ],
+      "children": [
+        {
+          "id": "label-plate",
+          "label": "标签底板",
+          "kind": "fill",
+          "rect": [
+            0,
+            0,
+            145,
+            29
+          ],
+          "color": "sky"
+        },
+        {
+          "id": "row-label",
+          "label": "属性名称",
+          "kind": "text",
+          "rect": [
+            7,
+            0,
+            131,
+            29
+          ],
+          "text": {
+            "field": "label"
+          },
+          "size": 17,
+          "color": "white",
+          "align": "left"
+        },
+        {
+          "id": "row-value",
+          "label": "强化前后属性",
+          "kind": "text",
+          "rect": [
+            152,
+            0,
+            263,
+            29
+          ],
+          "text": {
+            "field": "value"
+          },
+          "size": 20,
+          "color": "navy",
+          "align": "right"
+        },
+        {
+          "id": "row-delta",
+          "label": "变化量",
+          "kind": "text",
+          "rect": [
+            420,
+            0,
+            112,
+            29
+          ],
+          "text": {
+            "field": "delta"
+          },
+          "size": 19,
+          "color": "sky",
+          "align": "right"
+        }
+      ],
+      "itemStates": [
+        {
+          "id": "positive",
+          "label": "属性增长",
+          "when": {
+            "field": "positive"
+          },
+          "patch": {
+            "row-delta": {
+              "color": "#26854d"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "label": "当前条件",
+      "kind": "text",
+      "rect": [
+        608,
+        543,
+        539,
+        42
+      ],
+      "text": {
+        "field": "status"
+      },
+      "size": 17,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "sources",
+      "label": "入手方法",
+      "kind": "button",
+      "rect": [
+        610,
+        604,
+        250,
+        58
+      ],
+      "text": "入手方法",
+      "action": "training.sources",
+      "style": "tile"
+    },
+    {
+      "id": "confirm",
+      "label": "强化确认",
+      "kind": "button",
+      "rect": [
+        884,
+        604,
+        262,
+        58
+      ],
+      "text": {
+        "field": "confirmLabel"
+      },
+      "action": "training.confirm",
+      "style": "tile",
+      "enabled": {
+        "field": "canConfirm"
+      },
+      "primary": true
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

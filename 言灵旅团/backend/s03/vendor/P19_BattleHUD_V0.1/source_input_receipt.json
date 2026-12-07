@@ -1,0 +1,986 @@
+{
+  "format": "P19-SOURCE-RECEIPT/0.1.0",
+  "task_id": "P19-S03-HUD-001",
+  "received_file_count": 91,
+  "upstream_files": [
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/probes/fingerprint_tree.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/probes/fingerprint_tree.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/probes/fingerprint_tree.py",
+        "size_bytes": 936,
+        "sha256": "16471537b0dd0718f8a9463dd5c9cde100afa7edafd73ea0b819f6d94242920e"
+      },
+      "size_bytes": 936,
+      "sha256": "16471537b0dd0718f8a9463dd5c9cde100afa7edafd73ea0b819f6d94242920e",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/probes/probe_environment.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/probes/probe_environment.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/probes/probe_environment.py",
+        "size_bytes": 3352,
+        "sha256": "81469ddd5f4dba8f4be405c6e6318720b86d04e88fad5f2ffc08ad0d598647b6"
+      },
+      "size_bytes": 3352,
+      "sha256": "81469ddd5f4dba8f4be405c6e6318720b86d04e88fad5f2ffc08ad0d598647b6",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/probes/run_engine_probe.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/probes/run_engine_probe.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/probes/run_engine_probe.py",
+        "size_bytes": 3973,
+        "sha256": "8798824d4bec169cc588d61a6e717e5c84d0b1fd4e2fae7d3ccd5fe72b2a5fa0"
+      },
+      "size_bytes": 3973,
+      "sha256": "8798824d4bec169cc588d61a6e717e5c84d0b1fd4e2fae7d3ccd5fe72b2a5fa0",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/tests/test_contracts.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/tests/test_contracts.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/tests/test_contracts.py",
+        "size_bytes": 8542,
+        "sha256": "9d5014f32755964f89d71883451414401a4f455190ab57b5257bc940f806e61a"
+      },
+      "size_bytes": 8542,
+      "sha256": "9d5014f32755964f89d71883451414401a4f455190ab57b5257bc940f806e61a",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/tests/test_framework.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/tests/test_framework.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/tests/test_framework.py",
+        "size_bytes": 9960,
+        "sha256": "8b628afd0f80c81e3be1e7b4e0e4c3b6421354b787b4b2d0c09ff1f09ca8c28d"
+      },
+      "size_bytes": 9960,
+      "sha256": "8b628afd0f80c81e3be1e7b4e0e4c3b6421354b787b4b2d0c09ff1f09ca8c28d",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/yltt_framework/__init__.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/__init__.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/__init__.py",
+        "size_bytes": 133,
+        "sha256": "32581bd293c63c47536b8ba2276b638ff7629babdee1c9e728b4ee88f64bed34"
+      },
+      "size_bytes": 133,
+      "sha256": "32581bd293c63c47536b8ba2276b638ff7629babdee1c9e728b4ee88f64bed34",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/yltt_framework/codec.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/codec.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/codec.py",
+        "size_bytes": 3173,
+        "sha256": "1899350dd7494e507b77b6f61f36c9bd458d1865911dd8e2da3994e816942808"
+      },
+      "size_bytes": 3173,
+      "sha256": "1899350dd7494e507b77b6f61f36c9bd458d1865911dd8e2da3994e816942808",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/yltt_framework/contracts.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/contracts.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/contracts.py",
+        "size_bytes": 10957,
+        "sha256": "d21a9d90a7ba888b2f525454316c79c0ee04e363842f0a9e9d9536de2d8b962a"
+      },
+      "size_bytes": 10957,
+      "sha256": "d21a9d90a7ba888b2f525454316c79c0ee04e363842f0a9e9d9536de2d8b962a",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/yltt_framework/demo.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/demo.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/demo.py",
+        "size_bytes": 2073,
+        "sha256": "e5dd755afe0669d47e3aa3cbd462ed0c4bcb2c34b7c8fddd6b8f94c9f6150b55"
+      },
+      "size_bytes": 2073,
+      "sha256": "e5dd755afe0669d47e3aa3cbd462ed0c4bcb2c34b7c8fddd6b8f94c9f6150b55",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/yltt_framework/host.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/host.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/host.py",
+        "size_bytes": 3979,
+        "sha256": "6e4ee4e128816ed4e8e33e9f87f2afa312f08edbb7714e6202f46dd08ecf55e8"
+      },
+      "size_bytes": 3979,
+      "sha256": "6e4ee4e128816ed4e8e33e9f87f2afa312f08edbb7714e6202f46dd08ecf55e8",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/yltt_framework/path_guard.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/path_guard.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/path_guard.py",
+        "size_bytes": 1229,
+        "sha256": "832c2b36c2a0e2cb9ceaad3ef6277d91ca39ffc94b7b81d39740e0da38f62e94"
+      },
+      "size_bytes": 1229,
+      "sha256": "832c2b36c2a0e2cb9ceaad3ef6277d91ca39ffc94b7b81d39740e0da38f62e94",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/yltt_framework/ports.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/ports.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/ports.py",
+        "size_bytes": 3699,
+        "sha256": "c0a76aaa46d94ad35d72a5b9c3baba5264ad7221fdee1828846a30ebe1e6fa46"
+      },
+      "size_bytes": 3699,
+      "sha256": "c0a76aaa46d94ad35d72a5b9c3baba5264ad7221fdee1828846a30ebe1e6fa46",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/yltt_framework/sequence.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/sequence.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/sequence.py",
+        "size_bytes": 2594,
+        "sha256": "499e6bb9b0e24e8134560e1a99d00c4cf52fada55fa36550c40fc41b84db8185"
+      },
+      "size_bytes": 2594,
+      "sha256": "499e6bb9b0e24e8134560e1a99d00c4cf52fada55fa36550c40fc41b84db8185",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/runtime/framework/yltt_framework/testing.py",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/testing.py",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/runtime/framework/yltt_framework/testing.py",
+        "size_bytes": 1333,
+        "sha256": "8864a3891d6d453c35c1eed68a0fa6294146296492b6d0b6a7e24078a2992d5f"
+      },
+      "size_bytes": 1333,
+      "sha256": "8864a3891d6d453c35c1eed68a0fa6294146296492b6d0b6a7e24078a2992d5f",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/contracts/internal/internal_dto.schema.json",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/contracts/internal/internal_dto.schema.json",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/contracts/internal/internal_dto.schema.json",
+        "size_bytes": 93217,
+        "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac"
+      },
+      "size_bytes": 93217,
+      "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/architecture/actual_path_mapping.json",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/architecture/actual_path_mapping.json",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/architecture/actual_path_mapping.json",
+        "size_bytes": 16790,
+        "sha256": "388113be16ac8cd4aa84e49cf2a563c2c12f738a528a0d81ba434f5ec61b1d6f"
+      },
+      "size_bytes": 16790,
+      "sha256": "388113be16ac8cd4aa84e49cf2a563c2c12f738a528a0d81ba434f5ec61b1d6f",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P13/architecture/target_environment_requirements.json",
+      "owner": "P13",
+      "source": {
+        "archive_sha256": "3324610eff8d923269cf784300187b1012fa38a4fffe0c158af2bd914c02b553",
+        "member": "P13_ClientArchitecture_V0.1/architecture/target_environment_requirements.json",
+        "path": "p19_work/intake/3324610eff8d9232/P13_ClientArchitecture_V0.1/architecture/target_environment_requirements.json",
+        "size_bytes": 1143,
+        "sha256": "af8d551266351579a34f83bdb9c2093bcb098a2097a3ca7ee83dd7dd5b9ecbda"
+      },
+      "size_bytes": 1143,
+      "sha256": "af8d551266351579a34f83bdb9c2093bcb098a2097a3ca7ee83dd7dd5b9ecbda",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_core/__init__.py",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_core/__init__.py",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_core/__init__.py",
+        "size_bytes": 672,
+        "sha256": "5c5da680c4c472b213ac75b2a2c5fabe53b1d9d560d537c09f0eca302da8e42b"
+      },
+      "size_bytes": 672,
+      "sha256": "5c5da680c4c472b213ac75b2a2c5fabe53b1d9d560d537c09f0eca302da8e42b",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_core/__main__.py",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_core/__main__.py",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_core/__main__.py",
+        "size_bytes": 964,
+        "sha256": "d0fcb463bed855bef20d015b7d6b5c5443c6f248789ecf78e0350b81d0faa15f"
+      },
+      "size_bytes": 964,
+      "sha256": "d0fcb463bed855bef20d015b7d6b5c5443c6f248789ecf78e0350b81d0faa15f",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_core/core.py",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_core/core.py",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_core/core.py",
+        "size_bytes": 14017,
+        "sha256": "224674206028f783afb0e91b6ec816b1755ec1edb02e2a297c1308ec35298e78"
+      },
+      "size_bytes": 14017,
+      "sha256": "224674206028f783afb0e91b6ec816b1755ec1edb02e2a297c1308ec35298e78",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_core/model.py",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_core/model.py",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_core/model.py",
+        "size_bytes": 7537,
+        "sha256": "2cf66260e30aa672f2b2b28e5b29144ff1aa1ea2bd38cc88682744795ce954f2"
+      },
+      "size_bytes": 7537,
+      "sha256": "2cf66260e30aa672f2b2b28e5b29144ff1aa1ea2bd38cc88682744795ce954f2",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_core/ports.py",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_core/ports.py",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_core/ports.py",
+        "size_bytes": 1077,
+        "sha256": "86bec1f1cb639d7f77042664327870e23cf41c656683ccbb0a0fffb4e7a92fb5"
+      },
+      "size_bytes": 1077,
+      "sha256": "86bec1f1cb639d7f77042664327870e23cf41c656683ccbb0a0fffb4e7a92fb5",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_core/replay.py",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_core/replay.py",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_core/replay.py",
+        "size_bytes": 2424,
+        "sha256": "6a5d5eef5b2f357289c447035a6673142e8a79f9a2a197c9a4f41a7bf90445d5"
+      },
+      "size_bytes": 2424,
+      "sha256": "6a5d5eef5b2f357289c447035a6673142e8a79f9a2a197c9a4f41a7bf90445d5",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_core/resolver.py",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_core/resolver.py",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_core/resolver.py",
+        "size_bytes": 19138,
+        "sha256": "536df9f7f1617f4bf81484851235ae347888cda0810f8e4eb1021ee98ce5b3a1"
+      },
+      "size_bytes": 19138,
+      "sha256": "536df9f7f1617f4bf81484851235ae347888cda0810f8e4eb1021ee98ce5b3a1",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_core/rng.py",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_core/rng.py",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_core/rng.py",
+        "size_bytes": 1510,
+        "sha256": "63582486ea35ae90272b8146a2dcfa1c3c7b084029da8349b6da59edd0a738ed"
+      },
+      "size_bytes": 1510,
+      "sha256": "63582486ea35ae90272b8146a2dcfa1c3c7b084029da8349b6da59edd0a738ed",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_core/wire.py",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_core/wire.py",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_core/wire.py",
+        "size_bytes": 730,
+        "sha256": "f5720daa1a54a1ab88c90b81530559fa23e3384e8fc3a9701453b73903dad741"
+      },
+      "size_bytes": 730,
+      "sha256": "f5720daa1a54a1ab88c90b81530559fa23e3384e8fc3a9701453b73903dad741",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_event_samples.json",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_event_samples.json",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_event_samples.json",
+        "size_bytes": 96203,
+        "sha256": "28c9bfe9e598017db0456971beb6d5422e67c9999be38ad83ddd9bbc3feeb448"
+      },
+      "size_bytes": 96203,
+      "sha256": "28c9bfe9e598017db0456971beb6d5422e67c9999be38ad83ddd9bbc3feeb448",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/battle_result_schema.md",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/battle_result_schema.md",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/battle_result_schema.md",
+        "size_bytes": 5464,
+        "sha256": "8d54300150cb29e8e93ad8fe8ff052487ee7d19abe54a028496e587f1dafc4e0"
+      },
+      "size_bytes": 5464,
+      "sha256": "8d54300150cb29e8e93ad8fe8ff052487ee7d19abe54a028496e587f1dafc4e0",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/README.md",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/README.md",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/README.md",
+        "size_bytes": 10916,
+        "sha256": "322c07b3f817d190bd5e190971f021cbec924e76e621cd6cc7a0319c1b9b0824"
+      },
+      "size_bytes": 10916,
+      "sha256": "322c07b3f817d190bd5e190971f021cbec924e76e621cd6cc7a0319c1b9b0824",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P14/handoff/IC05_API.md",
+      "owner": "P14",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/handoff/IC05_API.md",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/handoff/IC05_API.md",
+        "size_bytes": 8125,
+        "sha256": "abb4aca4a5a3c0c05972a3894ebcbc3e2900e47514da439d5e69d818be9ee70e"
+      },
+      "size_bytes": 8125,
+      "sha256": "abb4aca4a5a3c0c05972a3894ebcbc3e2900e47514da439d5e69d818be9ee70e",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/__init__.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/__init__.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/__init__.py",
+        "size_bytes": 865,
+        "sha256": "7a92adecba2d39b2401aa639858994f8452ca508e22c406036fef82906921c7c"
+      },
+      "size_bytes": 865,
+      "sha256": "7a92adecba2d39b2401aa639858994f8452ca508e22c406036fef82906921c7c",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/__main__.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/__main__.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/__main__.py",
+        "size_bytes": 169,
+        "sha256": "e91fec4924290249e30baac44f65fec0e8f81bd7168f6810d896867cfaa82fc4"
+      },
+      "size_bytes": 169,
+      "sha256": "e91fec4924290249e30baac44f65fec0e8f81bd7168f6810d896867cfaa82fc4",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/builder.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/builder.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/builder.py",
+        "size_bytes": 5609,
+        "sha256": "b3a156c9b06a03860a1f79203937b5945509d4083b095a29970c3c54a96ff8aa"
+      },
+      "size_bytes": 5609,
+      "sha256": "b3a156c9b06a03860a1f79203937b5945509d4083b095a29970c3c54a96ff8aa",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/commands.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/commands.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/commands.py",
+        "size_bytes": 1488,
+        "sha256": "f8fe73472c38befe2a54b4a07e215e0910448eb6ba6a2f720b5079a67f5afe89"
+      },
+      "size_bytes": 1488,
+      "sha256": "f8fe73472c38befe2a54b4a07e215e0910448eb6ba6a2f720b5079a67f5afe89",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/content.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/content.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/content.py",
+        "size_bytes": 7292,
+        "sha256": "805f443e5844c76f76b3bc20666e87497c19a7a37eff922df8fd901dec1d50d6"
+      },
+      "size_bytes": 7292,
+      "sha256": "805f443e5844c76f76b3bc20666e87497c19a7a37eff922df8fd901dec1d50d6",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/deck.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/deck.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/deck.py",
+        "size_bytes": 5581,
+        "sha256": "777279c646cb5083076b5e459d094973c98459b5646f609c0e78b8bec14ee04c"
+      },
+      "size_bytes": 5581,
+      "sha256": "777279c646cb5083076b5e459d094973c98459b5646f609c0e78b8bec14ee04c",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/errors.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/errors.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/errors.py",
+        "size_bytes": 860,
+        "sha256": "39bf5e597916b9ccebe8d5fe3e53ae15c6ead9ca584c3560806c52828e56cfa6"
+      },
+      "size_bytes": 860,
+      "sha256": "39bf5e597916b9ccebe8d5fe3e53ae15c6ead9ca584c3560806c52828e56cfa6",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/p14_adapter.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/p14_adapter.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/p14_adapter.py",
+        "size_bytes": 3461,
+        "sha256": "66306b0da1967a7eef163eaf146d23cb77d1b11d2906c92b894d662f522adf82"
+      },
+      "size_bytes": 3461,
+      "sha256": "66306b0da1967a7eef163eaf146d23cb77d1b11d2906c92b894d662f522adf82",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/planner.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/planner.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/planner.py",
+        "size_bytes": 9275,
+        "sha256": "7024680cc00a0db9bd8a2c1a8df67d412c8fec9305b0ed17df4008f0e0409e9f"
+      },
+      "size_bytes": 9275,
+      "sha256": "7024680cc00a0db9bd8a2c1a8df67d412c8fec9305b0ed17df4008f0e0409e9f",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/rng.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/rng.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/rng.py",
+        "size_bytes": 2637,
+        "sha256": "1d0138704cd3154e868c2a544371a0f74fad4f7ea4d317178917acfb73ee5304"
+      },
+      "size_bytes": 2637,
+      "sha256": "1d0138704cd3154e868c2a544371a0f74fad4f7ea4d317178917acfb73ee5304",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/deck_runtime/wire.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/deck_runtime/wire.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/deck_runtime/wire.py",
+        "size_bytes": 720,
+        "sha256": "6e1e43eb3c0902c34607281743ebac8660736a27a8e7ed613c5325856a0c17e5"
+      },
+      "size_bytes": 720,
+      "sha256": "6e1e43eb3c0902c34607281743ebac8660736a27a8e7ed613c5325856a0c17e5",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/examples/support.py",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/examples/support.py",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/examples/support.py",
+        "size_bytes": 5969,
+        "sha256": "9215f50d8ff3189dd8f99d29e10af0d0b490c6968a0101b8cf1cb6cd723614d8"
+      },
+      "size_bytes": 5969,
+      "sha256": "9215f50d8ff3189dd8f99d29e10af0d0b490c6968a0101b8cf1cb6cd723614d8",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/fixtures/deck_policy.fixture.json",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/fixtures/deck_policy.fixture.json",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/fixtures/deck_policy.fixture.json",
+        "size_bytes": 624,
+        "sha256": "f2244e39cfe5e977fcb73e359cd5b2f99f32e1875e6b4587ec0d5d86320cde4b"
+      },
+      "size_bytes": 624,
+      "sha256": "f2244e39cfe5e977fcb73e359cd5b2f99f32e1875e6b4587ec0d5d86320cde4b",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/upstream/P03/content/cards/card_catalog.json",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/upstream/P03/content/cards/card_catalog.json",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/upstream/P03/content/cards/card_catalog.json",
+        "size_bytes": 15036,
+        "sha256": "f29c89dbc98eb4d4d048ed58ab03494abbf05a40edfcfa8ada5efc1b16ea829e"
+      },
+      "size_bytes": 15036,
+      "sha256": "f29c89dbc98eb4d4d048ed58ab03494abbf05a40edfcfa8ada5efc1b16ea829e",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/upstream/P03/content/cards/deck_build_fixtures.json",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/upstream/P03/content/cards/deck_build_fixtures.json",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/upstream/P03/content/cards/deck_build_fixtures.json",
+        "size_bytes": 35763,
+        "sha256": "1b8fe32b8977db17d1254270b8cf0ded31534fa6a8ce3868af2de5bc18587820"
+      },
+      "size_bytes": 35763,
+      "sha256": "1b8fe32b8977db17d1254270b8cf0ded31534fa6a8ce3868af2de5bc18587820",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P15/handoff/P15_API.md",
+      "owner": "P15",
+      "source": {
+        "archive_sha256": "f19cb1114015a2a2f28f972bbda936ee3773f82d14cf90c81fde61c8ef38ea82",
+        "member": "P15_DeckRuntime_V0.1/handoff/P15_API.md",
+        "path": "p19_work/intake/f19cb1114015a2a2/P15_DeckRuntime_V0.1/handoff/P15_API.md",
+        "size_bytes": 8358,
+        "sha256": "d1b514d82574597ec72a419745117f6403bcab260ee8222d7110ac4f4d6d6cb9"
+      },
+      "size_bytes": 8358,
+      "sha256": "d1b514d82574597ec72a419745117f6403bcab260ee8222d7110ac4f4d6d6cb9",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/enemy_ai/__init__.py",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/enemy_ai/__init__.py",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/enemy_ai/__init__.py",
+        "size_bytes": 847,
+        "sha256": "70083cb8ba01c3d74773cda65da521474df6bf13c981b523f1e453f032c51805"
+      },
+      "size_bytes": 847,
+      "sha256": "70083cb8ba01c3d74773cda65da521474df6bf13c981b523f1e453f032c51805",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/enemy_ai/__main__.py",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/enemy_ai/__main__.py",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/enemy_ai/__main__.py",
+        "size_bytes": 116,
+        "sha256": "54d426c3410b2306e703b06dacc0be89430dc93d2f1d0b4b1d72b0160b7aa569"
+      },
+      "size_bytes": 116,
+      "sha256": "54d426c3410b2306e703b06dacc0be89430dc93d2f1d0b4b1d72b0160b7aa569",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/enemy_ai/content.py",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/enemy_ai/content.py",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/enemy_ai/content.py",
+        "size_bytes": 11817,
+        "sha256": "d651bf4f2b93aa1960a9d62fa923ebd2fb9dd460534c481f99859840fd8440e3"
+      },
+      "size_bytes": 11817,
+      "sha256": "d651bf4f2b93aa1960a9d62fa923ebd2fb9dd460534c481f99859840fd8440e3",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/enemy_ai/inputs.py",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/enemy_ai/inputs.py",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/enemy_ai/inputs.py",
+        "size_bytes": 5435,
+        "sha256": "86418afd5d0e37eefc58b8c9522fd3c4e33aafe6e91a4e704b146e29ab380190"
+      },
+      "size_bytes": 5435,
+      "sha256": "86418afd5d0e37eefc58b8c9522fd3c4e33aafe6e91a4e704b146e29ab380190",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/enemy_ai/p14_adapter.py",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/enemy_ai/p14_adapter.py",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/enemy_ai/p14_adapter.py",
+        "size_bytes": 1670,
+        "sha256": "3568e96b362c41a5277e7a9ac59e6dfdc5d3bf9784b8ee29339ed35248c141bd"
+      },
+      "size_bytes": 1670,
+      "sha256": "3568e96b362c41a5277e7a9ac59e6dfdc5d3bf9784b8ee29339ed35248c141bd",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/enemy_ai/phases.py",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/enemy_ai/phases.py",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/enemy_ai/phases.py",
+        "size_bytes": 4918,
+        "sha256": "f02048d587333b2ec0972224ae80fd7b8179b2e7f0fd8587a1c284bf843d1085"
+      },
+      "size_bytes": 4918,
+      "sha256": "f02048d587333b2ec0972224ae80fd7b8179b2e7f0fd8587a1c284bf843d1085",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/enemy_ai/planner.py",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/enemy_ai/planner.py",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/enemy_ai/planner.py",
+        "size_bytes": 16356,
+        "sha256": "91352728f6aea0462d96803fc9e718e15ca9929eb3b485b6260e05a8fa7f0309"
+      },
+      "size_bytes": 16356,
+      "sha256": "91352728f6aea0462d96803fc9e718e15ca9929eb3b485b6260e05a8fa7f0309",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/enemy_ai/types.py",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/enemy_ai/types.py",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/enemy_ai/types.py",
+        "size_bytes": 7007,
+        "sha256": "8c906dec542ca56754ba3bd4a2b11f7a8d44cb5b9bb49dac1dca2272e42f1445"
+      },
+      "size_bytes": 7007,
+      "sha256": "8c906dec542ca56754ba3bd4a2b11f7a8d44cb5b9bb49dac1dca2272e42f1445",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/examples/fixture_inputs.py",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/examples/fixture_inputs.py",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/examples/fixture_inputs.py",
+        "size_bytes": 6829,
+        "sha256": "cc3e7323dd1af0b295c64029b34eb390ad26947956fb9654cda653f96ffa516c"
+      },
+      "size_bytes": 6829,
+      "sha256": "cc3e7323dd1af0b295c64029b34eb390ad26947956fb9654cda653f96ffa516c",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/upstream/P06/content/enemies/boss_phase_graph.json",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/upstream/P06/content/enemies/boss_phase_graph.json",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/upstream/P06/content/enemies/boss_phase_graph.json",
+        "size_bytes": 6305,
+        "sha256": "cf1e96d39a371ef4775a86e2505973968a2580be58a205739e4d5847d5972eaf"
+      },
+      "size_bytes": 6305,
+      "sha256": "cf1e96d39a371ef4775a86e2505973968a2580be58a205739e4d5847d5972eaf",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/upstream/P06/content/enemies/enemy_specs.json",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/upstream/P06/content/enemies/enemy_specs.json",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/upstream/P06/content/enemies/enemy_specs.json",
+        "size_bytes": 25799,
+        "sha256": "bb2586b8fe86ff66810aca4304f675e72c418b4267717eff71a2e17feaff90e7"
+      },
+      "size_bytes": 25799,
+      "sha256": "bb2586b8fe86ff66810aca4304f675e72c418b4267717eff71a2e17feaff90e7",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/upstream/P06/content/enemies/enemy_truth_cases.tsv",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/upstream/P06/content/enemies/enemy_truth_cases.tsv",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/upstream/P06/content/enemies/enemy_truth_cases.tsv",
+        "size_bytes": 201375,
+        "sha256": "290885204ce736e1e2ba4e44f21de0bb7fdaabf6743c133cbe210b2f5929755b"
+      },
+      "size_bytes": 201375,
+      "sha256": "290885204ce736e1e2ba4e44f21de0bb7fdaabf6743c133cbe210b2f5929755b",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/upstream/P06/content/enemies/intent_dictionary.tsv",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/upstream/P06/content/enemies/intent_dictionary.tsv",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/upstream/P06/content/enemies/intent_dictionary.tsv",
+        "size_bytes": 5583,
+        "sha256": "db64c4d509638bbf969d374ff905e5bc2d76afdd44218e99d4142d06074497bc"
+      },
+      "size_bytes": 5583,
+      "sha256": "db64c4d509638bbf969d374ff905e5bc2d76afdd44218e99d4142d06074497bc",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/P16_API.md",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/P16_API.md",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/P16_API.md",
+        "size_bytes": 10229,
+        "sha256": "daaccd6c4904dbc80b706d4e861e3b38ae50a6f294fc7b3aedbac60187d4062b"
+      },
+      "size_bytes": 10229,
+      "sha256": "daaccd6c4904dbc80b706d4e861e3b38ae50a6f294fc7b3aedbac60187d4062b",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P16/enemy_intent_schema.json",
+      "owner": "P16",
+      "source": {
+        "archive_sha256": "6d535b2894cfbaa2dc52a829d2b4353ccc4c5c91c08fcbf0f5498d67e1fbf69d",
+        "member": "P16_EnemyAI_V0.1/enemy_intent_schema.json",
+        "path": "p19_work/intake/6d535b2894cfbaa2/P16_EnemyAI_V0.1/enemy_intent_schema.json",
+        "size_bytes": 4072,
+        "sha256": "f94c7c28362bbe5a5e8b109a2f7bef369b39118358b73964e69b1161033fe5d7"
+      },
+      "size_bytes": 4072,
+      "sha256": "f94c7c28362bbe5a5e8b109a2f7bef369b39118358b73964e69b1161033fe5d7",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P01/requirements_traceability.tsv",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/upstream/P01/spec/product/requirements_traceability.tsv",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/upstream/P01/spec/product/requirements_traceability.tsv",
+        "size_bytes": 17235,
+        "sha256": "912173b7e7469d7c124714d7908f5d82313cb950954ca7bb4c1883d4d4ae168c"
+      },
+      "size_bytes": 17235,
+      "sha256": "912173b7e7469d7c124714d7908f5d82313cb950954ca7bb4c1883d4d4ae168c",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P01/requirements_baseline_v6.txt",
+      "source": {
+        "archive_sha256": "a439f32c482117e29586f98350d63a0e2a1ddd7efd4c7578f3cd05a42b4f6068",
+        "member": "P14_BattleCore_V0.1/upstream/P01/spec/product/requirements_baseline_v6.txt",
+        "path": "p19_work/intake/a439f32c482117e2/P14_BattleCore_V0.1/upstream/P01/spec/product/requirements_baseline_v6.txt",
+        "size_bytes": 6715,
+        "sha256": "1d08c3efed7532205eaff97f0aa0726b70eb0635fcc41a04090785afcd1adac1"
+      },
+      "size_bytes": 6715,
+      "sha256": "1d08c3efed7532205eaff97f0aa0726b70eb0635fcc41a04090785afcd1adac1",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/P18/README.md",
+      "source": {
+        "archive_sha256": "4657f199c36cc7ef62c43f1900f88ea04a8f9f42a732fdd5182a82febe39f297",
+        "member": "P18_StageRuntime_V0.1/README.md",
+        "path": "p19_work/intake/4657f199c36cc7ef/P18_StageRuntime_V0.1/README.md",
+        "size_bytes": 6289,
+        "sha256": "63e294bcd3d7405c55c418060cdc28f962c515bef9805e05d39e19b8020eeca8"
+      },
+      "size_bytes": 6289,
+      "sha256": "63e294bcd3d7405c55c418060cdc28f962c515bef9805e05d39e19b8020eeca8",
+      "modification_whitelist": []
+    },
+    {
+      "package_relative_path": "upstream/V6/v6_roles.txt",
+      "source": {
+        "path": "p19_work/github_v6_roles.txt",
+        "github_blob": "5b892ce93a38aa900fcec95d890e57f809a9c562"
+      },
+      "size_bytes": 178461,
+      "sha256": "8f1bbafd1175e853a19e164789991942d78932bb43f1853dc8e16ba376997e5f",
+      "modification_whitelist": []
+    }
+  ],
+  "uploads": [
+    {
+      "path": "upload/relay-materials-1-1bad51668e(5).zip",
+      "size_bytes": 11959151,
+      "sha256": "1bad51668e293822c4c16a1d221ad82197c064693f46d41095a5f45e80f23780"
+    },
+    {
+      "path": "upload/relay-materials-2-e938468404(6).zip",
+      "size_bytes": 16364928,
+      "sha256": "e93846840487868806572a6729417c1eed885b72a261301c0d7c3188f8222d25"
+    },
+    {
+      "path": "upload/relay-materials-3-daa97d5d76(6).zip",
+      "size_bytes": 17001841,
+      "sha256": "daa97d5d7644b75ff187c20d8a2aead26eca6a3e4a731acfaaaabac31ec63ab3"
+    },
+    {
+      "path": "upload/relay-materials-4-53e818db01(5).zip",
+      "size_bytes": 12899261,
+      "sha256": "53e818db016a9ba6b51a011b7fae1cb56d9d0f717c9306c4542ed4d02b47c774"
+    },
+    {
+      "path": "upload/relay-materials-5-1646f82fc3(2).zip",
+      "size_bytes": 15551688,
+      "sha256": "1646f82fc3e79ac879c49746a5374da0ae3da9eb9b5a97fd752ef6bcf5eed78f"
+    },
+    {
+      "path": "upload/relay-materials-6-c5e1b9c797(2).zip",
+      "size_bytes": 6502677,
+      "sha256": "c5e1b9c79708d1cea739ce9e685d2089c08c7b77f00dc826e694d760a7b9e0c9"
+    }
+  ],
+  "summary": {
+    "archive_count": 90,
+    "members": 7066,
+    "relay_checks": 759,
+    "failures": 0
+  },
+  "fixed_references": [
+    {
+      "repository": "yangbaoliang980-sudo/juesedemo-2026-10-27-01b55988-26e9-4763-a710-e5ba81986b3c",
+      "commit": "8c370d731c323f86ff19642f4cc73f818498f641",
+      "tree_evidence": "evidence/intake/github_0_tree.json",
+      "role_text": {
+        "path": "upstream/V6/v6_roles.txt",
+        "size_bytes": 178461,
+        "sha256": "8f1bbafd1175e853a19e164789991942d78932bb43f1853dc8e16ba376997e5f"
+      }
+    },
+    {
+      "repository": "yangbaoliang980-sudo/demo-zhende-2026-10-27-e02a4c09-8a27-413d-847c-9a08f0f3cfd6",
+      "commit": "671c72e6cb0599953c7052b2f090ec9aa3a388de",
+      "tree_evidence": "evidence/intake/github_1_tree.json",
+      "archive_binding": "evidence/intake/github_archive_binding.json"
+    }
+  ],
+  "input_versions": {
+    "P01": "P01-REQ-V0.1",
+    "P13_shared_dto": "YLTT-INTERNAL/0.1.0-isolated",
+    "P13_path_mapping": "P13-ACTUAL-PATH-MAPPING/0.1.0",
+    "P14": "P14-BATTLE-CORE/0.1.0-isolated",
+    "P15": "P15-DECK-RUNTIME/0.1.0-isolated",
+    "P16": "P16-ENEMY-AI/0.1.0-isolated",
+    "P18": "P18-STAGES/0.1.0-isolated"
+  },
+  "upstream_file_count": 65,
+  "verification_scope": "All received ZIP bytes were extracted and checked; relevant P19 inputs were read. This is not a claim that every expanded source file was semantically reviewed.",
+  "unreceived_critical_inputs": [
+    "P13 production path authorization and actual game base commit",
+    "P23 approved interaction draft/anchors",
+    "P24 formal UI asset files with source/license receipts",
+    "P29 accepted driver implementation",
+    "P13/P14 committed intent view",
+    "P13/P15 official card affordance display view",
+    "P34 target engine/OS/device evidence"
+  ]
+}

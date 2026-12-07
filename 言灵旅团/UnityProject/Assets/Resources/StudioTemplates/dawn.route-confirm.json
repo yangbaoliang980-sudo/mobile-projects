@@ -1,0 +1,146 @@
+{
+  "id": "dawn.route-confirm",
+  "title": "黎明界 · 路线节点确认",
+  "presentation": "popup",
+  "fields": [
+    "title",
+    "reward",
+    "picture",
+    "available",
+    "enemyArt"
+  ],
+  "actions": [
+    "node.cancel",
+    "node.move"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "背景遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "shade"
+    },
+    {
+      "id": "window",
+      "label": "节点确认外框",
+      "kind": "native",
+      "rect": [
+        280,
+        130,
+        640,
+        550
+      ],
+      "component": "dawn-window",
+      "text": "移动目标确认"
+    },
+    {
+      "id": "picture",
+      "label": "节点演出",
+      "kind": "native",
+      "rect": [
+        493,
+        180,
+        214,
+        130
+      ],
+      "component": "dawn-node",
+      "text": {
+        "field": "picture"
+      },
+      "visible": {
+        "field": "available"
+      }
+    },
+    {
+      "id": "title",
+      "label": "目标节点",
+      "kind": "text",
+      "rect": [
+        310,
+        371,
+        580,
+        45
+      ],
+      "text": {
+        "field": "title"
+      },
+      "size": 27
+    },
+    {
+      "id": "reward",
+      "label": "预计奖励",
+      "kind": "text",
+      "rect": [
+        320,
+        424,
+        560,
+        90
+      ],
+      "text": {
+        "field": "reward"
+      },
+      "size": 21
+    },
+    {
+      "id": "rule",
+      "label": "分支说明",
+      "kind": "text",
+      "rect": [
+        320,
+        514,
+        560,
+        35
+      ],
+      "text": "确认后，同列其他分支关闭。",
+      "size": 19,
+      "color": "sky",
+      "visible": {
+        "field": "available"
+      }
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        315,
+        582,
+        255,
+        57
+      ],
+      "text": "取消",
+      "action": "node.cancel"
+    },
+    {
+      "id": "go",
+      "label": "前往",
+      "kind": "button",
+      "rect": [
+        630,
+        582,
+        255,
+        57
+      ],
+      "text": "前往",
+      "action": "node.move",
+      "primary": true,
+      "enabled": {
+        "field": "available"
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel",
+    "Return": "go",
+    "KeypadEnter": "go"
+  }
+}

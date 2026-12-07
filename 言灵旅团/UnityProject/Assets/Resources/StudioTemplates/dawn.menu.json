@@ -1,0 +1,116 @@
+{
+  "id": "dawn.menu",
+  "title": "黎明界 · 远征菜单",
+  "presentation": "popup",
+  "actions": [
+    "dawn-menu.position",
+    "dawn-menu.log",
+    "dawn-menu.guide",
+    "dawn-menu.scope",
+    "dawn-menu.close"
+  ],
+  "fields": [],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#000000a6"
+    },
+    {
+      "id": "frame",
+      "label": "远征菜单外框",
+      "kind": "native",
+      "rect": [
+        320,
+        135,
+        560,
+        530
+      ],
+      "component": "dawn-window",
+      "text": "远征菜单"
+    },
+    {
+      "id": "position",
+      "label": "当前位置",
+      "kind": "button",
+      "rect": [
+        355,
+        235,
+        490,
+        60
+      ],
+      "text": "当前位置",
+      "action": "dawn-menu.position",
+      "style": "tile"
+    },
+    {
+      "id": "log",
+      "label": "路线记录",
+      "kind": "button",
+      "rect": [
+        355,
+        315,
+        490,
+        60
+      ],
+      "text": "路线记录",
+      "action": "dawn-menu.log",
+      "style": "tile"
+    },
+    {
+      "id": "guide",
+      "label": "路线引导",
+      "kind": "button",
+      "rect": [
+        355,
+        395,
+        490,
+        60
+      ],
+      "text": "路线引导",
+      "action": "dawn-menu.guide",
+      "style": "tile"
+    },
+    {
+      "id": "scope",
+      "label": "行动额度",
+      "kind": "button",
+      "rect": [
+        355,
+        475,
+        490,
+        60
+      ],
+      "text": "行动额度",
+      "action": "dawn-menu.scope",
+      "style": "tile"
+    },
+    {
+      "id": "close",
+      "label": "关闭",
+      "kind": "button",
+      "rect": [
+        455,
+        570,
+        290,
+        58
+      ],
+      "text": "关闭",
+      "action": "dawn-menu.close",
+      "style": "tile"
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "close"
+  }
+}

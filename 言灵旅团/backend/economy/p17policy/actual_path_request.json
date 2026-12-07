@@ -1,0 +1,69 @@
+{
+  "request_id": "RFC-P17-001",
+  "base": {
+    "path": "sources/P13/architecture/actual_path_mapping.json",
+    "sha256": "388113be16ac8cd4aa84e49cf2a563c2c12f738a528a0d81ba434f5ec61b1d6f"
+  },
+  "status": "PREPARED_NOT_APPROVED",
+  "authority": "Current user authorizes new isolated deliverables; no overwrites or integration. P17 does not issue P13 mappings.",
+  "package_root": "P17_CharacterPartyWallet_V0.1",
+  "observed_upstream_p17_mappings": [
+    {
+      "owner": "P17",
+      "design_path": "runtime/meta/characters/**",
+      "isolated_relative_path": null,
+      "actual_production_path": null,
+      "scope": "PLANNED_NOT_ACTUAL",
+      "status": "BLOCKED_NOT_MAPPED",
+      "write_allowed": false,
+      "note": "Illustrative namespace; owner must provide actual base path and authorization. Not permission to create or overwrite."
+    },
+    {
+      "owner": "P17",
+      "design_path": "runtime/meta/party/**",
+      "isolated_relative_path": null,
+      "actual_production_path": null,
+      "scope": "PLANNED_NOT_ACTUAL",
+      "status": "BLOCKED_NOT_MAPPED",
+      "write_allowed": false,
+      "note": "Illustrative namespace; owner must provide actual base path and authorization. Not permission to create or overwrite."
+    },
+    {
+      "owner": "P17",
+      "design_path": "tests/character_unit/**",
+      "isolated_relative_path": null,
+      "actual_production_path": null,
+      "scope": "PLANNED_NOT_ACTUAL",
+      "status": "BLOCKED_NOT_MAPPED",
+      "write_allowed": false,
+      "note": "Illustrative namespace; owner must provide actual base path and authorization. Not permission to create or overwrite."
+    },
+    {
+      "owner": "P17",
+      "design_path": "runtime/meta/wallet/**",
+      "isolated_relative_path": null,
+      "actual_production_path": null,
+      "scope": "PLANNED_NOT_ACTUAL",
+      "status": "BLOCKED_NOT_MAPPED",
+      "write_allowed": false,
+      "note": "Illustrative namespace; owner must provide actual base path and authorization. Not permission to create or overwrite."
+    }
+  ],
+  "package_only_paths": [
+    "character_party_runtime/**",
+    "runtime/meta/characters/**",
+    "runtime/meta/party/**",
+    "runtime/meta/wallet/**",
+    "tests/character_unit/**",
+    "tests/support/**",
+    "wallet_concurrency_tests.py",
+    "fixtures/**",
+    "examples/**",
+    "tools/**",
+    "evidence/**",
+    "package_metadata"
+  ],
+  "actual_production_path": null,
+  "production_write_allowed": false,
+  "cross_module_merge": "EXT-INTEGRATOR_NOT_ASSIGNED_BY_THIS_DELIVERY"
+}

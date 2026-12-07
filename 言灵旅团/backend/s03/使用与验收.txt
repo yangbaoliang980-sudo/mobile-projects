@@ -1,0 +1,29 @@
+《言灵旅团》S03 首轮独立整合交付
+
+在 Windows 上解压整个包，双击「启动战斗.cmd」。它使用 Python 3.12，在本机空闲端口启动服务并打开默认浏览器。此机已核对可用的 Python；换电脑时可使用系统 Python 3.12。手动启动命令为 python -B -X utf8 run_game.py --port 0 --open。整场只保存在内存，一个服务对应一场战斗；关闭命令窗口后再次启动即可重玩。
+
+玩法
+选择一张攻击牌，点击敌方卡面，再点「确认出牌」。右侧记录显示 P14 确认的实际掉血。需要防守时选护盾牌并选择对应队员；费用用完可结束回合。顶部可切换标准、快进、减少和关闭表现，也可跳过当前演出。首次打开遵循系统减少动态效果偏好。头像旁的 Candidate A 是独立候审样本，未绑定队员。
+
+原版与三路回放
+baseline/P19_BattleHUD_V0.1.zip 是原始 P19 完整包，解压后进入 P19_BattleHUD_V0.1 并执行 python -B -X utf8 run_ui.py。vendor 内保留这份原包的逐字节展开版本。历史原套件的胜局与本轮固定五次输入的胜局使用不同出牌序列。
+evidence/accepted-replay/comparison.json 汇总原版、集成标准动画、集成无动画三个独立进程的结果。同目录三份 *.trace.json 包含实际请求、回执、事件、快照和终态。5 个输入产生 8 次权威提交、66 个事件。P14 的胜利状态 SHA-256 为 065a47ec323b08bfdeeaaaa706eaf7439c799c8f762664266f483687eb8fb3dd。标准动画可见三类效果：手牌飞向目标、卡面闪白与震动、实际伤害浮字。关闭时无表现请求。证据目录内有实际截图。
+复现三路回放需要 Node、Playwright 与 Chromium/Edge。设置 P19_PYTHON、P19_PLAYWRIGHT_MODULE、P19_BROWSER_EXECUTABLE 为本机对应路径，再执行 node qa/replay.cjs evidence/my-replay，输出目录需尚不存在。只运行游戏无需 Node 或 Playwright。evidence/accepted-loss/loss.png 为浏览器实际败局截图。第 11、21 回合敌方依次改选 B、C，预告和实际命中目标一致，第 30 次结束回合后 P14 判定 LOSS。连续结束回合的领域验证命令为 python -B -X utf8 qa/loss_route.py；增加 --original 可复现原夹具失败。
+
+接口与文件所有权
+• P14 的 BattleCore 是唯一提交者。P15 的 DeckPlanner 给 P14DeckAdapter 出具候选，沿用原包校验与原子提交。P19 HUD 从回执与快照绑定数值。正式 P16 AI 仍属后续接入，当前敌方使用固定演练技能。
+• training_fixture.py 组合原 P14/P15 与固定敌方提供者。它复用原始种子和数值，脚本只选择首名存活队员，意图显示与提案取自相同规则。原版夹具仍在 vendor。
+• web/app.mjs 使用 P19 的 PresentationBridge。提交前只保留手牌与目标的数字坐标；权威回执与随后刷新到的终态都被 HUD 接受后，再请求装饰投影。这使敌方自动行动也有命中特效。快照更新与交互解锁独立于网络投影、定时器和动画完成。
+• run_game.py 仅接收回环连接。只读表现接口 POST /s03/presentation 通过 fixture token、场次、command_id、提交区间与最终序号校验；输入不含战斗写命令。projection.py 从 P14 committed_batches() 读取事实，转成真实 P29 播放器命令。web/overlay.mjs 只绘制装饰层。关闭、跳过或页签离开会清除旧请求和演出。web/effects.css 依据命中目标给对应卡面播放 CSS 震动。
+• p29 下含修订播放器、原版和修订版测试与输入指纹。art/reviewed_asset.json 载明实际展示图、来源哈希及本地候审范围。原 P26 ZIP 含 SVG、ORA 和 PNG，可供后续人设与素材审查。
+• 本轮工程改动、输入版本及证据详见「修改文件清单.tsv」。qa 为独立测试，evidence/independent-review 为独审。可在留存本轮结果后将本目录移交给后续整合人。
+
+保留的失败及归属
+1. 原版重复跳过发出多次取消，且接受布尔型事件序号。p29/evidence/before-P32.log 保存原失败；P29 修复，P32 单独复测记录见 evidence/p32-independent。
+2. 原 P19 浏览器套件打到胜利后因 /favicon.ico 404 而失败，见 evidence/baseline/raw.log。集成路由提供本项目图标。套件主动注入的 HTTP 503/400 为预期故障。
+3. 首次接入候审头像后，1280×800 无法在首屏点击「结束回合」。evidence/original-suite-integrated/raw.log 与 evidence/layout-diagnosis 保存失败和截图。头像移至标题后复测。
+4. 原夹具连续结束回合，第 11 次仍攻击已倒下的 A，抛出 TARGET_INVALID。evidence/loss-route.stderr.log 和 evidence/loss-route.json 保存异常和输入。集成夹具改选下一名存活队员，仍由 P14 判定败局。
+5. P26 的 sample_submission 内 ORA 哈希与原包实际字节不符，见 art/P26-ORA-回执校验.log。显示的 PNG 和 SVG 校验正常。P26 需更正回执，正式美术仍需 P04/P22/P25/P37/P35 等对应门禁。
+
+本次验收限于单场隔离战斗。Unity 正式宿主、生产角色绑定、正式章节和 BOSS 仍待接入。真实 Anki 的四键复习、Undo、事件身份、账本与奖励入账是独立验收项，状态 NOT_RUN。
+

@@ -1,0 +1,445 @@
+{
+  "id": "battle.hud",
+  "title": "战斗 · 回合和行动信息",
+  "presentation": "page",
+  "actions": [
+    "battle-hud.relics",
+    "battle-hud.menu",
+    "battle-hud.speed"
+  ],
+  "fields": [
+    "turn",
+    "progress",
+    "hasProgress",
+    "stage",
+    "intent",
+    "hasTraits",
+    "traits",
+    "traitNotes",
+    "relicLabel",
+    "relicEnabled",
+    "menuEnabled",
+    "boss",
+    "bossName",
+    "bossState",
+    "bossHasHp",
+    "bossHp",
+    "bossFractured",
+    "speedEnabled",
+    "speedName"
+  ],
+  "nodes": [
+    {
+      "id": "turn-plate",
+      "label": "回合底板",
+      "kind": "native",
+      "rect": [
+        13,
+        4,
+        69,
+        61
+      ],
+      "component": "battle-slice",
+      "text": "battle_bg_wave_info"
+    },
+    {
+      "id": "turn-label",
+      "label": "回合标记",
+      "kind": "text",
+      "rect": [
+        13,
+        9,
+        69,
+        20
+      ],
+      "text": "回合",
+      "size": 12,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "turn-value",
+      "label": "当前回合",
+      "kind": "text",
+      "rect": [
+        13,
+        28,
+        69,
+        28
+      ],
+      "text": {
+        "field": "turn"
+      },
+      "size": 26,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "wave-plate",
+      "label": "波次底板",
+      "kind": "fill",
+      "rect": [
+        13,
+        67,
+        106,
+        21
+      ],
+      "color": "#faf7ebf2",
+      "visible": {
+        "field": "hasProgress"
+      }
+    },
+    {
+      "id": "wave-rule",
+      "label": "波次分隔",
+      "kind": "fill",
+      "rect": [
+        13,
+        67,
+        106,
+        2
+      ],
+      "color": "navy",
+      "visible": {
+        "field": "hasProgress"
+      }
+    },
+    {
+      "id": "wave",
+      "label": "波次或阶段",
+      "kind": "text",
+      "rect": [
+        13,
+        67,
+        106,
+        21
+      ],
+      "text": {
+        "field": "progress"
+      },
+      "size": 11,
+      "color": "navy",
+      "align": "center",
+      "visible": {
+        "field": "hasProgress"
+      }
+    },
+    {
+      "id": "stage-plate",
+      "label": "关卡名底板",
+      "kind": "native",
+      "rect": [
+        87,
+        12,
+        196,
+        32
+      ],
+      "component": "battle-stage-plate",
+      "text": ""
+    },
+    {
+      "id": "stage",
+      "label": "所在关卡",
+      "kind": "text",
+      "rect": [
+        87,
+        12,
+        196,
+        32
+      ],
+      "text": {
+        "field": "stage"
+      },
+      "size": 17,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "position-hint",
+      "label": "站位与 UB 提示",
+      "kind": "text",
+      "rect": [
+        90,
+        48,
+        193,
+        23
+      ],
+      "text": "前排在右 · 点击头像释放 UB",
+      "size": 12,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "companion",
+      "label": "协战提示",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "component": "battle-companion",
+      "text": ""
+    },
+    {
+      "id": "traits",
+      "label": "敌方特性",
+      "kind": "text",
+      "rect": [
+        290,
+        14,
+        390,
+        26
+      ],
+      "text": {
+        "field": "traits"
+      },
+      "size": 14,
+      "color": "#ffd980",
+      "align": "center",
+      "visible": {
+        "field": "hasTraits"
+      }
+    },
+    {
+      "id": "trait-notes",
+      "label": "敌方特性说明",
+      "kind": "text",
+      "rect": [
+        290,
+        40,
+        390,
+        22
+      ],
+      "text": {
+        "field": "traitNotes"
+      },
+      "size": 12,
+      "color": "#b8cfff",
+      "align": "center",
+      "visible": {
+        "field": "hasTraits"
+      }
+    },
+    {
+      "id": "intent",
+      "label": "敌方本轮意图",
+      "kind": "native",
+      "rect": [
+        697,
+        58,
+        486,
+        108
+      ],
+      "component": "battle-intent",
+      "text": {
+        "field": "intent"
+      }
+    },
+    {
+      "id": "relics",
+      "label": "遗物效果",
+      "kind": "button",
+      "rect": [
+        930,
+        12,
+        120,
+        36
+      ],
+      "text": {
+        "field": "relicLabel"
+      },
+      "action": "battle-hud.relics",
+      "style": "hud",
+      "enabled": {
+        "field": "relicEnabled"
+      }
+    },
+    {
+      "id": "menu",
+      "label": "MENU",
+      "kind": "button",
+      "rect": [
+        1060,
+        12,
+        123,
+        36
+      ],
+      "text": "MENU",
+      "action": "battle-hud.menu",
+      "style": "hud",
+      "enabled": {
+        "field": "menuEnabled"
+      }
+    },
+    {
+      "id": "boss-panel",
+      "label": "首领阶段底板",
+      "kind": "native",
+      "rect": [
+        290,
+        110,
+        620,
+        66
+      ],
+      "component": "battle-boss-panel",
+      "text": "",
+      "visible": {
+        "field": "boss"
+      }
+    },
+    {
+      "id": "boss-name",
+      "label": "首领名和当前生命",
+      "kind": "text",
+      "rect": [
+        306,
+        113,
+        588,
+        27
+      ],
+      "text": {
+        "field": "bossName"
+      },
+      "size": 19,
+      "color": "gold",
+      "align": "center",
+      "visible": {
+        "field": "boss"
+      }
+    },
+    {
+      "id": "boss-stage",
+      "label": "护甲和裂解状态",
+      "kind": "text",
+      "rect": [
+        304,
+        137,
+        592,
+        24
+      ],
+      "text": {
+        "field": "bossState"
+      },
+      "size": 16,
+      "color": "white",
+      "align": "center",
+      "visible": {
+        "field": "boss"
+      }
+    },
+    {
+      "id": "boss-hp",
+      "label": "首领生命进度",
+      "kind": "meter",
+      "rect": [
+        317,
+        165,
+        566,
+        8
+      ],
+      "value": {
+        "field": "bossHp"
+      },
+      "color": "gold",
+      "visible": {
+        "field": "bossHasHp"
+      }
+    },
+    {
+      "id": "threshold-1",
+      "label": "阶段阈值一",
+      "kind": "fill",
+      "rect": [
+        656,
+        162,
+        2,
+        14
+      ],
+      "color": "white",
+      "visible": {
+        "field": "bossHasHp"
+      }
+    },
+    {
+      "id": "threshold-2",
+      "label": "阶段阈值二",
+      "kind": "fill",
+      "rect": [
+        487,
+        162,
+        2,
+        14
+      ],
+      "color": "white",
+      "visible": {
+        "field": "bossHasHp"
+      }
+    },
+    {
+      "id": "speed-icon",
+      "label": "演出速度图标",
+      "kind": "native",
+      "rect": [
+        1110,
+        480,
+        60,
+        60
+      ],
+      "component": "battle-speed-icon",
+      "text": ""
+    },
+    {
+      "id": "speed-label",
+      "label": "当前播放倍速",
+      "kind": "text",
+      "rect": [
+        1052,
+        480,
+        53,
+        60
+      ],
+      "text": {
+        "field": "speedName"
+      },
+      "size": 17,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "speed",
+      "label": "播放倍速",
+      "kind": "button",
+      "rect": [
+        1110,
+        480,
+        60,
+        60
+      ],
+      "text": "播放倍速",
+      "action": "battle-hud.speed",
+      "style": "transparent",
+      "enabled": {
+        "field": "speedEnabled"
+      }
+    }
+  ],
+  "states": [
+    {
+      "id": "boss-fractured",
+      "label": "首领裂解",
+      "when": {
+        "field": "bossFractured"
+      },
+      "patch": {
+        "boss-hp": {
+          "color": "mint"
+        }
+      }
+    }
+  ],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

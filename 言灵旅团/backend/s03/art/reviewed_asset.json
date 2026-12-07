@@ -1,0 +1,33 @@
+{
+  "task": "P26-PRE-S03-SAMPLE-001/S03-local-avatar-review",
+  "source_commit": "0e3110bcbe45e38360c18bb27f05dbd39e6c7dd4",
+  "source_repository_path": "role-relay/20282e87-223f-4d10-8c50-af5b92fbbd60/roles/rb6855279-15cf-49d2-97c4-134a07fde338--P26｜角色原创设定、立绘与头像卡面画师/runs/e02a4c09-8a27-413d-847c-9a08f0f3cfd6/round-0001/85eb7618-2761-44a4-9453-0b993615d4e4/files/archives/P26_CandidateA_Isolated_V0.1.zip",
+  "archive_sha256": "ced39ec428a74983969092a447f6a100fff4b9e770b095136d1d4842c9b98f9d",
+  "artifact": "candidate_a_avatar_512.png",
+  "archive_member": "exports/candidate_a_avatar_512.png",
+  "sha256": "d4014a814b488249e0058f979f89db2398d955444d3df19b5f10f7cc43447002",
+  "sample_id": "candidate.p26.a.provisional",
+  "asset_id": "candidate.p26.a.avatar",
+  "canonical_character_id": null,
+  "display_label": "Candidate A · 本地候审",
+  "permitted_context": "当前项目负责人指定的本机 S03 隔离验证与审稿",
+  "local_review": "ACCEPTED_FOR_ISOLATED_PREVIEW",
+  "formal_acceptance": "BLOCKED",
+  "production_allowed": false,
+  "unresolved": [
+    "P04 人设绑定",
+    "P22 正式 ID",
+    "P25 全身审美复核",
+    "P26 ORA 回执 SHA 修正",
+    "P37 发行授权复核",
+    "P30 正式导入",
+    "P35 独审"
+  ],
+  "tests": {
+    "svg_editor_memory_render": "PASS",
+    "p26_ora_submission_receipt": "FAIL",
+    "native_paint_application": "NOT_RUN",
+    "visual_review_local": "PASS",
+    "integrity": "PASS"
+  }
+}

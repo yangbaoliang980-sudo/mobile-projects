@@ -1,0 +1,289 @@
+{
+  "source": "anki-26.9.3-cp310-abi3-win_amd64.whl",
+  "wheel_sha256": "0ef53cf0da16df057041e412aaad0bf049f036867bb5d8185add1de159099800",
+  "native_windows_binaries_included": false,
+  "files": [
+    {
+      "path": "anki/_backend.py",
+      "sha256": "a4eb9daddaa37f795076e2e5d95042297bd9f6513ccb9ef3a8ae0b8a8b6cd08a"
+    },
+    {
+      "path": "anki/_legacy.py",
+      "sha256": "d3fd611a11c763fd839c039db672d233e988649408c4d776697823a9c720350d"
+    },
+    {
+      "path": "anki/browser.py",
+      "sha256": "9d942d5e1e7a80e1266db7419aef17862402c97fc80851d79bcd47bb598cdb61"
+    },
+    {
+      "path": "anki/cards.py",
+      "sha256": "b3b88d1832c09247dc002be278b466733aa31af6c07b2435877dab629572d306"
+    },
+    {
+      "path": "anki/collection.py",
+      "sha256": "25382e1cb6bca41dc75fbf886d05355655e1a41f7840b41454d6f18616c9723e"
+    },
+    {
+      "path": "anki/config.py",
+      "sha256": "30fd3077e119c2565500de431d02c847633c4af68009266e8c600ffd92465b35"
+    },
+    {
+      "path": "anki/consts.py",
+      "sha256": "7daca4ffa1b24c9ed5ba23b573a9344f8c2b342470a215ad2d4c57fd409d4727"
+    },
+    {
+      "path": "anki/db.py",
+      "sha256": "0cd75091776db8aa76f83398ad1c483096b62c87b7c3865b43bd03690711b1fd"
+    },
+    {
+      "path": "anki/dbproxy.py",
+      "sha256": "85e4d4d90839e2474830a94ad71cfb14a62032d87397f9941147455109f449ed"
+    },
+    {
+      "path": "anki/decks.py",
+      "sha256": "6fd6e585bbd26a80b263169f452bdf1cfcd69eef3200a9f3be1e14244258c280"
+    },
+    {
+      "path": "anki/errors.py",
+      "sha256": "3a497ddb9a210716c78981a06ca6eb50aa87494ad90d400a066b08cb19be21c5"
+    },
+    {
+      "path": "anki/exporting.py",
+      "sha256": "2a5f1ad1fb1e4647c89cd28a49eff9742dfc5f9690a94cee027906a0568b2033"
+    },
+    {
+      "path": "anki/find.py",
+      "sha256": "02cf86065b43d9fd31150e5530dbeca2c794fb4361a8222d9189c92d9da4007d"
+    },
+    {
+      "path": "anki/hooks.py",
+      "sha256": "65cc90b2dd129d54c8158aede483ac9d7763333114361927748945f5fd956dff"
+    },
+    {
+      "path": "anki/httpclient.py",
+      "sha256": "1a374c8934c83dbb9a9591d70f81a30b1d702c247cce335b33ca16ebd30ac949"
+    },
+    {
+      "path": "anki/importing.py",
+      "sha256": "54bc36cb3db9032c8bbf09a91c9b6dad35c76d3d2cdc35e32f65b1d3e6c0b90c"
+    },
+    {
+      "path": "anki/lang.py",
+      "sha256": "40d78631e97af2f9c0ddb179f701648a442d6dc0e4280c7ed608ad641dd62d72"
+    },
+    {
+      "path": "anki/latex.py",
+      "sha256": "cf1f4ef2d78660b0631da5b5a97ad22355b434df2cededa0e6072e83ae0c6a0c"
+    },
+    {
+      "path": "anki/media.py",
+      "sha256": "c0a0c7b8c3c5d07a013371dada445cb59840ba7e6a91a1477b4b5882cc99af77"
+    },
+    {
+      "path": "anki/models.py",
+      "sha256": "39cdf3bcf43241b07c7e18b72723435bff1ca1eafbbec8a7581ab265b7721f44"
+    },
+    {
+      "path": "anki/notes.py",
+      "sha256": "e5676e639bb273c5a0774228ec5d176e8f7495d635a41510bb41f4cd7460d003"
+    },
+    {
+      "path": "anki/rsbackend.py",
+      "sha256": "d5462bbb37f93108b8513bc759e9e060c434e9bdd8da6b14cd63aceda8112a5b"
+    },
+    {
+      "path": "anki/sound.py",
+      "sha256": "26ecb39d8ae5c88fc9b447a14628eb7cf922db27a0f46c0460ddc8c54d7a4978"
+    },
+    {
+      "path": "anki/stats.py",
+      "sha256": "afe5b8d0d9aa5fd65cbba3002b9348462c9b76676c3e84f41e710b13c5a7ab14"
+    },
+    {
+      "path": "anki/statsbg.py",
+      "sha256": "f0f1a81bde0afcc6b90bc0505d732f76602e7442c6eb0c228522ce5e6932f441"
+    },
+    {
+      "path": "anki/stdmodels.py",
+      "sha256": "7a662b589bb848eb68ffda7dece932f77212988c7cdbd632ca5941d636cfd479"
+    },
+    {
+      "path": "anki/storage.py",
+      "sha256": "ec62fc473c8340f103f5d171869ee8c282cd6d6f0f8e00cb9a7fef44d75b9862"
+    },
+    {
+      "path": "anki/sync.py",
+      "sha256": "3650e5035c0ba4702ccd364b420af612054b17dc0a22a40a297e07b1de08a6b8"
+    },
+    {
+      "path": "anki/syncserver.py",
+      "sha256": "fe2458f8c85d5f72091f3aa7903955adba6b07e115edd7d8aa8ab6b9bad2c03a"
+    },
+    {
+      "path": "anki/tags.py",
+      "sha256": "4d75ff5e2d5fd90347226c7d1f3e92b0349b47a91e796ac5eb593d921dbaf8cf"
+    },
+    {
+      "path": "anki/template.py",
+      "sha256": "f867105f72c9ae0520d050ac8ef9edf4565f44d622bbe9b8c86db9d3378955f8"
+    },
+    {
+      "path": "anki/types.py",
+      "sha256": "f8132a86a6397b49fb230cda20179017b3fb5fef9c5893a354ac1a9dc73432fd"
+    },
+    {
+      "path": "anki/utils.py",
+      "sha256": "58dce72194226a7f8812de31b6e9a70cae1ed98e6ac87b61fbfa4ca3ac2a6757"
+    },
+    {
+      "path": "anki/_vendor/stringcase.py",
+      "sha256": "208b61f8cc5c8df9f3327d0f3b6f10b7d54f19bb4ecfad2a4832ec957536ffa4"
+    },
+    {
+      "path": "anki/foreign_data/__init__.py",
+      "sha256": "47c572db16b7189bfbe14cbe4f4aa60e6bc5a6a3e9ff75d2b1f2dade24334705"
+    },
+    {
+      "path": "anki/foreign_data/mnemosyne.py",
+      "sha256": "ef621f22ad08250442e8d98803f26bb6a62ae87740c4a21ca92afd8e3bfd360f"
+    },
+    {
+      "path": "anki/scheduler/__init__.py",
+      "sha256": "6d2a1b4e8428f48a9248dced254e202810445196d392f34e734101e154da7565"
+    },
+    {
+      "path": "anki/scheduler/base.py",
+      "sha256": "a477fe5d3d87b88f50bcf3a01d36947589d5eabddc216a937dde18a4aaa90e18"
+    },
+    {
+      "path": "anki/scheduler/dummy.py",
+      "sha256": "91db91ed7e5b57d0cbdf4b513ae329b07eea75eb875732cc5d64a5585a6616bc"
+    },
+    {
+      "path": "anki/scheduler/legacy.py",
+      "sha256": "f706789b00fd8d301016ceb2b10986a87f5c2c31da95664f19ec9977b455d17e"
+    },
+    {
+      "path": "anki/scheduler/v3.py",
+      "sha256": "32995159687a98a2020a204a26228abe948067945b0880d17e8c558b56f4b2ba"
+    },
+    {
+      "path": "anki/_backend_generated.py",
+      "sha256": "5f4cec34d2f6c8093907f581f836fecd9dd3d4ce7dfab34a86a74b2d142b819f"
+    },
+    {
+      "path": "anki/_fluent.py",
+      "sha256": "90fb8553c27e74bcd6c9d4906a9c048bfa2afa892a6dfbf91749871e22c6f207"
+    },
+    {
+      "path": "anki/ankidroid_pb2.py",
+      "sha256": "c9cd6426ebf23a8b7a9143d183b0e7c66e97b663672e13bd01a68be9353b9952"
+    },
+    {
+      "path": "anki/ankihub_pb2.py",
+      "sha256": "ea8e559ceadb54f29afa7c47652b2aa685406da22e9468d0b11e82a713557ebf"
+    },
+    {
+      "path": "anki/ankiweb_pb2.py",
+      "sha256": "78388987ed2e4bc946a6bae2a0d2b3bdef22bac991857c14048fc1db1c840cc7"
+    },
+    {
+      "path": "anki/backend_pb2.py",
+      "sha256": "fef79d4cb1c83440e46cacc918046c6a6da89bd2c33d2afd87c14db677abd307"
+    },
+    {
+      "path": "anki/buildinfo.py",
+      "sha256": "b080d33f84401c0114672052755aab63f1d5e68264697c7c268abf83da36ef55"
+    },
+    {
+      "path": "anki/card_rendering_pb2.py",
+      "sha256": "5f12dc53e01ff452013d47dfdb40ed57e5856c4b405e15c14dba4f3ed555ef99"
+    },
+    {
+      "path": "anki/cards_pb2.py",
+      "sha256": "465f6cf3b74c9c67a5cdfb0aa57accde57c170b8665d32812af1073820570e2e"
+    },
+    {
+      "path": "anki/collection_pb2.py",
+      "sha256": "beb152d2fbd3309b84aef0485d9628cdfd05695007b52b7928ef18568d35f361"
+    },
+    {
+      "path": "anki/config_pb2.py",
+      "sha256": "0fb2bb31cb63a069db0d5533b12be23d1ed30575a2a31a53445af95436b3b9f5"
+    },
+    {
+      "path": "anki/deck_config_pb2.py",
+      "sha256": "771cfebbfebdf4b61c4c29cdb61a0e1ee46fbcb168ff1bf94979da6debce17b9"
+    },
+    {
+      "path": "anki/decks_pb2.py",
+      "sha256": "e439406159010ca867a2afbe5f395c8e112e2adb51e816ae2dd9b5140bfbb466"
+    },
+    {
+      "path": "anki/frontend_pb2.py",
+      "sha256": "45584d5e1fb9f6868241ba0049f3b0dfe0181e0f39683699b483f1a9eb6405cc"
+    },
+    {
+      "path": "anki/generic_pb2.py",
+      "sha256": "57350c6ed288a798e27b058d7ae357c0f541daccb7934a20705851e4726d7530"
+    },
+    {
+      "path": "anki/github_pb2.py",
+      "sha256": "85847d72a3c599a77f333b42cceecc4b370cdb39fd0805c1a35b05e718991d9c"
+    },
+    {
+      "path": "anki/hooks_gen.py",
+      "sha256": "afe8a5ea0fbee41a2ebb29f3e912f8ca324d4b75309c143d1a980fe6340545b5"
+    },
+    {
+      "path": "anki/i18n_pb2.py",
+      "sha256": "436e4712290503bcf18c311eb4ade9d2c161225c843e53c41c48de54146e788a"
+    },
+    {
+      "path": "anki/image_occlusion_pb2.py",
+      "sha256": "4cf994a299bd5caf8f463f56e8364178ba1efb650b42d192e4bfc67b41d69739"
+    },
+    {
+      "path": "anki/import_export_pb2.py",
+      "sha256": "3a08bf90f3462b5b21e80fc0dbbe683ea3ee6ff5a751841fc83b6fe62f6cd9ed"
+    },
+    {
+      "path": "anki/links_pb2.py",
+      "sha256": "4751d2805ba1a423f8ce46e2310d507fa8fd0dc486930ca3db79476f91d10be6"
+    },
+    {
+      "path": "anki/media_pb2.py",
+      "sha256": "f69fb8131ef6f7c8f9f9d70fb5899bb78a54d8f34354e3b23b30bdc2835f9308"
+    },
+    {
+      "path": "anki/notes_pb2.py",
+      "sha256": "ebed029aa3a76b81cfb6da685aa78c2214d2dd3abed2442556d80feb188cfea3"
+    },
+    {
+      "path": "anki/notetypes_pb2.py",
+      "sha256": "e37ba84a56504e65facdc866286d60059817d3df10328c0f87778f9297371896"
+    },
+    {
+      "path": "anki/scheduler_pb2.py",
+      "sha256": "58aeb65f8194873ac4689f6a608d6a62e442b9136f67dbb46f0fd3a5777d7bfb"
+    },
+    {
+      "path": "anki/search_pb2.py",
+      "sha256": "e0d6575800f6d2144f82b3096b2bca1597887b16aacaef04961a35f8d834309a"
+    },
+    {
+      "path": "anki/stats_pb2.py",
+      "sha256": "23fc476d7d5d95326f2ef0a76e7b45f7c881866d0ad876ee8009839201bcd4c4"
+    },
+    {
+      "path": "anki/sync_pb2.py",
+      "sha256": "ce829fca3e9ba84b916f7f58f546218e10cd26b8b8c83120fd40f8e186042fca"
+    },
+    {
+      "path": "anki/tags_pb2.py",
+      "sha256": "a336088069a321fa2421c6eab2eb618beb148bb6a1c50a10080bd027f15859ab"
+    }
+  ],
+  "modification": "Explicit Android API identity check in _backend.py; native identity remains separately reported",
+  "runtime_verified": false
+}

@@ -1,0 +1,64 @@
+{
+  "format": "P19-CONTRACT-ACCEPTANCE/0.1.0",
+  "task_id": "P19-S03-HUD-001",
+  "delivery_version": "P19-HUD/0.1.0-isolated",
+  "owner": "P19",
+  "entries": [
+    {
+      "contract": "YLTT-INTERNAL/0.1.0-isolated",
+      "consumer": "P19",
+      "source": {
+        "path": "upstream/P13/contracts/internal/internal_dto.schema.json",
+        "size_bytes": 93217,
+        "sha256": "b7ae37c97bcf144a79302afcc3f9896878219db7f9de9a67be88040904f94dac"
+      },
+      "consumption_status": "PASS_AUTHOR_CONTRACT_TESTS",
+      "producer_files_modified": false,
+      "formal_production_acceptance": "NOT_RUN",
+      "evidence": "evidence/runs/author_all_final/"
+    },
+    {
+      "contract": "P14/P15 original isolated runtime",
+      "consumer": "P19 author fixture",
+      "consumption_status": "PASS_AUTHOR_18_CASES",
+      "production_integration": "BLOCKED",
+      "evidence": "evidence/runs/author_all_final/"
+    },
+    {
+      "contract": "P16-INTENT-VIEW/0.1.0-proposal",
+      "consumer": "P19 isolated candidate display",
+      "source": {
+        "path": "upstream/P16/enemy_intent_schema.json",
+        "size_bytes": 4072,
+        "sha256": "f94c7c28362bbe5a5e8b109a2f7bef369b39118358b73964e69b1161033fe5d7"
+      },
+      "consumption_status": "PASS_AUTHOR_CANDIDATE_TEST_ONLY",
+      "authoritative_intent": "BLOCKED",
+      "continuous_AI_integration": "NOT_RUN"
+    },
+    {
+      "contract": "P19-HUD-CONTEXT/0.1.0-proposal",
+      "consumer": "P19 isolated renderer",
+      "status": "PREPARED_NOT_ACCEPTED",
+      "accepting_owners": [
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "restricted_source_kind": "ISOLATED_FIXTURE_ONLY"
+    },
+    {
+      "contract": "P19-PRESENTATION/0.1.0-proposal",
+      "consumer": "P29 future driver",
+      "status": "PREPARED_NOT_ACCEPTED",
+      "P19_bridge_and_fallback": "PASS_AUTHOR_TESTS",
+      "P29_real_driver": "NOT_RUN"
+    },
+    {
+      "contract": "P23 UX anchors / P24 art / P13 production path",
+      "status": "BLOCKED",
+      "owner_acceptance": null
+    }
+  ]
+}

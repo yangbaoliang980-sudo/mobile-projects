@@ -1,0 +1,72 @@
+{
+  "format": "P19-ACTUAL-PATH-REQUEST/0.1.0",
+  "task_id": "P19-S03-HUD-001",
+  "delivery_version": "P19-HUD/0.1.0-isolated",
+  "owner": "P19",
+  "status": "PREPARED_NOT_SUBMITTED",
+  "base_mapping": {
+    "path": "upstream/P13/architecture/actual_path_mapping.json",
+    "size_bytes": 16790,
+    "sha256": "388113be16ac8cd4aa84e49cf2a563c2c12f738a528a0d81ba434f5ec61b1d6f"
+  },
+  "production_write_authorized": false,
+  "actual_game_repository": null,
+  "actual_game_commit": null,
+  "observed_P19_mappings": [
+    {
+      "owner": "P19",
+      "design_path": "ui/battle/screens/**",
+      "isolated_relative_path": null,
+      "actual_production_path": null,
+      "scope": "PLANNED_NOT_ACTUAL",
+      "status": "BLOCKED_NOT_MAPPED",
+      "write_allowed": false,
+      "note": "Illustrative namespace; owner must provide actual base path and authorization. Not permission to create or overwrite."
+    },
+    {
+      "owner": "P19",
+      "design_path": "ui/battle/widgets/**",
+      "isolated_relative_path": null,
+      "actual_production_path": null,
+      "scope": "PLANNED_NOT_ACTUAL",
+      "status": "BLOCKED_NOT_MAPPED",
+      "write_allowed": false,
+      "note": "Illustrative namespace; owner must provide actual base path and authorization. Not permission to create or overwrite."
+    },
+    {
+      "owner": "P19",
+      "design_path": "tests/battle_ui_unit/**",
+      "isolated_relative_path": null,
+      "actual_production_path": null,
+      "scope": "PLANNED_NOT_ACTUAL",
+      "status": "BLOCKED_NOT_MAPPED",
+      "write_allowed": false,
+      "note": "Illustrative namespace; owner must provide actual base path and authorization. Not permission to create or overwrite."
+    }
+  ],
+  "isolated_work_authority": "Current user task explicitly permits isolated prototype development and requires concrete P19 deliverables. This authorizes a new separate package only; it does not fill or override P13 production mapping.",
+  "isolated_root": "P19_BattleHUD_V0.1",
+  "new_authored_namespaces": [
+    "ui/battle/screens/**",
+    "ui/battle/widgets/**",
+    "tests/battle_ui_unit/**",
+    "tools/**",
+    "package-local launchers and handoff metadata"
+  ],
+  "readonly_namespaces": [
+    "upstream/**",
+    "evidence/**",
+    "ui/battle/widgets/fonts/LICENSE",
+    "ui/battle/widgets/fonts/package.json",
+    "ui/battle/widgets/fonts/*.woff2"
+  ],
+  "request_to": "P13",
+  "requested_evidence": [
+    "actual repository and fixed base commit",
+    "actual paths for all three P19 exclusive namespaces",
+    "explicit owner/write authorization",
+    "do_not_touch and merge conflict rules",
+    "target engine and OS evidence"
+  ],
+  "merge_policy": "No overwrite or cross-module merge. Future conflicting changes must retain both base SHAs and a versioned ChangeRequest; only user-appointed EXT-INTEGRATOR performs final integration."
+}

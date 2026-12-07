@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/assets/font.css"><title>言灵旅团 · 首场战斗</title>
+  <link rel="stylesheet" href="/ui/battle/widgets/fonts/font.css">
+  <link rel="stylesheet" href="/ui/battle/screens/battle.css">
+<link rel="stylesheet" href="/s03/effects.css"><link rel="icon" href="/s03/mark.svg"><link rel="stylesheet" href="/assets/battle-art.css"><link rel="stylesheet" href="/assets/battle-viewport.css"></head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">言</span><div><strong>言灵旅团</strong><small>旅团战场</small></div></div>
+    <div class="scope-note"><span class="status-dot"></span>第一章<span class="scope-detail">字隙边境</span></div>
+    <div class="top-actions"><details class="battle-options"><summary>战场菜单</summary><div><button id="journal-toggle">战斗记录</button><button id="refresh" class="quiet-button">刷新状态</button><button id="camp-return">返回营地</button><button id="battle-menu">系统菜单</button><label>动态效果<select id="motion-mode"><option value="none">关闭</option><option value="reduced">减少</option><option value="normal">标准</option><option value="fast">快进</option></select></label><label>本场音量<input id="battle-volume" type="range" min="0" max="100" step="10"></label></div></details><button class="quiet-button" id="skip-motion">跳过演出</button></div>
+  </header>
+  <main>
+    <section class="battle-heading" aria-label="回合状态">
+      <div class="arena-identity"><div><span class="eyebrow">FIELD NOTES　/　第一章</span><h1>字隙战场</h1></div></div>
+      <div class="turn-heading"><span id="phase-label">正在连接</span><strong id="turn-label">第 — 回合</strong><small id="revision-label"></small></div>
+      <div class="energy-panel" aria-label="费用余额"><span>可用费用</span><strong id="energy">—</strong></div>
+    </section>
+    <div id="connection-banner" class="notice" role="status" aria-live="polite">正在读取战斗状态…</div>
+    <section class="battle-layout" aria-label="战场">
+      <section class="party-column" aria-labelledby="party-title"><div class="section-label"><h2 id="party-title">我方编队</h2><span>三人队伍</span></div><div id="party" class="party-list"></div><p class="asset-note">三人均为演练角色。</p></section>
+      <section class="enemy-column" aria-labelledby="enemy-title"><div class="arena-line"><span></span><h2 id="enemy-title">敌方目标</h2><span></span></div><div id="enemies" class="enemies"></div><div class="terminal-panel"><div id="outcome" class="outcome" role="status" hidden></div></div></section>
+      <aside class="journal-column" aria-labelledby="journal-title"><div class="section-label"><h2 id="journal-title">结算记录</h2><span>无声可读</span></div><ol id="battle-log" class="battle-log"><li>出牌后可查看记录。</li></ol><div class="presentation-note" id="presentation-note">无动效模式 · 即时显示终态</div></aside>
+    </section>
+    <section class="hand-area" aria-labelledby="hand-title">
+      <div class="hand-heading"><div><h2 id="hand-title">手牌 <span id="hand-count">0</span> <small id="hand-energy"></small></h2><p id="selection-hint">选择卡牌，再选择目标。</p></div><div id="pile-counts" class="pile-counts"></div></div>
+      <div id="hand" class="hand" role="group" aria-label="手牌列表"></div>
+      <div class="command-bar"><div class="input-feedback"><p id="input-status" role="status" aria-live="polite">等待战斗状态</p><p id="error-message" role="alert" hidden></p></div><div class="command-buttons"><button id="card-detail">卡牌详情</button><button id="cancel-card">取消选择</button><button id="retry" class="quiet-button" hidden>查询本次操作</button><button id="play" class="play-button" disabled>确认出牌</button><button id="end-turn" class="end-button" disabled>结束回合 <span aria-hidden="true">→</span></button></div></div>
+    </section>
+    <details class="test-notice"><summary>操作与结算说明</summary><p>选择手牌和描边目标后确认出牌。Tab 切换焦点，Enter 确认，Esc 清除选择。战斗结束后返回营地结算。</p></details>
+  </main><div id="p29-overlay" aria-hidden="true"></div>
+  <footer><span>言灵旅团 · 第一章</span><span id="transport-label"></span></footer>
+</div>
+<dialog id="card-dialog"><small>旅团手记</small><h2>卡牌详情</h2><div id="card-copy"></div><button id="card-close">关闭</button></dialog><script type="module" src="/s03/app.mjs"></script>
+</body>
+</html>
+
+
+

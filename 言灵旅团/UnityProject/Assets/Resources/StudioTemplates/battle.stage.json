@@ -1,0 +1,86 @@
+{
+  "id": "battle.stage",
+  "title": "战斗 · 舞台图层",
+  "presentation": "page",
+  "actions": [],
+  "fields": [
+    "fxShade",
+    "markTargets"
+  ],
+  "nodes": [
+    {
+      "id": "actor-shade",
+      "label": "UB 出手舞台压暗",
+      "kind": "fill",
+      "rect": [
+        0,
+        87,
+        1200,
+        415
+      ],
+      "color": "#060a1a8f",
+      "visible": {
+        "field": "fxShade"
+      }
+    },
+    {
+      "id": "actors",
+      "label": "战斗角色及局部演出",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "component": "battle-actors",
+      "text": ""
+    },
+    {
+      "id": "target-markers",
+      "label": "点名目标标记",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "component": "battle-markers",
+      "text": "",
+      "visible": {
+        "field": "markTargets"
+      }
+    },
+    {
+      "id": "effects",
+      "label": "独立表现特效",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "component": "battle-effects",
+      "text": ""
+    },
+    {
+      "id": "portraits",
+      "label": "行动头像区及生命 / UB 条",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "component": "battle-portraits",
+      "text": ""
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

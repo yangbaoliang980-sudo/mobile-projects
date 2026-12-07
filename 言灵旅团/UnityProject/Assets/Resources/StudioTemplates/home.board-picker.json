@@ -1,0 +1,228 @@
+{
+  "id": "home.board-picker",
+  "title": "主页 · 选择看板立绘",
+  "presentation": "popup",
+  "actions": [
+    "board.cancel-picker",
+    "board.choose",
+    "board.apply-choice"
+  ],
+  "fields": [
+    "title",
+    "candidates",
+    "ready",
+    "hasSelection"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#060915bf"
+    },
+    {
+      "id": "surface",
+      "label": "弹窗底板",
+      "kind": "panel",
+      "rect": [
+        34,
+        52,
+        1132,
+        688
+      ],
+      "color": "paper"
+    },
+    {
+      "id": "header",
+      "label": "标题条",
+      "kind": "fill",
+      "rect": [
+        42,
+        60,
+        1116,
+        51
+      ],
+      "color": "sky"
+    },
+    {
+      "id": "title",
+      "label": "当前槽位",
+      "kind": "text",
+      "rect": [
+        55,
+        61,
+        1090,
+        49
+      ],
+      "text": {
+        "field": "title"
+      },
+      "size": 26,
+      "color": "white",
+      "align": "center"
+    },
+    {
+      "id": "subtitle",
+      "label": "立绘类型",
+      "kind": "text",
+      "rect": [
+        70,
+        120,
+        1060,
+        39
+      ],
+      "text": "角色动态立绘",
+      "size": 22,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "candidates",
+      "label": "看板角色",
+      "kind": "list",
+      "rect": [
+        76,
+        171,
+        1060,
+        440
+      ],
+      "items": {
+        "field": "candidates"
+      },
+      "cell": [
+        248,
+        202
+      ],
+      "columns": 4,
+      "gap": [
+        17,
+        16
+      ],
+      "children": [
+        {
+          "id": "candidate-card",
+          "label": "候选立绘卡",
+          "kind": "panel",
+          "rect": [
+            0,
+            0,
+            248,
+            202
+          ],
+          "color": "paper"
+        },
+        {
+          "id": "candidate-portrait",
+          "label": "动态立绘",
+          "kind": "native",
+          "rect": [
+            8,
+            6,
+            232,
+            150
+          ],
+          "component": "home-motion-clip",
+          "text": {
+            "field": "character"
+          }
+        },
+        {
+          "id": "name",
+          "label": "角色名",
+          "kind": "text",
+          "rect": [
+            18,
+            157,
+            212,
+            38
+          ],
+          "text": {
+            "field": "name"
+          },
+          "size": 20,
+          "color": "navy",
+          "align": "center"
+        },
+        {
+          "id": "choose",
+          "label": "选择看板角色",
+          "kind": "button",
+          "rect": [
+            0,
+            0,
+            248,
+            202
+          ],
+          "text": "选择看板角色",
+          "action": "board.choose",
+          "style": "home-hit",
+          "enabled": {
+            "field": "ready"
+          }
+        }
+      ],
+      "itemStates": [
+        {
+          "id": "selected",
+          "label": "当前选择",
+          "when": {
+            "field": "selected"
+          },
+          "patch": {
+            "candidate-card": {
+              "color": "#bae7ff"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        310,
+        659,
+        245,
+        54
+      ],
+      "text": "取消",
+      "action": "board.cancel-picker",
+      "style": "tile",
+      "enabled": {
+        "field": "ready"
+      }
+    },
+    {
+      "id": "apply",
+      "label": "用于此槽位",
+      "kind": "button",
+      "rect": [
+        645,
+        659,
+        245,
+        54
+      ],
+      "text": "用于此槽位",
+      "action": "board.apply-choice",
+      "style": "tile",
+      "primary": true,
+      "enabled": {
+        "field": "hasSelection"
+      }
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel",
+    "Return": "apply"
+  }
+}

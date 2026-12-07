@@ -1,0 +1,25 @@
+Battle animations, added 2026-11-05. Original PNG frames copied without repainting.
+
+Adventurer and Slime game Sprites — Segel / Segel2D
+https://opengameart.org/content/adventurer-and-slime-game-sprites
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+
+2D Knight Chibi — Segel
+https://opengameart.org/content/2d-knight-chibi
+Used under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+No image content modifications. Runtime scaling, mirroring and timing adapted for this game.
+
+Adventurer Girl - Free Sprite — pzUH / GameArt2D
+https://opengameart.org/content/adventurer-girl-free-sprite
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+For the brief hurt response, the opening three supplied Dead frames are reused;
+the complete Dead sequence is retained for defeat. This is not a new authored image.
+
+2D Explosion Animations | Frame by frame — Sinestesia
+https://opengameart.org/content/2d-explosion-animations-frame-by-frame
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Original half-sized explosion 1 and explosion 3 8x8 atlases; sliced only by UV at runtime.
+
+These are independent artists' existing frame animations, not Princess Connect
+characters, animations, or Spine assets. No generative image tools were used.
+Attribution does not imply endorsement by these authors.

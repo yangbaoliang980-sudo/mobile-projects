@@ -1,0 +1,29 @@
+case_id	domain	input_summary	expected	reason
+CASE-PARTY-001	PARTY	[A,B,C] after owned all	OK	3 unique known owned
+CASE-PARTY-002	PARTY	[A,B]	E_PARTY_SIZE	less than 3
+CASE-PARTY-003	PARTY	[A,B,C,D]	E_PARTY_SIZE	more than 3
+CASE-PARTY-004	PARTY	[A,A,C]	E_PARTY_DUPLICATE	same role instance repeated
+CASE-PARTY-005	PARTY	[A,B,UNKNOWN]	E_CHARACTER_NOT_FOUND	foreign ID
+CASE-PARTY-006	PARTY	[A,B,C] with C unowned	E_CHARACTER_NOT_OWNED	no unlock receipt
+CASE-PARTY-007	PARTY	[A,B,C] with missing catalog record C	E_CHARACTER_NOT_FOUND	missing role definition
+CASE-PARTY-008	PARTY	[A,B,C] with malformed slot string	E_CHARACTER_ID_TYPE	wrong id type
+CASE-DECK-009	DECK	valid A+B+C	OK	9 instance refs, 4 common templates + 3 signature
+CASE-DECK-010	DECK	select P03 D slot not mapped	E_P03_SLOT_UNMAPPED	fourth P03 slot is not approved P04 role
+CASE-DECK-011	DECK	signature owner mismatch A with B card	E_SIGNATURE_OWNER_MISMATCH	must match P03 signature
+CASE-LEVEL-012	LEVEL	A 1->2 xp 10 token 15	OK	spend4
+CASE-LEVEL-013	LEVEL	A 1->2 xp 9 token 15	E_XP_INSUFFICIENT	xp threshold must be met
+CASE-LEVEL-014	LEVEL	A 1->2 xp 10 token 3	E_WALLET_INSUFFICIENT	atomic no spend
+CASE-LEVEL-015	LEVEL	A 1->3 attempt	E_LEVEL_STEP_INVALID	can only increase one step
+CASE-LEVEL-016	LEVEL	A 5->6 attempt	E_LEVEL_CAP	max fixture level 5
+CASE-SKILL-017	SKILL	A skill 1->2 at level 2, balance 99	E_SKILL_LEVEL_GATED	must reach char level 3
+CASE-SKILL-018	SKILL	A skill 1->2 at level 3, balance 12	OK	rank data only, no card scaling
+CASE-GEAR-019	EQUIPMENT	duplicate same equipment instance in payload	E_EQUIPMENT_DUPLICATE	detect duplicate invalid reference without activating equipment system
+CASE-GEAR-020	EQUIPMENT	single unique instance while feature disabled	E_FEATURE_DISABLED	DEC-009 pending
+CASE-IDEMP-021	COMMAND	replay same command_id same fingerprint	DUPLICATE_NO_OP	no second wallet delta
+CASE-IDEMP-022	COMMAND	replay same command_id different fingerprint	E_COMMAND_ID_COLLISION	no wallet delta
+CASE-LIFE-023	SERIALIZE	json encode decode fixture states	OK	not actual game restart
+CASE-ACQ-024	ACQUIRE	same character duplicate event ID	DUPLICATE_NO_OP	P17 should reject double acquisition
+CASE-ACQ-025	ACQUIRE	missing expected character id	E_CHARACTER_NOT_FOUND	no inventory write
+CASE-SKILL-026	SKILL	A skill 2->3 at lvl 5 balance 19	E_WALLET_INSUFFICIENT	rank cannot change
+CASE-PARTY-027	PARTY	[C,A,B] ordered permutation	OK	order preserved
+CASE-PARTY-028	PARTY	[A,B,C] with role duplicates impossible in only3; not fixed trinity	OK	role diversity not mandatory; uniqueness is per character_id

@@ -1,0 +1,229 @@
+{
+  "id": "growth.skills",
+  "title": "角色培养 · 技能",
+  "presentation": "page",
+  "actions": [
+    "skills.ask",
+    "skills.inspect"
+  ],
+  "fields": [
+    "skills",
+    "character",
+    "height"
+  ],
+  "nodes": [
+    {
+      "id": "sheet",
+      "label": "技能区域底板",
+      "kind": "native",
+      "rect": [
+        582,
+        145,
+        592,
+        545
+      ],
+      "component": "growth-surface",
+      "text": ""
+    },
+    {
+      "id": "skills",
+      "label": "UB、技能和 EX",
+      "kind": "list",
+      "rect": [
+        600,
+        160,
+        555,
+        510
+      ],
+      "items": {
+        "field": "skills"
+      },
+      "cell": [
+        530,
+        136
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        0
+      ],
+      "children": [
+        {
+          "id": "category",
+          "label": "技能种类",
+          "kind": "text",
+          "rect": [
+            5,
+            -36,
+            515,
+            30
+          ],
+          "text": {
+            "field": "category"
+          },
+          "size": 21,
+          "color": "navy",
+          "align": "left",
+          "visible": {
+            "field": "hasCategory"
+          }
+        },
+        {
+          "id": "row",
+          "label": "技能底板",
+          "kind": "native",
+          "rect": [
+            2,
+            0,
+            522,
+            130
+          ],
+          "component": "growth-surface",
+          "text": ""
+        },
+        {
+          "id": "skill-icon",
+          "label": "技能图标",
+          "kind": "native",
+          "rect": [
+            14,
+            18,
+            83,
+            91
+          ],
+          "component": "training-skill-icon",
+          "text": {
+            "field": "effect"
+          }
+        },
+        {
+          "id": "name",
+          "label": "技能名称",
+          "kind": "text",
+          "rect": [
+            110,
+            7,
+            355,
+            29
+          ],
+          "text": {
+            "field": "name"
+          },
+          "size": 22,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "targets",
+          "label": "选择目标与触发顺序",
+          "kind": "text",
+          "rect": [
+            110,
+            42,
+            400,
+            25
+          ],
+          "text": {
+            "field": "targets"
+          },
+          "size": 17,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "effect",
+          "label": "当前及下一级效果",
+          "kind": "text",
+          "rect": [
+            110,
+            70,
+            238,
+            24
+          ],
+          "text": {
+            "field": "description"
+          },
+          "size": 17,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "cost",
+          "label": "等级及晶石消耗",
+          "kind": "text",
+          "rect": [
+            110,
+            96,
+            238,
+            24
+          ],
+          "text": {
+            "field": "cost"
+          },
+          "size": 15,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "upgrade",
+          "label": "强化技能或查看 Rank",
+          "kind": "button",
+          "rect": [
+            362,
+            74,
+            143,
+            43
+          ],
+          "text": {
+            "field": "actionLabel"
+          },
+          "action": "skills.ask",
+          "style": "confirm-tile",
+          "enabled": {
+            "field": "canBoost"
+          },
+          "primary": true
+        },
+        {
+          "id": "inspect",
+          "label": "技能详情",
+          "kind": "button",
+          "rect": [
+            2,
+            0,
+            522,
+            130
+          ],
+          "text": "技能详情",
+          "action": "skills.inspect",
+          "style": "transparent"
+        }
+      ],
+      "overflow": "scroll",
+      "itemPosition": {
+        "field": "position"
+      },
+      "scrollHeight": {
+        "field": "height"
+      },
+      "itemStates": [
+        {
+          "id": "missing-material",
+          "label": "晶石不足",
+          "when": {
+            "field": "insufficient"
+          },
+          "patch": {
+            "cost": {
+              "color": "rose"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

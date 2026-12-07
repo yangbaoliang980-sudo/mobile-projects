@@ -1,0 +1,326 @@
+{
+  "id": "growth.confirm.skill",
+  "title": "角色培养 · 技能强化确认",
+  "presentation": "popup",
+  "actions": [
+    "skills.cancel",
+    "skills.apply"
+  ],
+  "fields": [
+    "summary",
+    "changes",
+    "cost",
+    "status",
+    "eligible",
+    "ordinary"
+  ],
+  "nodes": [
+    {
+      "id": "shade",
+      "label": "遮罩",
+      "kind": "fill",
+      "rect": [
+        0,
+        0,
+        1200,
+        800
+      ],
+      "color": "#060c17ad"
+    },
+    {
+      "id": "frame",
+      "label": "确认底板",
+      "kind": "native",
+      "rect": [
+        260,
+        150,
+        680,
+        492
+      ],
+      "component": "growth-surface",
+      "text": ""
+    },
+    {
+      "id": "title",
+      "label": "确认标题",
+      "kind": "native",
+      "rect": [
+        268,
+        158,
+        664,
+        52
+      ],
+      "component": "growth-ribbon",
+      "text": "技能强化确认"
+    },
+    {
+      "id": "summary",
+      "label": "角色和技能",
+      "kind": "text",
+      "rect": [
+        292,
+        224,
+        616,
+        40
+      ],
+      "text": {
+        "field": "summary"
+      },
+      "size": 24,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "current-heading",
+      "label": "当前值",
+      "kind": "text",
+      "rect": [
+        498,
+        278,
+        175,
+        30
+      ],
+      "text": "当前",
+      "size": 17,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "next-heading",
+      "label": "强化后",
+      "kind": "text",
+      "rect": [
+        702,
+        278,
+        189,
+        30
+      ],
+      "text": "强化后",
+      "size": 17,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "comparison",
+      "label": "变化项目",
+      "kind": "list",
+      "rect": [
+        292,
+        313,
+        616,
+        115
+      ],
+      "items": {
+        "field": "changes"
+      },
+      "cell": [
+        616,
+        52
+      ],
+      "columns": 1,
+      "gap": [
+        0,
+        11
+      ],
+      "children": [
+        {
+          "id": "row",
+          "label": "对比行底板",
+          "kind": "native",
+          "rect": [
+            0,
+            0,
+            616,
+            52
+          ],
+          "component": "growth-surface",
+          "text": ""
+        },
+        {
+          "id": "label",
+          "label": "项目",
+          "kind": "text",
+          "rect": [
+            13,
+            0,
+            184,
+            52
+          ],
+          "text": {
+            "field": "label"
+          },
+          "size": 20,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "before",
+          "label": "当前值",
+          "kind": "text",
+          "rect": [
+            206,
+            0,
+            175,
+            52
+          ],
+          "text": {
+            "field": "before"
+          },
+          "size": 24,
+          "color": "navy",
+          "align": "center"
+        },
+        {
+          "id": "arrow",
+          "label": "变化箭头",
+          "kind": "text",
+          "rect": [
+            381,
+            0,
+            29,
+            52
+          ],
+          "text": "→",
+          "size": 20,
+          "color": "sky",
+          "align": "center"
+        },
+        {
+          "id": "after",
+          "label": "强化后",
+          "kind": "text",
+          "rect": [
+            410,
+            0,
+            189,
+            52
+          ],
+          "text": {
+            "field": "after"
+          },
+          "size": 24,
+          "color": "sky",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "label": "消耗分隔线",
+      "kind": "fill",
+      "rect": [
+        292,
+        447,
+        616,
+        1
+      ],
+      "color": "sky"
+    },
+    {
+      "id": "crystal-cost",
+      "label": "费用及余额",
+      "kind": "text",
+      "rect": [
+        292,
+        457,
+        616,
+        34
+      ],
+      "text": {
+        "field": "cost"
+      },
+      "size": 21,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "status",
+      "label": "限制或生效说明",
+      "kind": "text",
+      "rect": [
+        292,
+        500,
+        616,
+        30
+      ],
+      "text": {
+        "field": "status"
+      },
+      "size": 17,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "damage-hint",
+      "label": "伤害计算口径",
+      "kind": "text",
+      "rect": [
+        292,
+        531,
+        616,
+        24
+      ],
+      "text": "按当前攻击、四题全对计算；未计目标减伤、属性克制和遗物",
+      "size": 14,
+      "color": "sky",
+      "align": "center",
+      "visible": {
+        "field": "ordinary"
+      }
+    },
+    {
+      "id": "cancel",
+      "label": "取消",
+      "kind": "button",
+      "rect": [
+        292,
+        567,
+        289,
+        55
+      ],
+      "text": "取消",
+      "action": "skills.cancel",
+      "style": "confirm-tile"
+    },
+    {
+      "id": "apply",
+      "label": "确认强化",
+      "kind": "button",
+      "rect": [
+        619,
+        567,
+        289,
+        55
+      ],
+      "text": "确认强化",
+      "action": "skills.apply",
+      "style": "confirm-tile",
+      "primary": true,
+      "enabled": {
+        "field": "eligible"
+      }
+    }
+  ],
+  "states": [
+    {
+      "id": "blocked",
+      "label": "不可强化",
+      "when": {
+        "not": {
+          "field": "eligible"
+        }
+      },
+      "patch": {
+        "status": {
+          "color": "rose"
+        }
+      }
+    }
+  ],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "cancel",
+    "Return": "apply"
+  }
+}

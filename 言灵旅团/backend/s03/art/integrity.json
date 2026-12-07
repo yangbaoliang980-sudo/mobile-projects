@@ -1,0 +1,30 @@
+{
+  "archive_sha256": "ced39ec428a74983969092a447f6a100fff4b9e770b095136d1d4842c9b98f9d",
+  "package_members_verified": 46,
+  "source_sha256": "2d47a90e641dc96dde650091015d51e16ad76c7d84388b2e8e7aaa3b4e2461af",
+  "source_groups": [
+    "00_guides",
+    "90_background",
+    "30_body_skin",
+    "40_outfit",
+    "70_hands_props",
+    "20_back_hair",
+    "50_face",
+    "60_front_hair",
+    "10_sketch",
+    "80_light_fx"
+  ],
+  "ora_sha256": "7d5721b50c27b6ec630a81a2ba43580096ccec716abe966dcb24e94d680074d3",
+  "ora_layers_decodable_index": 10,
+  "external_image_or_url_found": false,
+  "avatar_sha256": "d4014a814b488249e0058f979f89db2398d955444d3df19b5f10f7cc43447002",
+  "avatar_size": [
+    512,
+    512
+  ],
+  "avatar_mode": "RGBA",
+  "avatar_alpha_extrema": [
+    0,
+    255
+  ]
+}

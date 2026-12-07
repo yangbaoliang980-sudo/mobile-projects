@@ -1,0 +1,16 @@
+A1/A2 · 配对测试资料库接线与证据
+
+仅在配对的全新 YL-S04 资料库和配套游戏存档启用。正式发奖关闭。Anki 原生 reviewer 负责评分和 Undo。P10 只观察，P12 使用固定 127.0.0.1 的认证套接字和 SUBMIT_EVENT / QUERY_STATUS，接收端只接受已选中的配对日志记录，没有个人库启动器。原生进程与游戏通过磁盘待投递日志解耦，P12 两端目前在游戏进程内。回执采用候选扩展，包含与请求绑定的 P21 收据。P11 计算权益、P17 变更钱包、P21 原子提交。演练经济沿用四键各4，撤销收回未消费部分；已消费部分保留可追溯敞口，钱包不会出现负余额。
+
+运行证据（从候选版根目录定位）
+runs/native-quarantine-packaged/result.json 核对当前插件包。克隆后的新评分进入 UNPAIRED_BRANCH，原分支仍可用；同路径恢复后新答、停用期间未观测的新增和重启用后新答均进入持久隔离。查看同目录 driver 原始 JSONL、日志和两个 SQLite；正常基线5次评分/1次撤销。
+runs/native-restore-p12/result.json 真正启动安装的 Anki、正常重启/撤销/重答、对照禁用插件时复习结果、并发重投、同路径回滚后两次重开，余额保持16。这里有意注入旧桥接版本提交后进程退出以覆盖旧收据恢复。原有六条未配对探针保持隔离，严禁补发。
+runs/native-process-receiver/result.json 按已记录的原生输入复制到新测试钱包，与真实进程提交前退出73、提交后 ACK 丢失退出74、查询复用原收据、三方状态重载进行比对。旧存档副本重放前后历史完全相同。六次确认后余额为4、8、12、16、12、16。
+runs/native-retry-spent/result.json 乱序 Undo 首次到达没有授予权益。原事实提交后模拟丢回执，再实付4进行养成。Undo 重投后余额0，已消费4，PENDING_RECONCILIATION。
+runs/native-a2*/ 三个前期失败的独立存档保留 P11 原始原因，分别为 SIMULATION_POLICY_REJECTS_REAL_INPUT、SIMULATOR_REJECTS_NON_SYNTHETIC_POLICY、POLICY_SNAPSHOT_INCOMPLETE。复测目录 native-a2-verified 正常。现行实现保留隔离演练算术边界，另外绑定实际配对资料库身份、revlog 内容和证据摘要。
+
+P09 候选的八类为 NOUN、VERB、I_ADJECTIVE、NA_ADJECTIVE、ADVERB、GRAMMAR、SENTENCE、UNKNOWN。当前 Anki Basic 只采集原生记录，不读取正面、背面或正文，缺少获准词性与学习单位字段。对应源包 P09-C009 的 NO_CLASSIFICATION_FIELDS，映射到 UNKNOWN。不同词类、语法与整句游戏效果尚待字段档案与效果映射验收。已核对提交 0e3110bcbe45e38360c18bb27f05dbd39e6c7dd4 中的 P09_Linguistic_Mapping_V0.1.zip，Git blob 1c7afd51845d68be0c786234fbc88e8944501e04，SHA-256 d2418d564772963d1434bc4c3cf03a33c6a7887fdc684814b9bce1a1b0ff702a；目录 p09-reference 含对应规则摘档原始字节。现行测试政策固定4，无词类加成。
+
+身份能力边界：正常重启与完全相同 revlog、路径、目录身份及标记的原地逐字节还原，二者可观测输入相同；现行实现不能证明未发生还原。不同路径或可观察历史分歧可检测，隔离出账资格不会自动恢复。重建资格需要可信独立的资料库世代/备份恢复依据和原账本仲裁。保留游玩存档及存放在资料库之外的 paired.sqlite。本轮未验收对整个游戏存档及外部账本一并恶意回滚的防护。
+
+查询 native_delivery.history(save_dir) 读取当前余额、操作列表、发账时本地确认余额、P21 交易号及收据、未确认/已确认、隔离原因与记录。ACK 丢失仍可按 P21 已提交收据查到状态；历史行的 balance 为 ACK 时观察值，最终余额见顶层 balance。隔离的异常复习没有交易。

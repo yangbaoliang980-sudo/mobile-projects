@@ -1,0 +1,364 @@
+{
+  "id": "adventure.regions",
+  "title": "冒险 · 区域地图",
+  "presentation": "page",
+  "actions": [
+    "adventure.back",
+    "adventure.gacha",
+    "adventure.enter-region"
+  ],
+  "fields": [
+    "progress",
+    "coins",
+    "gacha",
+    "xp",
+    "regions",
+    "empty"
+  ],
+  "nodes": [
+    {
+      "id": "background",
+      "label": "区域地图背景",
+      "kind": "native",
+      "rect": [
+        0,
+        0,
+        1200,
+        718
+      ],
+      "component": "adventure-background",
+      "text": ""
+    },
+    {
+      "id": "back",
+      "label": "‹",
+      "kind": "button",
+      "rect": [
+        14,
+        18,
+        65,
+        47
+      ],
+      "text": "‹",
+      "action": "adventure.back",
+      "style": "tile"
+    },
+    {
+      "id": "title",
+      "label": "页面标题",
+      "kind": "text",
+      "rect": [
+        87,
+        20,
+        360,
+        47
+      ],
+      "text": "区域地图",
+      "size": 30,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "resources",
+      "label": "资源栏底板",
+      "kind": "panel",
+      "rect": [
+        493,
+        17,
+        702,
+        57
+      ],
+      "color": "paper",
+      "resource": "QuestIcons/quest-resources"
+    },
+    {
+      "id": "progress",
+      "label": "玩家等级与经验",
+      "kind": "text",
+      "rect": [
+        508,
+        20,
+        220,
+        27
+      ],
+      "text": {
+        "field": "progress"
+      },
+      "size": 17,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "xp-bar",
+      "label": "经验进度",
+      "kind": "meter",
+      "rect": [
+        516,
+        55,
+        205,
+        7
+      ],
+      "value": {
+        "field": "xp"
+      },
+      "color": "mint"
+    },
+    {
+      "id": "stamina",
+      "label": "体力",
+      "kind": "text",
+      "rect": [
+        735,
+        22,
+        110,
+        42
+      ],
+      "text": "体力 ∞",
+      "size": 22,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "token",
+      "label": "训练代币图标",
+      "kind": "native",
+      "rect": [
+        860,
+        34,
+        21,
+        21
+      ],
+      "component": "adventure-token",
+      "text": ""
+    },
+    {
+      "id": "coins",
+      "label": "训练代币",
+      "kind": "text",
+      "rect": [
+        890,
+        22,
+        115,
+        42
+      ],
+      "text": {
+        "field": "coins"
+      },
+      "size": 19,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "gacha",
+      "label": "扭蛋机会",
+      "kind": "text",
+      "rect": [
+        1010,
+        22,
+        174,
+        42
+      ],
+      "text": {
+        "field": "gacha"
+      },
+      "size": 18,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "gacha-action",
+      "label": "使用冒险扭蛋机会",
+      "kind": "button",
+      "rect": [
+        1008,
+        19,
+        180,
+        50
+      ],
+      "text": "使用冒险扭蛋机会",
+      "action": "adventure.gacha",
+      "style": "hub-hit"
+    },
+    {
+      "id": "instructions",
+      "label": "区域说明",
+      "kind": "text",
+      "rect": [
+        90,
+        100,
+        1020,
+        42
+      ],
+      "text": "选择区域 · 查看关卡与奖励",
+      "size": 25,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "empty",
+      "label": "无关卡信息",
+      "kind": "text",
+      "rect": [
+        230,
+        270,
+        740,
+        70
+      ],
+      "text": "尚未读取关卡进度，请返回冒险首页重试。",
+      "size": 24,
+      "color": "navy",
+      "align": "center",
+      "visible": {
+        "field": "empty"
+      }
+    },
+    {
+      "id": "regions",
+      "label": "各区域进度",
+      "kind": "list",
+      "rect": [
+        80,
+        155,
+        1050,
+        530
+      ],
+      "items": {
+        "field": "regions"
+      },
+      "cell": [
+        500,
+        155
+      ],
+      "columns": 2,
+      "gap": [
+        16,
+        15
+      ],
+      "children": [
+        {
+          "id": "region-card",
+          "label": "区域卡片底板",
+          "kind": "panel",
+          "rect": [
+            0,
+            0,
+            500,
+            155
+          ],
+          "color": "paper"
+        },
+        {
+          "id": "region-name",
+          "label": "区域名称",
+          "kind": "text",
+          "rect": [
+            18,
+            12,
+            460,
+            34
+          ],
+          "text": {
+            "field": "label"
+          },
+          "size": 24,
+          "color": "navy",
+          "align": "left"
+        },
+        {
+          "id": "region-summary",
+          "label": "关卡范围与首通",
+          "kind": "text",
+          "rect": [
+            18,
+            53,
+            460,
+            26
+          ],
+          "text": {
+            "field": "summary"
+          },
+          "size": 18,
+          "color": "sky",
+          "align": "left"
+        },
+        {
+          "id": "region-progress",
+          "label": "首通进度条",
+          "kind": "meter",
+          "rect": [
+            18,
+            91,
+            240,
+            8
+          ],
+          "value": {
+            "field": "completion"
+          },
+          "color": "mint"
+        },
+        {
+          "id": "region-access",
+          "label": "开放数量",
+          "kind": "text",
+          "rect": [
+            18,
+            109,
+            270,
+            28
+          ],
+          "text": {
+            "field": "access"
+          },
+          "size": 17,
+          "color": "sky",
+          "align": "left"
+        },
+        {
+          "id": "open-region",
+          "label": "进入区域",
+          "kind": "button",
+          "rect": [
+            300,
+            93,
+            180,
+            47
+          ],
+          "text": {
+            "field": "button"
+          },
+          "action": "adventure.enter-region",
+          "style": "tile",
+          "primary": {
+            "field": "unlocked"
+          },
+          "enabled": {
+            "field": "unlocked"
+          }
+        }
+      ],
+      "overflow": "scroll",
+      "itemStates": [
+        {
+          "id": "locked",
+          "label": "未开放",
+          "when": {
+            "not": {
+              "field": "unlocked"
+            }
+          },
+          "patch": {
+            "region-access": {
+              "color": "rose"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {
+    "Escape": "back"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "id": "growth.unique",
+  "title": "角色培养 · 专属装备",
+  "presentation": "page",
+  "actions": [
+    "training.unique-more",
+    "training.confirm"
+  ],
+  "fields": [
+    "title",
+    "character",
+    "description",
+    "effect",
+    "status",
+    "moreLabel",
+    "confirmLabel",
+    "canConfirm"
+  ],
+  "nodes": [
+    {
+      "id": "surface",
+      "label": "强化内容底板",
+      "kind": "native",
+      "rect": [
+        582,
+        145,
+        592,
+        545
+      ],
+      "component": "growth-surface",
+      "text": ""
+    },
+    {
+      "id": "title",
+      "label": "强化标题",
+      "kind": "text",
+      "rect": [
+        609,
+        162,
+        535,
+        38
+      ],
+      "text": {
+        "field": "title"
+      },
+      "size": 25,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "title-rule",
+      "label": "分隔线",
+      "kind": "fill",
+      "rect": [
+        609,
+        207,
+        535,
+        1
+      ],
+      "color": "#b3c7d9"
+    },
+    {
+      "id": "unique-art",
+      "label": "专武图标",
+      "kind": "native",
+      "rect": [
+        822,
+        222,
+        110,
+        114
+      ],
+      "component": "training-unique",
+      "text": {
+        "field": "character"
+      }
+    },
+    {
+      "id": "level",
+      "label": "专武等级与解锁条件",
+      "kind": "text",
+      "rect": [
+        609,
+        348,
+        535,
+        30
+      ],
+      "text": {
+        "field": "description"
+      },
+      "size": 20,
+      "color": "navy",
+      "align": "center"
+    },
+    {
+      "id": "property-title",
+      "label": "专武属性",
+      "kind": "text",
+      "rect": [
+        610,
+        391,
+        535,
+        30
+      ],
+      "text": "◆ 专属装备属性",
+      "size": 21,
+      "color": "navy",
+      "align": "left"
+    },
+    {
+      "id": "property-rule",
+      "label": "属性分隔线",
+      "kind": "fill",
+      "rect": [
+        610,
+        424,
+        535,
+        1
+      ],
+      "color": "#b3c7d9"
+    },
+    {
+      "id": "properties",
+      "label": "专武数值",
+      "kind": "native",
+      "rect": [
+        610,
+        434,
+        535,
+        69
+      ],
+      "component": "training-unique-properties",
+      "text": {
+        "field": "character"
+      }
+    },
+    {
+      "id": "skill-effect",
+      "label": "技能强化效果",
+      "kind": "text",
+      "rect": [
+        617,
+        508,
+        520,
+        38
+      ],
+      "text": {
+        "field": "effect"
+      },
+      "size": 16,
+      "color": "sky",
+      "align": "top-left"
+    },
+    {
+      "id": "status",
+      "label": "当前条件",
+      "kind": "text",
+      "rect": [
+        608,
+        550,
+        539,
+        42
+      ],
+      "text": {
+        "field": "status"
+      },
+      "size": 17,
+      "color": "sky",
+      "align": "center"
+    },
+    {
+      "id": "more",
+      "label": "入手方法 / SP 强化",
+      "kind": "button",
+      "rect": [
+        610,
+        604,
+        250,
+        58
+      ],
+      "text": {
+        "field": "moreLabel"
+      },
+      "action": "training.unique-more",
+      "style": "tile"
+    },
+    {
+      "id": "confirm",
+      "label": "强化确认",
+      "kind": "button",
+      "rect": [
+        884,
+        604,
+        262,
+        58
+      ],
+      "text": {
+        "field": "confirmLabel"
+      },
+      "action": "training.confirm",
+      "style": "tile",
+      "enabled": {
+        "field": "canConfirm"
+      },
+      "primary": true
+    }
+  ],
+  "states": [],
+  "widths": {},
+  "combinations": {},
+  "keys": {}
+}

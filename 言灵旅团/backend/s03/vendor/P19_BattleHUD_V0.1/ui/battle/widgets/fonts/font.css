@@ -1,0 +1,10 @@
+/* Original font bytes are preserved. See LICENSE and package.json in this folder. */
+@font-face {
+  font-family: 'Noto Sans SC';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./noto-sans-sc-chinese-simplified-400-normal.woff2') format('woff2');
+}
+body, button, select {font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif;}
+.brand strong {font-family: 'Noto Sans SC', serif;}
