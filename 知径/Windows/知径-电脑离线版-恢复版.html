@@ -5742,6 +5742,35 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
   }
   function isContentLabel(kind) {return kind==='method'||kind==='explanation';}
 
+  function collapseCopiedSections(results) {
+    const rows = [], byTitle = new Map();
+    for (const item of results) {
+      if (!item.level || !item.body.trim()) {
+        rows.push(item);
+        continue;
+      }
+      const positions = byTitle.get(item.title) || [];
+      const duplicate = positions.find(position => {
+        const previous = rows[position];
+        if (previous.body !== item.body) return false;
+        // Identical references can resolve to different resources in different notes.
+        if (previous.documentId !== item.documentId && /!\[|\]\s*[\[(]|<\s*(?:a|img)\b|^[ \t]*\[[^\]\n]+\]:/im.test(item.body)) return false;
+        const [shorter, longer] = previous.path.length <= item.path.length
+          ? [previous.path, item.path] : [item.path, previous.path];
+        const offset = longer.length - shorter.length;
+        return shorter.every((part, index) => part === longer[offset + index]);
+      });
+      if (duplicate === undefined) {
+        positions.push(rows.length);
+        byTitle.set(item.title, positions);
+        rows.push(item);
+      } else if (item.path.length > rows[duplicate].path.length) {
+        rows[duplicate] = item;
+      }
+    }
+    return rows;
+  }
+
   function searchTopics(results, documents, engine, options) {
     const docs=new Map(documents.map(doc=>[doc.id,doc])), visible=new Map();
     for (const hit of results) {
@@ -5759,7 +5788,7 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
       if (entry) item.readingRanges.push({start:hit.startLine,end:options.includeChildren===false?entry.ownEnd:hit.endLine,headingOnly,bodyOnly:options.scope==='content'&&!headingOnly});
       if (question) item.contextualReading=true;
     }
-    return [...visible.values()];
+    return collapseCopiedSections(visible.values());
   }
 
   // Restrict manual keyword navigation to sections that actually matched the filters, even
