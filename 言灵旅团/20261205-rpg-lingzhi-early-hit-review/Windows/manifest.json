@@ -1,0 +1,780 @@
+{
+  "version": "20261205-rpg-lingzhi-early-hit-review",
+  "baseRelease": "20261202-230324",
+  "baseZipSha256": "e5c3a3595c6f8f2658b8d4981bd1a388c79e9bcc866620ecc3d5cce5cdb14440",
+  "formalContentRevision": "d31d9dd5c33159ca",
+  "archives": {
+    "Review-Data-1.zip": "167df4df4eebc03073e97bc90e9463f8ac9bb19346669658f602a9fc4c327190",
+    "Review-Data-2.zip": "0f8430b8eedf39fa143c08e5289b2d42b1b8961bc991756a802d8015582234a3",
+    "Review-Data-3.zip": "14c535d42f897b371283906c05604561a4c62b1a37258ec7e575881d476336c1",
+    "Runtime-Overlay.zip": "4c013d8207acffbfc1a10121b5570ce4a74888b43dc1458d0e4c507508211bf6"
+  },
+  "playerAssemblySha256": "d9968301231f22e83b16ad8662662dec926f01babe11d30fdee80065f8336572",
+  "portableBackend": "5f4c99ae47fe91cc4b95fe26d35c2bd19bdb052fb5509b6b7e8078d7cbdd2833",
+  "assetsFromBase": [
+    "00b740f995e25fe784bde7591fbe02fbe094e0021e185d06daca88110f7f655d.png",
+    "014e7b865a98860499a36233235d71596f2fba1439d984d51196552c00817631.png",
+    "04ad4d3a5e66f67f54eaba866deb10604961f968c77613c2528706539402a73e.png",
+    "0cbb9155a66f0275bef9dcbe616b86a40156599d985fcc4d756d8ffcff2d7b67.png",
+    "0cf8d0db8e82765aedfa97f9877af611f0db595a62bec736a9002113ba1e6424.png",
+    "105e7af199e9d0d34d8b538260c538d9f3fd60252684ec650d10143e63e80fa3.png",
+    "1388166c286ea38a73c0186d7fdfd3b7a3aa3ebe272e40fcbf773bad001099c3.wav",
+    "14edaf9370bff77ec18c7815b0156ce76127925420d92b4c4df163cee818c135.png",
+    "1c4346d5ecde576b47f5c96c383d84a4b8bb13f2c717bbb63fe913bf48226e40.png",
+    "1f2fb4a3e6edb0172c73a5da992a61121d32e6708161b03e223aee8981c09618.png",
+    "21d6268047143edbece7c96daf4ed938017669878d79d8db4a86eff9b6fa88ec.wav",
+    "251bd3e2217d429457360b15f0b75e35bf6158dc3a52a6f6eacaf234b2f229f4.png",
+    "264625a762d7f9a09d20c0dce21a0d5eb44c51174f798c51ca208f372fd3db16.png",
+    "2a01c0486b61b277810a0787f86e495aaef788120bd207270d4b0e4accfbf32f.png",
+    "2c2980190057bb19afdb05cad3ad057a89e165fc62f725ad577619c79053a156.png",
+    "33a0de783214c8a542c8ac98123da4459b451752bd596954c8f8cfca6891ce97.png",
+    "3c37c6ddde27257e7ca2df628a920360265e1a2b585c49d508fe1fecc1c94c87.png",
+    "3f1349cd2d9031276b532ce811540190c5adbffeac93f0225b1f244e0eec024a.png",
+    "41e5ea1889f80ab5ba2242fd2d8834b9fece25e8e75e5c3ff3e52e776dcdb2f5.png",
+    "44bdd6024f3dadead3caaf1663d45464bf5be350fddcee6a17826a8338cca821.png",
+    "471557c3b5cfd281ef9e89864f350e214063319df15c64d8a9ac5ee98accd196.png",
+    "4c0367487f83b35b53973cecd49844cdca5553289a30ef671d1dfcca0c3a32d0.png",
+    "532b1a24d33cb1e2c06066f4016a721aaf86a259d6b4659515949bbb53b65f4c.png",
+    "53eb3c0c024a4d16b7182fd2388f3d0544010883a1febfcb3d327c1fce3617de.png",
+    "5559f522af6b3f28266b297570e95d90d384cb14ec7bd3cdc7b019b3aa9aa839.png",
+    "589b85e27eaf589fdb731821c430a7ef6a96ad31f4521d7ac0c8476f912cf4e5.png",
+    "5b60c47dd3cfb02f82908c6ae62bc8060af0cc9eaf7c52b8a328e11e84b6fe22.png",
+    "69c5675d001436d764424b50a0db74b0d64f89a92be10e6d4479aac1989910af.png",
+    "6f6c6efd4931aa97e98b48e5c59df693dc8aa06dd71ffff2c97275e481690653.png",
+    "707d4e4a0c450d66ab3409ec49c47eb1fdcef749f0e2e514c6df4f00a9732795.png",
+    "709e4cd647bd76f34bf9c584d13f88cd332a2470a9ab599152b26eab09d0e227.png",
+    "736dc8ebbd87e860ce00ed569e21076bb31c486847707bd22a11447dbd6a6b2c.png",
+    "7ad14c12e1bacdeea2327c712037b15c971158478f0381eb810fcb120509f20b.png",
+    "828f7086696035f99961b516c61b1b5b843d98609b81c25ff723bdb58938eaee.png",
+    "89cf770a798676fa33fa5c418370b17640c50f20e90aa5ef8032b76cbd4b73ec.png",
+    "8eb6e84b425876097251532b8fa6e17dd5c68118cdb38f8b3d1afa3ae1607965.png",
+    "8efc61b83f7d07b44b6a2f33a2673abc2d2291fbf00789f5708986bf95f6f2b0.wav",
+    "90c70a4da5b7b5f6d6102ff93470a7ff8f17645c1f1c6460aa9f878b2e4cc0ea.png",
+    "9851673469d74db875d51625611c16b298374e29bb99a74cdbeaed948c186468.png",
+    "9aaefed260462d39766ab8b7428cfdbbd9e086e1a4dd4aecf048f3a93313892a.png",
+    "9dc67faf206906d4e61d0d855b6beea8b3b5e7f655a291d313c656a9d4de5d5d.png",
+    "a23eb44e386d1fc92092aafe6c07b5cd8b92f5d5e7dee268f2280260e124f09e.png",
+    "a43adc2ce57e5e72b609ad3fb3f9ff1df8525e02b672ff3708bdd286df53f214.png",
+    "ac534f90b1516bac9baaeeba099e350579812e57cb6af6e7867937a0e71bcb1d.png",
+    "acf77c0d07fc4704166f7c3ed01d0e4e39a3ba51e395509b8137f5378f286980.png",
+    "b6192d346a579d5d9bd90125dc866dd5385c6db416201a170984d774dba680e6.png",
+    "c0a88d3855595db765d40509264a119aa01f8086ed4e12a4e0d8461fcfe98f90.png",
+    "c1b9fd5fbea972e5b9887ceb2544366338f019edef714882069351608f30cef4.png",
+    "c9142f7767a0ecd29e7516eeb7ef6e4bad9736988e74491249ae0ab542e96d31.png",
+    "cda70888a39b9c38baa26e9d40a15adebce0a575845ee452cdc4dbfebe5cbffe.png",
+    "d9bc2a5dd8b34dd4885398a9cf42a2f1f11e8d63c1d42b680a4eeada10359f13.png",
+    "dc45e60d1163be7ee1725f80297da6814d8e6e518aba311a1db02eff1edf0869.png",
+    "dfb18085ffdbcea85b12f2b60ebced9fc213d5ba151cdd3d89a5076ce7fa86f9.png",
+    "e34c3ddb1eb079717f82f9343851a1e9dd6fc04ffe562d136d3b367eeaf667f5.png",
+    "e4b889aa8a90dd2b97bcdff64c50b72a9a64aef674e595c541d72fd3dbac9059.png",
+    "e69d4faf41887820faae3e9a7eaa57a949ae860920688a3e1403751862f67dce.png",
+    "ea45425d4139f0b1eb594ce1be8fe6dd8ffc45be815aa39a32198646df73cbd9.png",
+    "ed42479ccdb8d62127f73d72e374f3a221ecc60fb01c3772bf08b293acc8623b.png",
+    "eda7934f5fddd25867b076cbd171c7430414880ed550d52f91a7fb2f3b69807f.png",
+    "f73e51c7356f9a35072fc40fcdddb30d633df6cd8dd0dc1e546074a60160c578.png",
+    "f7688293581739f7b10238f2bdcc8500b9f03cf6afffb6df22c9311cef719c2b.png",
+    "f7d502890b1946998105a017b550d9e6332e4e06533f99a26331643881770214.png",
+    "f90fe1c93fbeb2e94a40e1406fe5969c43b2163aea233d8826751f37e808d121.png",
+    "f9c5cf15f0ddbe7ff46393c7730073dbad3403b3cc53f32269fcf568d35cc548.png",
+    "fc668b6a30d986f060378f8867b6b9de5ce492ee7128961516e776f30b8e83f3.png",
+    "ff21ba8ef425c2a06f646c7812098a0cd02a37fbf4b1e144e0f00f96fa28a917.png"
+  ],
+  "unityFiles": {
+    "Player/Brigade.exe": [
+      667136,
+      1849156512
+    ],
+    "Player/dstorage.dll": [
+      206904,
+      2645613463
+    ],
+    "Player/dstoragecore.dll": [
+      1482784,
+      2221318489
+    ],
+    "Player/UnityCrashHandler64.exe": [
+      1772456,
+      273068694
+    ],
+    "Player/UnityPlayer.dll": [
+      38706096,
+      1136684865
+    ],
+    "Player/Brigade_Data/app.info": [
+      25,
+      687416082
+    ],
+    "Player/Brigade_Data/boot.config": [
+      156,
+      1086966171
+    ],
+    "Player/Brigade_Data/globalgamemanagers": [
+      119940,
+      1139303302
+    ],
+    "Player/Brigade_Data/globalgamemanagers.assets": [
+      20784,
+      2890399534
+    ],
+    "Player/Brigade_Data/globalgamemanagers.assets.resS": [
+      2796240,
+      4134565156
+    ],
+    "Player/Brigade_Data/level0": [
+      1136,
+      177766931
+    ],
+    "Player/Brigade_Data/resources.assets": [
+      7246754,
+      2365554333
+    ],
+    "Player/Brigade_Data/resources.assets.resS": [
+      1958842592,
+      657611437
+    ],
+    "Player/Brigade_Data/resources.resource": [
+      7071072,
+      1496819346
+    ],
+    "Player/Brigade_Data/RuntimeInitializeOnLoads.json": [
+      13,
+      152366233
+    ],
+    "Player/Brigade_Data/ScriptingAssemblies.json": [
+      3496,
+      578676006
+    ],
+    "Player/Brigade_Data/sharedassets0.assets": [
+      11168,
+      631473925
+    ],
+    "Player/Brigade_Data/sharedassets0.assets.resS": [
+      524288,
+      942448269
+    ],
+    "Player/D3D12/D3D12Core.dll": [
+      4725304,
+      2239523468
+    ],
+    "Player/Brigade_Data/Managed/Assembly-CSharp.dll": [
+      1136640,
+      190472580
+    ],
+    "Player/Brigade_Data/Managed/Mono.Security.dll": [
+      241152,
+      4019971840
+    ],
+    "Player/Brigade_Data/Managed/mscorlib.dll": [
+      4632064,
+      4012877967
+    ],
+    "Player/Brigade_Data/Managed/netstandard.dll": [
+      90112,
+      2539649982
+    ],
+    "Player/Brigade_Data/Managed/Newtonsoft.Json.dll": [
+      722544,
+      720736457
+    ],
+    "Player/Brigade_Data/Managed/System.Buffers.dll": [
+      4608,
+      1944614732
+    ],
+    "Player/Brigade_Data/Managed/System.Collections.Immutable.dll": [
+      252680,
+      1071414069
+    ],
+    "Player/Brigade_Data/Managed/System.ComponentModel.Composition.dll": [
+      257024,
+      860732257
+    ],
+    "Player/Brigade_Data/Managed/System.Configuration.dll": [
+      124928,
+      4202437192
+    ],
+    "Player/Brigade_Data/Managed/System.Core.dll": [
+      1113088,
+      32474014
+    ],
+    "Player/Brigade_Data/Managed/System.Data.DataSetExtensions.dll": [
+      29696,
+      371248658
+    ],
+    "Player/Brigade_Data/Managed/System.Data.dll": [
+      2125312,
+      2938600512
+    ],
+    "Player/Brigade_Data/Managed/System.dll": [
+      2641920,
+      656411225
+    ],
+    "Player/Brigade_Data/Managed/System.Drawing.dll": [
+      489984,
+      3331434894
+    ],
+    "Player/Brigade_Data/Managed/System.EnterpriseServices.dll": [
+      44544,
+      3842530816
+    ],
+    "Player/Brigade_Data/Managed/System.IO.Compression.dll": [
+      114688,
+      660117369
+    ],
+    "Player/Brigade_Data/Managed/System.IO.Compression.FileSystem.dll": [
+      18432,
+      1930182288
+    ],
+    "Player/Brigade_Data/Managed/System.Memory.dll": [
+      4608,
+      4038852575
+    ],
+    "Player/Brigade_Data/Managed/System.Net.Http.dll": [
+      122880,
+      1944373130
+    ],
+    "Player/Brigade_Data/Managed/System.Numerics.dll": [
+      119296,
+      2118895830
+    ],
+    "Player/Brigade_Data/Managed/System.Reflection.Metadata.dll": [
+      487584,
+      2173112661
+    ],
+    "Player/Brigade_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll": [
+      19256,
+      1451935891
+    ],
+    "Player/Brigade_Data/Managed/System.Runtime.Serialization.dll": [
+      934400,
+      3332408400
+    ],
+    "Player/Brigade_Data/Managed/System.Security.dll": [
+      320000,
+      2700553757
+    ],
+    "Player/Brigade_Data/Managed/System.ServiceModel.Internals.dll": [
+      215040,
+      3016385690
+    ],
+    "Player/Brigade_Data/Managed/System.Transactions.dll": [
+      35328,
+      960170241
+    ],
+    "Player/Brigade_Data/Managed/System.Xml.dll": [
+      3160064,
+      503340855
+    ],
+    "Player/Brigade_Data/Managed/System.Xml.Linq.dll": [
+      136704,
+      1827043898
+    ],
+    "Player/Brigade_Data/Managed/Unity.InternalAPIEngineBridge.004.dll": [
+      4096,
+      976519550
+    ],
+    "Player/Brigade_Data/Managed/Unity.Scripting.dll": [
+      70568,
+      2512784094
+    ],
+    "Player/Brigade_Data/Managed/Unity.TextMeshPro.dll": [
+      438784,
+      1843425757
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.AccessibilityModule.dll": [
+      49576,
+      1130218772
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll": [
+      122288,
+      3361261545
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.AIModule.dll": [
+      87472,
+      3935345928
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.AMDModule.dll": [
+      21928,
+      2655825970
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.AndroidJNIModule.dll": [
+      121264,
+      1154389821
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.AnimationModule.dll": [
+      218024,
+      1862678350
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ARModule.dll": [
+      27560,
+      19482079
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.AssetBundleModule.dll": [
+      42928,
+      816864181
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.AudioModule.dll": [
+      142256,
+      2724250744
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.BurstModule.dll": [
+      337832,
+      1709135096
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ClothModule.dll": [
+      38320,
+      1886735154
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ClusterInputModule.dll": [
+      30120,
+      2823631334
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ClusterRendererModule.dll": [
+      28592,
+      3790177235
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ContentLoadModule.dll": [
+      56232,
+      3556325005
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.CoreModule.dll": [
+      2030512,
+      2427454237
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.CrashReportingModule.dll": [
+      28584,
+      3073060315
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.DirectorModule.dll": [
+      42920,
+      2467397744
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.dll": [
+      226224,
+      2056964409
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.DSPGraphModule.dll": [
+      33712,
+      2495196777
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.GameCenterModule.dll": [
+      46504,
+      1411801519
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.GIModule.dll": [
+      26032,
+      2760810992
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll": [
+      14256,
+      3893987630
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.GridModule.dll": [
+      32688,
+      2085777516
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.HierarchyCoreModule.dll": [
+      114096,
+      1957108743
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.HierarchyModule.dll": [
+      115632,
+      4019839546
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.HotReloadModule.dll": [
+      26032,
+      1982006999
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.IdentifiersModule.dll": [
+      16808,
+      3705624676
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ImageConversionModule.dll": [
+      34224,
+      581923225
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.IMGUIModule.dll": [
+      191912,
+      1175243917
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.InputForUIModule.dll": [
+      56752,
+      3523938854
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.InputLegacyModule.dll": [
+      42920,
+      3955079726
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.InputModule.dll": [
+      32680,
+      303700464
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.InsightsModule.dll": [
+      15792,
+      3522507660
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.JSONSerializeModule.dll": [
+      29104,
+      2966794803
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.LocalizationModule.dll": [
+      29104,
+      3202621819
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ManagedKernelModule.dll": [
+      14248,
+      1184883389
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.MarshallingModule.dll": [
+      100784,
+      1488344952
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.MathematicsModule.dll": [
+      740784,
+      1261840226
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.MultiplayerModule.dll": [
+      18352,
+      2294921781
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.NVIDIAModule.dll": [
+      41384,
+      927623826
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ParticleSystemModule.dll": [
+      169392,
+      1440721886
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.PerformanceReportingModule.dll": [
+      27056,
+      361254671
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.Physics2DModule.dll": [
+      222632,
+      3993142009
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll": [
+      14248,
+      3191229434
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.PhysicsCore2DModule.dll": [
+      482736,
+      2946819290
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.PhysicsModule.dll": [
+      181672,
+      4190251921
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.PropertiesModule.dll": [
+      124840,
+      3044902396
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.RenderAs2DModule.dll": [
+      27568,
+      3107935537
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll": [
+      26024,
+      2456853407
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ScreenCaptureModule.dll": [
+      28080,
+      669266365
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ScriptingModule.dll": [
+      65968,
+      1928619978
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll": [
+      26032,
+      1894459015
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.SpriteMaskModule.dll": [
+      30632,
+      2731050133
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.SpriteShapeModule.dll": [
+      34216,
+      361193001
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.StreamingModule.dll": [
+      28080,
+      3768639202
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.SubstanceModule.dll": [
+      31152,
+      2475434267
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.SubsystemsModule.dll": [
+      42928,
+      3154205543
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.TerrainModule.dll": [
+      132528,
+      195082265
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.TerrainPhysicsModule.dll": [
+      27568,
+      2403859187
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.TetgenModule.dll": [
+      26032,
+      3001292197
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll": [
+      86448,
+      4276192189
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll": [
+      314800,
+      1959897924
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.TextRenderingModule.dll": [
+      39336,
+      4163863399
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.TilemapModule.dll": [
+      75688,
+      1765523595
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.TimelineFoundationModule.dll": [
+      167336,
+      1164508698
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.TLSModule.dll": [
+      34224,
+      1931592714
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.U2DRuntimeModule.dll": [
+      73640,
+      340476020
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UI.dll": [
+      269312,
+      951036936
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UIElementsModule.dll": [
+      2545576,
+      1806430732
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UIModule.dll": [
+      57256,
+      3123932566
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UmbraModule.dll": [
+      26032,
+      472325021
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll": [
+      36784,
+      3836524053
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UnityAnalyticsModule.dll": [
+      61872,
+      3865932979
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UnityConnectModule.dll": [
+      29608,
+      880347480
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UnityConsentModule.dll": [
+      16304,
+      3422518484
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UnityCurlModule.dll": [
+      28072,
+      2803777481
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll": [
+      30640,
+      3635867895
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll": [
+      30640,
+      2710392374
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UnityWebRequestModule.dll": [
+      81320,
+      2198308692
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll": [
+      29616,
+      1116192701
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll": [
+      35248,
+      526944253
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.VectorGraphicsModule.dll": [
+      231344,
+      848528846
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.VehiclesModule.dll": [
+      33192,
+      1405212072
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.VFXModule.dll": [
+      82352,
+      210580478
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.VideoModule.dll": [
+      48560,
+      171600820
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.VirtualTexturingModule.dll": [
+      43944,
+      489008109
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.WindModule.dll": [
+      28592,
+      3167628365
+    ],
+    "Player/Brigade_Data/Managed/UnityEngine.XRModule.dll": [
+      96176,
+      3756026633
+    ],
+    "Player/Brigade_Data/Resources/unity default resources": [
+      5919584,
+      2409296054
+    ],
+    "Player/Brigade_Data/Resources/unity_builtin_extra": [
+      532308,
+      766676252
+    ],
+    "Player/Brigade_Data/StreamingAssets/ANIMATION_CREDITS.txt": [
+      1331,
+      2537636038
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_1_01.png": [
+      2609371,
+      3816704179
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_1_28.png": [
+      2964863,
+      1053243084
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_2_02.png": [
+      2845404,
+      2823135337
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_2_19.png": [
+      2838381,
+      2923318273
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_2_22.png": [
+      2679298,
+      4170332644
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_2_39.png": [
+      2794623,
+      1756942426
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_3_01.png": [
+      2632363,
+      3350516726
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_3_16.png": [
+      2670410,
+      1673369608
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_3_24.png": [
+      2697629,
+      353155765
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_3_27.png": [
+      2424407,
+      4250894948
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_4_01.png": [
+      2476184,
+      1046346630
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/art-duel_5_01.png": [
+      2828529,
+      495262789
+    ],
+    "Player/Brigade_Data/StreamingAssets/DuelArtwork/core-windslash.png": [
+      2467732,
+      2364426945
+    ],
+    "Player/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll": [
+      7834536,
+      3770397753
+    ],
+    "Player/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll": [
+      611240,
+      3666203996
+    ],
+    "Player/MonoBleedingEdge/etc/mono/browscap.ini": [
+      311984,
+      3463187123
+    ],
+    "Player/MonoBleedingEdge/etc/mono/config": [
+      3815,
+      2298113427
+    ],
+    "Player/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx": [
+      60575,
+      2516177076
+    ],
+    "Player/MonoBleedingEdge/etc/mono/2.0/machine.config": [
+      29066,
+      1112816523
+    ],
+    "Player/MonoBleedingEdge/etc/mono/2.0/settings.map": [
+      2622,
+      2907914489
+    ],
+    "Player/MonoBleedingEdge/etc/mono/2.0/web.config": [
+      11635,
+      443935661
+    ],
+    "Player/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx": [
+      60575,
+      2516177076
+    ],
+    "Player/MonoBleedingEdge/etc/mono/4.0/machine.config": [
+      33598,
+      2264269764
+    ],
+    "Player/MonoBleedingEdge/etc/mono/4.0/settings.map": [
+      2622,
+      3693388352
+    ],
+    "Player/MonoBleedingEdge/etc/mono/4.0/web.config": [
+      18802,
+      920173118
+    ],
+    "Player/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx": [
+      60575,
+      2516177076
+    ],
+    "Player/MonoBleedingEdge/etc/mono/4.5/machine.config": [
+      34056,
+      3292965355
+    ],
+    "Player/MonoBleedingEdge/etc/mono/4.5/settings.map": [
+      2622,
+      3693388352
+    ],
+    "Player/MonoBleedingEdge/etc/mono/4.5/web.config": [
+      18811,
+      1330166803
+    ],
+    "Player/MonoBleedingEdge/etc/mono/mconfig/config.xml": [
+      25817,
+      2159149882
+    ],
+    "Player/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser": [
+      1605,
+      773294603
+    ],
+    "Player/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser": [
+      1605,
+      773294603
+    ],
+    "Player/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser": [
+      1605,
+      773294603
+    ]
+  }
+}
