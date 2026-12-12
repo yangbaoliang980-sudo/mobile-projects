@@ -1,0 +1,45 @@
+test_board_cap (__main__.Duel.test_board_cap) ... FAIL
+test_four (__main__.Duel.test_four) ... ok
+test_market_rules (__main__.Duel.test_market_rules) ... ok
+test_no_eligible (__main__.Duel.test_no_eligible) ... FAIL
+test_stale_leave (__main__.Duel.test_stale_leave) ... FAIL
+test_three (__main__.Duel.test_three) ... FAIL
+test_valid_leave (__main__.Duel.test_valid_leave) ... ok
+
+======================================================================
+FAIL: test_board_cap (__main__.Duel.test_board_cap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "验证/regression.py", line 84, in test_board_cap
+    self.assertIn('无空位', hint)
+AssertionError: '无空位' not found in '当前已满足 · 己方墓场至少有三张牌'
+
+======================================================================
+FAIL: test_no_eligible (__main__.Duel.test_no_eligible)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "验证/regression.py", line 79, in test_no_eligible
+    self.assertIn('无可召回', hint)
+AssertionError: '无可召回' not found in '当前已满足 · 己方墓场至少有三张牌'
+
+======================================================================
+FAIL: test_stale_leave (__main__.Duel.test_stale_leave)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "验证/regression.py", line 33, in test_stale_leave
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_three (__main__.Duel.test_three)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "验证/regression.py", line 69, in test_three
+    self.assertIn('未满足', hint)
+AssertionError: '未满足' not found in '当前已满足 · 己方墓场至少有三张牌'
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.047s
+
+FAILED (failures=4)

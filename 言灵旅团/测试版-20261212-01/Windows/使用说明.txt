@@ -1,0 +1,24 @@
+言灵旅团 Windows 测试版 20261212-01
+=================================
+本包包含增量和独立安装工具。基准为正式便携版 20261202-230324。
+如果你已有解压的同版原包，直接执行第 2 步。
+
+1. 下载并完整解压 Windows 便携包，建议使用短路径，例如 D:\YL。为两份游戏和压缩包预留约 8 GB。
+https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/YanlingBrigade-Windows-20261202-230324.zip
+原包 SHA-256 为 e5c3a3595c6f8f2658b8d4981bd1a388c79e9bcc866620ecc3d5cce5cdb14440
+
+2. 解压测试补丁。将含有 Start-Yanling.cmd 的原版 YanlingBrigade-Windows 文件夹拖到 Install-Test.cmd 上。
+也可将解压后包含 Install-Test.cmd 的 Windows 文件夹放在 YanlingBrigade-Windows 旁边，双击 Install-Test.cmd。
+工具使用原包的 Python，无需另装。只从原版读取清单内的 6005 个程序和资源文件，逐一核对 SHA-256。
+不复制原来的 Save。检测到基准被修改、文件缺失、磁盘不足或者同名输出目录已存在时，停止安装。
+
+3. 进入与原包同级的新文件夹“测试版-20261212-01”，运行 Start-Yanling.cmd。
+本轮只允许示例牌组。请勿导入个人库或把旧存档复制进去。游戏客户端沿用原 Unity 程序。
+若需要回到正式版，关闭游戏，回到原 YanlingBrigade-Windows 文件夹启动即可。
+如要保留测试进度，请备份测试目录自己的 Save。请勿覆盖已存在的版本。
+
+重点复测
+月庭对决中使用“空墓来信”，对比只有 3 张墓场牌和至少 4 张墓场牌，观察追加召回提示。
+按实际可召回随从和剩余场地空位复核。测试工具另有自动场景可精确复现。
+验证起手时正常返回、弃权后返回、异常重发旧退出请求不会丢局。后端修复针对带过期修订号的请求。
+客户端已在 Wine 兼容环境测试，仍需原生 Windows 环境验证。
