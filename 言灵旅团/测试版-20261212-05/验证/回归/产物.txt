@@ -1,0 +1,13 @@
+local links OK
+YanlingBrigade-Windows 48d6dd5a939e7ac365a22072a5a0af118c7c02e8e9040c6ae4f625216936a60c 695
+d31d9dd5c33159ca
+测试版-20261212-04 e0b1ccf09305015d8bed4e9d4e44effff520559de0b58f8e30a25e92b7281f74 695
+d31d9dd5c33159ca
+测试版-20261212-05 cd6cc2a2bc36f8e7dabe7dfd13490bd6dd6aee81a9681d658b0f7bbef37d8552 695
+d31d9dd5c33159ca
+../测试版-20261212-04/Yanling-Windows-20261212-04.zip 3038845 9d56df01a060936d677c8260cec0ba989aef3e24fc1a6c097fbac3dfe633ad67
+verified source to archive 17
+Yanling-Windows-20261212-05.zip 3060812 d6fa3af8325d4d9432c04c92ce8bbf29106dae8432190f5c8f9fb9b687757ea7
+verified source to archive 18
+OK
+Delivery: DLL, 12 modules, 04+05 checksums OK

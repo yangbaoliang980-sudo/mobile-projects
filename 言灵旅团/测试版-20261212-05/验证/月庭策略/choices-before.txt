@@ -1,0 +1,9 @@
+Two distinct choices, one payable. Both legal branches exhausted PP.
+ordinary 1 可出 2 张   可攻 0 人 ⇒ ''
+Traceback (most recent call last):
+  File "choices.py", line 38, in <module>
+    check('ordinary',hand,1,'单张可选，连出需重算')
+  File "choices.py", line 26, in check
+    assert view['turnAdvice']==expected and len(expected)<=14
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

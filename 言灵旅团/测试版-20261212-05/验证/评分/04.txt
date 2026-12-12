@@ -1,0 +1,4 @@
+valid ratings, receipts, matching plans, distinct native rows: 93
+actions 24 last card count 1
+turn 9 outcome ONGOING enemy hp [50]
+hand 0 pending False pending action False

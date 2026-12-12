@@ -1,0 +1,10 @@
+Two distinct choices, one payable. Both legal branches exhausted PP.
+ordinary 1 可出 2 张   可攻 0 人 ⇒ '单张可选，连出需重算'
+second 1 可出 2 张   可攻 0 人 ⇒ '加1PP多出 1 张可选'
+single 1 可出 1 张   可攻 0 人 ⇒ ''
+limited slot 2 可出 2 张   可攻 0 人 ⇒ '单张可选，连出需重算'
+two slots 2 可出 2 张   可攻 0 人 ⇒ '单张可选，连出需重算'
+missing 1 可出 0 张   可攻 0 人 ⇒ '当前没有可用词卡'
+full board 1 可出 2 张   可攻 0 人 ⇒ '单张可选，连出需重算'
+many 5 可出 9 张   可攻 0 人 ⇒ '单张可选，连出需重算'
+PASS.

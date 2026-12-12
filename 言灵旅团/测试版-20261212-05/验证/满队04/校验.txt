@@ -1,0 +1,1 @@
+cd753bab7198580408fc55ac69061869f1feb1ff9b32031ac107826fc4b921f0  Test04/Player/Brigade_Data/Managed/Assembly-CSharp.dll

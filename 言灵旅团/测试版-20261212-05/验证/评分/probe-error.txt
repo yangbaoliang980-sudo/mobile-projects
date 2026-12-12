@@ -1,0 +1,1 @@
+ValueError: Anki 组件未能加载。请核对 YL_ANKI_PYTHON 与 YL_ANKI_PACKAGES 的 Python 版本、位数及 Qt 依赖，参见 WINDOWS-SETUP.txt。

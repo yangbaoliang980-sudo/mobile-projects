@@ -1,0 +1,4 @@
+PASS 1 93 terms x 2 ratings, 9 exclusions, first remaining entry, unchanged input
+PASS 2 93 terms x 2 ratings, 9 exclusions, first remaining entry, unchanged input
+PASS 3 93 terms x 2 ratings, 9 exclusions, first remaining entry, unchanged input
+Clock themes 34

@@ -1,0 +1,3 @@
+08:21:15.571447 fourth card committed
+08:21:25.240119 skip visible 2.31
+08:21:25.878472 clicked 340 581

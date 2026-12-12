@@ -1,0 +1,12 @@
+FAIL post-undo/pre-save preserved
+FAIL post-undo/pre-marker preserved
+PASS pre-undo restart preserved
+FAIL wrong row preserved
+FAIL stale marker preserved
+FAIL missing intent preserved
+FAIL invalid intent preserved
+FAIL unconfirmed preserved
+FAIL native conflict preserved
+PASS no undo requested preserved
+FAIL empty undo record preserved
+2 of 11 passed

@@ -1,0 +1,11 @@
+desk 1 flip_ms 88 rate_ms 1104 combined_ms 1193
+desk 2 flip_ms 132 rate_ms 2035 combined_ms 2167
+desk 3 flip_ms 234 rate_ms 915 combined_ms 1149
+desk 4 flip_ms 148 rate_ms 2343 combined_ms 2491
+desk verified [3, 1, 3, 3] median_ms 1680.0
+battle 1 flip_ms 70 rate_ms 1157 combined_ms 1227
+battle 2 flip_ms 92 rate_ms 2203 combined_ms 2294
+battle 3 flip_ms 74 rate_ms 2207 combined_ms 2281
+battle 4 flip_ms 290 rate_ms 2368 combined_ms 2657
+battle verified [3, 1, 3, 3] median_ms 2287.5
+battle_minus_desk_medians_ms 607.5

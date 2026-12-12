@@ -1,0 +1,30 @@
+W32   PortraitButton tip bound/lift, DrawRoleEffects player label lane
+DrawStartup  IL_0028: call System.Boolean StarOpening::Draw(System.String,System.String,UnityEngine.Font) | IL_01bd: call System.Single UnityEngine.Time::get_realtimeSinceStartup()
+DrawHomeMotion  IL_0102: rem.un
+DrawFinalParty  IL_0034: call System.Single UnityEngine.Time::get_realtimeSinceStartup() | IL_0063: call System.Single UnityEngine.Time::get_realtimeSinceStartup() | IL_053c: call System.Single UnityEngine.Time::get_realtimeSinceStartup()
+DrawRewardReceipt  IL_0006: call System.Void FieldNotes::Remember(Brigade/Session) | IL_0036: call System.Single UnityEngine.Time::get_realtimeSinceStartup() | IL_010e: call System.Boolean JourneyUI::Receipt(Brigade/Session,UnityEngine.Font) | IL_023d: call System.Boolean JournalRules::Offer(Brigade/Stage[],System.Int32) | IL_02ec: call System.Int32 JournalRules::Page(Brigade/Stage[],System.Int32) | IL_0546: call System.Single UnityEngine.Time::get_realtimeSinceStartup()
+Update  IL_0007: call System.Double UnityEngine.Time::get_realtimeSinceStartupAsDouble() | IL_000c: call System.Void PresentationGuard::Tick(System.Boolean,System.Double)
+get_Now  IL_000c: call System.Single PresentationGuard::Safe(System.Single)
+DrawQuest  IL_021a: call System.Boolean JournalRules::Map(Brigade/Stage[],System.Int32) | IL_053d: call System.Int32 AdventureGuide::Next(System.Int32,Brigade/Stage[])
+DrawRouteStory  IL_0037: call System.Boolean JournalRules::TowerVisible(Brigade/Stage[],System.Int32) | IL_0065: call System.String AdventureGuide::ReadPage(System.String[],System.Int32)
+NextQuestStage  IL_003a: call System.Int32 AdventureGuide::Next(System.Int32,Brigade/Stage[])
+AdventureRegionsTemplateData  IL_0054: call System.Int32 AdventureGuide::Next(System.Int32,Brigade/Stage[])
+DrawHomeGreeting  IL_023c: call System.String AdventureGuide::Greeting(System.String,Brigade/Stage[],System.Int32,System.Int32,System.Boolean,System.String[])
+HomeTemplateData  IL_00ae: call System.Boolean JournalRules::Map(Brigade/Stage[],System.Int32) | IL_02fa: call System.String AdventureGuide::Destination(System.String,Brigade/Stage[])
+DrawHomeLinks  IL_00c1: call System.Boolean JournalRules::Map(Brigade/Stage[],System.Int32)
+DrawBattleActors  IL_010e: call UnityEngine.Vector2 ChargeDisplay::Draw(UnityEngine.Vector2,Brigade/Unit,Brigade/Session,System.Object,System.Object,System.String)
+LoadEntryStudyHint  IL_001c: call System.Int32 AdventureGuide::Lesson(System.Int32,Brigade/Stage[])
+DrawDuelOpening  IL_0158: call System.String DuelCompass::Guide(System.String,Newtonsoft.Json.Linq.JObject,System.Collections.Generic.HashSet`1<System.Int32>) | IL_0246: call System.Int32 DuelCompass::Value(System.Int32,Newtonsoft.Json.Linq.JObject,System.Int32) | IL_02c1: call System.String DuelCompass::Mark(System.String,Newtonsoft.Json.Linq.JObject,System.Int32)
+DrawDuelBattle  IL_0084: call System.Single UnityEngine.Time::get_realtimeSinceStartup() | IL_018a: call System.String DuelCompass::Row(Newtonsoft.Json.Linq.JObject,System.Boolean,System.Boolean) | IL_01c1: call System.String DuelCompass::Row(Newtonsoft.Json.Linq.JObject,System.Boolean,System.Boolean) | IL_0205: call System.Single UnityEngine.Time::get_realtimeSinceStartup()
+DrawDuelWord  IL_0385: call System.Single UnityEngine.Time::get_realtimeSinceStartup() | IL_03b2: call System.Single UnityEngine.Time::get_realtimeSinceStartup()
+DrawDuelGuide
+DrawDuelEvolutionChip
+Op  IL_0016: call Newtonsoft.Json.Linq.JObject DuelCompass::Ask(Newtonsoft.Json.Linq.JObject)
+RigApproach  IL_03ce: call UnityEngine.Vector2 FormationArc::Pass(UnityEngine.Vector2,Brigade/Unit,UnityEngine.Vector2,Brigade/Frame,System.Single,System.String) | IL_046f: call UnityEngine.Vector2 FormationArc::Pass(UnityEngine.Vector2,Brigade/Unit,UnityEngine.Vector2,Brigade/Frame,System.Single,System.String)
+DrawDuelTurnControls  IL_030c: call System.Single UnityEngine.Time::get_realtimeSinceStartup() | IL_0319: call System.Single UnityEngine.Time::get_realtimeSinceStartup()
+DrawStudyFace  IL_0004: call System.String JourneyUI::Pitch(System.String) | IL_0011: call System.String JourneyUI::Pitch(System.String)
+DrawSidebarContent  IL_0004: call System.String JourneyUI::Pitch(System.String)
+PaginateDuelStudy  IL_0004: call System.String JourneyUI::Pitch(System.String) | IL_0011: call System.String JourneyUI::Pitch(System.String)
+DrawTemplateStudy  IL_02af: call System.String JourneyUI::Pitch(System.String) | IL_02d9: call System.String JourneyUI::Pitch(System.String)
+PortraitButton
+DrawRoleEffects

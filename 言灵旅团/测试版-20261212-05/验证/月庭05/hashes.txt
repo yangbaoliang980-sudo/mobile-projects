@@ -1,0 +1,3 @@
+2c2c40dc4238608165aee9dba6c9674cce3a59dd6105a2a2691985b0519fa642  Game/Player/Brigade_Data/Managed/Assembly-CSharp.dll
+901dca38812e262cb89bff55cacc6e163e0fbffd34fac61d0dc9f5f840d38918  Game/Player/Backend/card_duel_study.py
+24c8c4688709bfa4de4d87ea9fbccd9e8a57d43a4d6eebdfd4d8db5884e70e30  Game/Player/Backend/card_duel.py

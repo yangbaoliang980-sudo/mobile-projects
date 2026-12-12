@@ -1,0 +1,2 @@
+2c2c40dc4238608165aee9dba6c9674cce3a59dd6105a2a2691985b0519fa642  Test05/Player/Brigade_Data/Managed/Assembly-CSharp.dll
+2c2c40dc4238608165aee9dba6c9674cce3a59dd6105a2a2691985b0519fa642  TestReduced/Player/Brigade_Data/Managed/Assembly-CSharp.dll

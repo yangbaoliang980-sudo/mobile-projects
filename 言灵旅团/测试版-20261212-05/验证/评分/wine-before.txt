@@ -1,0 +1,3 @@
+reopened after native undo; committed native rows 3
+recovered battle log 4 actions 1 pending command False revision 2 initial 1
+AssertionError: interrupted undo counted towards attack

@@ -1,0 +1,2 @@
+Compared 3199 method bodies. Changed instruction lists: 1
+System.Void Brigade::DrawArena()

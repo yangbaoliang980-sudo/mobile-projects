@@ -1,0 +1,32 @@
+08:28:17.160 startEnd
+08:28:32.705 finalopening shot
+08:29:05.054 finalstartup shot
+08:29:06.598 finalready shot
+08:29:06.749 finalroute 682,801
+08:29:07.896 finalroute shot
+08:29:11.629 finalroute2 564,302
+08:29:12.786 finalroute2 shot
+08:29:19.382 finalmap shot
+08:29:19.587 finalstage 573,557
+08:29:20.737 finalstage shot
+08:29:21.195 finalchallenge 1188,718
+08:29:22.365 finalchallenge shot
+08:29:31.604 finalroster shot
+08:29:31.778 finalenter 1118,659
+08:29:32.967 finalenter shot
+08:29:50.947 finalstart shot
+08:29:51.101 speedFinal 1293,541
+08:29:52.266 speedFinal shot
+08:29:54.236 quickFinal shot
+08:29:54.541 hover 355,679
+08:30:25.235 finalfirsthit shot
+08:31:15.116 endfight movie
+08:31:38.136 endres1 644,676
+08:31:40.599 endres1 shot
+08:32:00.105 finalclaim 1135,749
+08:32:02.578 finalclaim shot
+08:32:04.885 finalreward shot
+08:32:06.122 finalreturn 678,733
+08:32:08.612 finalreturn shot
+08:32:09.450 finalmapafter shot
+08:32:09.565 Alt+F4

@@ -1,0 +1,13 @@
+test_bool_is_not_a_revision (__main__.DuelRevisions.test_bool_is_not_a_revision) ... ok
+test_empty_pool_and_illegal_target (__main__.DuelRevisions.test_empty_pool_and_illegal_target) ... ok
+test_legacy_client_without_leave_revision (__main__.DuelRevisions.test_legacy_client_without_leave_revision) ... ok
+test_legacy_market_resume_then_new_rules (__main__.DuelRevisions.test_legacy_market_resume_then_new_rules) ... ok
+test_replayed_forfeit_on_rematch (__main__.DuelRevisions.test_replayed_forfeit_on_rematch) ... ok
+test_replayed_leave_after_new_match (__main__.DuelRevisions.test_replayed_leave_after_new_match) ... ok
+test_replayed_opening (__main__.DuelRevisions.test_replayed_opening) ... ok
+test_revision_advanced_after_leave (__main__.DuelRevisions.test_revision_advanced_after_leave) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.140s
+
+OK

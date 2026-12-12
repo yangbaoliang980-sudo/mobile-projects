@@ -1,0 +1,3 @@
+Tip geometry: 8100 combinations, skip overlaps 3006, card overlaps 1216
+Ally label in reference corridor: 505 / 505 outside
+Assembly hook checks (lift, clamp, lane): False, False, False

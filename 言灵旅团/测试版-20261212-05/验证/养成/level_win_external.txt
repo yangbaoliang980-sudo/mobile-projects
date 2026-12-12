@@ -1,0 +1,5 @@
+win32 3.13.14 Tuple: crystals, ledger count, level, tokens, (stage,done)
+external prior (30, 1, 2, 4, (1, 0))
+preview requested MOCK_P04_CHAR_002 returned MOCK_P04_CHAR_001
+retry cost: crystals 0 tokens 0 held 30 4
+external final (30, 1, 2, 4, (2, 1)) next character MOCK_P04_CHAR_002

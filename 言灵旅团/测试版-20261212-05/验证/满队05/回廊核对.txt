@@ -1,0 +1,12 @@
+WIN round 2 settled True
+last battle reviews 8 changes [3, 3, 3, 3, 3, 3, 3, 3]
+distinct review requests 8
+round,action,boss_before,boss_after
+1,normal,112,88
+1,normal,88,72
+1,normal,72,36
+1,normal,36,20
+1,normal,20,4
+2,normal,4,0
+total reward receipts 3
+total revlog by ease [(0, 93), (3, 33)]

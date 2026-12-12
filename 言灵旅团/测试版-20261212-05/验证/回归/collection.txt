@@ -1,0 +1,22 @@
+{
+  "platform": "win32",
+  "python": "3.13.14",
+  "evidence": "synthetic equipment drop and inventory APIs",
+  "same_stage_wins": 6,
+  "losses": 2,
+  "draws": 1,
+  "simultaneous_settles_per_outcome": 2,
+  "extra_replay_per_outcome": 1,
+  "dropped_equipment_rows": 12,
+  "distinct_equipment": 6,
+  "duplicate_rows": 6,
+  "inventory_and_materials_match": true,
+  "tickets_after_double_single_pull": 5,
+  "two_process_replays": true,
+  "expedition_incremental_import": [
+    10,
+    0,
+    2
+  ],
+  "star6_next_day_return": true
+}

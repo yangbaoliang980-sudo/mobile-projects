@@ -1,0 +1,2 @@
+FAIL WIN shatter=True fx=False studio=False summary=False final=False
+DrawArena early result gate: 63/64

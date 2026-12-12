@@ -1,0 +1,19 @@
+test_live_other_id (__main__.Receipt.test_live_other_id) ... ok
+test_live_truncated (__main__.Receipt.test_live_truncated) ... ok
+test_live_valid (__main__.Receipt.test_live_valid) ... ok
+test_live_wrong_rating (__main__.Receipt.test_live_wrong_rating) ... ok
+test_restart_missing (__main__.Receipt.test_restart_missing) ... ok
+test_restart_no_intent (__main__.Receipt.test_restart_no_intent) ... ok
+test_restart_no_intent_invalid (__main__.Receipt.test_restart_no_intent_invalid) ... ok
+test_restart_null (__main__.Receipt.test_restart_null) ... ok
+test_restart_other_id (__main__.Receipt.test_restart_other_id) ... ok
+test_restart_truncated (__main__.Receipt.test_restart_truncated) ... ok
+test_restart_wrong_card (__main__.Receipt.test_restart_wrong_card) ... ok
+test_restart_wrong_plan (__main__.Receipt.test_restart_wrong_plan) ... ok
+test_restart_wrong_rating (__main__.Receipt.test_restart_wrong_rating) ... ok
+test_restart_wrong_target (__main__.Receipt.test_restart_wrong_target) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 10.920s
+
+OK

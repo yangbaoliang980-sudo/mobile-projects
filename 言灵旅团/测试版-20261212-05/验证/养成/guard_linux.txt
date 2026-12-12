@@ -1,0 +1,11 @@
+linux 3.12.14
+PASS different member advanced stage 1 done 0
+PASS another member well above stage 1 done 0
+PASS intended member removed stage 1 done 0
+PASS invalid member level stage 1 done 0
+PASS malformed step stage 1 done 0
+PASS resource shortage stage 1 done 0
+PASS different error stage 1 done 0
+PASS unrecognized response stage 1 done 0
+PASS manual exact stage 2 done 1
+PASS manual advanced stage 2 done 1

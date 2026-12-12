@@ -1,0 +1,4 @@
+reopened after native undo; committed native rows 3
+recovered battle log 3 actions 0 pending command False revision 1 initial 1
+PASS repeat recovery, undo replay and late original rating
+PASS fourth card resubmitted as Again, 4 distinct reviews, 1 action

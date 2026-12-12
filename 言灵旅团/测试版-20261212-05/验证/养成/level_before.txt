@@ -1,0 +1,31 @@
+linux 3.12.14 Tuple: crystals, ledger count, level, tokens, (stage,done)
+external prior (30, 1, 2, 4, (1, 0))
+preview requested MOCK_P04_CHAR_002 returned MOCK_P04_CHAR_001
+retry cost: crystals 20 tokens 4 held 50 8
+retry failed 队员等级已变化，请刷新后重试。
+Traceback (most recent call last):
+  File "test_level_resume.py", line 70, in run
+    result=ag.execute(app,cmd)
+           ^^^^^^^^^^^^^^^^^^^
+  File "auto_growth.py", line 132, in execute
+    app.eco.train(cid,request+'.level',p['level']['before'])
+  File "service.py", line 301, in train
+    result=self.store.execute_once(request,decide)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "store.py", line 398, in execute_once
+    mutation=decide(s)
+             ^^^^^^^^^
+  File "service.py", line 280, in decide
+    if expected_level is not None and expected_level!=level:raise ValueError('队员等级已变化，请刷新后重试。')
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: 队员等级已变化，请刷新后重试。
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "test_level_resume.py", line 95, in <module>
+    run(mode)
+  File "test_level_resume.py", line 74, in run
+    assert ag.preview(app,another)["character_id"]==other,"stale level request blocked the second character"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: stale level request blocked the second character

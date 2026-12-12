@@ -1,0 +1,5 @@
+PASS first empty App.state
+EXPECTED store SaveError 2.006s
+PASS App.state retry store 1.862s no transaction
+EXPECTED offline ConnectionRefusedError 0.099s
+PASS App.state retry offline 1.478s no transaction

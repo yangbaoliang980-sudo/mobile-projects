@@ -1,0 +1,3 @@
+Duel frame clock: 0, realtime: 20
+Simulated hand-off s: 0.65
+Both focus checks retained.

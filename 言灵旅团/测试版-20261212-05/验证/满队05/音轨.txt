@@ -1,0 +1,6 @@
+h264,video,1088,680
+aac,audio,48000
+h264,video,1088,680
+aac,audio,48000
+h264,video,1088,680
+aac,audio,48000

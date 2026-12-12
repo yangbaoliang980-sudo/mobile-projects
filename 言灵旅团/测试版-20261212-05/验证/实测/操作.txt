@@ -1,0 +1,213 @@
+07:59:27 1797062367 start original
+07:59:48 1797062388 record boot04 1360 850 120 88
+07:59:59 bootframe04
+08:00:13 open04
+08:00:36 home04
+08:01:04 camp04
+08:01:16 ready04
+08:01:29 ready04
+08:01:43 ready04
+08:01:50 click 147 375
+08:01:51 enter04
+08:02:19 front04
+08:02:30 front04
+08:02:40 front04
+08:02:46 key space
+08:02:47 turn04
+08:02:54 flip04
+08:03:03 flip04
+08:03:09 key 8
+08:03:09 again04
+08:03:19 again04
+08:03:27 key ctrl+z
+08:03:27 undoAttempt04
+08:03:35 undo04
+08:03:41 undo04
+08:03:47 1797062627 record plaza04 1360 850 120 88
+08:05:12 win04
+08:05:18 click 1136 748
+08:05:19 claim04
+08:05:30 claim04
+08:05:42 claim04
+08:05:46 click 271 179
+08:05:46 loadbook04
+08:06:13 book04
+08:06:25 exit base
+08:09:42 1797062982 start delivered
+08:10:00 1797063000 record boot05 1360 850 120 88
+08:10:18 open05
+08:10:47 progress05
+08:11:04 camp05
+08:11:22 camp05
+08:11:43 ready05
+08:11:55 ready05
+08:11:59 click 147 375
+08:11:59 enter05
+08:12:16 front05
+08:12:26 front05
+08:12:31 key space
+08:12:32 reveal05
+08:12:36 flip05
+08:12:40 key 8
+08:12:40 first8
+08:12:53 again05
+08:12:56 key ctrl+z
+08:12:57 undoAttempt05
+08:15:05 undo05
+08:15:11 1797063311 record plaza05 1360 850 120 88
+08:15:18 status05
+08:15:34 win05
+08:15:39 win05
+08:15:42 win05
+08:15:47 doubleclick 1136 749
+08:15:48 settle05
+08:15:53 claim05
+08:15:58 claim05
+08:16:01 claim05
+08:16:08 claim05
+08:16:09 click 271 179
+08:16:10 loadbook05
+08:16:21 book05
+08:16:25 click 680 576
+08:16:26 map05
+08:16:29 map05
+08:16:32 click 1224 697
+08:16:33 click 1224 697
+08:16:34 click 1224 697
+08:16:35 click 1224 697
+08:16:36 click 1224 697
+08:16:38 last05
+08:16:42 click 373 370
+08:16:44 lastlock05
+08:16:48 click 1010 697
+08:16:49 deskentry05
+08:16:53 click 1180 715
+08:16:54 noentry05
+08:16:54 click 939 707
+08:16:56 close26
+08:17:01 click 1010 697
+08:17:03 deskbegin05
+08:17:07 key space
+08:17:09 deskback05
+08:17:12 deskback05
+08:17:17 key 8
+08:17:18 desk8start05
+08:17:22 desk805
+08:17:28 click 483 657
+08:17:30 desksecond05
+08:17:34 desksecond05
+08:17:38 doubleclick 696 661
+08:17:39 deskdouble05
+08:17:45 deskresult05
+08:17:49 click 1014 655
+08:17:52 click 299 794
+08:17:54 roster05
+08:17:59 roster05
+08:18:02 click 299 792
+08:18:04 roster05
+08:18:09 roster05
+08:18:15 click 1060 209
+08:18:17 peko05
+08:18:22 click 153 363
+08:18:23 wear05
+08:18:27 click 1156 664
+08:18:29 worn05
+08:18:33 click 471 704
+08:18:34 wearcancel05
+08:18:34 click 1156 664
+08:18:36 click 866 710
+08:18:38 wearconfirm05
+08:18:42 wearstatus05
+08:18:49 click 580 361
+08:18:51 wearother05
+08:18:55 click 1156 664
+08:18:57 wear2confirm05
+08:18:58 click 483 708
+08:19:00 wear2cancel05
+08:19:06 wear2confirm05
+08:19:09 click 797 122
+08:19:11 level05
+08:19:19 exit05
+08:19:32 1797063572 start missing05
+08:20:07 fallback1
+08:20:09 fallback2
+08:20:09 failview05
+08:20:11 fallback3
+08:20:14 fallback4
+08:20:17 fallback5
+08:20:19 fallback6
+08:20:21 fallback7
+08:20:23 noillustration05
+08:20:24 fallback8
+08:20:26 fallback9
+08:20:29 fallback10
+08:20:31 fallback11
+08:20:34 fallback12
+08:20:36 fallback13
+08:20:39 fallback14
+08:20:39 fallbackcamp05
+08:20:41 fallback15
+08:20:44 fallback16
+08:20:46 fallback17
+08:20:49 fallback18
+08:20:51 fallback19
+08:20:53 fallback20
+08:20:56 fallback21
+08:20:58 fallback22
+08:21:01 fallback23
+08:21:03 fallback24
+08:21:05 fallback25
+08:21:08 fallback26
+08:21:11 fallback27
+08:21:14 fallback28
+08:21:17 fallback29
+08:21:20 fallback30
+08:21:23 fallback31
+08:21:25 fallbackcamp05
+08:21:26 fallback32
+08:21:28 fallback33
+08:21:30 fallback34
+08:21:33 fallback35
+08:21:35 fallback36
+08:21:36 noartready05
+08:21:37 fallback37
+08:21:40 fallback38
+08:21:42 fallback39
+08:21:44 fallback40
+08:21:45 noartready05
+08:21:47 fallback41
+08:21:49 fallback42
+08:21:50 click 310 798
+08:21:51 restartparty05
+08:21:57 restartparty05
+08:22:05 click 116 798
+08:22:06 homeagain05
+08:22:10 homeagain05
+08:22:16 againcamp05
+08:22:21 againcamp05
+08:22:25 click 147 375
+08:22:26 replaystart05
+08:22:38 return05
+08:22:43 return05
+08:22:53 return05
+08:23:35 replaywin05
+08:23:41 click 1136 749
+08:23:42 replaysettle05
+08:23:45 replayreward05
+08:23:50 replayreward05
+08:23:57 click 693 735
+08:23:58 replayback05
+08:24:07 returnmap05
+08:24:11 click 176 192
+08:24:13 returnbook05
+08:24:19 exit missing05
+08:28:17 1797064097 start final05
+08:29:02 lastcamp05
+08:29:08 click 147 375
+08:29:09 lastenter05
+08:29:25 lastcheck05
+08:29:43 lastwin05
+08:29:50 doubleclick 1136 749
+08:29:51 lastsettle05
+08:30:02 finalreward05
+08:30:10 exit final05

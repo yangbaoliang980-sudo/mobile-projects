@@ -1,0 +1,18 @@
+Linux Python 3.12.14
+interop/service.py df7b0a3330d2443170cf37f49e9ce44d530773b4ac0b52f76b61cea7e0463776
+economy/service.py f20f317b5d365f2de3dac27a0d6c82b1312193128892ef945d2fea35f69b84a7
+launch.py b316a4cbb614d66ea4d28fc2b088ca27a5f7681e4eb41cfd97c0560cf86fa372
+EXPECTED LOCAL_FIXTURE_RECEIVER_FAILED / E_BUSY / retryable 2.014s
+PASS P21 same-instance retry 0.295s durable False attempts 0 outbox 0 snapshot unchanged
+EXPECTED ECONNREFUSED 0.001s
+PASS offline same-instance retry 0.511s durable False attempts 0 outbox 0 snapshot unchanged
+EXPECTED SQLITE_BUSY 5.209s
+PASS journal same-instance retry 0.399s durable False attempts 0 outbox 0 snapshot unchanged
+PASS one intentional local fixture submission, balance delta 4
+EXPECTED LOCAL_FIXTURE_RECEIVER_FAILED / E_BUSY / retryable 2.009s
+PASS P21 same-instance retry 0.413s durable True attempts 1 outbox 1 snapshot unchanged
+EXPECTED ECONNREFUSED 0.006s
+PASS offline same-instance retry 0.329s durable True attempts 1 outbox 1 snapshot unchanged
+EXPECTED SQLITE_BUSY 5.282s
+PASS journal same-instance retry 0.386s durable True attempts 1 outbox 1 snapshot unchanged
+PASS reopened; 1 receipt, 1 attempt, no repeated credit, no online award

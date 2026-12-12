@@ -1,0 +1,12 @@
+test_commit_before_checkpoint_crash (test_auto_growth.AutoGrowthTests.test_commit_before_checkpoint_crash) ... ok
+test_complete_and_replay (test_auto_growth.AutoGrowthTests.test_complete_and_replay) ... ok
+test_fill_only_with_no_crystals_does_not_upgrade_or_train (test_auto_growth.AutoGrowthTests.test_fill_only_with_no_crystals_does_not_upgrade_or_train) ... ok
+test_insufficient_rolls_back (test_auto_growth.AutoGrowthTests.test_insufficient_rolls_back) ... ok
+test_level_failure_resumes (test_auto_growth.AutoGrowthTests.test_level_failure_resumes) ... ok
+test_other_characters_equipment_is_not_taken (test_auto_growth.AutoGrowthTests.test_other_characters_equipment_is_not_taken) ... ok
+test_stale_and_receipt_tamper_rejected (test_auto_growth.AutoGrowthTests.test_stale_and_receipt_tamper_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.523s
+
+OK

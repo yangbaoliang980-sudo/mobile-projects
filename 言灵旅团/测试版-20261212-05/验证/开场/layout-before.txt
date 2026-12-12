@@ -1,0 +1,7 @@
+FAIL secondary row: height 17, y=48 bottom margin=17
+FAIL secondary row: height 16, y=53 bottom margin=13
+FAIL PaginateDuelStudy display hooks 0
+FAIL DrawTemplateStudy display hooks 0
+FAIL DrawSidebarContent display hooks 0
+FAIL DrawStudyFace display hooks 0
+FAIL DrawRewardReceipt display hooks 0

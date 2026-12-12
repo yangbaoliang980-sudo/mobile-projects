@@ -1,0 +1,3 @@
+48.4s same sample confirmed, 93 ratings, 24 actions, last single card
+48.4s notes 0 dealt 0 second refresh 0 turn 9
+48.4s hint 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。

@@ -1,0 +1,7 @@
+PASS secondary row: height 32, y=42 bottom margin=8
+PASS secondary row: height 32, y=42 bottom margin=8
+PASS PaginateDuelStudy display hooks 2
+PASS DrawTemplateStudy display hooks 2
+PASS DrawSidebarContent display hooks 1
+PASS DrawStudyFace display hooks 2
+PASS DrawRewardReceipt display hooks 1

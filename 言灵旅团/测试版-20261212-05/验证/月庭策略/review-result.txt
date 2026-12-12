@@ -1,0 +1,4 @@
+choices 0
+choices cmp 0
+check 0
+check diff ignoring runtime 0

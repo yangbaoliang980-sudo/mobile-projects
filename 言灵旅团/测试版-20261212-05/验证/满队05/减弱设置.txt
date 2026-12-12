@@ -1,0 +1,4 @@
+before ('normal', 50)
+{'saved': True}
+after ('reduced', 50)
+in game ('reduced', 50)

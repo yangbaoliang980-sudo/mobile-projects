@@ -1,0 +1,280 @@
+test_live_other_id (__main__.Receipt.test_live_other_id) ... FAIL
+test_live_truncated (__main__.Receipt.test_live_truncated) ... ERROR
+test_live_valid (__main__.Receipt.test_live_valid) ... ok
+test_live_wrong_rating (__main__.Receipt.test_live_wrong_rating) ... ERROR
+test_restart_missing (__main__.Receipt.test_restart_missing) ... ok
+test_restart_no_intent (__main__.Receipt.test_restart_no_intent) ... FAIL
+test_restart_no_intent_invalid (__main__.Receipt.test_restart_no_intent_invalid) ... FAIL
+test_restart_null (__main__.Receipt.test_restart_null) ... ERROR
+test_restart_other_id (__main__.Receipt.test_restart_other_id) ... FAIL
+test_restart_truncated (__main__.Receipt.test_restart_truncated) ... ERROR
+test_restart_wrong_card (__main__.Receipt.test_restart_wrong_card) ... ERROR
+test_restart_wrong_plan (__main__.Receipt.test_restart_wrong_plan) ... FAIL
+test_restart_wrong_rating (__main__.Receipt.test_restart_wrong_rating) ... ERROR
+test_restart_wrong_target (__main__.Receipt.test_restart_wrong_target) ... FAIL
+
+======================================================================
+ERROR: test_live_truncated (__main__.Receipt.test_live_truncated)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 92, in <lambda>
+    setattr(Receipt,'test_live_'+(fault or 'valid'),lambda self,f=fault:self.run_scenario(f,False))
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 75, in run_scenario
+    view=self.send('rate',request=request,rating=3)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "duel_undo.py", line 77, in send
+    return study.dispatch(self.root, dict(action=action, **kwargs), self.native, self.cfg, self.source, [])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 314, in dispatch
+    study_commit = finish()
+                   ^^^^^^^^
+  File "card_duel_study.py", line 199, in finish
+    result = None if order['practice'] else review_receipt()
+                                            ^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 171, in review_receipt
+    result = json.loads(proof.read_text('utf-8'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+======================================================================
+ERROR: test_live_wrong_rating (__main__.Receipt.test_live_wrong_rating)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 92, in <lambda>
+    setattr(Receipt,'test_live_'+(fault or 'valid'),lambda self,f=fault:self.run_scenario(f,False))
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 75, in run_scenario
+    view=self.send('rate',request=request,rating=3)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "duel_undo.py", line 77, in send
+    return study.dispatch(self.root, dict(action=action, **kwargs), self.native, self.cfg, self.source, [])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 314, in dispatch
+    study_commit = finish()
+                   ^^^^^^^^
+  File "card_duel_study.py", line 199, in finish
+    result = None if order['practice'] else review_receipt()
+                                            ^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 176, in review_receipt
+    raise ValueError('这次学习的评分与原生凭据不一致，请重新核对。')
+ValueError: 这次学习的评分与原生凭据不一致，请重新核对。
+
+======================================================================
+ERROR: test_restart_null (__main__.Receipt.test_restart_null)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 90, in <lambda>
+    setattr(Receipt,'test_restart_'+fault,lambda self,f=fault:self.run_scenario(f,True,f in ('wrong_plan','wrong_target','no_intent_invalid')))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 72, in run_scenario
+    view=self.send('open')
+         ^^^^^^^^^^^^^^^^^
+  File "duel_undo.py", line 77, in send
+    return study.dispatch(self.root, dict(action=action, **kwargs), self.native, self.cfg, self.source, [])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 237, in dispatch
+    study_commit = finish()
+                   ^^^^^^^^
+  File "card_duel_study.py", line 199, in finish
+    result = None if order['practice'] else review_receipt()
+                                            ^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 172, in review_receipt
+    receipt = result.get('review')
+              ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+
+======================================================================
+ERROR: test_restart_truncated (__main__.Receipt.test_restart_truncated)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 90, in <lambda>
+    setattr(Receipt,'test_restart_'+fault,lambda self,f=fault:self.run_scenario(f,True,f in ('wrong_plan','wrong_target','no_intent_invalid')))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 72, in run_scenario
+    view=self.send('open')
+         ^^^^^^^^^^^^^^^^^
+  File "duel_undo.py", line 77, in send
+    return study.dispatch(self.root, dict(action=action, **kwargs), self.native, self.cfg, self.source, [])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 237, in dispatch
+    study_commit = finish()
+                   ^^^^^^^^
+  File "card_duel_study.py", line 199, in finish
+    result = None if order['practice'] else review_receipt()
+                                            ^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 171, in review_receipt
+    result = json.loads(proof.read_text('utf-8'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+======================================================================
+ERROR: test_restart_wrong_card (__main__.Receipt.test_restart_wrong_card)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 90, in <lambda>
+    setattr(Receipt,'test_restart_'+fault,lambda self,f=fault:self.run_scenario(f,True,f in ('wrong_plan','wrong_target','no_intent_invalid')))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 72, in run_scenario
+    view=self.send('open')
+         ^^^^^^^^^^^^^^^^^
+  File "duel_undo.py", line 77, in send
+    return study.dispatch(self.root, dict(action=action, **kwargs), self.native, self.cfg, self.source, [])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 237, in dispatch
+    study_commit = finish()
+                   ^^^^^^^^
+  File "card_duel_study.py", line 199, in finish
+    result = None if order['practice'] else review_receipt()
+                                            ^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 176, in review_receipt
+    raise ValueError('这次学习的评分与原生凭据不一致，请重新核对。')
+ValueError: 这次学习的评分与原生凭据不一致，请重新核对。
+
+======================================================================
+ERROR: test_restart_wrong_rating (__main__.Receipt.test_restart_wrong_rating)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 90, in <lambda>
+    setattr(Receipt,'test_restart_'+fault,lambda self,f=fault:self.run_scenario(f,True,f in ('wrong_plan','wrong_target','no_intent_invalid')))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 72, in run_scenario
+    view=self.send('open')
+         ^^^^^^^^^^^^^^^^^
+  File "duel_undo.py", line 77, in send
+    return study.dispatch(self.root, dict(action=action, **kwargs), self.native, self.cfg, self.source, [])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 237, in dispatch
+    study_commit = finish()
+                   ^^^^^^^^
+  File "card_duel_study.py", line 199, in finish
+    result = None if order['practice'] else review_receipt()
+                                            ^^^^^^^^^^^^^^^^
+  File "card_duel_study.py", line 176, in review_receipt
+    raise ValueError('这次学习的评分与原生凭据不一致，请重新核对。')
+ValueError: 这次学习的评分与原生凭据不一致，请重新核对。
+
+======================================================================
+FAIL: test_live_other_id (__main__.Receipt.test_live_other_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 92, in <lambda>
+    setattr(Receipt,'test_live_'+(fault or 'valid'),lambda self,f=fault:self.run_scenario(f,False))
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 82, in run_scenario
+    self.assertEqual(base.read(proof)['review'],plan)
+AssertionError: Lists differ: [1797062473132, 1797062471899, 3] != [1797062472132, 1797062471899, 3]
+
+First differing element 0:
+1797062473132
+1797062472132
+
+- [1797062473132, 1797062471899, 3]
+?           ^
+
++ [1797062472132, 1797062471899, 3]
+?           ^
+
+
+======================================================================
+FAIL: test_restart_no_intent (__main__.Receipt.test_restart_no_intent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 90, in <lambda>
+    setattr(Receipt,'test_restart_'+fault,lambda self,f=fault:self.run_scenario(f,True,f in ('wrong_plan','wrong_target','no_intent_invalid')))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 78, in run_scenario
+    self.assertEqual((self.audits,self.checks),(1,0))
+AssertionError: Tuples differ: (0, 0) != (1, 0)
+
+First differing element 0:
+0
+1
+
+- (0, 0)
+?  ^
+
++ (1, 0)
+?  ^
+
+
+======================================================================
+FAIL: test_restart_no_intent_invalid (__main__.Receipt.test_restart_no_intent_invalid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 90, in <lambda>
+    setattr(Receipt,'test_restart_'+fault,lambda self,f=fault:self.run_scenario(f,True,f in ('wrong_plan','wrong_target','no_intent_invalid')))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 67, in run_scenario
+    with self.assertRaises(ValueError):self.send('open')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_restart_other_id (__main__.Receipt.test_restart_other_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 90, in <lambda>
+    setattr(Receipt,'test_restart_'+fault,lambda self,f=fault:self.run_scenario(f,True,f in ('wrong_plan','wrong_target','no_intent_invalid')))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 82, in run_scenario
+    self.assertEqual(base.read(proof)['review'],plan)
+AssertionError: Lists differ: [1797062479249, 1797062477932, 3] != [1797062478249, 1797062477932, 3]
+
+First differing element 0:
+1797062479249
+1797062478249
+
+- [1797062479249, 1797062477932, 3]
+?           ^
+
++ [1797062478249, 1797062477932, 3]
+?           ^
+
+
+======================================================================
+FAIL: test_restart_wrong_plan (__main__.Receipt.test_restart_wrong_plan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 90, in <lambda>
+    setattr(Receipt,'test_restart_'+fault,lambda self,f=fault:self.run_scenario(f,True,f in ('wrong_plan','wrong_target','no_intent_invalid')))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 67, in run_scenario
+    with self.assertRaises(ValueError):self.send('open')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_restart_wrong_target (__main__.Receipt.test_restart_wrong_target)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_duel_check.py", line 90, in <lambda>
+    setattr(Receipt,'test_restart_'+fault,lambda self,f=fault:self.run_scenario(f,True,f in ('wrong_plan','wrong_target','no_intent_invalid')))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_duel_check.py", line 67, in run_scenario
+    with self.assertRaises(ValueError):self.send('open')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 14 tests in 10.923s
+
+FAILED (failures=6, errors=6)
