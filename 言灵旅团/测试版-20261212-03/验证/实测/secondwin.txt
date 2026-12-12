@@ -1,0 +1,3 @@
+navigation.sqlite3 [(2,)]
+state None True WIN 4
+study-adventure/demo/collection.anki2 [(0, 93), (3, 8)]

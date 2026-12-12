@@ -1,0 +1,93 @@
+{
+  "cases": [
+    {
+      "grade": 1,
+      "reflip": false,
+      "id_changed": false,
+      "before": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "after": {
+        "pp": 0,
+        "hand": 0,
+        "hp": 18,
+        "revlog": [
+          1
+        ],
+        "revision": 2
+      },
+      "rejection": ""
+    },
+    {
+      "grade": 1,
+      "reflip": true,
+      "id_changed": false,
+      "before": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "after": {
+        "pp": 0,
+        "hand": 0,
+        "hp": 18,
+        "revlog": [
+          1
+        ],
+        "revision": 2
+      },
+      "rejection": ""
+    },
+    {
+      "grade": 3,
+      "reflip": false,
+      "id_changed": false,
+      "before": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "after": {
+        "pp": 0,
+        "hand": 0,
+        "hp": 18,
+        "revlog": [
+          3
+        ],
+        "revision": 2
+      },
+      "rejection": ""
+    },
+    {
+      "grade": 3,
+      "reflip": true,
+      "id_changed": false,
+      "before": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "after": {
+        "pp": 0,
+        "hand": 0,
+        "hp": 18,
+        "revlog": [
+          3
+        ],
+        "revision": 2
+      },
+      "rejection": ""
+    }
+  ],
+  "protected": 0
+}

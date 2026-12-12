@@ -1,0 +1,12 @@
+DrawQuest 38 branch targets checked
+AdventureRegionsTemplateData 18 branch targets checked
+DrawHomeGreeting 18 branch targets checked
+NextQuestStage 4 branch targets checked
+HomeTemplateData 39 branch targets checked
+DrawHomeLinks 57 branch targets checked
+DrawBattleActors 149 branch targets checked
+DrawStartup 8 branch targets checked
+DrawRouteStory 13 branch targets checked
+DrawRewardReceipt 65 branch targets checked
+RegionName 3 branch targets checked
+LoadEntryStudyHint 0 branch targets checked

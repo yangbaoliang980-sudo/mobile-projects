@@ -1,0 +1,1 @@
+092dd880a58e59ce35b031548219ff7b367514c0fabcea7561dc1938cdddc5c3  Game/Player/Brigade_Data/Managed/Assembly-CSharp.dll

@@ -1,0 +1,5 @@
+review 1 flip_ms 24 rate_ms 343
+review 2 flip_ms 27 rate_ms 369
+review 3 flip_ms 27 rate_ms 347
+review 4 flip_ms 29 rate_ms 478
+PASS 4 native reviews, 4 repeated inputs, 1 repaired receipt, 0 duplicate writes

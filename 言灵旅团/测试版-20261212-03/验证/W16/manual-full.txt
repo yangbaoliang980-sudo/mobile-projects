@@ -1,0 +1,28 @@
+11.0s initial available 93 first 4
+16.1s reviews 0 turn 1 deal 4 required 4 enemy hp [440]
+20.5s reviews 4 turn 1 deal 4 required 4 enemy hp [421]
+24.9s reviews 8 turn 1 deal 4 required 4 enemy hp [410]
+29.7s reviews 12 turn 2 deal 4 required 4 enemy hp [399]
+33.9s reviews 16 turn 2 deal 4 required 4 enemy hp [377]
+37.5s reviews 20 turn 2 deal 4 required 4 enemy hp [367]
+42.9s reviews 24 turn 3 deal 4 required 4 enemy hp [357]
+46.5s reviews 28 turn 3 deal 4 required 4 enemy hp [327]
+50.7s reviews 32 turn 3 deal 4 required 4 enemy hp [320]
+55.7s reviews 36 turn 4 deal 4 required 4 enemy hp [309]
+59.8s reviews 40 turn 4 deal 4 required 4 enemy hp [287]
+64.6s reviews 44 turn 4 deal 4 required 4 enemy hp [277]
+70.4s reviews 48 turn 5 deal 4 required 4 enemy hp [267]
+74.1s reviews 52 turn 5 deal 4 required 4 enemy hp [248]
+78.3s reviews 56 turn 5 deal 4 required 4 enemy hp [229]
+83.3s reviews 60 turn 6 deal 4 required 4 enemy hp [215]
+87.5s reviews 64 turn 6 deal 4 required 4 enemy hp [179]
+91.7s reviews 68 turn 6 deal 4 required 4 enemy hp [168]
+97.0s reviews 72 turn 7 deal 4 required 4 enemy hp [152]
+101.2s reviews 76 turn 7 deal 4 required 4 enemy hp [128]
+105.1s reviews 80 turn 7 deal 4 required 4 enemy hp [112]
+110.4s reviews 84 turn 8 deal 4 required 4 enemy hp [96]
+115.8s reviews 88 turn 8 deal 4 required 4 enemy hp [72]
+123.5s reviews 92 turn 8 deal 1 required 1 enemy hp [61]
+130.9s actual ratings and actions (93, 24) outcome ONGOING issue 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+136.0s reopen: same id, frame, action, hand, charge, rating and hint
+167.8s PASS repeated refresh no duplicate command or review

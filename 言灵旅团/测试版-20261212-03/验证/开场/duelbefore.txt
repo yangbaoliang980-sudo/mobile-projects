@@ -1,0 +1,2 @@
+Duel frame clock: 20, realtime: 0
+Simulated hand-off s: 0

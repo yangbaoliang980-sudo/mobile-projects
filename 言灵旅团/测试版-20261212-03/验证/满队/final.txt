@@ -1,0 +1,27 @@
+WIN round 5 settled True
+last battle reviews 20 changes [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+distinct review requests 20
+round,action,boss_before,boss_after
+1,normal,360,341
+1,normal,341,330
+1,normal,330,300
+1,normal,300,289
+1,normal,289,278
+2,normal,278,256
+2,normal,256,246
+2,normal,246,224
+2,normal,224,214
+2,normal,214,200
+3,normal,200,164
+3,normal,164,153
+3,normal,153,129
+3,normal,129,113
+3,normal,113,102
+4,normal,102,78
+4,normal,78,67
+4,normal,67,43
+4,normal,43,32
+4,normal,32,21
+5,normal,21,0
+total reward receipts 2
+total revlog by ease [(0, 93), (3, 24)]

@@ -1,0 +1,14 @@
+mode: Anki isolated demo
+test_empty (__main__.DuelUndo.test_empty) ... ok
+test_interrupted_proof_then_reopen (__main__.DuelUndo.test_interrupted_proof_then_reopen) ... ok
+test_late_flip (__main__.DuelUndo.test_late_flip) ... ok
+test_late_forgot (__main__.DuelUndo.test_late_forgot) ... ok
+test_late_grade_after_new_flip (__main__.DuelUndo.test_late_grade_after_new_flip) ... ok
+test_old_order_without_extra_fields (__main__.DuelUndo.test_old_order_without_extra_fields) ... ok
+test_undo_retry_and_cancel (__main__.DuelUndo.test_undo_retry_and_cancel) ... ok
+test_undo_then_forgot_and_retry (__main__.DuelUndo.test_undo_then_forgot_and_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.469s
+
+OK

@@ -1,0 +1,29 @@
+test_commit_before_checkpoint_crash (test_auto_growth.AutoGrowthTests.test_commit_before_checkpoint_crash) ... ok
+test_complete_and_replay (test_auto_growth.AutoGrowthTests.test_complete_and_replay) ... ok
+test_fill_only_with_no_crystals_does_not_upgrade_or_train (test_auto_growth.AutoGrowthTests.test_fill_only_with_no_crystals_does_not_upgrade_or_train) ... ok
+test_insufficient_rolls_back (test_auto_growth.AutoGrowthTests.test_insufficient_rolls_back) ... ok
+test_level_failure_resumes (test_auto_growth.AutoGrowthTests.test_level_failure_resumes) ... ok
+test_other_characters_equipment_is_not_taken (test_auto_growth.AutoGrowthTests.test_other_characters_equipment_is_not_taken) ... ok
+test_stale_and_receipt_tamper_rejected (test_auto_growth.AutoGrowthTests.test_stale_and_receipt_tamper_rejected) ... ok
+test_conflict_overwrite_and_idempotency (test_party_library.Presets.test_conflict_overwrite_and_idempotency) ... ok
+test_invalid_members_and_names_are_atomic (test_party_library.Presets.test_invalid_members_and_names_are_atomic) ... ok
+test_metadata_atomic_and_legacy_default (test_party_library.Presets.test_metadata_atomic_and_legacy_default) ... ok
+test_migration_copy_clear_metadata_and_restart (test_party_library.Presets.test_migration_copy_clear_metadata_and_restart) ... ok
+test_back_and_commit_are_not_interrupted (test_ub_queue.QueueTests.test_back_and_commit_are_not_interrupted) ... ok
+test_cross_actor_queue_no_nested_overlay (test_ub_queue.QueueTests.test_cross_actor_queue_no_nested_overlay) ... ok
+test_enemy_boundary_revision_is_rebased (test_ub_queue.QueueTests.test_enemy_boundary_revision_is_rebased) ... ok
+test_front_selection_and_tokens_restore (test_ub_queue.QueueTests.test_front_selection_and_tokens_restore) ... ok
+test_insufficient_cards_does_not_charge (test_ub_queue.QueueTests.test_insufficient_cards_does_not_charge) ... ok
+test_manual_only_and_remainder (test_ub_queue.QueueTests.test_manual_only_and_remainder) ... ok
+test_sibling_and_new_quota_reserved (test_ub_queue.QueueTests.test_sibling_and_new_quota_reserved) ... ok
+test_terminal_ub_discards_normal_and_cancels_queue (test_ub_queue.QueueTests.test_terminal_ub_discards_normal_and_cancels_queue) ... ok
+test_player_exp_gate_and_old_character_preservation (test_adventure_player_rules.AdventureRulesTests.test_player_exp_gate_and_old_character_preservation) ... ok
+test_rating_does_not_change_recruit_odds_or_receipts (test_adventure_player_rules.AdventureRulesTests.test_rating_does_not_change_recruit_odds_or_receipts) ... ok
+test_single_pull_is_atomic_replay_safe (test_adventure_player_rules.AdventureRulesTests.test_single_pull_is_atomic_replay_safe) ... ok
+test_victory_reward_exactly_once_and_repeat_stage (test_adventure_player_rules.AdventureRulesTests.test_victory_reward_exactly_once_and_repeat_stage) ... ok
+test_zero_stamina_does_not_block_or_change_balance (test_adventure_player_rules.AdventureRulesTests.test_zero_stamina_does_not_block_or_change_balance) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.807s
+
+OK

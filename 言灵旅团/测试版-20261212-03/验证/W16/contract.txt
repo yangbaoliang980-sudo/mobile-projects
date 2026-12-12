@@ -1,0 +1,5 @@
+Assembly-CSharp.dll sha256 092dd880a58e59ce35b031548219ff7b367514c0fabcea7561dc1938cdddc5c3
+offset 1004230 已保存的战斗继续使用出发时的牌组。新的牌组和字段设置从下一场生效。
+offset 1004298 请先保存并回营，再修改牌组、字段或账户。已有行动使用出发时的牌组。
+offset 926510 检查新到期词卡
+offset 926526 refreshEmpty

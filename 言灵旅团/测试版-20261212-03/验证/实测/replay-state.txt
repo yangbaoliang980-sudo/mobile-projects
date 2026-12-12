@@ -1,0 +1,4 @@
+phase opponent rev 1 pp 0 hand 4 board 0 order False reviews []
+phase battle rev 3 pp 1 hand 5 board 0 order True reviews []
+phase battle rev 4 pp 0 hand 5 board 1 order False reviews [(3, 1)]
+phase battle rev 9 pp 2 hand 6 board 1 order False reviews [(3, 1)]

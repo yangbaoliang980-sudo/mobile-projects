@@ -1,0 +1,73 @@
+2026-12-12 UTC • 截图时间（同名取末次，非输入瞬间）
+05:52–05:57 为 02，05:58–06:02 为 03 过程，06:03–06:06:19 为无插图故障注入和恢复，06:06:20 起用正式基线重装 03 测试包。
+
+05:54:25 oldout
+05:54:48 oldplay
+05:55:18 oldmid
+05:55:47 oldreward
+05:56:00 oldmap
+05:56:08 oldlast
+05:56:28 oldreturn
+05:56:45 mixer
+05:57:21 mixdone
+06:00:11 first03
+06:01:09 duelswap
+06:01:17 duelmull
+06:02:14 duelfull
+06:02:49 duelblocked
+06:04:01 noart
+06:04:38 reopenduel
+06:04:41 canplay
+06:04:50 pickfront
+06:04:57 dback
+06:05:03 undo
+06:05:12 duelcancel
+06:05:19 dueldrag
+06:05:30 dflip2
+06:05:40 dsubmit
+06:05:49 endround
+06:05:54 roundtwo
+06:05:59 invalid
+06:06:13 validattack
+06:06:42 opening03
+06:09:03 testhome
+06:09:18 start3
+06:09:27 post-1 space
+06:09:29 progress3
+06:09:31 post-2 1
+06:09:38 post-4 1
+06:09:46 post-6 1
+06:09:58 win3
+06:10:09 reward3
+06:10:21 story3
+06:10:26 map3
+06:10:32 last3
+06:10:37 lock3
+06:10:48 preflight3
+06:11:02 tower3
+06:11:24 backhome3
+06:11:30 home3
+06:11:44 full3
+06:11:48 fast3
+06:12:17 hot-6 1
+06:12:29 fastwin
+06:12:44 secondreward
+06:13:03 twice3
+06:13:19 freshhand
+06:13:25 freshmull
+06:13:29 freshopp
+06:13:33 freshplay
+06:13:40 freshtest
+06:13:47 freshok
+06:14:00 fresh2
+06:14:05 secondcard
+06:14:30 thirdplay
+06:14:36 thirdattack
+06:14:47 fourth
+06:14:54 evo
+06:14:59 evo2
+06:15:11 menu3
+06:15:16 forfeit3
+06:15:22 lost3
+06:15:28 rematch3
+06:15:40 endscore

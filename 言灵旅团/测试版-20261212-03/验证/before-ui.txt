@@ -1,0 +1,7 @@
+Client SHA256 092dd880a58e59ce35b031548219ff7b367514c0fabcea7561dc1938cdddc5c3
+Route guidance MISSING
+Return to plaza MISSING
+Tower clue MISSING
+Action cue MISSING
+Rating state MISSING
+Story gate kept OK
