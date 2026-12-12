@@ -1,0 +1,57 @@
+duelbefore.log (01, exit 1)
+test_bool_is_not_a_revision (__main__.DuelRevisions.test_bool_is_not_a_revision) ... FAIL
+test_empty_pool_and_illegal_target (__main__.DuelRevisions.test_empty_pool_and_illegal_target) ... ok
+test_legacy_client_without_leave_revision (__main__.DuelRevisions.test_legacy_client_without_leave_revision) ... ok
+test_legacy_market_resume_then_new_rules (__main__.DuelRevisions.test_legacy_market_resume_then_new_rules) ... FAIL
+test_replayed_forfeit_on_rematch (__main__.DuelRevisions.test_replayed_forfeit_on_rematch) ... FAIL
+test_replayed_leave_after_new_match (__main__.DuelRevisions.test_replayed_leave_after_new_match) ... FAIL
+test_replayed_opening (__main__.DuelRevisions.test_replayed_opening) ... FAIL
+test_revision_advanced_after_leave (__main__.DuelRevisions.test_revision_advanced_after_leave) ... FAIL
+FAIL: test_bool_is_not_a_revision (__main__.DuelRevisions.test_bool_is_not_a_revision)
+AssertionError: ValueError not raised
+FAIL: test_legacy_market_resume_then_new_rules (__main__.DuelRevisions.test_legacy_market_resume_then_new_rules)
+AssertionError: 0 not greater than 96
+FAIL: test_replayed_forfeit_on_rematch (__main__.DuelRevisions.test_replayed_forfeit_on_rematch)
+AssertionError: ValueError not raised
+FAIL: test_replayed_leave_after_new_match (__main__.DuelRevisions.test_replayed_leave_after_new_match)
+AssertionError: ValueError not raised
+FAIL: test_replayed_opening (__main__.DuelRevisions.test_replayed_opening)
+AssertionError: ValueError not raised
+FAIL: test_revision_advanced_after_leave (__main__.DuelRevisions.test_revision_advanced_after_leave)
+AssertionError: 0 not greater than 2
+Ran 8 tests in 0.296s
+FAILED (failures=6)
+
+deskbefore.log (01, exit 1)
+test_broken_json_after_interruption (__main__.Desk.test_broken_json_after_interruption) ... FAIL
+test_invalid_types (__main__.Desk.test_invalid_types) ... FAIL
+test_no_intent_no_retry (__main__.Desk.test_no_intent_no_retry) ... FAIL
+test_valid_duplicate_and_exhaustion (__main__.Desk.test_valid_duplicate_and_exhaustion) ... ok
+test_wrong_card (__main__.Desk.test_wrong_card) ... FAIL
+test_wrong_rating (__main__.Desk.test_wrong_rating) ... FAIL
+FAIL: test_broken_json_after_interruption (__main__.Desk.test_broken_json_after_interruption)
+AssertionError: ValueError not raised
+FAIL: test_invalid_types (__main__.Desk.test_invalid_types)
+AssertionError: ValueError not raised
+FAIL: test_no_intent_no_retry (__main__.Desk.test_no_intent_no_retry)
+AssertionError: ValueError not raised
+FAIL: test_wrong_card (__main__.Desk.test_wrong_card)
+AssertionError: Lists differ: [1797024000111, 56, 3] != [1797024000111, 55, 3]
+FAIL: test_wrong_rating (__main__.Desk.test_wrong_rating)
+AssertionError: ValueError not raised
+Ran 6 tests in 0.020s
+FAILED (failures=5)
+
+desk-native-before.log (01, exit 1)
+review 1 flip_ms 88 rate_ms 933
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+dawnbefore.log (01, exit 1)
+霜境灾厄 560 1 preview 32 12 combat 32 12
+霜境灾厄 337 1 preview 32 12 combat 32 12
+霜境灾厄 336 2 preview 32 12 combat 38 0
+AssertionError
+
+homebefore.log (01, exit 1)
+DrawHomeMotion 0d0845105fd35e305bfe8970dfbd7d3b1dfb9b57f8fdbe2432e4bb327a719eaa rem
+AssertionError: (-1, 4, -1)

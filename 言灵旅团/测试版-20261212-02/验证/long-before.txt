@@ -1,0 +1,12 @@
+review 1 round 1 charge 1
+review 2 round 1 charge 2
+review 3 round 1 charge 3
+review 4 round 1 charge 4
+Traceback (most recent call last):
+  File "test_volley_v3.py", line 93, in <module>
+    if __name__=='__main__':main(sys.argv[1])
+                            ~~~~^^^^^^^^^^^^^
+  File "test_volley_v3.py", line 60, in main
+    assert s['hand'],s.get('draw_issue')
+           ~^^^^^^^^
+AssertionError: Anki 资料库正在被其他进程占用。请检查是否还开着另一个「言灵旅团」窗口（包括旧版本），或 Anki 正在运行/同步。正常退出多余窗口后，在词卡页重新读取即可；不需要重新关联账号，也不要删除资料库。

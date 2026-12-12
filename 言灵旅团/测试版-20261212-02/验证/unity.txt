@@ -1,0 +1,5 @@
+Unity 6000.6.6f1. Initial observation, shortened stack.
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+  at Newtonsoft.Json.Linq.JArray.get_Item (System.Int32 index) [0x00000] in <f74995119334484fb6db6825be2eac0d>:0
+  at Brigade.DrawHomeMotion (System.Int32 hero, UnityEngine.Rect r, System.Boolean animate, System.Boolean alignEyes) [0x00102] in <078c0bae57634d0aa42e8291027eba09>:0
+  at Brigade.DrawHomeStanding (System.Int32 hero, System.Single alpha, System.Single offset) [0x00084] in <078c0bae57634d0aa42e8291027eba09>:0

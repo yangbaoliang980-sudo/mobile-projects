@@ -1,0 +1,17 @@
+{
+  "card_restarts": 64,
+  "ub_resumes": 3,
+  "outcome": "WIN",
+  "rounds": 5,
+  "reviews": 64,
+  "actions": 16,
+  "ub_actions": 4,
+  "enemy_turns": 4,
+  "crash_recoveries": 16,
+  "anki_receipts": 64,
+  "multipliers": "PASS",
+  "legacy": "PASS",
+  "duplicate_review": "PASS",
+  "duplicate_ub": "PASS",
+  "actor_order": "PASS"
+}

@@ -1,0 +1,46 @@
+locked stage rejected 请先领取前置关首通
+difficulty rejected 请先通关前一难度的奖励远征
+depart initial 99 idempotent
+initial join 99 idempotent
+next receipt 99 idempotent
+next map 99 idempotent
+unreachable node rejected 只能前往当前路线直接连接的地点
+node encounter 99 idempotent
+formation formation 99 idempotent
+duplicate member rejected 每队最多五人，同一角色不能重复出战
+second team rejected 普通战只允许一个队伍
+opponents [90, 85, 65] preview [90, 85, 65]
+occupied node rejected 当前远征战斗尚未结束，请先返回战斗处理结果
+rear target rejected 前排仍存活：词卡行动锁定前排。凯露的 UB 在出手时直击最后排，其他队员可先击破前排。
+reviews 1 turn 1
+reviews 2 turn 1
+reviews 3 turn 1
+reviews 4 turn 1
+reviews 5 turn 1
+reviews 6 turn 1
+reviews 7 turn 1
+reviews 8 turn 1
+reviews 9 turn 1
+reviews 10 turn 1
+reviews 11 turn 1
+reviews 12 turn 1
+reviews 13 turn 2
+reviews 14 turn 2
+reviews 15 turn 2
+reviews 16 turn 2
+reviews 17 turn 2
+reviews 18 turn 2
+reviews 19 turn 2
+reviews 20 turn 2
+reviews 21 turn 2
+reviews 22 turn 2
+reviews 23 turn 2
+reviews 24 turn 2
+reviews 25 turn 3
+reviews 26 turn 3
+reviews 27 turn 3
+reviews 28 turn 3
+outcome WIN actions 7
+after reopen receipt 1290 1
+retreat None 99 idempotent
+PASS 7 operations replayed

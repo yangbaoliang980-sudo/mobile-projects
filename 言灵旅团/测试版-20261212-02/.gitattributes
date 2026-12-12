@@ -1,0 +1,2 @@
+Windows/patch/*.py -text
+Windows/*.cmd -text

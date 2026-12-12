@@ -1,0 +1,3 @@
+PlayerSettings splash and logo both disabled, all other bytes identical
+Final assembly, scene, home greetings, original fallback controls present
+Opening PNG verified

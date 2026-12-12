@@ -1,0 +1,8 @@
+Direct3D: detected that vsync is broken (it does not limit frame rate properly). Delta time will now be calculated using cpu-side time stampling until the game window is moved.
+DrawFinalParty: start and elapsed sites ['022825010006', '022825010006']
+real elapsed 0.0 visible False
+real elapsed 0.6 visible False
+real elapsed 1.79 visible False
+real elapsed 1.81 visible False
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

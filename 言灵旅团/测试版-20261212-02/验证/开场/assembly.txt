@@ -1,0 +1,8 @@
+DrawStartup  IL_0028: call System.Boolean StarOpening::Draw(System.String,System.String,UnityEngine.Font) | IL_01bd: call System.Single UnityEngine.Time::get_realtimeSinceStartup()
+DrawHomeMotion  IL_0102: rem.un
+DrawFinalParty  IL_0034: call System.Single UnityEngine.Time::get_realtimeSinceStartup() | IL_0063: call System.Single UnityEngine.Time::get_realtimeSinceStartup() | IL_053c: call System.Single UnityEngine.Time::get_realtimeSinceStartup()
+DrawRewardReceipt  IL_002b: call System.Single UnityEngine.Time::get_realtimeSinceStartup() | IL_0211: call System.Boolean JournalRules::Offer(Brigade/Stage[],System.Int32) | IL_02c0: call System.Int32 JournalRules::Page(Brigade/Stage[],System.Int32) | IL_051a: call System.Single UnityEngine.Time::get_realtimeSinceStartup()
+Update  IL_0007: call System.Double UnityEngine.Time::get_realtimeSinceStartupAsDouble() | IL_000c: call System.Void PresentationGuard::Tick(System.Boolean,System.Double)
+get_Now  IL_000c: call System.Single PresentationGuard::Safe(System.Single)
+DrawQuest  IL_0224: call System.Boolean JournalRules::Map(Brigade/Stage[],System.Int32)
+DrawRouteStory  IL_0037: call System.Boolean JournalRules::TowerVisible(Brigade/Stage[],System.Int32)

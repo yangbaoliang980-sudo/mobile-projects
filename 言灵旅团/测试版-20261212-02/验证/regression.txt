@@ -1,0 +1,12 @@
+test_board_cap (__main__.Duel.test_board_cap) ... ok
+test_four (__main__.Duel.test_four) ... ok
+test_market_rules (__main__.Duel.test_market_rules) ... ok
+test_no_eligible (__main__.Duel.test_no_eligible) ... ok
+test_stale_leave (__main__.Duel.test_stale_leave) ... ok
+test_three (__main__.Duel.test_three) ... ok
+test_valid_leave (__main__.Duel.test_valid_leave) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.032s
+
+OK

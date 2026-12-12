@@ -1,0 +1,11 @@
+test_broken_json_after_interruption (__main__.Desk.test_broken_json_after_interruption) ... ok
+test_invalid_types (__main__.Desk.test_invalid_types) ... ok
+test_no_intent_no_retry (__main__.Desk.test_no_intent_no_retry) ... ok
+test_valid_duplicate_and_exhaustion (__main__.Desk.test_valid_duplicate_and_exhaustion) ... ok
+test_wrong_card (__main__.Desk.test_wrong_card) ... ok
+test_wrong_rating (__main__.Desk.test_wrong_rating) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK
