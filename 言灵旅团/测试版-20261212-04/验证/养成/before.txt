@@ -1,0 +1,20 @@
+win32 3.13.14
+test_01_unpaid_stale_releases_preview (__main__.Recovery.test_01_unpaid_stale_releases_preview) ... requested MOCK_P04_CHAR_002 returned MOCK_P04_CHAR_001 preview revision 0 actual 1
+FAIL
+test_02_unchanged_unpaid_can_retry (__main__.Recovery.test_02_unchanged_unpaid_can_retry) ... ok
+test_03_paid_without_checkpoint_still_recovers (__main__.Recovery.test_03_paid_without_checkpoint_still_recovers) ... ok
+test_04_committed_level_pending_not_dropped (__main__.Recovery.test_04_committed_level_pending_not_dropped) ... ok
+
+======================================================================
+FAIL: test_01_unpaid_stale_releases_preview (__main__.Recovery.test_01_unpaid_stale_releases_preview)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_growth_recovery.py", line 68, in test_01_unpaid_stale_releases_preview
+    self.assertNotIn("pending_request", fresh, "an unpayable old plan still blocks new previews")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: stale plan blocked preview for another character
+
+----------------------------------------------------------------------
+Ran 4 tests in 5.781s
+
+FAILED (failures=1)

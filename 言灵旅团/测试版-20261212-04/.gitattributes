@@ -1,0 +1,3 @@
+Windows/patch/*.py -text
+Windows/*.cmd -text
+Windows/patch/interop/*.py -text

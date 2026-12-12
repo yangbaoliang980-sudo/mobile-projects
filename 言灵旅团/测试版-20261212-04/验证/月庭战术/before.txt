@@ -1,0 +1,13 @@
+test_all_preset_openings (__main__.Hints.test_all_preset_openings) ... FAIL
+test_board_limit_and_empty_target (__main__.Hints.test_board_limit_and_empty_target) ... FAIL
+test_bonus_cancel_repeats (__main__.Hints.test_bonus_cancel_repeats) ... FAIL
+test_evolution_turns_and_guard_priority (__main__.Hints.test_evolution_turns_and_guard_priority) ... FAIL
+test_explicit_version_flag (__main__.Hints.test_explicit_version_flag) ... FAIL
+test_first_and_second_empty_board (__main__.Hints.test_first_and_second_empty_board) ... FAIL
+test_legacy_and_inactive (__main__.Hints.test_legacy_and_inactive) ... ok
+test_mulligan_keep_once (__main__.Hints.test_mulligan_keep_once) ... FAIL
+test_no_available_review (__main__.Hints.test_no_available_review) ... FAIL
+test_no_hidden_information (__main__.Hints.test_no_hidden_information) ... FAIL
+test_undo_and_cancel (__main__.Hints.test_undo_and_cancel) ... FAIL
+Ran 11 tests in 0.311s
+FAILED (failures=10)

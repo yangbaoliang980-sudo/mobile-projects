@@ -1,0 +1,13 @@
+win32 3.13.14
+crystals 0 4 5 9 10 15 20 80
+ready 0 0 1 1 1 1 2 8
+ub 远征强化晶石不足；可通过普通关卡或远征结算获得
+skill1 远征强化晶石不足；可通过普通关卡或远征结算获得
+skill2 远征强化晶石不足；可通过普通关卡或远征结算获得
+ex 此角色尚未配置EX被动，不会消耗材料
+available EX at 5 1
+Traceback (most recent call last):
+  File "test_growth_ready.py", line 51, in <module>
+    assert actual==[0,0,0,0,1,1,2,8], "growth counter counted an EX that cannot be upgraded"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: growth counter counted an EX that cannot be upgraded

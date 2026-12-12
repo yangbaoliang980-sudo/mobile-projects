@@ -1,0 +1,6 @@
+linux 3.12.14 new save ready
+state elapsed seconds 2.115 reconstructed 0 outbox 0
+fresh query 0 0.174 durable False
+fresh query 1 0.217 durable False
+same process reread after separate fixture commit truthful; no outbox synthesized
+PASS

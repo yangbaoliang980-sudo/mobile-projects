@@ -1,0 +1,11 @@
+win32 3.13.14
+test_01_unpaid_stale_releases_preview (__main__.Recovery.test_01_unpaid_stale_releases_preview) ... requested MOCK_P04_CHAR_002 returned MOCK_P04_CHAR_002 preview revision 1 actual 1
+ok
+test_02_unchanged_unpaid_can_retry (__main__.Recovery.test_02_unchanged_unpaid_can_retry) ... ok
+test_03_paid_without_checkpoint_still_recovers (__main__.Recovery.test_03_paid_without_checkpoint_still_recovers) ... ok
+test_04_committed_level_pending_not_dropped (__main__.Recovery.test_04_committed_level_pending_not_dropped) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.722s
+
+OK

@@ -1,0 +1,6 @@
+win32 3.13.14 new save ready
+state elapsed seconds 20.247 reconstructed 0 outbox 0
+fresh query 0 1.067 durable False
+fresh query 1 1.18 durable False
+same process reread after separate fixture commit truthful; no outbox synthesized
+PASS

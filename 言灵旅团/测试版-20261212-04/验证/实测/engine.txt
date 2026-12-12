@@ -1,0 +1,4 @@
+Initialize engine version: 6000.6.6f1 (d20c9ac777da)
+Direct3D: detected that vsync is broken (it does not limit frame rate properly). Delta time will now be calculated using cpu-side time stampling until the game window is moved.
+AUDIO_DIAG: bgm[len=280.3s,load=Loaded,ch=2,rate=44100] src[playing=True,vol=0.35,mute=False,clip=True,spatial=0] listener[count=1,vol=1,pause=False] speakerMode=Stereo dsp=11.0293333333333 rate=48000 focused=True
+Exception matches 0

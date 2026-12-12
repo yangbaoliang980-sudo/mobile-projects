@@ -1,0 +1,10 @@
+isolated demo / old adapter -> new adapter / simulated offline
+test_simulated_offline_resume (__main__.Upgrade.test_simulated_offline_resume) ... ok
+test_upgrade_completed_retry_and_forfeit_rematch (__main__.Upgrade.test_upgrade_completed_retry_and_forfeit_rematch) ... ok
+test_upgrade_intent_recovery (__main__.Upgrade.test_upgrade_intent_recovery) ... ok
+test_upgrade_undo_reject_and_rescore (__main__.Upgrade.test_upgrade_undo_reject_and_rescore) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.164s
+
+OK

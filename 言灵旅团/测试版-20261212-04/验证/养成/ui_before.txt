@@ -1,0 +1,5 @@
+revision [(4,)]
+slots [('weapon', 'travel_blade'), ('weapon2', 'travel_blade')]
+crystals [(5,)]
+levels []
+ledger [('equipmentForge', '装备合成碎片', 10), ('equipmentForge', '装备合成碎片', 10)]

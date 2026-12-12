@@ -1,0 +1,8 @@
+PASS live undo visible
+PASS live undo restores hand
+FAIL expired undo hidden on reopen
+PASS old undo cannot modify native history
+FAIL wrong card recovered exact review
+FAIL wrong card recovery has no native undo
+PASS replay #3 no extra write
+FAIL truncated receipt escaped as a JSON parsing error

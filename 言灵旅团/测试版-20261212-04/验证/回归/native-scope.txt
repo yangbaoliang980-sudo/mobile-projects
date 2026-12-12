@@ -1,0 +1,9 @@
+13.5s initial available 3 first 3
+19.2s reviews 0 turn 1 deal 3 required 3 enemy hp [440]
+28.3s actual ratings and actions (3, 1) outcome ONGOING issue 没有可用词卡。到期卡在本场范围外。可保存回营，等原范围有卡到期后刷新。换牌组或筛选条件从下一场生效。
+30.0s reopen: same id, frame, action, hand, charge, rating and hint
+37.9s PASS repeated refresh no duplicate command or review
+39.2s wider deck: next battle 90 saved battle 0 dealt 0
+39.2s pinned preflight 没有可用词卡。到期卡在本场范围外。可保存回营，等原范围有卡到期后刷新。换牌组或筛选条件从下一场生效。
+39.2s saved battle 没有可用词卡。到期卡在本场范围外。可保存回营，等原范围有卡到期后刷新。换牌组或筛选条件从下一场生效。
+39.8s PASS saved scope unchanged, hints match actual behavior

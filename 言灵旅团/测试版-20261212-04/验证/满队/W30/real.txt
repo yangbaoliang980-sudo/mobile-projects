@@ -1,0 +1,21 @@
+app
+Traceback (most recent call last):
+  File "state.py", line 11, in <module>
+    print(list(app.state().keys()))
+               ~~~~~~~~~^^
+  File "Player\Backend\launch.py", line 146, in state
+    event=self.transport.query_demo()
+  File "Player\Backend\interop\service.py", line 145, in query_demo
+    reply = self._exchange(QUERY)
+  File "Player\Backend\interop\service.py", line 96, in _exchange
+    reply = json.loads(client.exchange_raw(raw))
+                       ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "Player\Backend\interop\vendor\P12\runtime\anki\transport\ipc_server_client\wire.py", line 156, in exchange_raw
+    return recv_frame(sock, self.pairing.secret,
+                      MAGIC + b':response:' + nonce + hashlib.sha256(raw).digest(), deadline)
+  File "Player\Backend\interop\vendor\P12\runtime\anki\transport\ipc_server_client\wire.py", line 66, in recv_frame
+    n = struct.unpack('!I', read_exact(sock, 4, deadline))[0]
+                            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "Player\Backend\interop\vendor\P12\runtime\anki\transport\ipc_server_client\wire.py", line 44, in read_exact
+    chunk = sock.recv(count - len(result))
+TimeoutError: timed out

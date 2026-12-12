@@ -1,0 +1,10 @@
+test_simulated_offline_resume (__main__.UiRetry.test_simulated_offline_resume) ... ok
+test_ui_retry_after_upgrade (__main__.UiRetry.test_ui_retry_after_upgrade) ... ok
+test_upgrade_completed_retry_and_forfeit_rematch (__main__.UiRetry.test_upgrade_completed_retry_and_forfeit_rematch) ... ok
+test_upgrade_intent_recovery (__main__.UiRetry.test_upgrade_intent_recovery) ... ok
+test_upgrade_undo_reject_and_rescore (__main__.UiRetry.test_upgrade_undo_reject_and_rescore) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.421s
+
+OK

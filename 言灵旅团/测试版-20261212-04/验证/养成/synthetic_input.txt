@@ -1,0 +1,1 @@
+[{'character_id': 'MOCK_P04_CHAR_001', 'slot': 'weapon', 'item_id': 'travel_blade'}, {'character_id': 'MOCK_P04_CHAR_001', 'slot': 'weapon2', 'item_id': 'travel_blade'}]

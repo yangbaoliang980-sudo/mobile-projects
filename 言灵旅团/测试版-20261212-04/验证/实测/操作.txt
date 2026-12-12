@@ -1,0 +1,153 @@
+06:30:33 1797057033 start baseline
+06:30:44 1797057044 record boot03 1360 850 120 88
+06:30:54 oldopen
+06:31:06 oldhome
+06:31:14 oldhome
+06:31:26 oldhome
+06:31:31 oldhome
+06:31:38 baselinehome
+06:31:46 home03
+06:31:56 home03
+06:32:02 click 143 373
+06:32:03 go03
+06:32:20 go03
+06:32:25 click 143 374
+06:32:27 launch03
+06:32:34 front03
+06:32:43 front03
+06:32:50 front03
+06:32:53 key space
+06:32:55 flip03
+06:33:00 flip03
+06:33:05 key 8
+06:33:06 forget03
+06:33:13 forget03
+06:33:20 key ctrl+z
+06:33:21 undo03
+06:33:30 undo03
+06:33:41 1797057221 record plaza03 1360 850 120 88
+06:33:49 first-1 space
+06:33:55 first-2 1
+06:34:01 first-3 space
+06:34:07 first-4 1
+06:34:13 first-5 space
+06:34:19 first-6 1
+06:34:26 first-7 space
+06:34:27 step03
+06:34:32 first-8 1
+06:34:34 track03
+06:34:40 track03
+06:35:03 win03
+06:35:22 win03
+06:35:29 click 1136 748
+06:35:30 claim03
+06:35:36 claim03
+06:35:41 claim03
+06:35:58 claim03
+06:36:04 click 265 177
+06:36:05 book03
+06:36:12 book03
+06:36:18 book03
+06:42:36 1797057756 start release04
+06:42:51 1797057771 record boot04 1360 850 120 88
+06:42:56 open04
+06:43:04 loading04
+06:43:10 home04
+06:43:18 home04
+06:43:37 home04
+06:43:48 home04
+06:43:55 home04
+06:44:03 home04
+06:44:11 home04
+06:44:16 1797057856 record boot04b 1360 850 120 88
+06:44:18 home04
+06:44:27 home04
+06:44:37 home04
+06:44:46 home04
+06:44:53 home04
+06:44:56 click 147 375
+06:44:56 out04
+06:45:05 out04b
+06:45:09 1797057909 record plaza04 1360 850 120 88
+06:45:14 front04
+06:45:21 out04c
+06:45:28 front04
+06:45:49 charge04
+06:46:01 four04
+06:46:08 win04
+06:46:11 doubleclick 1136 749
+06:46:13 claim04
+06:46:20 claim04b
+06:46:30 claim04
+06:46:32 click 271 179
+06:46:34 book04
+06:46:37 book04
+06:46:44 book04
+06:46:48 click 680 576
+06:46:50 map04
+06:46:53 map04
+06:46:56 click 1224 697
+06:46:56 click 1224 697
+06:46:57 click 1224 697
+06:46:58 click 1224 697
+06:46:59 click 1224 697
+06:47:00 last04
+06:47:07 exit game
+06:48:12 1797058092 start missing04
+06:48:34 fallback1
+06:48:37 fallback2
+06:48:41 fallback3
+06:48:44 fallback4
+06:48:47 fallback5
+06:48:51 fallback6
+06:48:54 fallback7
+06:48:56 fallback04
+06:48:57 fallback8
+06:49:01 fallback9
+06:49:05 fallback10
+06:49:05 reboot04
+06:49:08 fallback11
+06:49:11 fallback12
+06:49:15 reboot04
+06:49:15 fallback13
+06:49:18 fallback14
+06:49:22 fallback15
+06:49:23 ready04
+06:49:25 fallback16
+06:49:29 fallback17
+06:49:32 fallback18
+06:49:35 fallback19
+06:49:39 fallback20
+06:49:42 fallback21
+06:49:45 ready04
+06:49:46 fallback22
+06:49:48 click 1173 327
+06:49:49 fallback23
+06:49:49 retrymap
+06:49:52 fallback24
+06:49:55 retrymap
+06:50:02 retrymap
+06:50:05 click 532 308
+06:50:06 retryzone
+06:50:09 click 191 194
+06:50:10 reopenbook
+06:50:13 click 680 576
+06:50:14 click 1010 697
+06:50:15 desk04
+06:50:28 desk04
+06:50:34 key space
+06:50:35 deskflip04
+06:50:38 deskflip04
+06:50:41 key 8
+06:50:42 deskAgain04
+06:50:49 deskAgain04
+06:50:52 click 483 657
+06:50:54 desksecond
+06:50:57 desksecond
+06:51:00 doubleclick 696 661
+06:51:01 deskdouble04
+06:51:05 deskdouble04
+06:51:08 click 1014 655
+06:51:10 deskback04
+06:51:12 deskback04
+06:51:18 exit game

@@ -1,0 +1,18 @@
+isolated demo / old adapter -> new adapter / simulated offline
+test_simulated_offline_resume (__main__.Upgrade.test_simulated_offline_resume) ... ok
+test_upgrade_completed_retry_and_forfeit_rematch (__main__.Upgrade.test_upgrade_completed_retry_and_forfeit_rematch) ... FAIL
+test_upgrade_intent_recovery (__main__.Upgrade.test_upgrade_intent_recovery) ... ok
+test_upgrade_undo_reject_and_rescore (__main__.Upgrade.test_upgrade_undo_reject_and_rescore) ... ok
+
+======================================================================
+FAIL: test_upgrade_completed_retry_and_forfeit_rematch (__main__.Upgrade.test_upgrade_completed_retry_and_forfeit_rematch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+    self.assertEqual(first, self.send('rate', request=old, rating=1))
+AssertionError: {'win[103058 chars]n': []} != {'win[103058 chars]n': [], 'turnCounts': '可出 0 张   可攻 0 人', 'turnAdvice': '可结束回合'}
+Diff is 260659 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 4 tests in 6.890s
+
+FAILED (failures=1)

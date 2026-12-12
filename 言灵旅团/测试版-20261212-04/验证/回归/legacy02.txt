@@ -1,0 +1,23 @@
+{
+  "platform": "win32",
+  "python": "3.13.14",
+  "evidence": "synthetic 02-to-03 database",
+  "legacy_receipt_preserved": true,
+  "historical_ledger_unchanged": true,
+  "old_badge": 2,
+  "new_badge": 5,
+  "active_days": 5,
+  "new_price_level2_to_3": 10,
+  "new_ledger_entries": 1,
+  "battle_pin_apply_matches_preview": true,
+  "before": {
+    "max_hp": 114,
+    "attack": 30,
+    "defense": 10
+  },
+  "after": {
+    "max_hp": 122,
+    "attack": 32,
+    "defense": 10
+  }
+}

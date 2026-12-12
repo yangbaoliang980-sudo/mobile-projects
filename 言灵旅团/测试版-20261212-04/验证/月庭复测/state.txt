@@ -1,0 +1,56 @@
+00load ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+00open ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+00ready ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+01home ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+02go ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+03check ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+04check ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+05check ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+06check ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+07check ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+08duel ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+09wait ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+10go ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+11check ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+tap12go ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+tap13go ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+tap14state ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+tap15state ai battle 37 turn 4 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+go4End ai opponent 38 turn 5 pp 0 4 ep 1 2 bonus 1 hand 6 board 1 4 review False False [(3, 3)] record 0 1
+go4After ai battle 46 turn 5 pp 5 5 ep 1 2 bonus 1 hand 7 board 0 5 review False False [(3, 3)] record 0 1
+go5End ai opponent 47 turn 6 pp 5 5 ep 1 2 bonus 1 hand 7 board 0 5 review False False [(3, 3)] record 0 1
+go5After ai result 52 turn 6 pp 5 5 ep 1 2 bonus 1 hand 7 board 0 5 review False False [(3, 3)] record 0 2
+tap16result ai result 52 turn 6 pp 5 5 ep 1 2 bonus 1 hand 7 board 0 5 review False False [(3, 3)] record 0 2
+tap17new player opening 53 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+tap18first player opening 53 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+tap19all player opening 53 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+mull1 wins 0 losses 2
+mull2 wins 0 losses 2
+mull3 wins 0 losses 2
+tap20deck player opening 54 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+back0 wins 0 losses 2
+new0 player opening 55 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+back1 wins 0 losses 2
+new1 player opening 56 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+back2 wins 0 losses 2
+new2 player opening 57 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+back3 wins 0 losses 2
+new3 player opening 58 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+back4 wins 0 losses 2
+new4 ai opening 59 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+t21second ai opening 59 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+t22drop ai opening 59 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 0 review False False [(3, 3)] record 0 2
+t23confirm ai opponent 61 turn 1 pp 0 0 ep 2 2 bonus 0 hand 4 board 0 1 review False False [(3, 3)] record 0 2
+t24budget ai battle 62 turn 1 pp 1 1 ep 2 2 bonus 0 hand 5 board 0 1 review False False [(3, 3)] record 0 2
+t25pp ai battle 63 turn 1 pp 2 1 ep 2 2 bonus 1 hand 5 board 0 1 review False False [(3, 3)] record 0 2
+tap26refund ai battle 64 turn 1 pp 1 1 ep 2 2 bonus 0 hand 5 board 0 1 review False False [(3, 3)] record 0 2
+tap27plus ai battle 65 turn 1 pp 2 1 ep 2 2 bonus 1 hand 5 board 0 1 review False False [(3, 3)] record 0 2
+use28quietFace ai battle 65 turn 1 pp 2 1 ep 2 2 bonus 1 hand 5 board 0 1 review True False [(3, 3)] record 0 2
+use28quietRate ai battle 66 turn 1 pp 0 1 ep 2 2 bonus 1 hand 4 board 1 1 review False False [(3, 4)] record 0 2
+tap29result ai battle 66 turn 1 pp 0 1 ep 2 2 bonus 1 hand 4 board 1 1 review False False [(3, 4)] record 0 2
+go29End ai opponent 67 turn 2 pp 0 1 ep 2 2 bonus 1 hand 4 board 1 1 review False False [(3, 4)] record 0 2
+go29After ai battle 70 turn 2 pp 2 2 ep 2 2 bonus 1 hand 5 board 1 2 review False False [(3, 4)] record 0 2
+go30End ai opponent 71 turn 3 pp 2 2 ep 2 2 bonus 1 hand 5 board 1 2 review False False [(3, 4)] record 0 2
+go30After ai battle 76 turn 3 pp 3 3 ep 2 2 bonus 1 hand 6 board 1 4 review False False [(3, 4)] record 0 2
+tap31guard ai battle 76 turn 3 pp 3 3 ep 2 2 bonus 1 hand 6 board 1 4 review False False [(3, 4)] record 0 2
+tap32trade ai battle 77 turn 3 pp 3 3 ep 2 2 bonus 1 hand 6 board 0 3 review False False [(3, 4)] record 0 2
