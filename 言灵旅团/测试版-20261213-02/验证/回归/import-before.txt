@@ -1,0 +1,6 @@
+demo attempts ['Anki 组件未能加载。请核对 YL_ANKI_PYTHON 与 YL_ANKI_PACKAGES 的 Python 版本、位数及 Qt 依赖，参见 WINDOWS-SETUP.txt。', 'Anki 组件未能加载。请核对 YL_ANKI_PYTHON 与 YL_ANKI_PACKAGES 的 Python 版本、位数及 Qt 依赖，参见 WINDOWS-SETUP.txt。', 'Anki 组件未能加载。请核对 YL_ANKI_PYTHON 与 YL_ANKI_PACKAGES 的 Python 版本、位数及 Qt 依赖，参见 WINDOWS-SETUP.txt。', 'Anki 组件未能加载。请核对 YL_ANKI_PYTHON 与 YL_ANKI_PACKAGES 的 Python 版本、位数及 Qt 依赖，参见 WINDOWS-SETUP.txt。'] child processes 1
+Traceback (most recent call last):
+  File "验证/回归/import_probe.py", line 21, in <module>
+    assert messages[0] and messages[1] and not any(messages[2:])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

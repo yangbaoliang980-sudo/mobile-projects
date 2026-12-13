@@ -1,0 +1,22 @@
+03:17:49.349063 readyt04 delta 8.9
+03:17:49.594663 click 147 375 twice=False
+03:18:05.488588 frontt04 delta 3.3
+03:18:05.951106 key space
+03:18:08.985693 flipt04 delta 3.1
+03:18:09.502607 key 8
+03:18:10.541958 {"stage": "MOCK_P07_STAGE_001", "result": "ONGOING", "turn": 1, "single": true, "reviews": 0, "actions": [], "held": 1, "action": ["normal", "unit.ecc697345d567b6f46b91e919a909bd9", 1, [], 0, null], "charge": {"unit.ecc697345d567b6f46b91e919a909bd9": 0, "unit.ca7a0f683d5371859f03f6bfebd617e8": 0, "unit.38959fa8e151cf8d9416bd0c376aafda": 0}, "ub": [], "hp": [102, 132, 108, 24], "settled": false, "revlog": []}
+
+03:18:12.932124 {"stage": "MOCK_P07_STAGE_001", "result": "ONGOING", "turn": 1, "single": true, "reviews": 1, "actions": [], "held": 0, "action": ["normal", "unit.ecc697345d567b6f46b91e919a909bd9", 1, [1], 4, 4], "charge": {"unit.ecc697345d567b6f46b91e919a909bd9": 4, "unit.ca7a0f683d5371859f03f6bfebd617e8": 0, "unit.38959fa8e151cf8d9416bd0c376aafda": 0}, "ub": [], "hp": [102, 132, 108, 24], "settled": false}
+
+03:18:15.139949 {"stage": "MOCK_P07_STAGE_001", "result": "WIN", "turn": 1, "single": true, "reviews": 1, "actions": [["normal", "unit.ecc697345d567b6f46b91e919a909bd9", 1, [1], 4, 4]], "held": 0, "action": null, "charge": {"unit.ecc697345d567b6f46b91e919a909bd9": 4, "unit.ca7a0f683d5371859f03f6bfebd617e8": 0, "unit.38959fa8e151cf8d9416bd0c376aafda": 0}, "ub": [], "hp": [102, 132, 108, 0], "settled": false}
+
+03:18:17.534378 {"stage": "MOCK_P07_STAGE_001", "result": "WIN", "turn": 1, "single": true, "reviews": 1, "actions": [["normal", "unit.ecc697345d567b6f46b91e919a909bd9", 1, [1], 4, 4]], "held": 0, "action": null, "charge": {"unit.ecc697345d567b6f46b91e919a909bd9": 4, "unit.ca7a0f683d5371859f03f6bfebd617e8": 0, "unit.38959fa8e151cf8d9416bd0c376aafda": 0}, "ub": [], "hp": [102, 132, 108, 0], "settled": false}
+
+03:18:18.119114 wint04 delta 1.7
+03:18:18.799204 postt04
+03:18:19.046857 {"stage": "MOCK_P07_STAGE_001", "result": "WIN", "turn": 1, "single": true, "reviews": 1, "actions": [["normal", "unit.ecc697345d567b6f46b91e919a909bd9", 1, [1], 4, 4]], "held": 0, "action": null, "charge": {"unit.ecc697345d567b6f46b91e919a909bd9": 4, "unit.ca7a0f683d5371859f03f6bfebd617e8": 0, "unit.38959fa8e151cf8d9416bd0c376aafda": 0}, "ub": [], "hp": [102, 132, 108, 0], "settled": false}
+
+03:18:19.284323 click 1134 749 twice=True
+03:18:27.994551 rewardt04 delta 2.1
+03:18:28.876100 prizet04
+03:18:28.918064 {"stage": "MOCK_P07_STAGE_001", "result": "WIN", "turn": 1, "single": true, "reviews": 1, "actions": [["normal", "unit.ecc697345d567b6f46b91e919a909bd9", 1, [1], 4, 4]], "held": 0, "action": null, "charge": {"unit.ecc697345d567b6f46b91e919a909bd9": 4, "unit.ca7a0f683d5371859f03f6bfebd617e8": 0, "unit.38959fa8e151cf8d9416bd0c376aafda": 0}, "ub": [], "hp": [102, 132, 108, 0], "settled": true, "revlog": [[1, 1]]}

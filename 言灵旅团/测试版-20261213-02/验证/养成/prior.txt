@@ -1,0 +1,210 @@
+W14/15 exit 0
+{
+  "platform": "linux",
+  "python": "3.12.14",
+  "evidence": "synthetic SQLite/backend",
+  "passed": [
+    "duplicate",
+    "limits",
+    "early",
+    "growth",
+    "daily"
+  ],
+  "failed": [],
+  "observations": {
+    "W14": {
+      "preview": 5,
+      "auto": 5,
+      "charged": 5,
+      "ledger": 1,
+      "level": 2,
+      "hp_delta": 8,
+      "attack_delta": 2,
+      "replay_after_process_restart": true
+    },
+    "price": {
+      "two_slots": [
+        4,
+        5
+      ],
+      "six_slots": [
+        24,
+        25
+      ],
+      "max_level": 10
+    },
+    "early": {
+      "forge": [
+        9,
+        10
+      ],
+      "craft_free": [
+        2,
+        3
+      ],
+      "equipped_retained": true,
+      "abandoned_preview_unchanged": true
+    },
+    "growth": {
+      "rank": 4,
+      "star": 6,
+      "unique": 10,
+      "SP": 1,
+      "dual_resource_rollback": true,
+      "replay_after_process_restart": true
+    },
+    "W15": {
+      "badges": [
+        null,
+        2,
+        3,
+        3,
+        5,
+        5,
+        5,
+        5,
+        5,
+        10,
+        10
+      ],
+      "active_days": 11,
+      "skipped_days": 1,
+      "reset": "11:59:59 -> 12:00:00 JST",
+      "victory_receipts": 11,
+      "daily_claim_replay": true,
+      "ten_pull_daily_limit": 3,
+      "player_level": 3
+    }
+  }
+}
+
+collection exit 0
+{
+  "platform": "linux",
+  "python": "3.12.14",
+  "evidence": "synthetic equipment drop and inventory APIs",
+  "same_stage_wins": 6,
+  "losses": 2,
+  "draws": 1,
+  "simultaneous_settles_per_outcome": 2,
+  "extra_replay_per_outcome": 1,
+  "dropped_equipment_rows": 12,
+  "distinct_equipment": 6,
+  "duplicate_rows": 6,
+  "inventory_and_materials_match": true,
+  "tickets_after_double_single_pull": 5,
+  "two_process_replays": true,
+  "expedition_incremental_import": [
+    10,
+    0,
+    2
+  ],
+  "star6_next_day_return": true
+}
+
+ready exit 0
+linux 3.12.14
+crystals 0 4 5 9 10 15 20 80
+ready 0 0 0 0 1 1 2 8
+ub 远征强化晶石不足；可通过普通关卡或远征结算获得
+skill1 远征强化晶石不足；可通过普通关卡或远征结算获得
+skill2 远征强化晶石不足；可通过普通关卡或远征结算获得
+ex 此角色尚未配置EX被动，不会消耗材料
+available EX at 5 1
+
+recovery exit 0
+linux 3.12.14
+requested MOCK_P04_CHAR_002 returned MOCK_P04_CHAR_002 preview revision 1 actual 1
+test_01_unpaid_stale_releases_preview (__main__.Recovery.test_01_unpaid_stale_releases_preview) ... ok
+test_02_unchanged_unpaid_can_retry (__main__.Recovery.test_02_unchanged_unpaid_can_retry) ... ok
+test_03_paid_without_checkpoint_still_recovers (__main__.Recovery.test_03_paid_without_checkpoint_still_recovers) ... ok
+test_04_committed_level_pending_not_dropped (__main__.Recovery.test_04_committed_level_pending_not_dropped) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.986s
+
+OK
+
+prior-plan exit 0
+linux 3.12.14
+paid False pending False ledger [] badge 5 state preserved
+paid True pending True ledger [5] badge 5 state preserved
+
+builtin exit 0
+test_commit_before_checkpoint_crash (test_auto_growth.AutoGrowthTests.test_commit_before_checkpoint_crash) ... ok
+test_complete_and_replay (test_auto_growth.AutoGrowthTests.test_complete_and_replay) ... ok
+test_fill_only_with_no_crystals_does_not_upgrade_or_train (test_auto_growth.AutoGrowthTests.test_fill_only_with_no_crystals_does_not_upgrade_or_train) ... ok
+test_insufficient_rolls_back (test_auto_growth.AutoGrowthTests.test_insufficient_rolls_back) ... ok
+test_level_failure_resumes (test_auto_growth.AutoGrowthTests.test_level_failure_resumes) ... ok
+test_other_characters_equipment_is_not_taken (test_auto_growth.AutoGrowthTests.test_other_characters_equipment_is_not_taken) ... ok
+test_stale_and_receipt_tamper_rejected (test_auto_growth.AutoGrowthTests.test_stale_and_receipt_tamper_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.158s
+
+OK
+
+guard exit 0
+linux 3.12.14
+PASS different member advanced stage 1 done 0
+PASS another member well above stage 1 done 0
+PASS intended member removed stage 1 done 0
+PASS invalid member level stage 1 done 0
+PASS malformed step stage 1 done 0
+PASS resource shortage stage 1 done 0
+PASS different error stage 1 done 0
+PASS unrecognized response stage 1 done 0
+PASS manual exact stage 2 done 1
+PASS manual advanced stage 2 done 1
+
+resume exit 0
+linux 3.12.14 Tuple: crystals, ledger count, level, tokens, (stage,done)
+external prior (30, 1, 2, 4, (1, 0))
+preview requested MOCK_P04_CHAR_002 returned MOCK_P04_CHAR_001
+retry cost: crystals 0 tokens 0 held 30 4
+external final (30, 1, 2, 4, (2, 1)) next character MOCK_P04_CHAR_002
+before_debit prior (30, 1, 1, 8, (1, 0))
+preview requested MOCK_P04_CHAR_002 returned MOCK_P04_CHAR_001
+retry cost: crystals 0 tokens 4 held 30 8
+before_debit final (30, 1, 2, 4, (2, 1)) next character MOCK_P04_CHAR_002
+after_debit prior (30, 1, 2, 4, (1, 0))
+preview requested MOCK_P04_CHAR_002 returned MOCK_P04_CHAR_001
+retry cost: crystals 0 tokens 0 held 30 4
+after_debit final (30, 1, 2, 4, (2, 1)) next character MOCK_P04_CHAR_002
+PASS
+
+checkpoint exit 0
+linux 3.12.14 (crystals, ledger rows, levels, tokens, [(stage,done)])
+preview gems cost/held, token cost/held (0, 30, 4, 4) actual (30, 1, [1, 1], 4, [(0, 0)])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+preview gems cost/held, token cost/held (20, 50, 4, 4) actual (50, 0, [1, 1], 4, [(0, 0)])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+preview gems cost/held, token cost/held (0, 30, 4, 0) actual (30, 1, [1, 2], 0, [(0, 0)])
+after retry and replay (30, 1, [2, 2], 0, [(2, 1)])
+identifier length 91 refused 无效训练凭据，请重新预览 after (50, 0, [1, 1], 4, [])
+identifier length 100 refused 无效训练凭据，请重新预览 after (50, 0, [1, 1], 4, [])
+identifier length 12 refused 无效训练凭据，请重新预览 after (50, 0, [1, 1], 4, [])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+preview gems cost/held, token cost/held (0, 30, 4, 4) actual (30, 1, [1, 1], 4, [(1, 0)])
+preview gems cost/held, token cost/held (0, 30, 0, 0) actual (30, 1, [2, 1], 0, [(1, 0)])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+preview gems cost/held, token cost/held (0, 30, 4, 4) actual (30, 1, [1, 1], 4, [(0, 0)])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+after retry and replay (30, 1, [1, 1], 4, [(2, 1)])
+test_a_commit_before_checkpoint (__main__.Checkpoint.test_a_commit_before_checkpoint) ... ok
+test_b_uncommitted_still_charged_once (__main__.Checkpoint.test_b_uncommitted_still_charged_once) ... ok
+test_c_other_member_spent_last_tokens (__main__.Checkpoint.test_c_other_member_spent_last_tokens) ... ok
+test_d_invalid_training_id (__main__.Checkpoint.test_d_invalid_training_id) ... ok
+test_e_old_paid_invalid_id (__main__.Checkpoint.test_e_old_paid_invalid_id) ... ok
+test_f_old_unpaid_invalid_id (__main__.Checkpoint.test_f_old_unpaid_invalid_id) ... ok
+test_g_other_equipment_receipt (__main__.Checkpoint.test_g_other_equipment_receipt) ... ok
+test_h_legacy_commit_without_checkpoint (__main__.Checkpoint.test_h_legacy_commit_without_checkpoint) ... ok
+test_i_stage_one_missing_receipt (__main__.Checkpoint.test_i_stage_one_missing_receipt) ... ok
+test_j_skill_only_long_id (__main__.Checkpoint.test_j_skill_only_long_id) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 116.989s
+
+OK
+
+failed []

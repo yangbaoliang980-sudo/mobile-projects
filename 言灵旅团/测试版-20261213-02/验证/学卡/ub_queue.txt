@@ -1,0 +1,13 @@
+test_back_and_commit_are_not_interrupted (test_ub_queue.QueueTests.test_back_and_commit_are_not_interrupted) ... ok
+test_cross_actor_queue_no_nested_overlay (test_ub_queue.QueueTests.test_cross_actor_queue_no_nested_overlay) ... ok
+test_enemy_boundary_revision_is_rebased (test_ub_queue.QueueTests.test_enemy_boundary_revision_is_rebased) ... ok
+test_front_selection_and_tokens_restore (test_ub_queue.QueueTests.test_front_selection_and_tokens_restore) ... ok
+test_insufficient_cards_does_not_charge (test_ub_queue.QueueTests.test_insufficient_cards_does_not_charge) ... ok
+test_manual_only_and_remainder (test_ub_queue.QueueTests.test_manual_only_and_remainder) ... ok
+test_sibling_and_new_quota_reserved (test_ub_queue.QueueTests.test_sibling_and_new_quota_reserved) ... ok
+test_terminal_ub_discards_normal_and_cancels_queue (test_ub_queue.QueueTests.test_terminal_ub_discards_normal_and_cancels_queue) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.021s
+
+OK

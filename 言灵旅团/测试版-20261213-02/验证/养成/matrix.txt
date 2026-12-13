@@ -1,0 +1,2 @@
+linux 3.12.14 tier 3 quotes 60060 longest note 22
+fill plans 11712 no overspend, no occupied slot selected

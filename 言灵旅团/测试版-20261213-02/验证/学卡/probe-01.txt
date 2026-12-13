@@ -1,0 +1,2 @@
+preflight, hand, required 4 4 4
+first rating, pending attack False

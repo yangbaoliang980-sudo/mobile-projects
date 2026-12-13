@@ -1,0 +1,20 @@
+PASS intent with intact receipt
+PASS repair absent receipt
+PASS repair bad encoding
+PASS repair broken json
+PASS repair wrong card
+PASS repair wrong rating
+PASS repair wrong id
+PASS repair invalid bool
+PASS repair invalid type
+PASS repair wrong shape
+PASS deny forged pair
+PASS deny unmatched intent
+PASS deny corrupt intent
+PASS deny missing native result
+PASS deny both files absent
+PASS legacy receipt confirmed
+PASS legacy receipt unconfirmed
+PASS legacy receipt wrong target
+PASS deny fake repair echo
+total 19 failed 0

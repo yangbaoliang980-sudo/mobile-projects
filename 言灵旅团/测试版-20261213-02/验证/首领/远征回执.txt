@@ -1,0 +1,23 @@
+修改前，仅核对七组回执生成结果
+boss LOSS title 挑战未成功 shown 领取出发奖励
+advice 本局仍有 1300 金币，可以先去商店或事件补充生命与护盾。
+normal LOSS title 挑战未成功 shown 领取出发奖励
+advice 本局仍有 1300 金币，可以先去商店或事件补充生命与护盾。
+boss LOSS title 下一队出战 shown 领取出发奖励
+boss WIN title 获得战利品 shown 领取出发奖励
+normal WIN title 获得战利品 shown 领取出发奖励
+boss DRAW title 达到回合上限 shown 领取出发奖励
+boss ABORTED title 已放弃本场 shown 领取出发奖励
+PASS 7 receipt fixtures
+
+修改后，同时断言展示标题、建议、接力和旧回执兼容
+boss LOSS title 挑战未成功 shown 挑战未成功
+advice 首领战无法返回商店。下次远征可在挑战前选购生命或护盾遗物。
+normal LOSS title 挑战未成功 shown 挑战未成功
+advice 下次远征遇到商店时，可优先选购生命或护盾遗物。
+boss LOSS title 下一队出战 shown 下一队出战
+boss WIN title 获得战利品 shown 获得战利品
+normal WIN title 获得战利品 shown 获得战利品
+boss DRAW title 达到回合上限 shown 达到回合上限
+boss ABORTED title 已放弃本场 shown 已放弃本场
+PASS 7 receipt fixtures

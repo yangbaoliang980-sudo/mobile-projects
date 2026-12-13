@@ -1,0 +1,18 @@
+preset party 3
+125 -> 76 no transition
+125 -> 75 phases [2] one wait, HP unchanged
+125 -> 38 phases [2] one wait, HP unchanged
+125 -> 37 phases [2, 3] one wait, HP unchanged
+125 -> 0: lethal preempts both phases
+Dawn difficulty 1 health 560 initial armour 12 enrage on turn 8
+next team 504 phase 1
+next team 336 phase 2
+next team 168 phase 3
+Traceback (most recent call last):
+  File "验证/boss.py", line 68, in <module>
+    with tempfile.TemporaryDirectory(dir=Path.cwd()) as tmp:run(Path(tmp))
+                                                            ^^^^^^^^^^^^^^
+  File "验证/boss.py", line 58, in run
+    assert armour_percent(p,1,False)>0 and armour_percent(p,2,False)==0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,175 @@
+W14/15 exit 0
+{
+  "platform": "linux",
+  "python": "3.12.14",
+  "evidence": "synthetic SQLite/backend",
+  "passed": [
+    "duplicate",
+    "limits",
+    "early",
+    "growth",
+    "daily"
+  ],
+  "failed": [],
+  "observations": {
+    "W14": {
+      "preview": 5,
+      "auto": 5,
+      "charged": 5,
+      "ledger": 1,
+      "level": 2,
+      "hp_delta": 8,
+      "attack_delta": 2,
+      "replay_after_process_restart": true
+    },
+    "price": {
+      "two_slots": [
+        4,
+        5
+      ],
+      "six_slots": [
+        24,
+        25
+      ],
+      "max_level": 10
+    },
+    "early": {
+      "forge": [
+        9,
+        10
+      ],
+      "craft_free": [
+        2,
+        3
+      ],
+      "equipped_retained": true,
+      "abandoned_preview_unchanged": true
+    },
+    "growth": {
+      "rank": 4,
+      "star": 6,
+      "unique": 10,
+      "SP": 1,
+      "dual_resource_rollback": true,
+      "replay_after_process_restart": true
+    },
+    "W15": {
+      "badges": [
+        null,
+        2,
+        3,
+        3,
+        5,
+        5,
+        5,
+        5,
+        5,
+        10,
+        10
+      ],
+      "active_days": 11,
+      "skipped_days": 1,
+      "reset": "11:59:59 -> 12:00:00 JST",
+      "victory_receipts": 11,
+      "daily_claim_replay": true,
+      "ten_pull_daily_limit": 3,
+      "player_level": 3
+    }
+  }
+}
+
+collection exit 0
+{
+  "platform": "linux",
+  "python": "3.12.14",
+  "evidence": "synthetic equipment drop and inventory APIs",
+  "same_stage_wins": 6,
+  "losses": 2,
+  "draws": 1,
+  "simultaneous_settles_per_outcome": 2,
+  "extra_replay_per_outcome": 1,
+  "dropped_equipment_rows": 12,
+  "distinct_equipment": 6,
+  "duplicate_rows": 6,
+  "inventory_and_materials_match": true,
+  "tickets_after_double_single_pull": 5,
+  "two_process_replays": true,
+  "expedition_incremental_import": [
+    10,
+    0,
+    2
+  ],
+  "star6_next_day_return": true
+}
+
+ready exit 0
+linux 3.12.14
+crystals 0 4 5 9 10 15 20 80
+ready 0 0 0 0 1 1 2 8
+ub 远征强化晶石不足；可通过普通关卡或远征结算获得
+skill1 远征强化晶石不足；可通过普通关卡或远征结算获得
+skill2 远征强化晶石不足；可通过普通关卡或远征结算获得
+ex 此角色尚未配置EX被动，不会消耗材料
+available EX at 5 1
+
+recovery exit 0
+linux 3.12.14
+requested MOCK_P04_CHAR_002 returned MOCK_P04_CHAR_002 preview revision 1 actual 1
+test_01_unpaid_stale_releases_preview (__main__.Recovery.test_01_unpaid_stale_releases_preview) ... ok
+test_02_unchanged_unpaid_can_retry (__main__.Recovery.test_02_unchanged_unpaid_can_retry) ... ok
+test_03_paid_without_checkpoint_still_recovers (__main__.Recovery.test_03_paid_without_checkpoint_still_recovers) ... ok
+test_04_committed_level_pending_not_dropped (__main__.Recovery.test_04_committed_level_pending_not_dropped) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.078s
+
+OK
+
+prior-plan exit 1
+linux 3.12.14
+Traceback (most recent call last):
+  File "test_prior_plan.py", line 44, in <module>
+    assert before==fixture.state()
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+builtin exit 1
+test_commit_before_checkpoint_crash (test_auto_growth.AutoGrowthTests.test_commit_before_checkpoint_crash) ... ok
+test_complete_and_replay (test_auto_growth.AutoGrowthTests.test_complete_and_replay) ... ok
+test_fill_only_with_no_crystals_does_not_upgrade_or_train (test_auto_growth.AutoGrowthTests.test_fill_only_with_no_crystals_does_not_upgrade_or_train) ... ERROR
+test_insufficient_rolls_back (test_auto_growth.AutoGrowthTests.test_insufficient_rolls_back) ... ok
+test_level_failure_resumes (test_auto_growth.AutoGrowthTests.test_level_failure_resumes) ... ok
+test_other_characters_equipment_is_not_taken (test_auto_growth.AutoGrowthTests.test_other_characters_equipment_is_not_taken) ... ok
+test_stale_and_receipt_tamper_rejected (test_auto_growth.AutoGrowthTests.test_stale_and_receipt_tamper_rejected) ... ok
+
+======================================================================
+ERROR: test_fill_only_with_no_crystals_does_not_upgrade_or_train (test_auto_growth.AutoGrowthTests.test_fill_only_with_no_crystals_does_not_upgrade_or_train)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_auto_growth.py", line 75, in test_fill_only_with_no_crystals_does_not_upgrade_or_train
+    self.assertEqual(after['growth'],before['growth'])
+  File "case.py", line 885, in assertEqual
+    assertion_func(first, second, msg=msg)
+  File "case.py", line 1184, in assertDictEqual
+    self.fail(self._formatMessage(msg, standardMsg))
+TypeError: 'bool' object is not callable
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.710s
+
+FAILED (errors=1)
+
+guard exit 0
+linux 3.12.14
+PASS different member advanced stage 1 done 0
+PASS another member well above stage 1 done 0
+PASS intended member removed stage 1 done 0
+PASS invalid member level stage 1 done 0
+PASS malformed step stage 1 done 0
+PASS resource shortage stage 1 done 0
+PASS different error stage 1 done 0
+PASS unrecognized response stage 1 done 0
+PASS manual exact stage 2 done 1
+PASS manual advanced stage 2 done 1
+
+failed ['prior-plan', 'builtin']

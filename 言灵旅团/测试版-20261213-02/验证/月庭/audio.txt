@@ -1,0 +1,2 @@
+AUDIO_DIAG: bgm[len=280.3s,load=Loaded,ch=2,rate=44100] src[playing=True,vol=0.35,mute=False,clip=True,spatial=0] listener[count=1,vol=1,pause=False] speakerMode=Stereo dsp=9.57866666666667 rate=48000 focused=True
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default

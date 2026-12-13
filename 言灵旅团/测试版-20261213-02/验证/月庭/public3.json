@@ -1,0 +1,121 @@
+{
+  "rules": 4,
+  "deck_name": "林灯守线",
+  "phase": "battle",
+  "sides": {
+    "player": {
+      "hp": 20,
+      "shield": 0,
+      "hand": [
+        "bulwark",
+        "lampcaptain",
+        "watchtower",
+        "duel_1_33",
+        "lampcaptain"
+      ],
+      "market": [],
+      "board": [
+        {
+          "id": "1",
+          "card": "bulwark",
+          "skill": "guard",
+          "attack": 1,
+          "hp": 3,
+          "max_hp": 3,
+          "fresh": false,
+          "attacked": false,
+          "evolution": "",
+          "ready": true,
+          "traits": [],
+          "barrier": false,
+          "stunned_this_turn": false
+        },
+        {
+          "id": "3",
+          "card": "watchtower",
+          "skill": "guard",
+          "attack": 2,
+          "hp": 4,
+          "max_hp": 4,
+          "fresh": false,
+          "attacked": false,
+          "evolution": "",
+          "ready": true,
+          "traits": [],
+          "barrier": false,
+          "stunned_this_turn": false
+        }
+      ],
+      "deck": [],
+      "pp": 3,
+      "max_pp": 3,
+      "turns": 3,
+      "bonus_used_turn": 0,
+      "ep": 2,
+      "sep": 2,
+      "evolved_this_turn": false,
+      "graveyard": [],
+      "played_count": 0,
+      "spell_count": 0
+    },
+    "ai": {
+      "hp": 19,
+      "shield": 0,
+      "hand": [],
+      "market": [],
+      "board": [
+        {
+          "id": "2",
+          "card": "duel_4_03",
+          "skill": "scripted",
+          "attack": 1,
+          "hp": 3,
+          "max_hp": 3,
+          "fresh": false,
+          "attacked": false,
+          "evolution": "",
+          "ready": true,
+          "traits": [],
+          "barrier": false,
+          "stunned_this_turn": false
+        },
+        {
+          "id": "4",
+          "card": "duel_4_05",
+          "skill": "scripted",
+          "attack": 2,
+          "hp": 2,
+          "max_hp": 2,
+          "fresh": true,
+          "attacked": false,
+          "evolution": "",
+          "ready": false,
+          "traits": [],
+          "barrier": false
+        }
+      ],
+      "deck": [],
+      "pp": 0,
+      "max_pp": 2,
+      "turns": 2,
+      "bonus_used_turn": 1,
+      "ep": 2,
+      "sep": 2,
+      "evolved_this_turn": false,
+      "graveyard": [],
+      "played_count": 1,
+      "spell_count": 0
+    }
+  },
+  "turn": 3,
+  "revision": 162,
+  "first": "player",
+  "opponent": "还灯人",
+  "opponent_deck": "回声灯会",
+  "next_unit": 4,
+  "log": [],
+  "result": null,
+  "event": null,
+  "seconds": 60,
+  "draw": null
+}

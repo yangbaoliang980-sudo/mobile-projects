@@ -1,0 +1,4 @@
+preflight, hand, required 4 4 4
+PASS saved 01 normal halfway
+PASS resumed 01 normal two outstanding cards, one original command
+PASS exact native log, receipts and intents 4

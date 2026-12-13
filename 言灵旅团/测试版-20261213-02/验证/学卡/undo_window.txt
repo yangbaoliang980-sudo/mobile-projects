@@ -1,0 +1,12 @@
+PASS post-undo/pre-save rolled back
+PASS post-undo/pre-marker rolled back
+PASS pre-undo restart preserved
+PASS wrong row blocked
+PASS stale marker blocked
+PASS missing intent blocked
+PASS invalid intent blocked
+PASS unconfirmed blocked
+PASS native conflict blocked
+PASS no undo requested preserved
+PASS empty undo record blocked
+11 of 11 passed

@@ -1,0 +1,1 @@
+PortraitButton hover reads gauge and caption True

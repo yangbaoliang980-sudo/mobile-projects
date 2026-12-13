@@ -1,0 +1,6 @@
+PASS first card Again restored at original slot, no battle call
+PASS changed combat revision kept
+PASS retry after local save interruption matches one successful recovery
+PASS rejected native response: wrong
+PASS rejected native response: missing
+PASS rejected native response: bool

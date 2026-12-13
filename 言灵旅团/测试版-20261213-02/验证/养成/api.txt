@@ -1,0 +1,11 @@
+linux 3.12.14 d31d9dd5c33159ca (slots, equipment fragments, memory, rank, stars)
+equipmentEquip (1, 43, 19, 1, 1) Rank 1→2 · 还差 5 件装备 ★1→★2 · 记忆碎片还差 1
+equipmentFillEmpty (5, 3, 19, 1, 1) Rank 1→2 · 还差 1 件装备 ★1→★2 · 记忆碎片还差 1
+equipmentFillEmpty (6, 3, 20, 1, 1) Rank 1→2 · 可晋升，保留装备属性 ★1→★2 · 消耗 20 记忆碎片
+equipmentRankUp (0, 3, 20, 2, 1) Rank 2→3 · 还差 6 件装备 ★1→★2 · 消耗 20 记忆碎片
+equipmentRankUp 消耗已穿装备 6 件 · 已穿齐，无需原石 六槽清空，属性保留。技能上限 5→10 {'max_hp': 354, 'attack': 49, 'defense': 20} {'max_hp': 366, 'attack': 52, 'defense': 21}
+blossom (0, 3, 0, 2, 2) Rank 2→3 · 还差 6 件装备 ★2→★3 · 记忆碎片还差 40
+blossom 消耗 20 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 366, 'attack': 52, 'defense': 21} {'max_hp': 386, 'attack': 55, 'defense': 23}
+PASS reload, stale command, no Anki, no UI strings in admission
+
+Exit code 0

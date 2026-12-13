@@ -1,0 +1,47 @@
+03:13:56.285164 input 1 hp [102, 132, 108, 360] TP [0, 0, 0]
+03:13:56.354751 t03normal0 delta 3.3
+03:13:57.063854 key space
+03:13:59.232063 t03back0 delta 4.5
+03:13:59.753993 key 1
+03:14:02.773141 input 2 hp [102, 132, 108, 341] TP [4, 0, 0]
+03:14:04.587775 t03normal1 delta 3.3
+03:14:05.300464 key space
+03:14:07.498992 t03back1 delta 4.5
+03:14:08.014935 key 1
+03:14:13.213794 input 3 hp [102, 132, 108, 330] TP [4, 4, 0]
+03:14:14.666283 t03normal2 delta 3.3
+03:14:15.378587 key space
+03:14:16.931319 t03back2 delta 4.5
+03:14:17.450719 key 1
+03:14:22.638154 input 4 hp [74, 132, 108, 319] TP [4, 4, 4]
+03:14:23.947016 t03normal3 delta 3.3
+03:14:24.680155 key space
+03:14:27.330780 t03back3 delta 4.5
+03:14:27.852237 key 1
+03:14:33.114386 input 5 hp [74, 132, 108, 297] TP [8, 4, 4]
+03:14:34.620156 t03normal4 delta 3.3
+03:14:35.337210 key space
+03:14:38.436749 t03back4 delta 4.5
+03:14:38.948496 key 1
+03:14:44.145425 input 6 hp [74, 132, 108, 287] TP [8, 8, 4]
+03:14:46.546737 t03normal5 delta 3.3
+03:14:47.275274 key space
+03:14:49.623240 t03back5 delta 4.5
+03:14:50.145810 key 1
+03:15:00.009371 input 7 hp [74, 132, 108, 277] TP [8, 8, 8]
+03:15:03.209719 t03normal6 delta 3.3
+03:15:03.934262 key space
+03:15:06.654136 t03back6 delta 4.5
+03:15:07.178499 key 1
+03:15:14.921638 t03readyUB delta 3.3
+03:15:16.015513 t03charge
+03:15:16.017276 before UB 7 ratings, 12 TP
+03:15:16.233286 click 594 685 twice=False
+03:15:16.795151 frame 0 () False False TP=12 held=1 ratings=7
+03:15:17.230981 frame 1 ('queued',) False False TP=12 held=1 ratings=7
+03:15:18.644983 frame 4 ('active',) False False TP=2 held=0 ratings=7
+03:15:22.133010 frame 11 ('completed',) False True TP=2 held=0 ratings=7
+03:15:25.651850 frame 19 ('completed',) False False TP=2 held=1 ratings=7
+03:15:27.839140 t03restored delta 3.3
+03:15:28.942152 t03restore
+03:15:28.945070 PASS same token, one UB, no rating, -10 TP

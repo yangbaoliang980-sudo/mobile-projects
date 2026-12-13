@@ -1,0 +1,28 @@
+linux 3.12.14 isolated synthetic SQLite only
+test_01_recipe_without_fragments (__main__.Gear.test_01_recipe_without_fragments) ... ok
+test_02_mixed_and_other_member (__main__.Gear.test_02_mixed_and_other_member) ... mixed 旅途短剑 +1×2、旅途短剑×2、碎片×10
+ok
+test_03_existing_and_old_receipt (__main__.Gear.test_03_existing_and_old_receipt) ... ok
+test_04_short_by_one_and_worn_replacement (__main__.Gear.test_04_short_by_one_and_worn_replacement) ... ok
+test_05_preview_and_shared_budget (__main__.Gear.test_05_preview_and_shared_budget) ... quick fill [('weapon', 'travel_blade_r2', '空闲成品 · 无消耗'), ('weapon2', 'travel_blade', '碎片×10'), ('armor', 'guard_mail', '碎片×10')]
+ok
+test_06_fill_empty_rollback (__main__.Gear.test_06_fill_empty_rollback) ... ok
+test_07_duplicate_threads_and_stale_request (__main__.Gear.test_07_duplicate_threads_and_stale_request) ... ok
+test_08_growth_preview (__main__.Gear.test_08_growth_preview) ... rank 2 消耗已穿装备 6 件 · 已穿齐，无需原石 六槽清空，属性保留。技能上限 5→10 {'max_hp': 194, 'attack': 28, 'defense': 16} {'max_hp': 206, 'attack': 31, 'defense': 17}
+rank 3 消耗已穿装备 6 件 · 已穿齐，无需原石 六槽清空，属性保留。技能上限 10→15 {'max_hp': 294, 'attack': 39, 'defense': 23} {'max_hp': 306, 'attack': 42, 'defense': 24}
+rank 4 消耗已穿装备 6 件 · 已穿齐，无需原石 六槽清空，属性保留。技能上限 15→20 {'max_hp': 394, 'attack': 50, 'defense': 30} {'max_hp': 406, 'attack': 53, 'defense': 31}
+star 2 消耗 20 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 406, 'attack': 53, 'defense': 31} {'max_hp': 426, 'attack': 56, 'defense': 33}
+star 3 消耗 40 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 426, 'attack': 56, 'defense': 33} {'max_hp': 446, 'attack': 59, 'defense': 35}
+star 4 消耗 60 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 446, 'attack': 59, 'defense': 35} {'max_hp': 466, 'attack': 62, 'defense': 37}
+star 5 消耗 80 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 466, 'attack': 62, 'defense': 37} {'max_hp': 486, 'attack': 65, 'defense': 39}
+star 6 消耗 100 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 486, 'attack': 65, 'defense': 39} {'max_hp': 506, 'attack': 68, 'defense': 41}
+ok
+test_09_insufficient_stars_and_bad_slot (__main__.Gear.test_09_insufficient_stars_and_bad_slot) ... ok
+test_10_auto_growth_never_spends_fragments (__main__.Gear.test_10_auto_growth_never_spends_fragments) ... ok
+test_11_existing_stock_first (__main__.Gear.test_11_existing_stock_first) ... ok
+test_12_note_lengths_and_exact_prices (__main__.Gear.test_12_note_lengths_and_exact_prices) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.518s
+
+OK

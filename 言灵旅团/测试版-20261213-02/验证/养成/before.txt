@@ -1,0 +1,133 @@
+linux 3.12.14 isolated synthetic SQLite only
+test_01_recipe_without_fragments (__main__.Gear.test_01_recipe_without_fragments) ... ERROR
+test_02_mixed_and_other_member (__main__.Gear.test_02_mixed_and_other_member) ... mixed None
+ERROR
+test_03_existing_and_old_receipt (__main__.Gear.test_03_existing_and_old_receipt) ... ok
+test_04_short_by_one_and_worn_replacement (__main__.Gear.test_04_short_by_one_and_worn_replacement) ... ERROR
+test_05_preview_and_shared_budget (__main__.Gear.test_05_preview_and_shared_budget) ... quick fill [('weapon', 'travel_blade_r2', None)]
+FAIL
+test_06_fill_empty_rollback (__main__.Gear.test_06_fill_empty_rollback) ... ERROR
+test_07_duplicate_threads_and_stale_request (__main__.Gear.test_07_duplicate_threads_and_stale_request) ... ERROR
+test_08_growth_preview (__main__.Gear.test_08_growth_preview) ... FAIL
+test_09_insufficient_stars_and_bad_slot (__main__.Gear.test_09_insufficient_stars_and_bad_slot) ... ERROR
+test_10_auto_growth_never_spends_fragments (__main__.Gear.test_10_auto_growth_never_spends_fragments) ... ok
+test_11_existing_stock_first (__main__.Gear.test_11_existing_stock_first) ... ok
+test_12_note_lengths_and_exact_prices (__main__.Gear.test_12_note_lengths_and_exact_prices) ... ERROR
+
+======================================================================
+ERROR: test_01_recipe_without_fragments (__main__.Gear.test_01_recipe_without_fragments)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_quick_gear.py", line 59, in test_01_recipe_without_fragments
+    self.replay(req)
+  File "test_quick_gear.py", line 52, in replay
+    self.send(req)
+  File "test_quick_gear.py", line 50, in send
+    def send(self,req,mod=eq):return mod.mutate(self.path,req,set(STATS))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "equipment_system.py", line 1033, in mutate
+    if old!=item and target['available']<1:raise ValueError('没有可穿戴的空闲装备')
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: 没有可穿戴的空闲装备
+
+======================================================================
+ERROR: test_02_mixed_and_other_member (__main__.Gear.test_02_mixed_and_other_member)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_quick_gear.py", line 66, in test_02_mixed_and_other_member
+    self.assertTrue(p['can_equip'] and p['auto_craft'])
+                    ~^^^^^^^^^^^^^
+KeyError: 'can_equip'
+
+======================================================================
+ERROR: test_04_short_by_one_and_worn_replacement (__main__.Gear.test_04_short_by_one_and_worn_replacement)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_quick_gear.py", line 92, in test_04_short_by_one_and_worn_replacement
+    self.assertFalse(p['can_equip'])
+                     ~^^^^^^^^^^^^^
+KeyError: 'can_equip'
+
+======================================================================
+ERROR: test_06_fill_empty_rollback (__main__.Gear.test_06_fill_empty_rollback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_quick_gear.py", line 122, in test_06_fill_empty_rollback
+    with self.assertRaisesRegex(sqlite3.IntegrityError,'simulated failure'):self.send(cmd)
+                                                                            ^^^^^^^^^^^^^^
+  File "test_quick_gear.py", line 50, in send
+    def send(self,req,mod=eq):return mod.mutate(self.path,req,set(STATS))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "equipment_system.py", line 1019, in mutate
+    if not plan:raise ValueError('没有可填充的空槽或空闲装备；不会替换其他角色的装备')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: 没有可填充的空槽或空闲装备；不会替换其他角色的装备
+
+======================================================================
+ERROR: test_07_duplicate_threads_and_stale_request (__main__.Gear.test_07_duplicate_threads_and_stale_request)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_quick_gear.py", line 132, in test_07_duplicate_threads_and_stale_request
+    list(pool.map(self.send,[cmd,cmd]))
+  File "_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "_base.py", line 401, in __get_result
+    raise self._exception
+  File "thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "test_quick_gear.py", line 50, in send
+    def send(self,req,mod=eq):return mod.mutate(self.path,req,set(STATS))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "equipment_system.py", line 1033, in mutate
+    if old!=item and target['available']<1:raise ValueError('没有可穿戴的空闲装备')
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: 没有可穿戴的空闲装备
+
+======================================================================
+ERROR: test_09_insufficient_stars_and_bad_slot (__main__.Gear.test_09_insufficient_stars_and_bad_slot)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_quick_gear.py", line 172, in test_09_insufficient_stars_and_bad_slot
+    self.assertFalse(p['can_execute'])
+                     ~^^^^^^^^^^^^^^^
+KeyError: 'can_execute'
+
+======================================================================
+ERROR: test_12_note_lengths_and_exact_prices (__main__.Gear.test_12_note_lengths_and_exact_prices)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_quick_gear.py", line 196, in test_12_note_lengths_and_exact_prices
+    self.assertEqual(row['auto_shards'],{1:10,2:30,3:90}[row['rank']])
+                     ~~~^^^^^^^^^^^^^^^
+KeyError: 'auto_shards'
+
+======================================================================
+FAIL: test_05_preview_and_shared_budget (__main__.Gear.test_05_preview_and_shared_budget)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_quick_gear.py", line 104, in test_05_preview_and_shared_budget
+    self.assertEqual(len(plan),3)
+AssertionError: 1 != 3
+
+======================================================================
+FAIL: test_08_growth_preview (__main__.Gear.test_08_growth_preview)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_quick_gear.py", line 140, in test_08_growth_preview
+    self.assertEqual(p['cost']['当前穿戴装备'],6)
+AssertionError: 0 != 6
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.119s
+
+FAILED (failures=2, errors=7)
+
+Exit code 1

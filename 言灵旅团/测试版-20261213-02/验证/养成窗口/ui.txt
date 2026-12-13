@@ -1,0 +1,8 @@
+Matched start resources · preview/cancel read-only
+bDetail (commands,equipment shards,memory shards,occupied) (1, 30, 20, 1) revision 4
+bSingle (commands,equipment shards,memory shards,occupied) (2, 20, 20, 2) revision 5
+bSix (commands,equipment shards,memory shards,occupied) (3, 0, 20, 7) revision 6
+bRank (commands,equipment shards,memory shards,occupied) (4, 0, 20, 1) revision 7
+bStar (commands,equipment shards,memory shards,occupied) (5, 0, 0, 1) revision 8
+One request for each atomic mutation. Other hero retained her ring.
+Final direct equip path matches the prior recipe shortcut at all 11 shared snapshots.

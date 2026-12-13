@@ -1,0 +1,17 @@
+01
+D 9 preview {'max_hp': 1850, 'attack': 320, 'defense': 114} combat {'max_hp': 2407, 'attack': 422, 'defense': 165} mismatch 5
+D 10 preview {'max_hp': 1850, 'attack': 320, 'defense': 114} combat {'max_hp': 2407, 'attack': 425, 'defense': 165} mismatch 5
+D1-D10 fixed HP [560, 728, 4357, 5460, 6720, 8137, 9712, 11445, 13335, 15382] + 30 normal profiles unchanged
+legacy D3 replay 2f35aeeb60a5d31a8a42b5b9a6762d66e29eddd5a84313d0ee5d18228bc5cdda
+current D3 replay 2f35aeeb60a5d31a8a42b5b9a6762d66e29eddd5a84313d0ee5d18228bc5cdda
+PASS
+
+02
+D 9 preview {'max_hp': 2407, 'attack': 422, 'defense': 165} combat {'max_hp': 2407, 'attack': 422, 'defense': 165} mismatch 0
+D 10 preview {'max_hp': 2407, 'attack': 425, 'defense': 165} combat {'max_hp': 2407, 'attack': 425, 'defense': 165} mismatch 0
+D1-D10 fixed HP [560, 728, 4357, 5460, 6720, 8137, 9712, 11445, 13335, 15382] + 30 normal profiles unchanged
+soft-cap monotonicity, continued damage, fracture bonus, legacy, authored, replacement team PASS
+legacy D3 replay 2f35aeeb60a5d31a8a42b5b9a6762d66e29eddd5a84313d0ee5d18228bc5cdda
+current D3 replay d4a5a3c487ff25773604e9d3e47d006e4cb447e41d2024ddf54d646408ad46dc
+campaign guards and authored override PASS
+PASS

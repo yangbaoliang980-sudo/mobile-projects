@@ -1,0 +1,13 @@
+2026-12-13 03:10:25 UTC · 02 月庭预设列表，独立 yl7duel.monitor
+	Sink: 2
+	Sample Specification: s16le 2ch 48000Hz
+		media.name = "audio stream #1"
+		application.name = "Brigade.exe"
+		application.process.id = "48679"
+		application.process.binary = "wine64"
+本次隔离设备的唯一输入
+55	2	175	protocol-native.c	s16le 2ch 48000Hz
+声道 采样率 帧数
+2 48000 191919
+dBFS RMS -30.824351058336088 peak -12.013675960677308 clip count 0
+100ms active (RMS > -60dBFS) 40 of 40

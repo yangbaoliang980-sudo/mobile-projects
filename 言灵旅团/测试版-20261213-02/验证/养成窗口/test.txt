@@ -1,0 +1,14 @@
+PASS eight tabs
+PASS cost required, stock first
+PASS mixed ingredients and returned item
+PASS no fictitious stock
+PASS partial empty slots, 10 spent
+PASS rank shortage and cap
+PASS star shortage
+PASS live growth unchanged
+PASS visible rank outcome
+PASS stale preview fallback
+PASS growth dialog titles
+PASS one permanent effect and correct target star
+PASS maximum rank and star
+13 checks

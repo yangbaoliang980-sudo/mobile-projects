@@ -1,0 +1,17 @@
+DrawMigratedTemplateNative  branches=69  UI=1
+DrawEquipmentPage  branches=134  UI=4
+DrawEquipmentPageDetail  branches=31  UI=4
+DrawEquipmentPageOverlay  branches=54  UI=1
+AskEquipmentPageEquip  branches=12  UI=1
+DrawEquipmentConfirmBody  branches=26  UI=1
+DrawEquipmentFillBill  branches=14  UI=2
+DrawEquipmentRecipe  branches=156  UI=1
+DrawEquipmentSlotPicker  branches=21  UI=1
+RankTrainingData  branches=26  UI=1
+BlossomTrainingData  branches=25  UI=1
+GrowthConfirmTemplateData  branches=45  UI=1
+ArmGrowthReceipt  branches=8  UI=1
+CommitGrowthReceipt  branches=36  UI=1
+DrawEquipmentSlots  branches=47  UI=0
+DrawEquipmentInventory  branches=180  UI=0
+<DrawEquipmentSlotPicker>b__2  branches=3  UI=1

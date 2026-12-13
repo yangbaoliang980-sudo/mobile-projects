@@ -1,0 +1,70 @@
+startup player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review False False [(3, 20)] record 1 2
+loading player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review False False [(3, 20)] record 1 2
+join1 player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review False False [(3, 20)] record 1 2
+join2 player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review False False [(3, 20)] record 1 2
+resumed player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review False False [(3, 20)] record 1 2
+inspect player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review False False [(3, 20)] record 1 2
+rally player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review False False [(3, 20)] record 1 2
+order player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review True False [(3, 20)] record 1 2
+ask3 player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review True False [(3, 20)] record 1 2
+cancelEarly player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review True False [(3, 20)] record 1 2
+later3 player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review True True [(3, 20)] record 1 2
+esc3 player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review False False [(3, 20)] record 1 2
+cancelled player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review False False [(3, 20)] record 1 2
+orderAgain player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review True False [(3, 20)] record 1 2
+askAgain player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review True False [(3, 20)] record 1 2
+forgot player battle 162 turn 3 hp 20 19 pp 3 3 ep 2 2 bonus 0 hand 5 board 2 2 review True False [(3, 20)] record 1 2
+buffed player battle 163 turn 3 hp 20 19 pp 0 3 ep 2 2 bonus 0 hand 4 board 3 2 review False False [(1, 1), (3, 20)] record 1 2
+stopHealTarget player battle 163 turn 3 hp 20 19 pp 0 3 ep 2 2 bonus 0 hand 4 board 3 2 review False False [(1, 1), (3, 20)] record 1 2
+stopHealHit player battle 164 turn 3 hp 20 19 pp 0 3 ep 2 2 bonus 0 hand 4 board 3 1 review False False [(1, 1), (3, 20)] record 1 2
+stopHealAfter player battle 164 turn 3 hp 20 19 pp 0 3 ep 2 2 bonus 0 hand 4 board 3 1 review False False [(1, 1), (3, 20)] record 1 2
+pokeTarget player battle 164 turn 3 hp 20 19 pp 0 3 ep 2 2 bonus 0 hand 4 board 3 1 review False False [(1, 1), (3, 20)] record 1 2
+pokeHit player battle 165 turn 3 hp 20 17 pp 0 3 ep 2 2 bonus 0 hand 4 board 3 1 review False False [(1, 1), (3, 20)] record 1 2
+pokeAfter player battle 165 turn 3 hp 20 17 pp 0 3 ep 2 2 bonus 0 hand 4 board 3 1 review False False [(1, 1), (3, 20)] record 1 2
+t3End player opponent 166 turn 3 hp 20 17 pp 0 3 ep 2 2 bonus 0 hand 4 board 3 1 review False False [(1, 1), (3, 20)] record 1 2
+t3After player battle 168 turn 4 hp 20 17 pp 4 4 ep 2 2 bonus 0 hand 5 board 3 2 review False False [(1, 1), (3, 20)] record 1 2
+spend1X player battle 168 turn 4 hp 20 17 pp 4 4 ep 2 2 bonus 0 hand 5 board 3 2 review False False [(1, 1), (3, 20)] record 1 2
+spend1Front player battle 168 turn 4 hp 20 17 pp 4 4 ep 2 2 bonus 0 hand 5 board 3 2 review True False [(1, 1), (3, 20)] record 1 2
+spend1Y player battle 168 turn 4 hp 20 17 pp 4 4 ep 2 2 bonus 0 hand 5 board 3 2 review True False [(1, 1), (3, 20)] record 1 2
+spend1Z player battle 169 turn 4 hp 20 17 pp 3 4 ep 2 2 bonus 0 hand 4 board 4 2 review False False [(1, 1), (3, 21)] record 1 2
+rally3 player battle 169 turn 4 hp 20 17 pp 3 4 ep 2 2 bonus 0 hand 4 board 4 2 review False False [(1, 1), (3, 21)] record 1 2
+rally4X player battle 169 turn 4 hp 20 17 pp 3 4 ep 2 2 bonus 0 hand 4 board 4 2 review True False [(1, 1), (3, 21)] record 1 2
+rally4Front player battle 169 turn 4 hp 20 17 pp 3 4 ep 2 2 bonus 0 hand 4 board 4 2 review True False [(1, 1), (3, 21)] record 1 2
+rally4Y player battle 169 turn 4 hp 20 17 pp 3 4 ep 2 2 bonus 0 hand 4 board 4 2 review True False [(1, 1), (3, 21)] record 1 2
+rally4Z player battle 170 turn 4 hp 20 17 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+off1Target player battle 170 turn 4 hp 20 17 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+off1Hit player battle 171 turn 4 hp 20 13 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+off1After player battle 171 turn 4 hp 20 13 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+off0Target player battle 171 turn 4 hp 20 13 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+off0Hit player battle 172 turn 4 hp 20 10 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+off0After player battle 172 turn 4 hp 20 10 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+off2Target player battle 172 turn 4 hp 20 10 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+off2Hit player battle 173 turn 4 hp 20 8 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+off2After player battle 173 turn 4 hp 20 8 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+rush4 player battle 173 turn 4 hp 20 8 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+t4End player opponent 174 turn 4 hp 20 8 pp 0 4 ep 2 2 bonus 0 hand 3 board 5 2 review False False [(1, 1), (3, 22)] record 1 2
+t4After player battle 178 turn 5 hp 20 8 pp 5 5 ep 2 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 1 2
+read5 player battle 178 turn 5 hp 20 8 pp 5 5 ep 2 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 1 2
+evo5Choose player battle 178 turn 5 hp 20 8 pp 5 5 ep 2 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 1 2
+evo5Evolve player battle 179 turn 5 hp 20 8 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 1 2
+evo5After player battle 179 turn 5 hp 20 8 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 1 2
+burst0Target player battle 179 turn 5 hp 20 8 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 1 2
+burst0Hit player battle 180 turn 5 hp 20 2 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 1 2
+burst0After player battle 180 turn 5 hp 20 2 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 1 2
+burst1Target player battle 180 turn 5 hp 20 2 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 1 2
+burst1Hit player battle 180 turn 5 hp 20 2 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 1 2
+burst1After player result 181 turn 5 hp 20 0 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 2 2
+result5 player result 181 turn 5 hp 20 0 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 2 2
+combatLog player result 181 turn 5 hp 20 0 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 2 2
+displayLog player result 181 turn 5 hp 20 0 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 2 2
+filtered player result 181 turn 5 hp 20 0 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 2 2
+backToGame player result 181 turn 5 hp 20 0 pp 5 5 ep 1 2 bonus 0 hand 4 board 4 3 review False False [(1, 1), (3, 22)] record 2 2
+backDeck wins 2 losses 2
+guide wins 2 losses 2
+rules wins 2 losses 2
+escRules wins 2 losses 2
+builder wins 2 losses 2
+builder2 wins 2 losses 2
+less wins 2 losses 2
+replace wins 2 losses 2
+closeEdit wins 2 losses 2
