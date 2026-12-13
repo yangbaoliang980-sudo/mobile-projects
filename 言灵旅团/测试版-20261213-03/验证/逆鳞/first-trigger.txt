@@ -1,0 +1,125 @@
+platform linux 3.12.14 content d31d9dd5c33159ca
+build encounter style ATK bossHP bossLeft turns normals UB enemyAttacks phases maxLoss% alive HP maxHP outcome
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+hero slot1 normal opening None 15382 shields [0, 0, 0, 0, 0]
+hero slot2 normal opening None 14805 shields [0, 0, 0, 0, 0]
+hero slot3 normal opening None 14211 shields [0, 0, 0, 0, 0]
+hero slot4 normal opening None 13617 shields [0, 0, 0, 0, 0]
+hero slot5 normal opening None 13016 shields [0, 0, 0, 0, 0]
+turn 1 STRIKE bossHP 12422
+hit slot1 postDefense 45 absorbed 0 hpLoss 45
+hero slot1 normal opening False 12422 shields [0, 0, 0, 0, 0]
+hero slot2 normal opening False 11765 shields [0, 0, 0, 0, 0]
+hero slot3 normal opening False 11115 shields [279, 279, 279, 279, 279]
+hero slot4 normal opening False 10465 shields [279, 279, 279, 279, 279]
+hero slot5 normal opening False 9807 shields [279, 279, 279, 279, 279]
+heal 2 slot5 to slot1 45
+turn 2 ENTRY_WAIT bossHP 9157
+hero slot1 normal opening False 9157 shields [279, 279, 279, 279, 279]
+hero slot1 ub opening False 8424 shields [279, 279, 279, 279, 279]
+hit slot1 postDefense 712 absorbed 279 hpLoss 433
+hero slot2 normal opening False 7765 shields [0, 279, 279, 279, 279]
+hero slot2 ub opening False 7071 shields [0, 279, 279, 279, 279]
+hit slot2 postDefense 692 absorbed 558 hpLoss 134
+hero slot3 normal opening False 6419 shields [279, 0, 558, 558, 558]
+hero slot3 ub opening False 5695 shields [279, 0, 558, 558, 558]
+hit slot3 postDefense 709 absorbed 558 hpLoss 151
+hero slot4 normal opening False 5043 shields [279, 0, 0, 558, 558]
+hero slot4 ub opening True 4308 shields [279, 0, 0, 558, 558]
+hero slot5 normal opening True 3142 shields [279, 0, 0, 558, 558]
+hero slot5 ub opening True 2345 shields [279, 0, 0, 558, 558]
+heal 3 slot5 to slot1 279
+heal 3 slot5 to slot2 134
+heal 3 slot5 to slot3 151
+turn 3 ENTRY_WAIT bossHP 1190
+hero slot1 normal opening False 1190 shields [279, 0, 0, 558, 558]
+hero slot2 normal opening False 488 shields [279, 0, 0, 558, 558]
+totals {'incoming': 2158, 'absorbed': 1395, 'hp_loss': 763, 'healed': 609, 'shields': 2790}
+r4plus D10 ready 2021 15382 0 4 17 5 1 3 7.6 5 10053 10207 WIN
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+hero slot1 normal opening None 9712 shields [0, 0, 0, 0, 0]
+hero slot2 normal opening None 9187 shields [0, 0, 0, 0, 0]
+hero slot3 normal opening None 8643 shields [0, 0, 0, 0, 0]
+hero slot4 normal opening None 8099 shields [0, 0, 0, 0, 0]
+hero slot5 normal opening None 7548 shields [0, 0, 0, 0, 0]
+turn 1 STRIKE bossHP 7004
+hit slot1 postDefense 35 absorbed 0 hpLoss 35
+hero slot1 normal opening False 7004 shields [0, 0, 0, 0, 0]
+hero slot2 normal opening False 6395 shields [0, 0, 0, 0, 0]
+hero slot3 normal opening True 5793 shields [279, 279, 279, 279, 279]
+hero slot4 normal opening True 5090 shields [279, 279, 279, 279, 279]
+hero slot5 normal opening True 4374 shields [279, 279, 279, 279, 279]
+heal 2 slot5 to slot1 35
+turn 2 ENTRY_WAIT bossHP 3671
+hero slot1 normal opening False 3671 shields [279, 279, 279, 279, 279]
+hero slot1 ub opening False 2993 shields [279, 279, 279, 279, 279]
+hit slot1 postDefense 712 absorbed 279 hpLoss 433
+hero slot2 normal opening True 2392 shields [0, 279, 279, 279, 279]
+hero slot2 ub opening True 1690 shields [0, 279, 279, 279, 279]
+hero slot3 normal opening True 692 shields [279, 558, 558, 558, 558]
+totals {'incoming': 747, 'absorbed': 279, 'hp_loss': 468, 'healed': 35, 'shields': 2790}
+r4plus D7 ready 2021 9712 0 3 13 2 1 3 10.3 5 9774 10207 WIN
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+hero slot1 normal opening None 11445 shields [0, 0, 0, 0, 0]
+hero slot2 normal opening None 10965 shields [0, 0, 0, 0, 0]
+hero slot3 normal opening None 10467 shields [0, 0, 0, 0, 0]
+hero slot4 normal opening None 9969 shields [0, 0, 0, 0, 0]
+hero slot5 normal opening None 9464 shields [0, 0, 0, 0, 0]
+turn 1 STRIKE bossHP 8966
+hit slot1 postDefense 38 absorbed 0 hpLoss 38
+hero slot1 normal opening False 8966 shields [0, 0, 0, 0, 0]
+hero slot2 normal opening False 8404 shields [0, 0, 0, 0, 0]
+hero slot3 normal opening False 7849 shields [279, 279, 279, 279, 279]
+hero slot4 normal opening False 7294 shields [279, 279, 279, 279, 279]
+hero slot5 normal opening True 6730 shields [279, 279, 279, 279, 279]
+heal 2 slot5 to slot1 38
+turn 2 ENTRY_WAIT bossHP 6038
+hero slot1 normal opening False 6038 shields [279, 279, 279, 279, 279]
+hero slot1 ub opening False 5404 shields [279, 279, 279, 279, 279]
+hit slot1 postDefense 712 absorbed 279 hpLoss 433
+hero slot2 normal opening False 4846 shields [0, 279, 279, 279, 279]
+hero slot2 ub opening False 4252 shields [0, 279, 279, 279, 279]
+hit slot2 postDefense 692 absorbed 558 hpLoss 134
+hero slot3 normal opening False 3701 shields [279, 0, 558, 558, 558]
+hero slot3 ub opening True 3076 shields [279, 0, 558, 558, 558]
+hero slot4 normal opening True 2134 shields [279, 0, 558, 558, 558]
+hero slot4 ub opening True 1387 shields [279, 0, 558, 558, 558]
+hero slot5 normal opening True 433 shields [279, 0, 558, 558, 558]
+totals {'incoming': 1442, 'absorbed': 837, 'hp_loss': 605, 'healed': 38, 'shields': 2790}
+r4plus D8 ready 2021 11445 0 3 15 4 1 3 8.3 5 9640 10207 WIN
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+hero slot1 normal opening None 13335 shields [0, 0, 0, 0, 0]
+hero slot2 normal opening None 12808 shields [0, 0, 0, 0, 0]
+hero slot3 normal opening None 12263 shields [0, 0, 0, 0, 0]
+hero slot4 normal opening None 11718 shields [0, 0, 0, 0, 0]
+hero slot5 normal opening None 11167 shields [0, 0, 0, 0, 0]
+turn 1 STRIKE bossHP 10622
+hit slot1 postDefense 42 absorbed 0 hpLoss 42
+hero slot1 normal opening False 10622 shields [0, 0, 0, 0, 0]
+hero slot2 normal opening False 10014 shields [0, 0, 0, 0, 0]
+hero slot3 normal opening False 9413 shields [279, 279, 279, 279, 279]
+hero slot4 normal opening False 8812 shields [279, 279, 279, 279, 279]
+hero slot5 normal opening False 8203 shields [279, 279, 279, 279, 279]
+heal 2 slot5 to slot1 42
+turn 2 ENTRY_WAIT bossHP 7602
+hero slot1 normal opening False 7602 shields [279, 279, 279, 279, 279]
+hero slot1 ub opening False 6920 shields [279, 279, 279, 279, 279]
+hit slot1 postDefense 712 absorbed 279 hpLoss 433
+hero slot2 normal opening False 6313 shields [0, 279, 279, 279, 279]
+hero slot2 ub opening False 5671 shields [0, 279, 279, 279, 279]
+hit slot2 postDefense 692 absorbed 558 hpLoss 134
+hero slot3 normal opening False 5071 shields [279, 0, 558, 558, 558]
+hero slot3 ub opening False 4398 shields [279, 0, 558, 558, 558]
+hit slot3 postDefense 709 absorbed 558 hpLoss 151
+hero slot4 normal opening True 3798 shields [279, 0, 0, 558, 558]
+hero slot4 ub opening True 3000 shields [279, 0, 0, 558, 558]
+hero slot5 normal opening True 1944 shields [279, 0, 0, 558, 558]
+hero slot5 ub opening True 1202 shields [279, 0, 0, 558, 558]
+heal 3 slot5 to slot1 279
+heal 3 slot5 to slot2 134
+heal 3 slot5 to slot3 151
+turn 3 ENTRY_WAIT bossHP 157
+hero slot1 normal opening False 157 shields [279, 0, 0, 558, 558]
+totals {'incoming': 2155, 'absorbed': 1395, 'hp_loss': 760, 'healed': 606, 'shields': 2790}
+r4plus D9 ready 2021 13335 0 4 16 5 1 3 7.9 5 10053 10207 WIN
+PASS 4 battles

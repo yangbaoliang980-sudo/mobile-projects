@@ -1,0 +1,21 @@
+Linux 3.12.14 / provisional 03 overlay on 02, same paths as the documented test runners
+revision_guard 0
+----------------------------------------------------------------------
+Ran 8 tests in 0.385s
+
+OK
+regression 0
+----------------------------------------------------------------------
+Ran 7 tests in 0.142s
+
+OK
+rematch_loop 0
+120 openings, 120 swaps, 120 valid forfeits, 119 stale forfeits rejected, final revision 359
+autoplay 0
+5bd1f208d47612e55e8565086dcf62c8918fc4c487a4390107ab42e1fe1893c1  03 autocheck
+5bd1f208d47612e55e8565086dcf62c8918fc4c487a4390107ab42e1fe1893c1  02 autocheck
+autoplay_hints 0
+5bd1f208d47612e55e8565086dcf62c8918fc4c487a4390107ab42e1fe1893c1  03 hints
+5bd1f208d47612e55e8565086dcf62c8918fc4c487a4390107ab42e1fe1893c1  02 hints
+1e8c9e1b32ab869fe96f2f8fe26e88214d50eba4bf53298f58037ab8a47add8b  patch/card_duel_study.py
+a7e9361a561621d4b1fa41dea89a2deca1e7480690dcc8f551d101e64a094a88  patch/anki_probe/study_queue.py

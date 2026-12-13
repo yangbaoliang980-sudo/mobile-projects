@@ -1,0 +1,21 @@
+Before
+Base reduced volume 50
+Trial reduced volume 50
+bc1d30767da27b318557d4b87cc48f3d75ef3057cb6a4186b20ccb97c1c848a4  Base/Player/Brigade_Data/Managed/Assembly-CSharp.dll
+65a3ef221635394d4fbfedc77a8d56d04a516318f0bafe8838644495654e5670  Trial/Player/Brigade_Data/Managed/Assembly-CSharp.dll
+08:53:19.604540 (120, 88, 1376, 860)
+08:53:19.829292 ('other', {'wind': 225.4, 'star': 226.2, 'vow': 218.7})
+08:53:52.526126 ('vow', {'wind': 26.1, 'star': 27.0, 'vow': 0.9})
+08:52:15.877 Trial start
+08:53:42.126 trial1 shot
+08:54:00.494 trial2 shot
+08:54:09.205 trial3 shot
+08:54:17.935 trial4 shot
+08:54:27.525 trial5 shot
+08:54:32.489 Trial close Alt+F4
+08:55:19.722 Trial exit
+3511c3f84cc71663121d648e6c131cf2bf66b77dacd20f2f80a92a621a8be984  trial4.jpg
+3511c3f84cc71663121d648e6c131cf2bf66b77dacd20f2f80a92a621a8be984  trial5.jpg
+After
+Base reduced volume 50
+Trial reduced volume 50

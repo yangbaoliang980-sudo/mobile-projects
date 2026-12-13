@@ -1,0 +1,2 @@
+study record [('log', 3), ('pending', None), ('ended', True)]
+valid revlog [(1, 2), (3, 9)]

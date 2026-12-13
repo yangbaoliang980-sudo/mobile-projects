@@ -1,0 +1,48 @@
+Initial CLI pass. Repeated UB requests blocked, stopped during queue.
+demo-only tower, resume at rating 1
+elapsed 11.3 turn 1 reviews 1 actions 1 hand 1 hp [102, 132, 96, 108, 108, 2082] ONGOING
+elapsed 17.77 turn 1 reviews 1 actions 1 hand 1 hp [102, 132, 96, 108, 108, 2082] ONGOING
+elapsed 88.39 turn 1 reviews 2 actions 2 hand 1 hp [102, 132, 96, 108, 108, 2071] ONGOING
+elapsed 98.39 turn 1 reviews 3 actions 3 hand 1 hp [102, 132, 96, 108, 108, 2043] ONGOING
+elapsed 107.0 turn 1 reviews 4 actions 4 hand 1 hp [102, 132, 96, 108, 108, 2032] ONGOING
+elapsed 119.47 turn 2 reviews 5 actions 5 hand 1 hp [49, 132, 96, 108, 108, 2021] ONGOING
+elapsed 126.19 turn 2 reviews 6 actions 6 hand 1 hp [49, 132, 96, 108, 108, 2000] ONGOING
+elapsed 132.97 turn 2 reviews 7 actions 7 hand 1 hp [49, 132, 96, 108, 108, 1991] ONGOING
+elapsed 144.95 turn 2 reviews 8 actions 8 hand 1 hp [49, 132, 96, 108, 108, 1970] ONGOING
+elapsed 159.68 turn 2 reviews 9 actions 9 hand 1 hp [49, 132, 96, 108, 108, 1961] ONGOING
+elapsed 188.27 turn 3 reviews 10 actions 10 hand 1 hp [54, 132, 96, 108, 108, 1952] ONGOING
+elapsed 210.03 turn 3 reviews 11 actions 11 hand 1 hp [54, 132, 96, 108, 108, 1924] ONGOING
+elapsed 214.07 turn 3 reviews 11 actions 11 hand 1 hp [54, 132, 96, 108, 108, 1924] ONGOING
+elapsed 217.21 turn 3 reviews 11 actions 11 hand 1 hp [54, 132, 96, 108, 108, 1924] ONGOING
+elapsed 223.3 turn 3 reviews 11 actions 11 hand 1 hp [54, 132, 96, 108, 108, 1924] ONGOING
+elapsed 228.57 turn 3 reviews 11 actions 11 hand 1 hp [54, 132, 96, 108, 108, 1924] ONGOING
+After driver fix. Resume same demo.
+demo-only tower, resume at rating 11
+elapsed 13.44 turn 3 reviews 11 actions 11 hand 1 hp [54, 132, 96, 108, 108, 1924] ONGOING
+elapsed 38.44 turn 3 reviews 11 actions 12 hand 1 hp [66, 132, 96, 108, 108, 1888] ONGOING
+elapsed 84.07 turn 3 reviews 12 actions 13 hand 1 hp [66, 132, 96, 108, 108, 1881] ONGOING
+elapsed 90.74 turn 3 reviews 12 actions 14 hand 1 hp [66, 132, 96, 108, 108, 1867] ONGOING
+elapsed 97.88 turn 3 reviews 13 actions 15 hand 1 hp [66, 132, 96, 108, 108, 1849] ONGOING
+elapsed 108.85 turn 3 reviews 13 actions 16 hand 1 hp [66, 132, 96, 108, 108, 1813] ONGOING
+elapsed 120.84 turn 3 reviews 14 actions 17 hand 1 hp [66, 132, 96, 108, 108, 1802] ONGOING
+elapsed 127.46 turn 3 reviews 14 actions 18 hand 1 hp [66, 132, 96, 108, 108, 1788] ONGOING
+elapsed 133.09 turn 4 reviews 15 actions 19 hand 1 hp [66, 79, 96, 108, 108, 1781] ONGOING
+elapsed 135.96 turn 4 reviews 15 actions 20 hand 1 hp [71, 84, 96, 108, 108, 1762] ONGOING
+elapsed 140.7 turn 4 reviews 16 actions 21 hand 1 hp [71, 84, 96, 108, 108, 1741] ONGOING
+elapsed 146.48 turn 4 reviews 17 actions 22 hand 1 hp [71, 84, 96, 108, 108, 1732] ONGOING
+elapsed 151.7 turn 4 reviews 18 actions 23 hand 1 hp [71, 84, 96, 108, 108, 1711] ONGOING
+elapsed 157.4 turn 4 reviews 19 actions 24 hand 1 hp [71, 84, 96, 108, 108, 1702] ONGOING
+elapsed 163.69 turn 5 reviews 20 actions 25 hand 1 hp [71, 84, 96, 108, 108, 1693] ONGOING
+elapsed 168.58 turn 5 reviews 21 actions 26 hand 1 hp [71, 84, 96, 108, 108, 1675] ONGOING
+elapsed 172.98 turn 5 reviews 21 actions 27 hand 1 hp [83, 84, 96, 108, 108, 1639] ONGOING
+elapsed 178.31 turn 5 reviews 22 actions 28 hand 1 hp [83, 84, 96, 108, 108, 1628] ONGOING
+elapsed 189.27 turn 5 reviews 22 actions 29 hand 1 hp [83, 84, 96, 108, 108, 1614] ONGOING
+elapsed 197.18 turn 5 reviews 23 actions 30 hand 1 hp [83, 84, 96, 108, 108, 1586] ONGOING
+elapsed 205.75 turn 5 reviews 23 actions 31 hand 1 hp [83, 84, 96, 108, 108, 1550] ONGOING
+elapsed 213.24 turn 5 reviews 24 actions 32 hand 0 hp [83, 84, 96, 108, 108, 1543] ONGOING
+elapsed 224.25 turn 5 reviews 24 actions 33 hand 0 hp [83, 84, 96, 108, 108, 1529] ONGOING
+empty 没有可用词卡。下一批预计 2026-12-15 到期，届时可刷新。
+refresh count 0
+refresh count 0
+revlog ease > 0 [(3, 93)]
+PASS committed reviews, actions, native count

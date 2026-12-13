@@ -1,0 +1,3 @@
+PASS current queue, stale token, reserved note, single matching card, empty queue, changed deck
+PASS distinct slot, key, source and config, expired or future-dated hint ignored
+PASS private hint, clock 27s, timeout invalidates without drawing, forfeit and rematch

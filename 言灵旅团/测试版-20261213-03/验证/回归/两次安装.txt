@@ -1,0 +1,2 @@
+6006 program files compared, Windows installer vs second extraction, differences []
+PASS isolated clean installation, including launcher, assembly and manifest

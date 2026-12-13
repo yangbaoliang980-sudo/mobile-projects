@@ -1,0 +1,75 @@
+20261213-02 + updated equipment_system.py
+test_quick_gear exit 0
+linux 3.12.14 isolated synthetic SQLite only
+test_01_recipe_without_fragments (__main__.Gear.test_01_recipe_without_fragments) ... ok
+test_02_mixed_and_other_member (__main__.Gear.test_02_mixed_and_other_member) ... mixed 旅途短剑 +1×2、旅途短剑×2、碎片×10
+ok
+test_03_existing_and_old_receipt (__main__.Gear.test_03_existing_and_old_receipt) ... ok
+test_04_short_by_one_and_worn_replacement (__main__.Gear.test_04_short_by_one_and_worn_replacement) ... ok
+test_05_preview_and_shared_budget (__main__.Gear.test_05_preview_and_shared_budget) ... quick fill [('weapon', 'travel_blade_r2', '空闲成品 · 无消耗'), ('weapon2', 'travel_blade', '碎片×10'), ('armor', 'guard_mail', '碎片×10')]
+ok
+test_06_fill_empty_rollback (__main__.Gear.test_06_fill_empty_rollback) ... ok
+test_07_duplicate_threads_and_stale_request (__main__.Gear.test_07_duplicate_threads_and_stale_request) ... ok
+test_08_growth_preview (__main__.Gear.test_08_growth_preview) ... rank 2 消耗已穿装备 6 件 · 已穿齐，无需原石 六槽清空，属性保留。技能上限 5→10 {'max_hp': 194, 'attack': 28, 'defense': 16} {'max_hp': 206, 'attack': 31, 'defense': 17}
+rank 3 消耗已穿装备 6 件 · 已穿齐，无需原石 六槽清空，属性保留。技能上限 10→15 {'max_hp': 294, 'attack': 39, 'defense': 23} {'max_hp': 306, 'attack': 42, 'defense': 24}
+rank 4 消耗已穿装备 6 件 · 已穿齐，无需原石 六槽清空，属性保留。技能上限 15→20 {'max_hp': 394, 'attack': 50, 'defense': 30} {'max_hp': 406, 'attack': 53, 'defense': 31}
+star 2 消耗 20 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 406, 'attack': 53, 'defense': 31} {'max_hp': 426, 'attack': 56, 'defense': 33}
+star 3 消耗 40 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 426, 'attack': 56, 'defense': 33} {'max_hp': 446, 'attack': 59, 'defense': 35}
+star 4 消耗 60 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 446, 'attack': 59, 'defense': 35} {'max_hp': 466, 'attack': 62, 'defense': 37}
+star 5 消耗 80 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 466, 'attack': 62, 'defense': 37} {'max_hp': 486, 'attack': 65, 'defense': 39}
+star 6 消耗 100 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 486, 'attack': 65, 'defense': 39} {'max_hp': 506, 'attack': 68, 'defense': 41}
+ok
+test_09_insufficient_stars_and_bad_slot (__main__.Gear.test_09_insufficient_stars_and_bad_slot) ... ok
+test_10_auto_growth_never_spends_fragments (__main__.Gear.test_10_auto_growth_never_spends_fragments) ... ok
+test_11_existing_stock_first (__main__.Gear.test_11_existing_stock_first) ... ok
+test_12_note_lengths_and_exact_prices (__main__.Gear.test_12_note_lengths_and_exact_prices) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 3.513s
+
+OK
+test_recipe_matrix exit 0
+linux 3.12.14 tier 3 quotes 60060 longest note 22
+fill plans 11712 no overspend, no occupied slot selected
+test_gear_api exit 0
+linux 3.12.14 d31d9dd5c33159ca (slots, equipment fragments, memory, rank, stars)
+equipmentEquip (1, 43, 19, 1, 1) Rank 1→2 · 还差 5 件装备 ★1→★2 · 记忆碎片还差 1
+equipmentFillEmpty (5, 3, 19, 1, 1) Rank 1→2 · 还差 1 件装备 ★1→★2 · 记忆碎片还差 1
+equipmentFillEmpty (6, 3, 20, 1, 1) Rank 1→2 · 可晋升，保留装备属性 ★1→★2 · 消耗 20 记忆碎片
+equipmentRankUp (0, 3, 20, 2, 1) Rank 2→3 · 还差 6 件装备 ★1→★2 · 消耗 20 记忆碎片
+equipmentRankUp 消耗已穿装备 6 件 · 已穿齐，无需原石 六槽清空，属性保留。技能上限 5→10 {'max_hp': 354, 'attack': 49, 'defense': 20} {'max_hp': 366, 'attack': 52, 'defense': 21}
+blossom (0, 3, 0, 2, 2) Rank 2→3 · 还差 6 件装备 ★2→★3 · 记忆碎片还差 40
+blossom 消耗 20 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 366, 'attack': 52, 'defense': 21} {'max_hp': 386, 'attack': 55, 'defense': 23}
+PASS reload, stale command, no Anki, no UI strings in admission
+run_prior (20261212-05 initial jobs for guard, resume, checkpoint)
+W14/15 exit 0
+collection exit 0
+ready exit 0
+recovery exit 0
+test_03_paid_without_checkpoint_still_recovers (__main__.Recovery.test_03_paid_without_checkpoint_still_recovers) ... ok
+Ran 4 tests in 1.702s
+OK
+prior-plan exit 0
+builtin exit 0
+test_commit_before_checkpoint_crash (test_auto_growth.AutoGrowthTests.test_commit_before_checkpoint_crash) ... ok
+Ran 7 tests in 2.767s
+OK
+guard exit 0
+PASS different member advanced stage 1 done 0
+PASS another member well above stage 1 done 0
+PASS intended member removed stage 1 done 0
+PASS invalid member level stage 1 done 0
+PASS malformed step stage 1 done 0
+PASS resource shortage stage 1 done 0
+PASS different error stage 1 done 0
+PASS unrecognized response stage 1 done 0
+PASS manual exact stage 2 done 1
+PASS manual advanced stage 2 done 1
+resume exit 0
+PASS
+checkpoint exit 0
+test_a_commit_before_checkpoint (__main__.Checkpoint.test_a_commit_before_checkpoint) ... ok
+test_h_legacy_commit_without_checkpoint (__main__.Checkpoint.test_h_legacy_commit_without_checkpoint) ... ok
+Ran 10 tests in 204.438s
+OK
+failed []

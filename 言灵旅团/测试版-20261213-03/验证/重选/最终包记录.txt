@@ -1,0 +1,20 @@
+20261213-03 Windows Runtime/Python and Runtime/AnkiPackages, Wine 10
+Sun Dec 13 09:01:35 UTC 2026
+reselect.py exit=0
+seed 6, revision 1 PP 1 same key in slots 2, 3
+order 1 slot 2 word 1 星
+order 2 slot 2 word 1 星
+order 3 slot 3 word 2 耳
+order 4 slot 3 word 2 耳
+order 5 slot 2 word 1 星
+order 6 slot 2 word 1 星
+order 7 slot 2 word 1 星
+PASS flip/undo/front cancel, duplicate slots, restart, stale requests, PP stable, revlog 0
+PASS interrupted Again, pending cancel refused, reopen PP 1 -> 0, enemy HP 20 -> 18
+PASS 3 replays, 1 grade, 1 native check, 1 exact review = proof = intent
+Sun Dec 13 09:02:43 UTC 2026
+eligibility.py exit=0
+PASS current queue, stale token, reserved note, single matching card, empty queue, changed deck
+PASS distinct slot, key, source and config, expired or future-dated hint ignored
+PASS private hint, clock 27s, timeout invalidates without drawing, forfeit and rematch
+Sun Dec 13 09:02:53 UTC 2026

@@ -1,0 +1,1 @@
+PASS 6006/6006 identical files between assembled test 03 and the separate Windows installation. Both excluded saves.

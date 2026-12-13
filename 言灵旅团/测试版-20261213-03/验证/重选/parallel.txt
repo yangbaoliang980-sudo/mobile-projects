@@ -1,0 +1,44 @@
+seed 6, revision 1 PP 1 same key in slots 2, 3
+order 1 slot 2 word 1 待つ
+order 2 slot 2 word 1 待つ
+order 3 slot 3 word 2 行く
+Traceback (most recent call last):
+  File "native_worker.py", line 42, in call
+    response = self.responses.get(timeout=900 if request.get('op') == 'accountSync' else 45)
+  File "queue.py", line 209, in get
+    raise Empty
+_queue.Empty
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "reselect.py", line 135, in <module>
+    test(Path(directory).resolve()/'app')
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "reselect.py", line 97, in test
+    alt2,newword=play(3)
+                 ~~~~^^^
+  File "reselect.py", line 69, in play
+    result=send('play',index=slot,target='leader',revision=board['revision'])
+  File "reselect.py", line 32, in send
+    return api.handle(app,dict(op='cardDuel',unity_view=True,action=action,**body))
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "study_adventure.py", line 199, in handle
+    try:return locked(app,b)
+               ~~~~~~^^^^^^^
+  File "study_adventure.py", line 458, in locked
+    return dispatch(app.directory,b,native,checked(cfg,allow_empty_decks=True),source,reserved)
+  File "card_duel_study.py", line 434, in dispatch
+    result = native('duelPool', cfg=selection, excluded_notes=list(reserved_notes),
+                    **_reselect(match, index, key, source, selection))
+  File "study_adventure.py", line 436, in native
+    result=reused_worker(app,'native_worker',python,'anki_probe/study_queue.py',
+                         {**src,'op':operation,'text_only':b.get('unity_view') is True,**values},env)
+  File "reselect.py", line 48, in worker
+    value=original(app,name,python,script,req,env)
+  File "study_adventure.py", line 105, in reused_worker
+    return process.call(request)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "native_worker.py", line 51, in call
+    raise ValueError('本地处理请求超时，请重新核对本次操作。') from exc
+ValueError: 本地处理请求超时，请重新核对本次操作。

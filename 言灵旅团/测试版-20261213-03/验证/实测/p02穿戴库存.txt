@@ -1,0 +1,7 @@
+equipment_materials 5 [('装备合成碎片', 6), ('属性原石', 6), ('远征强化晶石', 4), ('冒险扭蛋券', 1), ('角色记忆碎片', 6)]
+equipment_inventory 2 [('travel_blade', 1), ('guard_mail', 1)]
+equipment_loadout 2 [('MOCK_P04_CHAR_001', 'weapon', 'travel_blade'), ('MOCK_P04_CHAR_001', 'armor', 'guard_mail')]
+equipment_version 1 [(1, 2)]
+equipment_growth 0 []
+character_blossom 0 []
+equipment_commands 1

@@ -1,0 +1,30 @@
+1 chest + bounty. preview {'score': 1400, 'shards': 140, 'coins': 165, 'chests': 1} return {'score': 1400, 'shards': 140, 'coins': 165}
+1st victory {'traversal': 0, 'recruits': 300, 'relics': 400, 'normal': 700, 'extreme': 0, 'hell': 0, 'boss': 0} ['远征金币 +1290', '宝箱 +1  ·  区域首胜 · 基础积分 +600']
+tier 1 practice True bonus per area 0 score 0
+tier 1 practice False bonus per area 600 score 5700
+tier 2 practice True bonus per area 0 score 0
+tier 2 practice False bonus per area 600 score 6840
+tier 3 practice True bonus per area 0 score 0
+tier 3 practice False bonus per area 600 score 7980
+tier 4 practice True bonus per area 0 score 0
+tier 4 practice False bonus per area 0 score 6630
+tier 5 practice True bonus per area 0 score 0
+tier 5 practice False bonus per area 0 score 7800
+tier 6 practice True bonus per area 0 score 0
+tier 6 practice False bonus per area 0 score 8580
+tier 7 practice True bonus per area 0 score 0
+tier 7 practice False bonus per area 0 score 9360
+tier 8 practice True bonus per area 0 score 0
+tier 8 practice False bonus per area 0 score 10140
+tier 9 practice True bonus per area 0 score 0
+tier 9 practice False bonus per area 0 score 10920
+tier 10 practice True bonus per area 0 score 0
+tier 10 practice False bonus per area 0 score 11700
+PASS 20 reward/practice profiles, first clear per area, repeated battles, old snapshot, loss, boss, preview and payout.
+sensitivity only, tier 1 guard old 6500 new 6500
+sensitivity only, tier 1 rush old 6700 new 7300
+sensitivity only, tier 2 guard old 7800 new 7800
+sensitivity only, tier 2 rush old 8040 new 8760
+sensitivity only, tier 3 guard old 9100 new 9100
+sensitivity only, tier 3 rush old 9380 new 10220
+score-10000 once only 150 100

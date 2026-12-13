@@ -1,0 +1,9 @@
+PASS manual, empty after last rating
+PASS manual, no due in any deck
+PASS manual, service error
+PASS manual, scheduled again
+PASS legacy four-card battle
+PASS closed battle
+PASS other collection
+PASS non-demo source
+checks 8 failed 0

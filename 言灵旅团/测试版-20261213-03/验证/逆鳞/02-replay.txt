@@ -1,0 +1,6 @@
+early 3 deliveries 1 commit, hit count 0 hpLoss 0 result ONGOING
+locked 3 deliveries 1 commit, hit count 0 hpLoss 0 result ONGOING
+normal 3 deliveries 1 commit, hit count 0 hpLoss 0 result ONGOING
+guard 3 deliveries 1 commit, hit count 0 hpLoss 0 result ONGOING
+lethal 3 deliveries 1 commit, hit count 0 hpLoss 0 result WIN
+PASS previous snapshot, normal attack, counterattack and lethal, cold and warm receipts

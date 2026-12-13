@@ -1,0 +1,6 @@
+preflight, hand, required 1 1 1
+PASS native undo interruption, same card, no attack, original TP and frame, stale rating denied
+PASS Again, Good x3, four actions, accuracy 3/4, 3 repaired receipts, retries made no extra writes
+PASS TP 12 -> 2, closed after debit, interrupted after combat commit, one UB, same front selection, zero Anki calls
+normal, UB, rating attempts, withdrawn, read-only repairs 7 1 8 1 3
+PASS exact native log, receipts and intents 7

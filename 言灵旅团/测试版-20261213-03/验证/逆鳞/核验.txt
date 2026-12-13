@@ -1,0 +1,25 @@
+Dawn ready | normals, UB, attack turns, damage hits, prevented by shield, lost, healed, missing
+02 D7 13 2 1 1 0 35 35 0
+02 D8 15 4 1 1 0 38 38 0
+02 D9 16 5 1 1 0 42 42 0
+02 D10 17 5 1 1 0 45 45 0
+initial D7 13 2 1 2 279 468 35 433
+initial D8 15 4 1 3 837 605 38 567
+initial D9 16 5 1 4 1395 760 606 154
+initial D10 17 5 1 4 1395 763 609 154
+03 D7 13 2 1 2 279 67 35 32
+03 D8 15 4 1 3 625 115 38 77
+03 D9 16 5 1 4 1395 629 519 110
+03 D10 17 5 1 4 1395 763 609 154
+crack D7 13 2 1 1 0 35 35 0
+crack D8 15 4 1 1 0 38 38 0
+crack D9 16 4 2 6 245 42 42 0
+crack D10 17 4 2 6 268 45 45 0
+identical outcomes and health ledger for weak 4 pairs
+identical outcomes and health ledger for medium 8 pairs
+identical outcomes and health ledger for dot 6 pairs
+('r4', 'A25', 'ready') normals 88 -> 72 UB 33 -> 27 turns 18 -> 15
+('r4', 'A24', 'ready') normals 71 -> 63 UB 26 -> 23 turns 15 -> 13
+('r4', 'A20', 'ready') normals 57 -> 51 UB 20 -> 20 turns 12 -> 11
+('r4plus', 'A25', 'ready') normals 27 -> 27 UB 10 -> 10 turns 6 -> 6
+PASS 26 paired encounters, 4 fracture-only comparisons, 3 Anki sessions

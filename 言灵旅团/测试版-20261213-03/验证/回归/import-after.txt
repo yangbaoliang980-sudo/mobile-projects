@@ -1,0 +1,2 @@
+demo attempts ['词卡组件启动超时。请等片刻，再点一次出发。本次检查未打开牌组。', 'Anki 组件未能加载。请检查便携包是否完整，再点一次出发重试。', '', ''] child processes 3
+PASS retry, cache success, scope, path changes, missing then installed, original non-demo timeout

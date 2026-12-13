@@ -1,0 +1,9 @@
+runtime linux 3.12.14 d31d9dd5c33159ca
+W64 details FAIL [{'title': '字隙的守望者', 'line': '今天也把新词带回来吧。', 'tip': '先把四张卡读一遍，再开始挑战。', 'original': 1}, {'title': '字隙的守望者', 'line': '今天也把新词带回来吧。', 'tip': '先把四张卡读一遍，再开始挑战。', 'original': 1}, {'title': '字隙的守望者', 'line': '今天也把新词带回来吧。', 'tip': '先把四张卡读一遍，再开始挑战。', 'original': 1}]
+W63 six slots FAIL ['Rank 1→2 · 可晋升，保留装备属性', 0]
+W64 response FAIL []
+Rank {'max_hp': 190, 'attack': 25, 'defense': 11} {'max_hp': 202, 'attack': 28, 'defense': 12} 六槽清空，属性保留。技能上限 5→10 memory 19 rejected
+Star {'max_hp': 202, 'attack': 28, 'defense': 12} {'max_hp': 222, 'attack': 31, 'defense': 14} 20 paid, next 40
+Reopened campaign, first frame {'max_hp': 222, 'attack': 31, 'defense': 14}
+PASS preview, interruption and replay, stale revision, reload, battle projection, custom details
+FAIL W63 six slots / W64 details / W64 response / blossom lost profile or affinity / equipmentFillEmpty lost profile or affinity / equipmentRankUp lost profile or affinity

@@ -1,0 +1,10 @@
+previous run profiles D1-10 b71784011540de6b4cdbfd9d0169bd66a17437cdcb11fd978c3fc1e6e5969051
+new run profiles D1-10 b71784011540de6b4cdbfd9d0169bd66a17437cdcb11fd978c3fc1e6e5969051
+Traceback (most recent call last):
+  File "rules_03.py", line 45, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "rules_03.py", line 20, in main
+    assert profile(10,rules).get('recoil'), 'D10 burst remains completely healable, no response to an armoured UB'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: D10 burst remains completely healable, no response to an armoured UB

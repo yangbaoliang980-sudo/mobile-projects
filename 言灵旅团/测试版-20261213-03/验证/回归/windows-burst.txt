@@ -1,0 +1,21 @@
+test_accuracy_window (__main__.Strike.test_accuracy_window) ... ok
+test_first_four_do_not_fabricate_follow_up (__main__.Strike.test_first_four_do_not_fabricate_follow_up) ... ok
+test_fourth_stage_tp_and_remainder (__main__.Strike.test_fourth_stage_tp_and_remainder) ... ok
+test_front_retargeted_after_ub (__main__.Strike.test_front_retargeted_after_ub) ... ok
+test_full_charge_does_not_cast_automatically (__main__.Strike.test_full_charge_does_not_cast_automatically) ... ok
+test_labyrinth_ub_hits_rear (__main__.Strike.test_labyrinth_ub_hits_rear) ... ok
+test_legacy_mid_group_ub_uses_no_new_cards (__main__.Strike.test_legacy_mid_group_ub_uses_no_new_cards) ... ok
+test_no_activation_between_flip_and_rate (__main__.Strike.test_no_activation_between_flip_and_rate) ... ok
+test_no_bypass_new_card_allowance (__main__.Strike.test_no_bypass_new_card_allowance) ... ok
+test_no_card_no_native_calls_no_energy_refund (__main__.Strike.test_no_card_no_native_calls_no_energy_refund) ... ok
+test_queued_actor_died_before_release (__main__.Strike.test_queued_actor_died_before_release) ... ok
+test_rebase_enemy_turn_after_two_ubs (__main__.Strike.test_rebase_enemy_turn_after_two_ubs) ... ok
+test_sentry_hint_without_automatic_attack (__main__.Strike.test_sentry_hint_without_automatic_attack) ... ok
+test_single_even_when_full_pool (__main__.Strike.test_single_even_when_full_pool) ... ok
+test_terminal_ub_cancels_remaining_requests (__main__.Strike.test_terminal_ub_cancels_remaining_requests) ... ok
+test_unchanged_old_hand (__main__.Strike.test_unchanged_old_hand) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.050s
+
+OK

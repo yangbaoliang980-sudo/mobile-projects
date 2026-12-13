@@ -1,0 +1,54 @@
+platform linux 3.12.14 content d31d9dd5c33159ca
+build encounter style ATK bossHP bossLeft turns normals UB enemyAttacks phases maxLoss% alive HP maxHP outcome
+full HP/attack/defense [(530, 96, 40), (560, 87, 51), (536, 87, 42), (524, 97, 40), (536, 87, 42)]
+turn 1 STRIKE bossHP 17340
+hit slot1 postDefense 138 absorbed 0 hpLoss 138
+heal 2 slot5 to slot1 61
+turn 2 CHARGE bossHP 16860
+heal 3 slot1 to slot1 67
+heal 3 slot5 to slot1 10
+turn 3 RELEASE bossHP 15301
+hit slot2 postDefense 140 absorbed 122 hpLoss 18
+turn 4 RECOVER bossHP 14821
+heal 5 slot5 to slot2 18
+turn 5 STRIKE bossHP 13317
+hit slot3 postDefense 136 absorbed 136 hpLoss 0
+turn 6 CHARGE bossHP 12690
+turn 7 RELEASE bossHP 12030
+hit slot4 postDefense 151 absorbed 151 hpLoss 0
+turn 8 ENTRY_WAIT bossHP 10472
+turn 9 SWEEP bossHP 9745
+hit slot1 postDefense 220 absorbed 220 hpLoss 0
+hit slot2 postDefense 203 absorbed 183 hpLoss 20
+hit slot3 postDefense 216 absorbed 169 hpLoss 47
+hit slot4 postDefense 220 absorbed 154 hpLoss 66
+hit slot5 postDefense 216 absorbed 216 hpLoss 0
+heal 10 slot5 to slot2 20
+heal 10 slot5 to slot3 47
+heal 10 slot5 to slot4 61
+turn 10 CHARGE bossHP 8071
+turn 11 RELEASE bossHP 7408
+hit slot5 postDefense 316 absorbed 150 hpLoss 166
+turn 12 RECOVER bossHP 6681
+heal 13 slot5 to slot4 5
+heal 13 slot5 to slot5 61
+turn 13 ENTRY_WAIT bossHP 4652
+heal 14 slot5 to slot5 61
+turn 14 STRIKE bossHP 4095
+hit slot1 postDefense 405 absorbed 268 hpLoss 137
+heal 15 slot1 to slot1 67
+heal 15 slot5 to slot1 61
+heal 15 slot5 to slot5 44
+turn 15 SWEEP bossHP 2251
+hit slot1 postDefense 386 absorbed 61 hpLoss 325
+hit slot2 postDefense 358 absorbed 244 hpLoss 114
+hit slot3 postDefense 380 absorbed 244 hpLoss 136
+hit slot4 postDefense 386 absorbed 244 hpLoss 142
+hit slot5 postDefense 380 absorbed 183 hpLoss 197
+turn 16 CHARGE bossHP 1694
+turn 17 RELEASE bossHP 1031
+hit slot2 postDefense 400 absorbed 0 hpLoss 400
+heal 18 slot1 to slot1 67
+totals {'incoming': 4651, 'absorbed': 2745, 'hp_loss': 1906, 'healed': 650, 'shields': 3050}
+r4 A25 ready 454 18000 0 18 88 33 9 3 1.7 5 1430 2686 WIN
+PASS 1 battles

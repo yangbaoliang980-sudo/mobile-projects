@@ -1,0 +1,17 @@
+round | kind | actor | reviews | HP before -> after
+1 normal 1 1 2100 -> 2082
+1 normal 2 1 2082 -> 2071
+1 normal 3 1 2071 -> 2043
+1 normal 4 1 2043 -> 2032
+1 normal 5 1 2032 -> 2021
+2 normal 1 1 2021 -> 2000
+2 normal 2 1 2000 -> 1991
+2 normal 3 1 1991 -> 1970
+2 normal 4 1 1970 -> 1961
+2 normal 5 1 1961 -> 1952
+3 normal 1 1 1952 -> 1924
+3 ub 1 0 1924 -> 1888
+native reviews [(3, 80)]
+stage MOCK_P07_STAGE_005 status ONGOING turn 3 normal 11 UB 1 reviews 11 hand 1
+hint
+reward receipts 4

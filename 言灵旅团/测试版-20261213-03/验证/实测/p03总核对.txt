@@ -1,0 +1,5 @@
+snapshot 03
+worn [('MOCK_P04_CHAR_001', 'accessory', 'healing_ring'), ('MOCK_P04_CHAR_001', 'armor', 'guard_mail')] one request equipment and memory 5 5
+desk rated three, ended, tower remains at seven ratings, eight actions and one reserved card
+valid revlog totals [(1, 2), (3, 9)]
+PASS

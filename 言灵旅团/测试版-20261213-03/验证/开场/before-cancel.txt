@@ -1,0 +1,1 @@
+can queue Escape False, validate dispatch False, targeted hand cue False, await motion False

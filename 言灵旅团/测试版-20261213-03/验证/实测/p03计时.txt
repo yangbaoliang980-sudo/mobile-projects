@@ -1,0 +1,35 @@
+p03 seconds
+p03 launch 0.0
+p03 visible 18.524
+p03 art 35.598
+p03 camp 69.042
+p03 ready 77.56
+click 147 375 -> frontp03 17.947
+08:59:00.884381 key space -> flipp03 4.96
+08:59:06.401009 key 8 -> winp03 16.454
+click 1134 749 -> rewardp03 11.051
+09:00:27.747685 key space -> p03back0 3.641
+09:00:31.914354 key 1 -> p03normal1 9.702
+09:00:42.348744 key space -> p03back1 3.53
+09:00:46.390259 key 1 -> p03normal2 8.009
+09:00:55.119513 key space -> p03back2 2.467
+09:00:58.093788 key 1 -> p03normal3 9.53
+09:01:08.351810 key space -> p03back3 2.497
+09:01:11.371149 key 1 -> p03normal4 8.067
+09:01:20.154373 key space -> p03back4 2.46
+09:01:23.133429 key 1 -> p03normal5 7.968
+09:01:31.821513 key space -> p03back5 2.801
+09:01:35.149668 key 1 -> p03normal6 11.895
+09:01:47.767864 key space -> p03back6 3.228
+09:01:51.525399 key 1 -> p03readyUB 10.277
+click 594 685 -> p03restored 11.869
+09:03:07.958291 key space -> p03deskBack0 0.749
+09:03:09.216881 key 8 -> p03deskReady0 1.349
+09:03:11.182328 key space -> p03deskBack1 1.098
+09:03:12.786373 key 1 -> p03deskReady1 1.329
+09:03:14.722118 key space -> p03deskBack2 0.739
+09:03:15.967049 key 1 -> p03deskReady2 1.395
+tower flip 7 min/median/max 2.46 2.801 3.641
+tower score 7 min/median/max 7.968 9.53 11.895
+desk flip 3 min/median/max 0.739 0.749 1.098
+desk score 3 min/median/max 1.329 1.349 1.395

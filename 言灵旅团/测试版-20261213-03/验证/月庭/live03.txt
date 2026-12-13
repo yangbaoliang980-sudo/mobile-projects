@@ -1,0 +1,239 @@
+08:57:19.893390 click 946 407
+08:57:21.342936 click 680 614
+08:58:29.880018 wait timeout player
+08:58:29.880448 opening 1 0 0 20 ['duel_2_32', 'duel_2_21', 'spear', 'spear'] 20
+08:58:29.880534 board [[], []]
+08:58:29.880557 no order
+08:58:29.882514 completed 0 revlog []
+09:00:21.053747 click 815 285
+09:00:24.494462 opening 1 0 0 20 ['duel_2_32', 'duel_2_21', 'spear', 'spear'] 20
+09:00:24.494587 board [[], []]
+09:00:24.494603 no order
+09:00:24.497938 completed 0 revlog []
+09:00:24.591966 image resumeOrder03 960 600
+09:00:31.151427 click 671 266
+09:00:32.725845 image swapped03 960 600
+09:00:32.726022 click 480 427
+09:00:36.202171 battle 1 1 1 20 ['duel_2_32', 'duel_2_21', 'spear', 'dart', 'duel_2_32'] 20
+09:00:36.202318 board [[], []]
+09:00:36.202332 no order
+09:00:36.209149 completed 0 revlog []
+09:00:36.282737 image postHand03 960 600
+09:00:39.999518 click 806 518
+09:00:41.942414 battle 1 1 1 20 ['duel_2_32', 'duel_2_21', 'spear', 'dart', 'duel_2_32'] 20
+09:00:41.942467 board [[], []]
+09:00:41.942477 no order
+09:00:41.943592 completed 0 revlog []
+09:00:42.018152 image target03 960 600
+09:00:47.643474 click 478 526
+09:00:49.022638 battle 1 1 1 20 ['duel_2_32', 'duel_2_21', 'spear', 'dart', 'duel_2_32'] 20
+09:00:49.022705 board [[], []]
+09:00:49.022716 no order
+09:00:49.024605 completed 0 revlog []
+09:00:49.117811 image blocked03 960 600
+09:00:49.117968 click 806 512
+09:00:50.598477 click 474 56
+09:00:53.232360 battle 1 1 1 20 ['duel_2_32', 'duel_2_21', 'spear', 'dart', 'duel_2_32'] 20
+09:00:53.232457 board [[], []]
+09:00:53.232469 no order
+09:00:53.234887 completed 0 revlog []
+09:00:53.285452 image firstCard03 960 600
+09:00:57.251581 click 805 510
+09:00:59.128858 image prompt03 960 600
+09:00:59.128982 click 481 54
+09:01:01.216495 battle 1 1 1 20 ['duel_2_32', 'duel_2_21', 'spear', 'dart', 'duel_2_32'] 20
+09:01:01.216574 board [[], []]
+09:01:01.216675 purchase 26bedae79 3 8a581af95 False None
+09:01:01.218538 completed 0 revlog []
+09:01:01.293638 image front03 960 600
+09:01:04.953573 key space
+09:01:05.238772 key Escape
+09:01:05.663193 image queued03 960 600
+09:01:05.663641 battle 1 1 1 20 ['duel_2_32', 'duel_2_21', 'spear', 'dart', 'duel_2_32'] 20
+09:01:05.663667 board [[], []]
+09:01:05.663701 purchase 26bedae79 3 8a581af95 False None
+09:01:05.718444 completed 0 revlog []
+09:01:06.754359 image resolve03 960 600
+09:01:08.355852 battle 1 1 1 20 ['duel_2_32', 'duel_2_21', 'spear', 'dart', 'duel_2_32'] 20
+09:01:08.355924 board [[], []]
+09:01:08.355936 no order
+09:01:08.356458 completed 0 revlog []
+09:01:08.388414 image cancel03 960 600
+09:01:11.758555 click 807 516
+09:01:13.044248 click 481 48
+09:01:14.205560 reached front
+09:01:15.506249 battle 1 1 1 20 ['duel_2_32', 'duel_2_21', 'spear', 'dart', 'duel_2_32'] 20
+09:01:15.507553 board [[], []]
+09:01:15.507862 purchase e1559629c 3 8a581af95 False None
+09:01:15.512728 completed 0 revlog []
+09:01:15.578002 image repeat03 960 600
+09:01:21.312227 key space
+09:01:21.939119 reached back
+09:01:22.924409 image readback03 960 600
+09:01:22.924558 key q
+09:01:24.041353 reached none
+09:01:24.992282 image result03 960 600
+09:01:24.997411 battle 1 2 0 20 ['duel_2_32', 'duel_2_21', 'spear', 'duel_2_32'] 18
+09:01:24.997458 board [[], []]
+09:01:24.997467 no order
+09:01:25.005282 completed 1 revlog [(3, 1)]
+09:01:25.006208 click 877 240
+09:01:27.493390 opponent 1 5 0 20 ['duel_2_32', 'duel_2_21', 'spear', 'duel_2_32'] 18
+09:01:27.495126 board [[], [[1, 4]]]
+09:01:27.495185 no order
+09:01:27.495792 completed 1 revlog [(3, 1)]
+09:01:27.528578 image round03 960 600
+09:01:34.360943 battle 2 6 2 20 ['duel_2_32', 'duel_2_21', 'spear', 'duel_2_32', 'hope'] 18
+09:01:34.361026 board [[], [[1, 4]]]
+09:01:34.361041 no order
+09:01:34.375765 completed 1 revlog [(3, 1)]
+09:01:34.459363 image turn2 960 600
+09:01:39.000787 click 672 507
+09:01:40.889086 reached front
+09:01:41.550132 key space
+09:01:42.949686 reached back
+09:01:43.820059 key q
+09:01:45.093343 battle 2 6 2 20 ['duel_2_32', 'duel_2_21', 'spear', 'duel_2_32', 'hope'] 18
+09:01:45.095588 board [[], [[1, 4]]]
+09:01:45.095678 purchase bde14dac0 1 75e55baaa True 3
+09:01:45.533025 completed 1 revlog [(3, 2)]
+09:01:45.600358 image next03 960 600
+09:01:45.740533 reached none
+09:01:46.877406 image hit2 960 600
+09:01:46.877475 click 874 244
+09:01:48.578131 opponent 2 8 1 20 ['duel_2_32', 'spear', 'duel_2_32', 'hope'] 18
+09:01:48.578853 board [[], [[1, 2]]]
+09:01:48.579266 no order
+09:01:48.589432 completed 2 revlog [(3, 2)]
+09:01:48.649817 image used2 960 600
+09:01:51.162295 opponent 2 10 1 19 ['duel_2_32', 'spear', 'duel_2_32', 'hope'] 20
+09:01:51.162395 board [[], [[1, 2], [1, 3]]]
+09:01:51.162411 no order
+09:01:51.163380 completed 2 revlog [(3, 2)]
+09:01:51.258812 image t3a 960 600
+09:01:55.258172 battle 3 11 3 19 ['duel_2_32', 'spear', 'duel_2_32', 'hope', 'crosswind'] 20
+09:01:55.258256 board [[], [[1, 2], [1, 3]]]
+09:01:55.258273 no order
+09:01:55.275675 completed 2 revlog [(3, 2)]
+09:01:55.358128 image t3b 960 600
+09:01:59.438781 click 675 520
+09:02:00.835139 reached front
+09:02:01.675253 key space
+09:02:02.603389 reached back
+09:02:03.374692 key w
+09:02:05.046297 reached none
+09:02:06.329259 image spear03 960 600
+09:02:06.329336 click 483 348
+09:02:07.387006 click 422 181
+09:02:09.459348 image trade03 960 600
+09:02:09.460247 click 874 244
+09:02:11.187716 opponent 3 14 0 19 ['duel_2_32', 'duel_2_32', 'hope', 'crosswind'] 20
+09:02:11.187805 board [[[3, 2]], [[1, 3]]]
+09:02:11.187817 no order
+09:02:11.191371 completed 3 revlog [(1, 1), (3, 2)]
+09:02:11.279135 image t3end 960 600
+09:02:11.674534 opponent 3 14 0 19 ['duel_2_32', 'duel_2_32', 'hope', 'crosswind'] 20
+09:02:11.674739 board [[[3, 2]], [[1, 3]]]
+09:02:11.674797 no order
+09:02:11.675725 completed 3 revlog [(1, 1), (3, 2)]
+09:02:11.776886 image turn4 960 600
+09:02:16.511109 battle 4 17 4 18 ['duel_2_32', 'duel_2_32', 'hope', 'crosswind', 'gather'] 20
+09:02:16.511178 board [[[3, 2]], [[1, 3], [2, 5]]]
+09:02:16.511190 no order
+09:02:16.516327 completed 3 revlog [(1, 1), (3, 2)]
+09:02:16.632328 image turn4b 960 600
+09:02:20.002044 click 889 506
+09:02:21.412891 reached front
+09:02:22.074553 key space
+09:02:23.703251 reached back
+09:02:24.580549 key q
+09:02:25.756539 reached none
+09:02:26.879712 image gather03 960 600
+09:02:26.879865 click 633 504
+09:02:28.050971 reached front
+09:02:28.711255 key space
+09:02:29.857481 reached back
+09:02:30.728659 key q
+09:02:31.080661 battle 4 18 2 18 ['duel_2_32', 'duel_2_32', 'hope', 'crosswind'] 20
+09:02:31.080732 board [[[4, 2], [2, 2]], [[1, 3], [2, 5]]]
+09:02:31.080767 purchase 059b366c6 0 e9a5cb6ed True None
+09:02:31.083634 completed 4 revlog [(1, 1), (3, 3)]
+09:02:31.158500 image check4 960 600
+09:02:31.632379 reached none
+09:02:32.683329 battle 4 19 0 18 ['duel_2_32', 'hope', 'crosswind', 'duel_2_23', 'duel_2_21'] 20
+09:02:32.683445 board [[[4, 2], [2, 2]], [[1, 3], [2, 5]]]
+09:02:32.683463 no order
+09:02:32.692795 completed 5 revlog [(1, 1), (3, 4)]
+09:02:32.734222 image wave03 960 600
+09:02:35.087798 battle 4 19 0 18 ['duel_2_32', 'hope', 'crosswind', 'duel_2_23', 'duel_2_21'] 20
+09:02:35.087883 board [[[4, 2], [2, 2]], [[1, 3], [2, 5]]]
+09:02:35.087920 no order
+09:02:35.090092 completed 5 revlog [(1, 1), (3, 4)]
+09:02:35.143686 image turn4c 960 600
+09:02:38.997860 click 424 350
+09:02:40.043651 click 534 184
+09:02:42.390555 image trade4 960 600
+09:02:42.390725 click 874 244
+09:02:44.086885 opponent 4 21 0 18 ['duel_2_32', 'hope', 'crosswind', 'duel_2_23', 'duel_2_21'] 20
+09:02:44.092218 board [[[2, 2]], [[1, 3], [2, 1]]]
+09:02:44.092261 no order
+09:02:44.098137 completed 5 revlog [(1, 1), (3, 4)]
+09:02:44.153973 image turn4end 960 600
+09:02:49.604029 opponent 4 25 0 15 ['duel_2_32', 'hope', 'crosswind', 'duel_2_23', 'duel_2_21'] 20
+09:02:49.604119 board [[[2, 2]], [[1, 3], [3, 2], [4, 6], [2, 4]]]
+09:02:49.604136 no order
+09:02:49.605280 completed 5 revlog [(1, 1), (3, 4)]
+09:02:49.706087 image turn5 960 600
+09:02:53.336884 battle 5 28 5 14 ['duel_2_32', 'hope', 'crosswind', 'duel_2_23', 'duel_2_21', 'spear'] 20
+09:02:53.336967 board [[], [[1, 3], [3, 2], [4, 4], [2, 4]]]
+09:02:53.336982 no order
+09:02:53.337989 completed 5 revlog [(1, 1), (3, 4)]
+09:02:53.369059 image t5a 960 600
+09:04:12.239023 opponent 5 30 5 14 ['duel_2_32', 'hope', 'crosswind', 'duel_2_23', 'duel_2_21', 'spear'] 20
+09:04:12.239103 board [[], [[1, 3], [4, 3], [5, 5], [2, 4], [2, 4]]]
+09:04:12.239121 no order
+09:04:12.241217 completed 5 revlog [(1, 1), (3, 4)]
+09:04:12.381083 image screen 960 600
+09:04:18.575955 result 5 35 5 0 ['duel_2_32', 'hope', 'crosswind', 'duel_2_23', 'duel_2_21', 'spear'] 20
+09:04:18.576079 board [[], [[1, 3], [6, 5], [5, 5], [2, 4], [2, 4]]]
+09:04:18.576095 no order
+09:04:18.577178 completed 5 revlog [(1, 1), (3, 4)]
+09:04:18.649586 image screen2 960 600
+09:04:22.900888 result 5 35 {'pp': 5, 'hp': 0, 'hand': ['duel_2_32', 'hope', 'crosswind', 'duel_2_23', 'duel_2_21', 'spear']} 20
+no order
+graded 5 [(1, 1), (3, 4)]
+09:04:23.055324 result 5 35 5 0 ['duel_2_32', 'hope', 'crosswind', 'duel_2_23', 'duel_2_21', 'spear'] 20
+09:04:23.055414 board [[], [[1, 3], [6, 5], [5, 5], [2, 4], [2, 4]]]
+09:04:23.055431 no order
+09:04:23.056723 completed 5 revlog [(1, 1), (3, 4)]
+09:04:23.094804 image outcome03 960 600
+09:04:25.133632 click 470 380
+09:04:26.703875 result 5 35 5 0 ['duel_2_32', 'hope', 'crosswind', 'duel_2_23', 'duel_2_21', 'spear'] 20
+09:04:26.703995 board [[], [[1, 3], [6, 5], [5, 5], [2, 4], [2, 4]]]
+09:04:26.704012 no order
+09:04:26.705625 completed 5 revlog [(1, 1), (3, 4)]
+09:04:26.759927 image record03 960 600
+09:04:28.706925 click 657 473
+09:04:29.785229 click 609 380
+09:04:33.153119 opening 1 36 0 20 ['flare', 'lunge', 'lantern', 'spear'] 20
+09:04:33.153228 board [[], []]
+09:04:33.153239 no order
+09:04:33.154838 completed 5 revlog [(1, 1), (3, 4)]
+09:04:33.209433 image rematch03 960 600
+09:04:35.233830 click 480 470
+09:04:37.423824 opening 1 36 0 20 ['flare', 'lunge', 'lantern', 'spear'] 20
+09:04:37.423991 board [[], []]
+09:04:37.424003 no order
+09:04:37.438403 completed 5 revlog [(1, 1), (3, 4)]
+09:04:37.489163 image lobby960 960 600
+09:04:41.059417 click 591 351
+09:04:43.431400 no order
+09:04:43.433294 completed 5 revlog [(1, 1), (3, 4)]
+09:04:43.463492 image lobby960a 960 600
+09:04:45.705042 click 626 510
+09:04:48.135346 image build960 960 600
+09:04:48.135452 click 495 131
+09:04:49.501777 click 635 135
+09:04:51.374584 no order
+09:04:51.377358 completed 5 revlog [(1, 1), (3, 4)]
+09:04:51.412655 image filters960 960 600

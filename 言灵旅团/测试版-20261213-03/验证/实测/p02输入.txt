@@ -1,0 +1,147 @@
+08:44:29.300304 p02 launch
+08:45:22.514391 p02 visible
+08:45:32.675791 @tmp
+08:45:54.747949 @check02
+08:45:58.383037 p02 art
+08:46:04.942064 @checkArt
+08:46:39.023220 @secondArt
+08:46:58.405213 @preCamp
+08:47:35.682475 p02 camp
+08:47:41.553815 @loadCamp
+08:48:23.090792 readyp02 delta 8.9
+08:48:23.338533 click 147 375 twice=False
+08:48:23.444294 p02 ready
+08:48:26.202276 @loadCamp2
+08:48:48.314262 @departure
+08:49:12.521818 @entry02
+08:49:20.898360 frontp02 delta 3.3
+08:49:21.384707 key space
+08:49:23.484569 @shown02
+08:49:30.611040 flipp02 delta 3.1
+08:49:31.150377 key 8
+08:49:32.474750 {"stage":"MOCK_P07_STAGE_001","result":"ONGOING","turn":1,"single":true,"reviews":0,"actions":[],"held":1,"action":["normal","player",1,[],0,null],"ub":[],"hp":[102,132,108,24],"settled":false,"revlog":[]}
+08:49:33.897682 @afterSpace
+08:49:35.434135 {"stage":"MOCK_P07_STAGE_001","result":"ONGOING","turn":1,"single":true,"reviews":0,"actions":[],"held":1,"action":["normal","player",1,[],0,null],"ub":[],"hp":[102,132,108,24],"settled":false}
+08:49:38.780024 {"stage":"MOCK_P07_STAGE_001","result":"ONGOING","turn":1,"single":true,"reviews":1,"actions":[],"held":0,"action":["normal","player",1,[1],4,4],"ub":[],"hp":[102,132,108,24],"settled":false}
+08:49:42.004237 {"stage":"MOCK_P07_STAGE_001","result":"ONGOING","turn":1,"single":true,"reviews":1,"actions":[],"held":0,"action":["normal","player",1,[1],4,4],"ub":[],"hp":[102,132,108,24],"settled":false}
+08:49:45.275880 {"stage":"MOCK_P07_STAGE_001","result":"WIN","turn":1,"single":true,"reviews":1,"actions":[["normal","player",1,[1],4,4]],"held":0,"action":null,"ub":[],"hp":[102,132,108,0],"settled":false}
+08:49:48.431926 {"stage":"MOCK_P07_STAGE_001","result":"WIN","turn":1,"single":true,"reviews":1,"actions":[["normal","player",1,[1],4,4]],"held":0,"action":null,"ub":[],"hp":[102,132,108,0],"settled":false}
+08:49:51.682111 {"stage":"MOCK_P07_STAGE_001","result":"WIN","turn":1,"single":true,"reviews":1,"actions":[["normal","player",1,[1],4,4]],"held":0,"action":null,"ub":[],"hp":[102,132,108,0],"settled":false}
+08:49:52.459964 winp02 delta 1.7
+08:49:53.435808 postp02
+08:49:53.895245 {"stage":"MOCK_P07_STAGE_001","result":"WIN","turn":1,"single":true,"reviews":1,"actions":[["normal","player",1,[1],4,4]],"held":0,"action":null,"ub":[],"hp":[102,132,108,0],"settled":false}
+08:49:54.137193 click 1134 749 twice=True
+08:50:11.996751 @stageNow
+08:50:13.848752 rewardp02 delta 2.1
+08:50:14.825466 prizep02
+08:50:15.024060 {"stage":"MOCK_P07_STAGE_001","result":"WIN","turn":1,"single":true,"reviews":1,"actions":[["normal","player",1,[1],4,4]],"held":0,"action":null,"ub":[],"hp":[102,132,108,0],"settled":true,"revlog":[[1,1]]}
+08:50:15.245184 click 1098 733 twice=False
+08:50:32.808175 stagep02 delta 1.4
+08:50:33.631164 click 1184 718 twice=False
+08:50:34.700203 @stageWait02
+08:50:59.475782 @currentTeam
+08:51:02.646777 teamp02 delta 2.2
+08:51:03.615209 click 1118 659 twice=False
+08:51:26.625056 @checkTower
+08:51:31.755943 bossp02 delta 3.3
+08:51:32.597617 input 1 hp [102, 132, 108, 360] TP [0, 0, 0]
+08:51:32.804505 p02normal0 delta 3.3
+08:51:33.523839 key space
+08:51:38.799478 p02back0 delta 4.5
+08:51:39.324718 key 1
+08:51:48.375753 input 2 hp [102, 132, 108, 341] TP [4, 0, 0]
+08:51:52.079819 p02normal1 delta 3.3
+08:51:52.809617 key space
+08:52:01.346688 p02back1 delta 4.5
+08:52:01.891407 key 1
+08:52:19.011304 input 3 hp [102, 132, 108, 330] TP [4, 4, 0]
+08:52:22.498620 p02normal2 delta 3.3
+08:52:23.215569 key space
+08:52:29.218257 p02back2 delta 4.5
+08:52:29.737112 key 1
+08:52:43.678999 input 4 hp [74, 132, 108, 319] TP [4, 4, 4]
+08:52:47.606261 p02normal3 delta 3.3
+08:52:48.351296 key space
+08:52:54.177157 p02back3 delta 4.5
+08:52:54.692207 key 1
+08:53:04.383025 input 5 hp [74, 132, 108, 297] TP [8, 4, 4]
+08:53:08.377657 p02normal4 delta 3.3
+08:53:09.116763 key space
+08:53:13.914237 p02back4 delta 4.5
+08:53:14.423245 key 1
+08:53:26.289714 input 6 hp [74, 132, 108, 287] TP [8, 8, 4]
+08:53:29.400765 p02normal5 delta 3.3
+08:53:30.132612 key space
+08:53:34.697847 p02back5 delta 4.5
+08:53:35.221843 key 1
+08:53:51.737209 input 7 hp [74, 132, 108, 277] TP [8, 8, 8]
+08:53:55.784265 p02normal6 delta 3.3
+08:53:56.504662 key space
+08:54:02.627208 p02back6 delta 4.5
+08:54:03.191104 key 1
+08:54:20.980821 p02readyUB delta 3.3
+08:54:22.004020 p02charge
+08:54:22.008963 before UB 7 ratings, 12 TP
+08:54:22.225780 click 594 685 twice=False
+08:54:22.794734 frame 0 () False False TP=12 held=1 ratings=7
+08:54:24.338384 frame 3 ('queued',) False False TP=12 held=1 ratings=7
+08:54:28.299015 frame 11 ('active',) False False TP=2 held=0 ratings=7
+08:54:33.338093 frame 21 ('completed',) False True TP=2 held=0 ratings=7
+08:54:39.102605 frame 31 ('completed',) False False TP=2 held=1 ratings=7
+08:54:42.206936 p02restored delta 3.3
+08:54:43.485631 p02restore
+08:54:43.504205 PASS same token, one UB, no rating, -10 TP
+08:54:44.592105 click 1276 31 twice=False
+08:54:44.886866 battle ONGOING turn 3 HP [86, 132, 108, 209] TP [2, 8, 8] ratings 7 actions ['normal', 'normal', 'normal', 'normal', 'normal', 'normal', 'normal', 'ub'] settled False revlog [(1, 1), (3, 7)]
+08:54:46.813298 @p02menu
+08:54:50.005203 @menu02
+08:54:53.629614 click 676 627 twice=False
+08:54:55.676370 @return02
+08:55:02.054245 p02backHome delta 8.9
+08:55:02.910321 click 299 793 twice=False
+08:55:09.610525 p02roster delta 3.3
+08:55:10.625950 click 1068 215 twice=False
+08:55:12.719588 p02details delta 1.4
+08:55:13.710693 click 59 195 twice=False
+08:55:15.455737 p02hero
+08:55:19.234162 @heroStory02
+08:55:22.176914 click 1176 234 twice=False
+08:55:24.218429 @beforeInfo02
+08:55:27.700516 @info02
+08:55:30.815070 click 678 750 twice=False
+08:55:33.107241 click 381 574 twice=False
+08:55:35.383142 @gearAsk02
+08:55:38.803846 @gearAsk02b
+08:55:42.486318 click 871 707 twice=False
+08:55:44.500283 @equipped02
+08:55:48.246032 @gearDone02
+08:55:51.826794 click 59 196 twice=False
+08:55:54.932804 @afterHero02
+08:55:55.151413 click 1177 235 twice=False
+08:55:58.115114 @afterInfo02
+08:56:01.201267 @realAfter02
+08:56:04.418874 click 680 749 twice=False
+08:56:07.299001 click 680 782 twice=False
+08:56:09.681366 @attemptMap02
+08:56:16.805317 @openingMap02
+08:56:19.984055 click 534 510 twice=False
+08:56:22.321978 @region02
+08:56:31.275625 @regionLate02
+08:56:34.547411 click 529 288 twice=False
+08:56:37.007614 @newMap02
+08:56:40.749997 click 1010 697 twice=False
+08:56:45.600990 p02study delta 1.0
+08:56:46.011766 key space
+08:56:48.885993 p02deskBack0 delta 0.8
+08:56:49.483263 key 8
+08:56:55.282172 p02deskReady0 delta 1.0
+08:56:55.902357 key space
+08:56:58.750429 p02deskBack1 delta 0.8
+08:56:59.298451 key 1
+08:57:03.734784 p02deskReady1 delta 1.0
+08:57:04.390682 key space
+08:57:06.932015 p02deskBack2 delta 0.8
+08:57:07.449630 key 1
+08:57:13.732936 p02deskReady2 delta 1.0
+08:57:14.676347 click 1014 655 twice=False
+08:57:17.928074 p02map delta 2.4

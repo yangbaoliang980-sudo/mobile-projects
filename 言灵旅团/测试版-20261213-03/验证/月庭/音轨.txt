@@ -1,0 +1,5 @@
+[FORMAT]
+duration=216.312792
+[/FORMAT]
+mean_volume: -22.3 dB
+max_volume: -6.3 dB

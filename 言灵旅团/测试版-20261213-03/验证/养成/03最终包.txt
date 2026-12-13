@@ -1,0 +1,17 @@
+runtime linux 3.12.14 d31d9dd5c33159ca
+W64 details PASS [{'title': '饭团小队长', 'line': '饭团带好啦！第一步交给我。', 'tip': '普通行动评一张就出手，忘记也能前进。', 'original': 1}, {'title': '灯下的约定', 'line': '先歇一会儿吧，我替你守着灯。', 'tip': '能量满 10 点，点头像直接释放必杀。', 'original': 1}, {'title': '书签上的星光', 'line': '这页我替你夹着，回来接着读。', 'tip': '必杀不用答题，结束后继续读原来的卡。', 'original': 1}]
+W63 six slots PASS ['Rank 1→2 · 可晋升，保留装备属性', 1]
+W64 response PASS ['affinity', 'profile']
+Rank {'max_hp': 190, 'attack': 25, 'defense': 11} {'max_hp': 202, 'attack': 28, 'defense': 12} 六槽清空，属性保留。技能上限 5→10 memory 19 rejected
+Star {'max_hp': 202, 'attack': 28, 'defense': 12} {'max_hp': 222, 'attack': 31, 'defense': 14} 20 paid, next 40
+Reopened campaign, first frame {'max_hp': 222, 'attack': 31, 'defense': 14}
+PASS preview, interruption and replay, stale revision, reload, battle projection, custom details
+All checks passed
+growth_contract exit 0
+Rank 1..4, all 64 masks, second hero 0/6 slots, crystal 4/5/10, memory 19/20/40
+cases 4608 0 / 1 / 2 ready heroes [253, 762, 3593] mismatches 0
+PASS no writes, free promotion before spending, max Rank excluded, unique count
+ready_matrix exit 0
+8484c8547852431a8ed05518c078fdb8fd994eb88763a392a956134780fbee93  equipment_system.py
+0ccc564a5ca2e826267d9defa16aa9b0d6aa3f6293e99ba1e5a6707e167e955a  study_adventure.py
+c0115bf4e40f97e82ebe7843953fa1feb3b4cfebfe98aa011a0a5189fa3131aa  backend-manifest.json

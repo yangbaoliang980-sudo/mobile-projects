@@ -1,0 +1,7 @@
+equipment_materials 5 [('装备合成碎片', 5), ('属性原石', 3), ('远征强化晶石', 3), ('冒险扭蛋券', 1), ('角色记忆碎片', 5)]
+equipment_inventory 2 [('guard_mail', 1), ('healing_ring', 1)]
+equipment_loadout 0 []
+equipment_version 1 [(1, 1)]
+equipment_growth 0 []
+character_blossom 0 []
+equipment_commands 0

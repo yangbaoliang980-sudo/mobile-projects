@@ -1,0 +1,10 @@
+seed 6, revision 1 PP 1 same key in slots 2, 3
+order 1 slot 2 word 1 帰る
+order 2 slot 2 word 2 黒い
+Traceback (most recent call last):
+  File "reselect.py", line 135, in <module>
+    test(Path(directory).resolve()/'app')
+  File "reselect.py", line 83, in test
+    assert word==target,'same hand slot changed native word'
+           ^^^^^^^^^^^^
+AssertionError: same hand slot changed native word

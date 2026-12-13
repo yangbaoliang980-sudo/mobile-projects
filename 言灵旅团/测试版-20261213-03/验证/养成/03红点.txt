@@ -1,0 +1,3 @@
+Rank 1..4, all 64 masks, second hero 0/6 slots, crystal 4/5/10, memory 19/20/40
+cases 4608 0 / 1 / 2 ready heroes [253, 762, 3593] mismatches 0
+PASS no writes, free promotion before spending, max Rank excluded, unique count

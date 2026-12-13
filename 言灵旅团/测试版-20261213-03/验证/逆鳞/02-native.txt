@@ -1,0 +1,10 @@
+D10 ready initial [2032, 2070, 2040, 2025, 2040] [15382] seed 304656221
+[]
+UB 1 turn 3 hp [2032, 2070, 2040, 2025, 2040] enemy [7765] native rows 11
+reopened after first UB, same frame
+UB 2 turn 3 hp [2032, 2070, 2040, 2025, 2040] enemy [6419] native rows 12
+UB 3 turn 3 hp [2032, 2070, 2040, 2025, 2040] enemy [5043] native rows 13
+UB 4 turn 3 hp [2032, 2070, 2040, 2025, 2040] enemy [3142] native rows 14
+UB 5 turn 4 hp [2032, 2070, 2040, 2025, 2040] enemy [1693] native rows 15
+reaction raw after def, absorbed, lost []
+PASS WIN turn 4 team HP 10207 native log and receipts 18 cardless UB 5 settlement stable

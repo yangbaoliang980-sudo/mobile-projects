@@ -1,0 +1,18 @@
+08:51:32.793166 battle 1 3 {'pp': 1, 'hp': 20, 'hand': ['spear', 'pursuit', 'duel_2_21', 'dart', 'windslash']} 20
+order 20a4bfd55 rating None index 2 face True card 36cdca467
+graded 0 []
+08:51:41.141097 battle 1 3 {'pp': 1, 'hp': 20, 'hand': ['spear', 'pursuit', 'duel_2_21', 'dart', 'windslash']} 20
+no order
+graded 0 []
+08:51:48.628216 battle 1 3 {'pp': 1, 'hp': 20, 'hand': ['spear', 'pursuit', 'duel_2_21', 'dart', 'windslash']} 20
+order 0c67db021 rating None index 2 face False card 8788c39d7
+graded 0 []
+08:52:01.229326 battle 1 3 {'pp': 1, 'hp': 20, 'hand': ['spear', 'pursuit', 'duel_2_21', 'dart', 'windslash']} 20
+order 0c67db021 rating None index 2 face False card 8788c39d7
+graded 0 []
+08:52:20.730663 battle 1 4 {'pp': 0, 'hp': 20, 'hand': ['spear', 'pursuit', 'dart', 'windslash']} 20
+no order
+graded 1 [(3, 1)]
+08:52:28.888842 battle 1 4 {'pp': 0, 'hp': 20, 'hand': ['spear', 'pursuit', 'dart', 'windslash']} 20
+no order
+graded 1 [(3, 1)]

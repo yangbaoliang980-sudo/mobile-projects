@@ -1,0 +1,8 @@
+DrawFinalParty clock model, tested assembly 65a3ef221635394d4fbfedc77a8d56d04a516318f0bafe8838644495654e5670
+real elapsed 0.0 visible False
+real elapsed 0.6 visible False
+real elapsed 1.79 visible False
+real elapsed 1.81 visible True
+real elapsed 3.0 visible True
+real elapsed 60.0 visible True
+PASS 1.8s threshold and 10 reward appearance offsets

@@ -1,0 +1,7 @@
+Client SHA256 65a3ef221635394d4fbfedc77a8d56d04a516318f0bafe8838644495654e5670
+Route guidance OK
+Return to plaza OK
+Tower clue OK
+Action cue OK
+Rating state OK
+Story gate kept OK

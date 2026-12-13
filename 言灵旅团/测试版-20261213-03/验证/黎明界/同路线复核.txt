@@ -1,0 +1,7 @@
+1 guard visits 16 ratings 2 UB 2 score/coin/shards (6500, 450, 650) -> (6500, 450, 650)
+1 rush visits 16 ratings 12 UB 5 score/coin/shards (6700, 600, 670) -> (7300, 600, 730)
+2 guard visits 16 ratings 3 UB 2 score/coin/shards (7800, 450, 780) -> (7800, 450, 780)
+2 rush visits 16 ratings 18 UB 6 score/coin/shards (8040, 600, 804) -> (8760, 600, 876)
+3 guard visits 16 ratings 34 UB 5 score/coin/shards (9100, 450, 910) -> (9100, 450, 910)
+3 rush visits 16 ratings 75 UB 8 score/coin/shards (9380, 600, 938) -> (10220, 600, 1022)
+PASS identical node sequence, recruit counts, route money, attacks, enemy HP, energy and valid rating counts across versions.

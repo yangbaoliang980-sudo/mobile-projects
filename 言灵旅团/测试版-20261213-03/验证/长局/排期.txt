@@ -1,0 +1,9 @@
+created UTC 2026-12-12T04:00:00+00:00
+review distribution (queue, due day, interval, cards) [(2, 3, 3, 50), (2, 4, 4, 43)]
+ratings, actions, turn, remaining hp 93 24 9 [50]
+stored prompt 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+created UTC 2026-12-12T04:00:00+00:00
+review distribution (queue, due day, interval, cards) [(2, 3, 3, 50), (2, 4, 4, 43)]
+ratings, actions, turn, remaining hp 93 24 9 [50]
+stored prompt 没有可用词卡。下一批预计 2026-12-15 到期，届时可刷新。
+PASS active session excluding hint, all card rows and entire revlog unchanged
