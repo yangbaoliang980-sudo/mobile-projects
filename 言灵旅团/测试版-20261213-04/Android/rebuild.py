@@ -3,7 +3,7 @@ from pathlib import Path
 import hashlib,json,sys
 HERE=Path(__file__).resolve().parent
 BASE='a76dbe9e6bb6cea4e4c76cc81e4f72725ef497ba2d6366323ce60016faca6d59'
-OUTPUT='802e4d15c32c8a8fc62eaa843df5404c11dd0fc957bc92c5ebccfa0f832956bc'
+OUTPUT='e6608359f37a9e88f21a336d215f61ba8bddb5dbe3d624003237211b4d055df7'
 def digest(p):
     h=hashlib.sha256()
     with p.open('rb') as src:
