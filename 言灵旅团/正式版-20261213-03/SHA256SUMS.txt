@@ -1,0 +1,2 @@
+89d157d03b3e020fe09653afa69b7adf7bf1a24443ab34c928ec4f5950998193  YanlingBrigade-Windows-20261213-03.zip
+afbd424bba81ce6df4a6d671ec6dfe88794e9fd0a43ff2856d9a76d9d321c7da  Yanling-Windows-Release-20261213-03.zip

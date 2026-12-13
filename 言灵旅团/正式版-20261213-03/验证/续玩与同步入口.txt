@@ -1,0 +1,5 @@
+PASS isolated offline profile discovered, selected and deck configured
+PASS previous Windows release reviewed 1 card, remaining session open
+PASS release resumed same desk, source, next card and review count
+PASS non-demo flip, Good, replay, restart, 1 native review = 1 receipt. No sync requested.
+PASS production sync entry requests a linked AnkiWeb profile. Offline only.

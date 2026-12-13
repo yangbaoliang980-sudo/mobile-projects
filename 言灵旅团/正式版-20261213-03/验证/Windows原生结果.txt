@@ -1,0 +1,26 @@
+GitHub Actions • windows-2022 • 49092383835 / 151011617857 • success
+https://github.com/yangbaoliang980-sudo/mobile-projects/actions/runs/49092383835
+2026-12-13T09:25:00.7052402Z 6006 files, identical except ['Player/Backend/backend-manifest.json', 'README-中文.txt', 'Start-Yanling.cmd']
+2026-12-13T09:25:00.7101654Z Game tree SHA256 d8bbf9ff6c8aaf2abca55d7b6cadcb38707ea67e12684b9302de6e245a98b2dc
+2026-12-13T09:25:21.0532922Z elapsed=10 window=True log=True bytes=2924 demo=False sessionBytes=0
+2026-12-13T09:25:31.2620173Z elapsed=20 window=True log=True bytes=2924 demo=False sessionBytes=12288
+2026-12-13T09:25:41.5982427Z elapsed=30 window=True log=True bytes=2924 demo=False sessionBytes=12288
+2026-12-13T09:25:51.9202249Z elapsed=41 window=True log=True bytes=2924 demo=True sessionBytes=12288
+2026-12-13T09:26:00.1870571Z PASS Start-Yanling.cmd -> Brigade.exe PID 7976, responsive main window, fresh Unity log and demo database.
+2026-12-13T09:26:05.2598669Z PASS isolated offline profile discovered, selected and deck configured
+2026-12-13T09:26:05.5019329Z PASS non-demo flip, Good, replay, restart, 1 native review = 1 receipt. No sync requested.
+2026-12-13T09:26:08.0432285Z PASS reload, stale command, no Anki, no UI strings in admission
+2026-12-13T09:26:24.4339937Z PASS native undo interruption, same card, no attack, original TP and frame, stale rating denied
+2026-12-13T09:26:24.4341475Z PASS Again, Good x3, four actions, accuracy 3/4, 3 repaired receipts, retries made no extra writes
+2026-12-13T09:26:24.4343150Z PASS TP 12 -> 2, closed after debit, interrupted after combat commit, one UB, same front selection, zero Anki calls
+2026-12-13T09:26:24.4345939Z PASS exact native log, receipts and intents 7
+2026-12-13T09:26:33.7935998Z 结算 ['远征金币 +1350', '宝箱 +3', '本场有效评分 2 次，计入学习记录与评分任务。玩家经验、角色经验与训练代币本场 +0。']
+2026-12-13T09:26:39.6132497Z PASS flip/undo/front cancel, duplicate slots, restart, stale requests, PP stable, revlog 0
+2026-12-13T09:26:39.6133416Z PASS interrupted Again, pending cancel refused, reopen PP 1 -> 0, enemy HP 20 -> 18
+2026-12-13T09:26:39.6134169Z PASS 3 replays, 1 grade, 1 native check, 1 exact review = proof = intent
+2026-12-13T09:26:42.5478735Z PASS 4 native reviews, 4 repeated inputs, 1 repaired receipt, 0 duplicate writes
+2026-12-13T09:26:49.3576442Z 6006 files, identical except ['Player/Backend/backend-manifest.json', 'README-中文.txt', 'Start-Yanling.cmd']
+2026-12-13T09:26:49.3626444Z Game tree SHA256 d8bbf9ff6c8aaf2abca55d7b6cadcb38707ea67e12684b9302de6e245a98b2dc
+2026-12-13T09:28:34.4548944Z Verified all 6006 ZIP entries 882454423 89d157d03b3e020fe09653afa69b7adf7bf1a24443ab34c928ec4f5950998193
+2026-12-13T09:28:39.4638118Z Verified draft asset Yanling-Windows-Release-20261213-03.zip sha256:afbd424bba81ce6df4a6d671ec6dfe88794e9fd0a43ff2856d9a76d9d321c7da
+2026-12-13T09:29:04.9121627Z Verified draft asset YanlingBrigade-Windows-20261213-03.zip sha256:89d157d03b3e020fe09653afa69b7adf7bf1a24443ab34c928ec4f5950998193
