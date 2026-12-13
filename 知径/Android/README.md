@@ -1,6 +1,6 @@
 # 知径 Android 1.11.0
 
-[下载 1.11.0 共存版](https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/zhijing-v1.11.0/Zhijing-Android-1.11.0.apk) · [安装与迁移](../使用手册.md#安装或打开)
+[下载 1.11.0 共存版](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Android/Zhijing-Android-1.11.0.apk) · [安装与迁移](../使用手册.md#安装或打开)
 
 目录中的 1.10.6 APK 是构建基底。构建脚本校验其 SHA-256，在内置页面上应用 branch.patch，保留原生代码，并为共存版设置独立包名 app.zhijing.offline.branch。
 

@@ -1,7 +1,7 @@
 # 知径
 
-- [Android 1.11.0 共存版 APK](https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/zhijing-v1.11.0/Zhijing-Android-1.11.0.apk)
-- [Windows 1.11.0 同步版 ZIP](https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/zhijing-v1.11.0/Zhijing-Windows-LAN-Sync.zip)
+- [Android 1.11.0 共存版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Android/Zhijing-Android-1.11.0.apk)
+- [Windows 1.11.0 同步版 ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Windows/Zhijing-Windows-LAN-Sync.zip)
 - [iPhone 版本状态](./iOS/)
 
 [使用手册 · 导入、搜索、编辑和备份](./使用手册.md)

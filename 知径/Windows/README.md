@@ -1,6 +1,6 @@
 # 知径 Windows 同步版
 
-[下载 Windows 同步整包](https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/zhijing-v1.11.0/Zhijing-Windows-LAN-Sync.zip)
+[下载 Windows 同步整包](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Windows/Zhijing-Windows-LAN-Sync.zip)
 
 [查看更新说明和真机验证结果](./更新说明.md)
 

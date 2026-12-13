@@ -17,8 +17,8 @@
 
 [phone-android]: ./手机传文字/v2.1.0/Android/PhoneText-Android.apk?raw=1
 [phone-windows]: ./手机传文字/v2.1.0/Windows/PhoneText-Windows.zip?raw=1
-[zhijing-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/zhijing-v1.11.0/Zhijing-Android-1.11.0.apk
-[zhijing-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/zhijing-v1.11.0/Zhijing-Windows-LAN-Sync.zip
+[zhijing-android]: https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Android/Zhijing-Android-1.11.0.apk
+[zhijing-windows]: https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Windows/Zhijing-Windows-LAN-Sync.zip
 [yanling-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/YanlingBrigade-Android-0.3.15.apk
 [yanling-windows]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/YanlingBrigade-Windows-20261202-230324.zip
 [anki-android]: https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/downloads-2026-12-07/AnkiCollector-Android-1.3.3.apk
