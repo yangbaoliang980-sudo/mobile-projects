@@ -51,3 +51,9 @@ rebuild.py 从 0.3.15 读取未修改的压缩数据，结合 ranges.json 和 bl
 Android 14 的 x86_64 模拟器同时安装 0.3.15 与 0.3.16 成功。两版均在转译 ARM64 指令时退出，日志同为 libunity.so 中 Mutex::AutoLock::AutoLock(Mutex&)+92，偏移 0x5ddb24，信号 SIGILL。不能据此确认原生 ARM64 手机上的启动结果。保留原生库不变。
 
 Android 15 转译模拟器上的新旧版本都完成了脚本引擎初始化。随后系统显示等待响应提示，未确认进入营地。请勿将模拟器的安装通过视为真机游玩验收。
+
+**真机启动尚未验证。** 仅建议原生 ARM64 手机测试，请保留旧版。Android 15 的 x86_64 模拟器改用 OpenGL ES 并确认硬件警告后，游戏加载到标题画面，但 Anki 组件返回「JNI returned no result」，未能进入营地。
+
+Android 15 和 16 的转译模拟器在关闭 Vulkan 后均出现硬件警告。Android 15 确认警告后的日志显示 rsdroid 发生 JNI 异常，界面停留在「暂时无法进入旅团」。原版用同一设置重跑时，模拟器的 Pixel Launcher 无响应，未能判断原版是否同样遇到这个错误。两个安装包内的 librsdroid.so 和 anki/_rsbridge.pyc 各自 SHA-256 一致。没有证据可以判断真实 ARM64 手机上的结果，测试版不替代原安卓正式版。
+
+[新旧版安装与默认图形设置对照](https://github.com/yangbaoliang980-sudo/mobile-projects/actions/runs/49094942690) · [新版 OpenGL ES 启动记录](https://github.com/yangbaoliang980-sudo/mobile-projects/actions/runs/49095803693) · [原版复测](https://github.com/yangbaoliang980-sudo/mobile-projects/actions/runs/49096164151)。这些工作流只收集进程、画面和日志，任务执行成功不代表成功进入游戏。
