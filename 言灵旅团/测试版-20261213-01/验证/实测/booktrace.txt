@@ -1,0 +1,9 @@
+8 samples/s flipbook
+full 0.0 0
+full 27.625 115
+hero 0.0 0
+hero 27.625 42
+prompts 0.0 0
+prompts 27.625 144
+duel 0.0 0
+duel 27.625 177

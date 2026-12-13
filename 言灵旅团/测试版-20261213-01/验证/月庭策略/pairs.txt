@@ -1,0 +1,22 @@
+96 complete matches, 48 matched openings, 6 different results
+Totals {'plays': 1039, 'attacks': 540, 'evolve': 150, 'superEvolve': 80, 'bonus': 89, 'cancel': 96, 'good': 745, 'forgot': 294, 'retries': 1039, 'opponentSteps': 3118}
+Pairs {'ai / ai': 40, 'ai / player': 6, 'player / player': 2}
+快攻 won 2 of 48
+plays 488
+attacks 237
+evolve 72
+superEvolve 36
+median player turns 6.0
+控场 won 8 of 48
+plays 551
+attacks 303
+evolve 78
+superEvolve 44
+median player turns 6.5
+First three pairs with different outcomes
+20261215 卫垒军阵 回春守望 ai 快攻 {'player': 9, 'ai': 10} ai
+20261215 卫垒军阵 回春守望 ai 控场 {'player': 16, 'ai': 16} player
+20261313 林灯守线 回声灯会 ai 快攻 {'player': 10, 'ai': 11} ai
+20261313 林灯守线 回声灯会 ai 控场 {'player': 11, 'ai': 11} player
+20261316 卫垒军阵 纸偶巡游 ai 快攻 {'player': 8, 'ai': 9} ai
+20261316 卫垒军阵 纸偶巡游 ai 控场 {'player': 9, 'ai': 9} player

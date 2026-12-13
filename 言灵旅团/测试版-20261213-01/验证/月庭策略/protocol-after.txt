@@ -1,0 +1,4 @@
+public views 22
+all legacy views 3fcd4c6e4375a5cc46544a3a2eaeddac200bbe6a40f197698f35d72ef4479ec0
+all tacticsV1 fields except playContext 15c3c5c41d3c67cab455c260fe79bd7e8e5bae99f491760d1b4a95a98e95cca4
+updated playContext views 5

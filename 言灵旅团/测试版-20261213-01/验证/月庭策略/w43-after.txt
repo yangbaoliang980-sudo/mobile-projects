@@ -1,0 +1,5 @@
+reset before attacking hints ['护卫在场 · 已就绪不叠加\n当前再攻只能打随从', '护卫在场 · 已就绪不叠加\n当前再攻只能打随从'] opponent HP [18, 13, 8] PP 3 result None
+reset after both attacks hints ['护卫在场 · 已就绪不叠加\n可再攻主战者 · 2 选 1', '护卫在场 · 已就绪不叠加\n1 名可再攻主战者'] opponent HP [18, 13, 8, 3, 0] PP 3 result player
+PASS legacy, version flags, unavailable cards, PP, market, hidden cards and read-only dispatch
+PASS compared with actual legal plays {'boards': 648, 'plays': 3456, 'original': 546, 'updated': 1398}
+Updated projections {'当前无法追加攻击': 391, '1 名可再攻主战者': 392, '当前再攻只能打随从': 406, '眩晕中，无法再攻': 144, '可再攻主战者 · 2 选 1': 56, '没有己方随从可再攻': 9}

@@ -1,0 +1,11 @@
+suite   05_exit_code   candidate_exit_code
+progression     0 0
+collection      0 0
+legacy          0 0
+ready           0 0
+recovery        0 0
+transfer        0 0
+builtin         0 0
+guard           0 0
+resume          0 0
+checkpoint      1 0

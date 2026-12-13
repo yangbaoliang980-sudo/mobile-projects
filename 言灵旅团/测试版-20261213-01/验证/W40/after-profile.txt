@@ -1,0 +1,350 @@
+start imports
+ELAPSED imports 0.330347818000007
+         84078 function calls (80895 primitive calls) in 0.330 seconds
+
+   Ordered by: cumulative time
+   List reduced from 923 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.330    0.330 diag.py:16(<lambda>)
+     22/1    0.000    0.000    0.330    0.330 {built-in method builtins.__import__}
+    130/1    0.001    0.000    0.330    0.330 <frozen importlib._bootstrap>:1349(_find_and_load)
+    127/1    0.001    0.000    0.330    0.330 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+    124/1    0.001    0.000    0.329    0.329 <frozen importlib._bootstrap>:911(_load_unlocked)
+    105/1    0.001    0.000    0.329    0.329 <frozen importlib._bootstrap_external>:993(exec_module)
+    327/3    0.005    0.000    0.329    0.110 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+    256/1    0.022    0.000    0.317    0.317 {built-in method builtins.exec}
+        1    0.000    0.000    0.317    0.317 launch.py:1(<module>)
+        5    0.000    0.000    0.228    0.046 service.py:1(<module>)
+      105    0.001    0.000    0.200    0.002 <frozen importlib._bootstrap_external>:1066(get_code)
+       58    0.000    0.000    0.182    0.003 <frozen importlib._bootstrap_external>:1058(source_to_code)
+       58    0.179    0.003    0.179    0.003 {built-in method builtins.compile}
+       15    0.000    0.000    0.091    0.006 __init__.py:1(<module>)
+    30/25    0.000    0.000    0.051    0.002 <frozen importlib._bootstrap>:1390(_handle_fromlist)
+       25    0.000    0.000    0.043    0.002 dataclasses.py:1264(wrap)
+       25    0.002    0.000    0.043    0.002 dataclasses.py:921(_process_class)
+        1    0.000    0.000    0.038    0.038 server.py:1(<module>)
+1363/1311    0.000    0.000    0.035    0.000 {built-in method builtins.hasattr}
+      5/4    0.000    0.000    0.035    0.009 __init__.py:16(__getattr__)
+        4    0.000    0.000    0.035    0.009 __init__.py:73(import_module)
+        4    0.000    0.000    0.035    0.009 <frozen importlib._bootstrap>:1375(_gcd_import)
+        1    0.000    0.000    0.031    0.031 audit.py:1(<module>)
+        1    0.000    0.000    0.029    0.029 types.py:1(<module>)
+      150    0.002    0.000    0.024    0.000 dataclasses.py:449(_create_fn)
+
+
+start App
+ELAPSED App 2.431765920999993
+         5614927 function calls (5484584 primitive calls) in 2.430 seconds
+
+   Ordered by: cumulative time
+   List reduced from 532 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    2.432    2.432 diag.py:20(<lambda>)
+        1    0.000    0.000    2.432    2.432 launch.py:97(__init__)
+        1    0.002    0.002    2.364    2.364 service.py:120(__init__)
+    81374    0.268    0.000    1.627    0.000 {built-in method builtins.any}
+      921    0.001    0.000    1.537    0.002 codec.py:31(check_profile)
+92172/921    0.187    0.000    1.536    0.002 codec.py:33(visit)
+  1008640    0.648    0.000    1.030    0.000 codec.py:44(<genexpr>)
+      531    0.003    0.000    0.967    0.002 codec.py:60(loads)
+        4    0.000    0.000    0.934    0.233 store.py:380(execute_once)
+       95    0.000    0.000    0.780    0.008 codec.py:96(from_value)
+        8    0.000    0.000    0.772    0.096 service.py:35(plan)
+        8    0.001    0.000    0.771    0.096 service.py:49(_plan)
+      374    0.002    0.000    0.618    0.002 codec.py:74(canonical)
+      101    0.000    0.000    0.612    0.006 codec.py:92(__post_init__)
+      130    0.000    0.000    0.518    0.004 codec.py:100(value)
+        1    0.000    0.000    0.500    0.500 managed_gameplay.py:206(grant_onboarding)
+        1    0.000    0.000    0.500    0.500 managed_gameplay.py:180(grant_members)
+  3704262    0.496    0.000    0.496    0.000 {built-in method builtins.ord}
+        4    0.000    0.000    0.482    0.120 p17_port.py:26(propose)
+25770/232    0.065    0.000    0.466    0.002 model.py:54(_walk)
+        1    0.000    0.000    0.436    0.436 roster_expansion.py:2(ensure_roster)
+       17    0.002    0.000    0.436    0.026 state.py:18(validate_state)
+        1    0.000    0.000    0.435    0.435 managed_gameplay.py:147(extend_progress)
+        1    0.000    0.000    0.411    0.411 managed_gameplay.py:188(grant)
+        2    0.000    0.000    0.377    0.189 managed_gameplay.py:152(commit)
+
+
+start state
+ELAPSED state 2.183955612999995
+         3473992 function calls (3388420 primitive calls) in 2.184 seconds
+
+   Ordered by: cumulative time
+   List reduced from 671 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001    2.184    2.184 launch.py:141(state)
+53163/53159    0.153    0.000    1.109    0.000 {built-in method builtins.any}
+      565    0.001    0.000    0.976    0.002 codec.py:31(check_profile)
+62470/565    0.140    0.000    0.975    0.002 codec.py:33(visit)
+      402    0.002    0.000    0.880    0.002 codec.py:60(loads)
+        1    0.000    0.000    0.718    0.718 learning_view.py:10(project)
+   584773    0.422    0.000    0.651    0.000 codec.py:44(<genexpr>)
+       68    0.000    0.000    0.604    0.009 codec.py:100(value)
+        2    0.005    0.002    0.454    0.227 campaign.py:55(status)
+        1    0.000    0.000    0.451    0.451 portable_runtime.py:9(native_runtime)
+        1    0.000    0.000    0.451    0.451 subprocess.py:506(run)
+        1    0.000    0.000    0.447    0.447 subprocess.py:1165(communicate)
+        1    0.000    0.000    0.447    0.447 subprocess.py:2062(_communicate)
+        1    0.000    0.000    0.445    0.445 selectors.py:402(select)
+        1    0.445    0.445    0.445    0.445 {method 'poll' of 'select.poll' objects}
+        2    0.000    0.000    0.436    0.218 service.py:222(roster)
+  273/241    0.000    0.000    0.427    0.002 {built-in method builtins.next}
+       16    0.001    0.000    0.427    0.027 store.py:259(_session)
+     25/9    0.000    0.000    0.425    0.047 contextlib.py:132(__enter__)
+16438/183    0.050    0.000    0.408    0.002 model.py:54(_walk)
+       17    0.001    0.000    0.401    0.024 projection.py:24(battle_export)
+        8    0.012    0.001    0.397    0.050 store.py:151(_verify_db)
+        2    0.000    0.000    0.382    0.191 store.py:307(read_consistent)
+        1    0.000    0.000    0.362    0.362 flow_service.py:34(navigation)
+  2277127    0.325    0.000    0.325    0.000 {built-in method builtins.ord}
+
+
+start state
+ELAPSED state 1.4725633799999969
+         3376995 function calls (3293624 primitive calls) in 1.472 seconds
+
+   Ordered by: cumulative time
+   List reduced from 454 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    1.472    1.472 launch.py:141(state)
+51638/51634    0.152    0.000    1.052    0.000 {built-in method builtins.any}
+      538    0.001    0.000    0.949    0.002 codec.py:31(check_profile)
+60273/538    0.132    0.000    0.948    0.002 codec.py:33(visit)
+      401    0.002    0.000    0.876    0.002 codec.py:60(loads)
+   562124    0.395    0.000    0.630    0.000 codec.py:44(<genexpr>)
+       67    0.000    0.000    0.603    0.009 codec.py:100(value)
+        2    0.000    0.000    0.484    0.242 service.py:222(roster)
+        2    0.001    0.000    0.471    0.236 campaign.py:55(status)
+       17    0.001    0.000    0.468    0.028 projection.py:24(battle_export)
+16438/183    0.045    0.000    0.355    0.002 model.py:54(_walk)
+  271/239    0.000    0.000    0.346    0.001 {built-in method builtins.next}
+       16    0.000    0.000    0.345    0.022 store.py:259(_session)
+     24/8    0.000    0.000    0.344    0.043 contextlib.py:132(__enter__)
+        1    0.000    0.000    0.326    0.326 flow_service.py:34(navigation)
+        8    0.002    0.000    0.325    0.041 store.py:151(_verify_db)
+  2213745    0.323    0.000    0.323    0.000 {built-in method builtins.ord}
+        1    0.000    0.000    0.314    0.314 learning_view.py:10(project)
+      307    0.000    0.000    0.304    0.001 {built-in method builtins.getattr}
+       37    0.000    0.000    0.304    0.008 player_level_rules.py:16(__getattr__)
+       17    0.000    0.000    0.304    0.018 content.py:77(value)
+        1    0.000    0.000    0.272    0.272 learning_view.py:64(growth_previews)
+        2    0.000    0.000    0.272    0.136 projection.py:24(progress_view)
+   227161    0.182    0.000    0.270    0.000 model.py:62(<genexpr>)
+        2    0.000    0.000    0.236    0.118 store.py:307(read_consistent)
+
+
+start party
+ELAPSED party 0.6597756920000108
+         1011851 function calls (982964 primitive calls) in 0.660 seconds
+
+   Ordered by: cumulative time
+   List reduced from 255 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.660    0.660 launch.py:117(party_view)
+        1    0.000    0.000    0.614    0.614 store.py:307(read_consistent)
+        1    0.000    0.000    0.554    0.554 launch.py:120(project)
+      254    0.000    0.000    0.479    0.002 codec.py:31(check_profile)
+22766/254    0.078    0.000    0.479    0.002 codec.py:33(visit)
+    16188    0.048    0.000    0.398    0.000 {built-in method builtins.any}
+      177    0.001    0.000    0.398    0.002 codec.py:60(loads)
+   206146    0.201    0.000    0.304    0.000 codec.py:44(<genexpr>)
+       32    0.000    0.000    0.277    0.009 codec.py:100(value)
+        9    0.000    0.000    0.269    0.030 projection.py:24(battle_export)
+        1    0.000    0.000    0.236    0.236 service.py:222(roster)
+      124    0.000    0.000    0.205    0.002 {built-in method builtins.getattr}
+       20    0.000    0.000    0.205    0.010 player_level_rules.py:16(__getattr__)
+        9    0.000    0.000    0.204    0.023 content.py:77(value)
+        1    0.000    0.000    0.137    0.137 service.py:212(_status)
+   646956    0.134    0.000    0.134    0.000 {built-in method builtins.ord}
+        2    0.000    0.000    0.117    0.059 state.py:18(validate_state)
+       20    0.000    0.000    0.110    0.006 codec.py:92(__post_init__)
+       76    0.004    0.000    0.110    0.001 codec.py:74(canonical)
+      125    0.000    0.000    0.100    0.001 player_level_rules.py:17(character)
+      125    0.001    0.000    0.083    0.001 content.py:80(character)
+        1    0.000    0.000    0.082    0.082 p17_port.py:43(balances)
+        1    0.000    0.000    0.082    0.082 service.py:176(wallet_snapshot)
+        1    0.000    0.000    0.082    0.082 service.py:161(party_export)
+       18    0.000    0.000    0.061    0.003 codec.py:96(from_value)
+
+
+start status
+ELAPSED status 0.3679215299999896
+         667173 function calls (653006 primitive calls) in 0.368 seconds
+
+   Ordered by: cumulative time
+   List reduced from 272 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.368    0.368 diag.py:24(<lambda>)
+        1    0.000    0.000    0.368    0.368 study_adventure.py:184(handle)
+        1    0.001    0.001    0.367    0.367 study_adventure.py:311(locked)
+        1    0.000    0.000    0.352    0.352 study_adventure.py:569(public)
+        1    0.000    0.000    0.322    0.322 study_adventure.py:535(stage_views)
+        1    0.000    0.000    0.270    0.270 campaign.py:55(status)
+     9753    0.031    0.000    0.211    0.000 {built-in method builtins.any}
+       39    0.000    0.000    0.194    0.005 codec.py:31(check_profile)
+ 10188/39    0.023    0.000    0.194    0.005 codec.py:33(visit)
+        1    0.000    0.000    0.171    0.171 projection.py:24(progress_view)
+       36    0.000    0.000    0.164    0.005 codec.py:60(loads)
+        8    0.000    0.000    0.136    0.017 codec.py:100(value)
+        6    0.000    0.000    0.127    0.021 content.py:88(value)
+   104817    0.072    0.000    0.121    0.000 codec.py:44(<genexpr>)
+    92/84    0.000    0.000    0.114    0.001 {built-in method builtins.next}
+        2    0.000    0.000    0.114    0.057 store.py:304(snapshot)
+        4    0.000    0.000    0.114    0.029 store.py:259(_session)
+      6/2    0.000    0.000    0.114    0.057 contextlib.py:132(__enter__)
+        2    0.002    0.001    0.109    0.054 store.py:151(_verify_db)
+  3904/45    0.015    0.000    0.087    0.002 model.py:54(_walk)
+   445995    0.070    0.000    0.070    0.000 {built-in method builtins.ord}
+        6    0.000    0.000    0.067    0.011 <string>:2(__init__)
+        6    0.000    0.000    0.067    0.011 model.py:113(__post_init__)
+        1    0.000    0.000    0.061    0.061 state.py:36(validate_state)
+       19    0.000    0.000    0.061    0.003 model.py:83(decode)
+
+
+start start
+ELAPSED start 2.056098689999999
+         879453 function calls (858960 primitive calls) in 2.056 seconds
+
+   Ordered by: cumulative time
+   List reduced from 477 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      4/3    0.000    0.000    1.270    0.423 study_adventure.py:90(reused_worker)
+        5    0.000    0.000    1.268    0.254 threading.py:323(wait)
+    33/26    1.268    0.038    1.268    0.049 {method 'acquire' of '_thread.lock' objects}
+        3    0.000    0.000    1.266    0.422 native_worker.py:37(call)
+        3    0.000    0.000    1.266    0.422 queue.py:154(get)
+      3/2    0.000    0.000    0.927    0.464 study_adventure.py:398(native)
+      2/1    0.000    0.000    0.508    0.508 diag.py:25(<lambda>)
+      2/1    0.000    0.000    0.508    0.508 study_adventure.py:184(handle)
+      2/1    0.000    0.000    0.503    0.503 study_adventure.py:311(locked)
+        1    0.000    0.000    0.392    0.392 portable_runtime.py:9(native_runtime)
+        1    0.000    0.000    0.392    0.392 subprocess.py:506(run)
+        1    0.000    0.000    0.390    0.390 subprocess.py:1165(communicate)
+        1    0.002    0.002    0.390    0.390 subprocess.py:2062(_communicate)
+        1    0.000    0.000    0.377    0.377 selectors.py:402(select)
+        1    0.377    0.377    0.377    0.377 {method 'poll' of 'select.poll' objects}
+      2/1    0.000    0.000    0.344    0.344 study_adventure.py:440(battle)
+    13076    0.036    0.000    0.256    0.000 {built-in method builtins.any}
+      117    0.000    0.000    0.254    0.002 codec.py:31(check_profile)
+15273/117    0.033    0.000    0.254    0.002 codec.py:33(visit)
+        1    0.000    0.000    0.222    0.222 service.py:219(party)
+        1    0.000    0.000    0.222    0.222 store.py:307(read_consistent)
+       91    0.001    0.000    0.222    0.002 codec.py:60(loads)
+   154033    0.117    0.000    0.174    0.000 codec.py:44(<genexpr>)
+        1    0.000    0.000    0.172    0.172 service.py:220(<lambda>)
+        1    0.000    0.000    0.151    0.151 study_adventure.py:569(public)
+
+
+start front
+ELAPSED front 0.03782804800002282
+         1745 function calls (1689 primitive calls) in 0.038 seconds
+
+   Ordered by: cumulative time
+   List reduced from 156 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.038    0.038 diag.py:27(<lambda>)
+        1    0.000    0.000    0.038    0.038 study_adventure.py:184(handle)
+        1    0.000    0.000    0.037    0.037 study_adventure.py:311(locked)
+        1    0.000    0.000    0.037    0.037 study_volley.py:200(handle)
+        1    0.000    0.000    0.031    0.031 study_adventure.py:398(native)
+        1    0.000    0.000    0.030    0.030 study_adventure.py:90(reused_worker)
+        1    0.000    0.000    0.030    0.030 native_worker.py:37(call)
+        1    0.000    0.000    0.030    0.030 queue.py:154(get)
+        1    0.000    0.000    0.030    0.030 threading.py:323(wait)
+      7/6    0.030    0.004    0.030    0.005 {method 'acquire' of '_thread.lock' objects}
+        1    0.000    0.000    0.006    0.006 study_adventure.py:469(save)
+        1    0.000    0.000    0.006    0.006 study_adventure.py:321(put)
+        1    0.005    0.005    0.005    0.005 {method 'commit' of 'sqlite3.Connection' objects}
+        5    0.000    0.000    0.000    0.000 {method 'execute' of 'sqlite3.Connection' objects}
+       15    0.000    0.000    0.000    0.000 pathlib.py:437(__str__)
+        9    0.000    0.000    0.000    0.000 pathlib.py:447(__fspath__)
+       10    0.000    0.000    0.000    0.000 pathlib.py:551(drive)
+        1    0.000    0.000    0.000    0.000 pathlib.py:1228(resolve)
+        1    0.000    0.000    0.000    0.000 <frozen posixpath>:420(realpath)
+       10    0.000    0.000    0.000    0.000 pathlib.py:407(_load_parts)
+    40/39    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+        3    0.000    0.000    0.000    0.000 study_adventure.py:319(get)
+       75    0.000    0.000    0.000    0.000 <frozen os>:709(__getitem__)
+     50/1    0.000    0.000    0.000    0.000 copy.py:118(deepcopy)
+      6/1    0.000    0.000    0.000    0.000 copy.py:217(_deepcopy_dict)
+
+
+start back
+ELAPSED back 0.017745374000014635
+         1741 function calls (1685 primitive calls) in 0.018 seconds
+
+   Ordered by: cumulative time
+   List reduced from 149 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.018    0.018 diag.py:28(<lambda>)
+        1    0.000    0.000    0.018    0.018 study_adventure.py:184(handle)
+        1    0.000    0.000    0.017    0.017 study_adventure.py:311(locked)
+        1    0.000    0.000    0.017    0.017 study_volley.py:200(handle)
+        1    0.000    0.000    0.010    0.010 study_adventure.py:398(native)
+        1    0.000    0.000    0.009    0.009 study_adventure.py:90(reused_worker)
+        1    0.000    0.000    0.009    0.009 native_worker.py:37(call)
+        1    0.000    0.000    0.009    0.009 queue.py:154(get)
+        1    0.000    0.000    0.009    0.009 threading.py:323(wait)
+      7/6    0.009    0.001    0.009    0.002 {method 'acquire' of '_thread.lock' objects}
+        1    0.000    0.000    0.007    0.007 study_adventure.py:469(save)
+        1    0.000    0.000    0.007    0.007 study_adventure.py:321(put)
+        1    0.006    0.006    0.006    0.006 {method 'commit' of 'sqlite3.Connection' objects}
+        5    0.000    0.000    0.000    0.000 {method 'execute' of 'sqlite3.Connection' objects}
+       15    0.000    0.000    0.000    0.000 pathlib.py:437(__str__)
+        2    0.000    0.000    0.000    0.000 __init__.py:183(dumps)
+        2    0.000    0.000    0.000    0.000 encoder.py:183(encode)
+        2    0.000    0.000    0.000    0.000 encoder.py:205(iterencode)
+       10    0.000    0.000    0.000    0.000 pathlib.py:551(drive)
+        9    0.000    0.000    0.000    0.000 pathlib.py:447(__fspath__)
+       10    0.000    0.000    0.000    0.000 pathlib.py:407(_load_parts)
+        1    0.000    0.000    0.000    0.000 {built-in method _sqlite3.connect}
+        3    0.000    0.000    0.000    0.000 study_adventure.py:319(get)
+       75    0.000    0.000    0.000    0.000 <frozen os>:709(__getitem__)
+     50/1    0.000    0.000    0.000    0.000 copy.py:118(deepcopy)
+
+
+start rate
+ELAPSED rate 0.2429305720000059
+         553379 function calls (540985 primitive calls) in 0.243 seconds
+
+   Ordered by: cumulative time
+   List reduced from 324 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.243    0.243 diag.py:29(<lambda>)
+        1    0.000    0.000    0.243    0.243 study_adventure.py:184(handle)
+        1    0.000    0.000    0.242    0.242 study_adventure.py:311(locked)
+        1    0.000    0.000    0.241    0.241 study_volley.py:200(handle)
+        1    0.000    0.000    0.166    0.166 study_volley.py:231(complete_review)
+        1    0.000    0.000    0.152    0.152 study_adventure.py:569(public)
+        1    0.000    0.000    0.144    0.144 campaign.py:55(status)
+     8305    0.019    0.000    0.110    0.000 {built-in method builtins.any}
+       39    0.000    0.000    0.091    0.002 codec.py:31(check_profile)
+ 10188/39    0.011    0.000    0.091    0.002 codec.py:33(visit)
+       36    0.000    0.000    0.085    0.002 codec.py:60(loads)
+        1    0.000    0.000    0.077    0.077 projection.py:24(progress_view)
+        8    0.000    0.000    0.070    0.009 codec.py:100(value)
+        2    0.000    0.000    0.068    0.034 study_adventure.py:90(reused_worker)
+        2    0.000    0.000    0.068    0.034 native_worker.py:37(call)
+        2    0.000    0.000    0.068    0.034 queue.py:154(get)
+        2    0.000    0.000    0.067    0.034 threading.py:323(wait)
+    15/13    0.067    0.004    0.067    0.005 {method 'acquire' of '_thread.lock' objects}
+   104817    0.042    0.000    0.063    0.000 codec.py:44(<genexpr>)
+        6    0.000    0.000    0.060    0.010 content.py:88(value)
+    90/86    0.000    0.000    0.048    0.001 {built-in method builtins.next}
+        1    0.000    0.000    0.047    0.047 store.py:304(snapshot)
+        2    0.000    0.000    0.047    0.024 store.py:259(_session)
+      3/1    0.000    0.000    0.047    0.047 contextlib.py:132(__enter__)
+        1    0.000    0.000    0.046    0.046 study_adventure.py:398(native)
+
+

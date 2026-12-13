@@ -1,0 +1,78 @@
+{
+  "platform": "win32",
+  "python": "3.13.14",
+  "evidence": "synthetic SQLite/backend",
+  "passed": [
+    "duplicate",
+    "limits",
+    "early",
+    "growth",
+    "daily"
+  ],
+  "failed": [],
+  "observations": {
+    "W14": {
+      "preview": 5,
+      "auto": 5,
+      "charged": 5,
+      "ledger": 1,
+      "level": 2,
+      "hp_delta": 8,
+      "attack_delta": 2,
+      "replay_after_process_restart": true
+    },
+    "price": {
+      "two_slots": [
+        4,
+        5
+      ],
+      "six_slots": [
+        24,
+        25
+      ],
+      "max_level": 10
+    },
+    "early": {
+      "forge": [
+        9,
+        10
+      ],
+      "craft_free": [
+        2,
+        3
+      ],
+      "equipped_retained": true,
+      "abandoned_preview_unchanged": true
+    },
+    "growth": {
+      "rank": 4,
+      "star": 6,
+      "unique": 10,
+      "SP": 1,
+      "dual_resource_rollback": true,
+      "replay_after_process_restart": true
+    },
+    "W15": {
+      "badges": [
+        null,
+        2,
+        3,
+        3,
+        5,
+        5,
+        5,
+        5,
+        5,
+        10,
+        10
+      ],
+      "active_days": 11,
+      "skipped_days": 1,
+      "reset": "11:59:59 -> 12:00:00 JST",
+      "victory_receipts": 11,
+      "daily_claim_replay": true,
+      "ten_pull_daily_limit": 3,
+      "player_level": 3
+    }
+  }
+}

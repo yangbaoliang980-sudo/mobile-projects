@@ -1,0 +1,15 @@
+减弱交接.mp4
+h264,video,1088,680,15/1,13.000000,195
+aac,audio,48000,0/0,13.000000,611
+mean_volume: -32.3 dB
+max_volume: -16.8 dB
+减弱跳过.mp4
+h264,video,1088,680,111/8,8.000000,111
+aac,audio,48000,0/0,8.000000,376
+mean_volume: -22.2 dB
+max_volume: -9.3 dB
+终击.mp4
+h264,video,1088,680,15/1,13.933333,209
+aac,audio,48000,0/0,14.000000,658
+mean_volume: -23.5 dB
+max_volume: -9.0 dB

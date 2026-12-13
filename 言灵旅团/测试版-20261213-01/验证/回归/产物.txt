@@ -1,0 +1,21 @@
+local links OK
+YanlingBrigade-Windows 48d6dd5a939e7ac365a22072a5a0af118c7c02e8e9040c6ae4f625216936a60c 695
+d31d9dd5c33159ca
+测试版-20261212-05 cd6cc2a2bc36f8e7dabe7dfd13490bd6dd6aee81a9681d658b0f7bbef37d8552 695
+d31d9dd5c33159ca
+测试版-20261213-01 7ea822b540442d2ed0ddcc7a420db1ce6507d5ee41b8c753ccaf00abe8cf3a90 695
+d31d9dd5c33159ca
+../测试版-20261212-05/Yanling-Windows-20261212-05.zip 3060812 d6fa3af8325d4d9432c04c92ce8bbf29106dae8432190f5c8f9fb9b687757ea7
+verified source to archive 18
+Yanling-Windows-20261213-01.zip 3071370 888b28921037243dfbfbd40d2edca47d9c2829e495728db9fdbcd98667f39001
+verified source to archive 20
+OK
+Delivery: DLL, 14 modules, 05+20261213-01 checksums OK
+Changed backend modules in 01 relative to 05
+auto_growth.py 20df98481d05a3e7eca7a11a01f76a8f7a62b2b13e71a6a0980ccb4646084042
+card_duel_study.py 64a447d66adf8ad2fc8dfbdc5c40d9ad8d33194a677bb1bdb02f45651681560d
+study_adventure.py 1c017e314e0f23d97a31ead43331d16ae5e4c73ae4f748b29a7fea760851d3ae
+anki_probe/study_queue.py aa909ce02a80225b58accd2294d6629dbc6c2272ab74e6c04cb311ee0dede8de
+economy/p17policy/character_party_runtime/content.py afd0b94f839d6f54d0769273907715c20fe51639449f0e5c2515847559592d8b
+economy/P21_LocalSave_V0.1/sources/P18/stage_runtime/content.py 7cb09c9214cb19a477866ff937b060fef3f0b9f9c6517b7c144e9a5c3b241f50
+Full test channel, inherited prompt, manifest digest, content revision and ZIP file list verified

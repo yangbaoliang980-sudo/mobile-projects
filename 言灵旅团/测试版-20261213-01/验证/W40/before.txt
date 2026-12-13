@@ -1,0 +1,6 @@
+PASS 80 concurrent independent reads, isolated nested mutations, two catalog revisions
+PASS invalid catalog, cyclic stage and four id errors
+PASS all rows equal source records
+64 same-document lookups each, full decodes: 64 64
+full App.state catalog decodes: 209 116 for roster 8 stages 26
+FAIL: repeated full-document decodes

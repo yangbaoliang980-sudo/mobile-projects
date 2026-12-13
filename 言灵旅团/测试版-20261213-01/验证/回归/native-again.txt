@@ -1,0 +1,7 @@
+32.5s initial available 3 first 3
+48.3s reviews 0 turn 1 deal 3 required 3 enemy hp [440]
+68.6s reopened after third rating while first action pending
+86.2s same card returned by scheduler after an Again rating; restored original action
+86.2s reviews 3 turn 1 deal 1 required 1 enemy hp [421]
+94.9s actual ratings and actions (4, 2) outcome ONGOING issue 没有可用词卡。到期卡在本场范围外。可保存回营，等原范围有卡到期后刷新。换牌组或筛选条件从下一场生效。
+94.9s PASS scheduler allowed follow-up, without changing date or profile

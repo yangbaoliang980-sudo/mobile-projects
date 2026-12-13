@@ -1,0 +1,7 @@
+reset before attacking hints ['当前已满足 · 己方场上有护卫', '当前已满足 · 己方场上有护卫'] opponent HP [18, 13, 8] PP 3 result None
+reset after both attacks hints ['当前已满足 · 己方场上有护卫', '当前已满足 · 己方场上有护卫'] opponent HP [18, 13, 8, 3, 0] PP 3 result player
+Traceback (most recent call last):
+  File "ready.py", line 205, in <module>
+    assert early != late, '05 fails here: same reminder before and after both attacks'
+           ^^^^^^^^^^^^^
+AssertionError: 05 fails here: same reminder before and after both attacks

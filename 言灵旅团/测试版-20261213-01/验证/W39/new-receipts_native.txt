@@ -1,0 +1,17 @@
+PASS live undo visible
+PASS live undo restores hand
+PASS expired undo hidden on reopen
+PASS old undo cannot modify native history
+PASS wrong card recovered exact review
+PASS wrong card recovery has no native undo
+PASS replay #3 no extra write
+PASS truncated recovered exact review
+PASS truncated recovery has no native undo
+PASS replay #4 no extra write
+PASS missing after interrupt recovered exact review
+PASS missing after interrupt recovery has no native undo
+PASS replay #5 no extra write
+PASS exactly one action after four committed cards
+PASS five writes incl. one undone, three read-only checks
+PASS saved receipts match native log
+native rows 4 failures 0

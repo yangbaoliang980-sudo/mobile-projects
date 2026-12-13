@@ -1,0 +1,11 @@
+test_after_attacks (__main__.Reset.test_after_attacks) ... late ['护卫在场 · 已就绪不叠加\n可再攻主战者 · 2 选 1', '护卫在场 · 已就绪不叠加\n1 名可再攻主战者'] revlog [3, 1, 3] PP 3 opponent HP 0 wins 1
+ok
+test_before_attacks (__main__.Reset.test_before_attacks) ... early ['护卫在场 · 已就绪不叠加\n当前再攻只能打随从', '护卫在场 · 已就绪不叠加\n当前再攻只能打随从'] revlog [3, 1, 3] PP 3 opponent HP 8 wins 0
+ok
+test_super_and_lost_guard (__main__.Reset.test_super_and_lost_guard) ... super + guard removed '护卫在场 · 已就绪不叠加\n1 名可再攻主战者' revlog [3] opponent HP 18 -> 17 -> 12
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.846s
+
+OK

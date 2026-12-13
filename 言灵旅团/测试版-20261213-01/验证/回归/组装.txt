@@ -1,0 +1,1 @@
+Wine 10 fresh install from final ZIP, 6006 program files compared byte-for-byte OK.

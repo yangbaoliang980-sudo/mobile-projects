@@ -1,0 +1,6 @@
+backend linux 3.12.14 d31d9dd5c33159ca
+synthetic party equipment attack +30000, volley.normal.4 commands, no reviews
+main stages 25 prerequisites checked, final 天穹书座 other entry 炉前对练 窑火驮兽
+independent 1 hp 440 FIRST_CLEAR tokens 0 drop rows 7 player XP 24 tickets 1 replay stable, main route unchanged
+independent 2 hp 440 REPEAT_CLEAR tokens 0 drop rows 7 player XP 22 tickets 2 replay stable, main route unchanged
+PASS independent chapter, two admissions reopened, no duplicate rewards

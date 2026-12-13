@@ -1,0 +1,85 @@
+{
+  "cases": [
+    {
+      "grade": 1,
+      "reflip": false,
+      "id_changed": true,
+      "before": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "after": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "rejection": "这次出牌已经变化，请重新打开。"
+    },
+    {
+      "grade": 1,
+      "reflip": true,
+      "id_changed": true,
+      "before": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "after": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "rejection": "这次出牌已经变化，请重新打开。"
+    },
+    {
+      "grade": 3,
+      "reflip": false,
+      "id_changed": true,
+      "before": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "after": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "rejection": "这次出牌已经变化，请重新打开。"
+    },
+    {
+      "grade": 3,
+      "reflip": true,
+      "id_changed": true,
+      "before": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "after": {
+        "pp": 1,
+        "hand": 1,
+        "hp": 20,
+        "revlog": [],
+        "revision": 1
+      },
+      "rejection": "这次出牌已经变化，请重新打开。"
+    }
+  ],
+  "protected": 4
+}

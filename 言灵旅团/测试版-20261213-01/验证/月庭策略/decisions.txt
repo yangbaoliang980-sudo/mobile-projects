@@ -1,0 +1,7 @@
+player first / T1, 1 PP: 沿堤护卫 OK, 抬手挡锋 and 纸灯哨卫 unavailable
+player first / evolve T5 / super T7 / guard only / once per turn PASS
+ai first / T1, 1 PP: 沿堤护卫 OK, 抬手挡锋 and 纸灯哨卫 unavailable
+T1, 2 PP: 纸灯哨卫 OK, 把护卫放在前面 unavailable. Refund before spending OK
+Second bonus unavailable through T5, T6 OK, unused amount returned on end
+ai first / evolve T4 / super T6 / guard only / once per turn PASS
+Banking T1-T5 then spending at T6 leaves no stacked T7 bonus

@@ -1,0 +1,11 @@
+test_after_attacks (__main__.Reset.test_after_attacks) ... late ['当前已满足 · 己方场上有护卫', '当前已满足 · 己方场上有护卫'] revlog [3, 1, 3] PP 3 opponent HP 0 wins 1
+ok
+test_before_attacks (__main__.Reset.test_before_attacks) ... early ['当前已满足 · 己方场上有护卫', '当前已满足 · 己方场上有护卫'] revlog [3, 1, 3] PP 3 opponent HP 8 wins 0
+ok
+test_super_and_lost_guard (__main__.Reset.test_super_and_lost_guard) ... super + guard removed '当前已满足 · 己方场上有护卫' revlog [3] opponent HP 18 -> 17 -> 12
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.381s
+
+OK

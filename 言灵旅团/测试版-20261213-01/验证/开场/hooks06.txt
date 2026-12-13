@@ -1,0 +1,5 @@
+MoveNext IL_0073: stfld System.Boolean Brigade::startupConnecting
+MoveNext IL_034a: call System.Void Brigade::GreetHome()
+<>m__Finally1 IL_0019: stfld System.Boolean Brigade::startupConnecting
+<>m__Finally1 IL_0034: call System.Void Brigade::GreetHome()
+Menu follows HUD guard True | Greeting on completion True

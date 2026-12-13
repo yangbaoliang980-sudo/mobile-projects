@@ -1,0 +1,3 @@
+Added System.String AdventureGuide::BurstHint(System.String,System.String)
+Compared 3210 method bodies. Changed instruction lists: 1
+System.Void Brigade::PortraitButton(Brigade/Unit,System.Int32,System.Boolean,System.Boolean,System.Boolean)

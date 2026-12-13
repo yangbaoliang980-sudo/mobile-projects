@@ -1,0 +1,30 @@
+backend linux 3.12.14 d31d9dd5c33159ca catalog 26
+synthetic party equipment attack +30000, volley.normal.4 commands, no review or Anki
+locked final E_LOCKED_STAGE
+stage 001 hp 24 steps 1 FIRST_CLEAR grant 3 balance 3 duplicate stable clears 1 elapsed 5.9
+stage 002 hp 360 steps 1 FIRST_CLEAR grant 12 balance 15 duplicate stable clears 2 elapsed 9.6
+stage 003 hp 112 steps 1 FIRST_CLEAR grant 3 balance 18 duplicate stable clears 3 elapsed 16.9
+stage 004 hp 620 steps 1 FIRST_CLEAR grant 12 balance 30 duplicate stable clears 4 elapsed 24.8
+stage 005 hp 2100 steps 1 FIRST_CLEAR grant 12 balance 42 duplicate stable clears 5 elapsed 32.6
+stage 006 hp 290 steps 1 FIRST_CLEAR grant 3 balance 45 duplicate stable clears 6 elapsed 43.0
+stage 007 hp 340 steps 1 FIRST_CLEAR grant 3 balance 48 duplicate stable clears 7 elapsed 46.3
+stage 008 hp 390 steps 1 FIRST_CLEAR grant 3 balance 51 duplicate stable clears 8 elapsed 50.2
+stage 009 hp 3200 steps 1 FIRST_CLEAR grant 12 balance 63 duplicate stable clears 9 elapsed 54.0
+stage 010 hp 4300 steps 1 FIRST_CLEAR grant 12 balance 75 duplicate stable clears 10 elapsed 58.8
+stage 011 hp 440 steps 1 FIRST_CLEAR grant 3 balance 78 duplicate stable clears 11 elapsed 66.5
+stage 012 hp 490 steps 1 FIRST_CLEAR grant 3 balance 81 duplicate stable clears 12 elapsed 79.2
+stage 013 hp 550 steps 1 FIRST_CLEAR grant 3 balance 84 duplicate stable clears 13 elapsed 89.7
+stage 014 hp 5600 steps 1 FIRST_CLEAR grant 12 balance 96 duplicate stable clears 14 elapsed 100.8
+stage 015 hp 7200 steps 1 FIRST_CLEAR grant 12 balance 108 duplicate stable clears 15 elapsed 110.0
+stage 016 hp 600 steps 1 FIRST_CLEAR grant 3 balance 111 duplicate stable clears 16 elapsed 123.6
+stage 017 hp 660 steps 1 FIRST_CLEAR grant 3 balance 114 duplicate stable clears 17 elapsed 142.8
+stage 018 hp 720 steps 1 FIRST_CLEAR grant 3 balance 117 duplicate stable clears 18 elapsed 162.8
+stage 019 hp 9200 steps 1 FIRST_CLEAR grant 12 balance 129 duplicate stable clears 19 elapsed 186.5
+stage 020 hp 11600 steps 1 FIRST_CLEAR grant 12 balance 141 duplicate stable clears 20 elapsed 212.3
+stage 021 hp 790 steps 1 FIRST_CLEAR grant 3 balance 144 duplicate stable clears 21 elapsed 225.3
+stage 022 hp 860 steps 1 FIRST_CLEAR grant 3 balance 147 duplicate stable clears 22 elapsed 233.8
+stage 023 hp 930 steps 1 FIRST_CLEAR grant 3 balance 150 duplicate stable clears 23 elapsed 245.8
+stage 024 hp 14500 steps 1 FIRST_CLEAR grant 12 balance 162 duplicate stable clears 24 elapsed 259.1
+stage 025 hp 18000 steps 1 FIRST_CLEAR grant 12 balance 174 duplicate stable clears 25 elapsed 270.2
+stage 025 hp 18000 steps 1 REPEAT_DISABLED grant 0 balance 174 duplicate stable clears 25 elapsed 280.7
+PASS 25 stages, final replay, reopened save and duplicate

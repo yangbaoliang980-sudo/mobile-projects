@@ -1,0 +1,3 @@
+8457c67ff49168a4364bb32ff121231c6065b0fbdcae4804f817b0b3923fab33  Test05/Player/Brigade_Data/Managed/Assembly-CSharp.dll
+6b4173b7c8042162fee5802b71873ab8974d8e06462824c05ef4a3a68c4ff838  Test05/Player/Backend/study_adventure.py
+714155bda77bcee74696d7198f9ed8ce76d13596a61d172671caf4ca61c1533c  Test05/Player/Backend/study_volley.py

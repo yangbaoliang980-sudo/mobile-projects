@@ -1,0 +1,12 @@
+play 0.2s -> 0s opponent None stale retries rejected twice opponent draw
+attack 0.2s -> 0s opponent None stale retries rejected twice opponent draw
+super 0.2s -> 0s opponent None stale retries rejected twice opponent draw
+evolve 0.2s -> 0s opponent None stale retries rejected twice opponent draw
+bonus 0.2s -> 0s opponent None stale retries rejected twice opponent draw
+clock 0.2s -> 0s opponent None stale retries rejected twice opponent draw
+play 0.2s -> 0s result deck_out stale retries rejected twice rematch
+attack 0.2s -> 0s result deck_out stale retries rejected twice rematch
+super 0.2s -> 0s result deck_out stale retries rejected twice rematch
+evolve 0.2s -> 0s result deck_out stale retries rejected twice rematch
+bonus 0.2s -> 0s result deck_out stale retries rejected twice rematch
+clock 0.2s -> 0s result deck_out stale retries rejected twice rematch

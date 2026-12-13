@@ -1,0 +1,31 @@
+{
+  "presets": 12,
+  "trials": 144,
+  "cheap_hands": 93,
+  "only_targeted_cheap_hands": 7,
+  "second_pp_recovery": 54,
+  "second_two_pp_choices": 101,
+  "second_recovery_example": {
+    "deck": "林灯守线",
+    "seed": 20261212,
+    "hand": [
+      "白石戍卒",
+      "白石戍卒",
+      "纸灯哨卫",
+      "巡河盾匣"
+    ],
+    "legacy_cheap_count": 0,
+    "first": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "second": [
+      0,
+      0,
+      2,
+      2
+    ]
+  }
+}

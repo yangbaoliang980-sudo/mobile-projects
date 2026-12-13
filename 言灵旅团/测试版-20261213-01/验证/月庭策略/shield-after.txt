@@ -1,0 +1,9 @@
+seed 318 player hand ['沉稳铁卫', '抬手挡锋', '抬手挡锋', '巡河盾匣'] availability [0, 0, 0, 0]
+swap [] opening four ['沉稳铁卫', '抬手挡锋', '抬手挡锋', '巡河盾匣'] shieldkit slot 3
+swap [0, 1, 2] opening four ['白石戍卒', '石简守灵', '抬手挡锋', '巡河盾匣'] shieldkit slot 3
+seed 911 ai hand ['抬手挡锋', '抬手挡锋', '纸灯哨卫', '巡河盾匣'] availability [0, 0, 2, 2]
+swap [] opening four ['抬手挡锋', '抬手挡锋', '纸灯哨卫', '巡河盾匣'] shieldkit slot 3
+PP 1 -> 2 -> 1 -> 2 -> 0, shield 2
+swap [0, 1, 2] opening four ['塌墙改道', '静罗医师', '把护卫放在前面', '巡河盾匣'] shieldkit slot 3
+PP 1 -> 2 -> 1 -> 2 -> 0, shield 2
+PASS

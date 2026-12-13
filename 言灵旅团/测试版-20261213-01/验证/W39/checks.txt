@@ -1,0 +1,26 @@
+undo_window 0
+undo_edges 0
+receipt_cases 0
+compat 0
+fastpath 0
+next-before 1
+next-linux 0
+new-undo_window 0 same
+new-undo_edges 0 same
+new-receipt_cases 0 same
+new-compat 0 same
+new-fastpath 0 same
+test_refill 0
+new-test_refill 0 same
+test_pinned 0
+new-test_pinned 0 same
+before 0
+revisit 0
+after 0
+schedule 0
+interrupted 0
+receipts_native 0
+new-revisit 0
+next-win 0
+new-interrupted 0
+new-receipts_native 0

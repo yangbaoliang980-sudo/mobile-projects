@@ -1,0 +1,21 @@
+FAIL earliest review in selected descendants 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+FAIL selected subdeck only 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+FAIL non-default Anki cutoff 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+FAIL new year 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS no children 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS missing deck 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS learning in seconds 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS relearning by day 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS suspended 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS buried 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS new cards 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS currently due 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS stale due 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS missing cutoff 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS bad date 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS non-demo 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS unrestricted application 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS search restriction 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS reserved notes 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+PASS empty collection 没有可用词卡。当前牌组没有到期词卡。可等下次到期后刷新并续战。
+16 of 20 passed

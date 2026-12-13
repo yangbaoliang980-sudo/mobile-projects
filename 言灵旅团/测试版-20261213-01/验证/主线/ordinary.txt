@@ -1,0 +1,7 @@
+backend linux 3.12.14 d31d9dd5c33159ca
+default party, synthetic volley.normal.4, living actors only, no training or Anki
+stage 1 turn 1 commands 1 enemy 24 -> 0 living 3 WIN FIRST_CLEAR balance 3 duplicate stable next_unlocked True
+stage 2 turn 8 commands 29 enemy 360 -> 0 living 3 WIN FIRST_CLEAR balance 15 duplicate stable next_unlocked True
+stage 3 turn 3 commands 9 enemy 112 -> 0 living 3 WIN FIRST_CLEAR balance 18 duplicate stable next_unlocked True
+stage 4 turn 14 commands 51 enemy 620 -> 74 living 0 LOSS NO_CLEAR balance 18 duplicate stable next_unlocked False
+PASS settlement verified through stage 4

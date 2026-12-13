@@ -1,0 +1,32 @@
+linux 3.12.14 (crystals, ledger rows, levels, tokens, [(stage,done)])
+test_a_commit_before_checkpoint (__main__.Checkpoint.test_a_commit_before_checkpoint) ... preview gems cost/held, token cost/held (0, 30, 4, 4) actual (30, 1, [1, 1], 4, [(0, 0)])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+ok
+test_b_uncommitted_still_charged_once (__main__.Checkpoint.test_b_uncommitted_still_charged_once) ... preview gems cost/held, token cost/held (20, 50, 4, 4) actual (50, 0, [1, 1], 4, [(0, 0)])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+ok
+test_c_other_member_spent_last_tokens (__main__.Checkpoint.test_c_other_member_spent_last_tokens) ... preview gems cost/held, token cost/held (0, 30, 4, 0) actual (30, 1, [1, 2], 0, [(0, 0)])
+after retry and replay (30, 1, [2, 2], 0, [(2, 1)])
+ok
+test_d_invalid_training_id (__main__.Checkpoint.test_d_invalid_training_id) ... identifier length 91 refused 无效训练凭据，请重新预览 after (50, 0, [1, 1], 4, [])
+identifier length 100 refused 无效训练凭据，请重新预览 after (50, 0, [1, 1], 4, [])
+identifier length 12 refused 无效训练凭据，请重新预览 after (50, 0, [1, 1], 4, [])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+ok
+test_e_old_paid_invalid_id (__main__.Checkpoint.test_e_old_paid_invalid_id) ... preview gems cost/held, token cost/held (0, 30, 4, 4) actual (30, 1, [1, 1], 4, [(1, 0)])
+preview gems cost/held, token cost/held (0, 30, 0, 0) actual (30, 1, [2, 1], 0, [(1, 0)])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+ok
+test_f_old_unpaid_invalid_id (__main__.Checkpoint.test_f_old_unpaid_invalid_id) ... ok
+test_g_other_equipment_receipt (__main__.Checkpoint.test_g_other_equipment_receipt) ... ok
+test_h_legacy_commit_without_checkpoint (__main__.Checkpoint.test_h_legacy_commit_without_checkpoint) ... preview gems cost/held, token cost/held (0, 30, 4, 4) actual (30, 1, [1, 1], 4, [(0, 0)])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+ok
+test_i_stage_one_missing_receipt (__main__.Checkpoint.test_i_stage_one_missing_receipt) ... ok
+test_j_skill_only_long_id (__main__.Checkpoint.test_j_skill_only_long_id) ... after retry and replay (30, 1, [1, 1], 4, [(2, 1)])
+ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 171.457s
+
+OK

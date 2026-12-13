@@ -1,0 +1,128 @@
+linux 3.12.14 (crystals, ledger rows, levels, tokens, [(stage,done)])
+test_a_commit_before_checkpoint (__main__.Checkpoint.test_a_commit_before_checkpoint) ... preview gems cost/held, token cost/held (20, 50, 4, 4) actual (30, 1, [1, 1], 4, [(0, 0)])
+FAIL
+test_b_uncommitted_still_charged_once (__main__.Checkpoint.test_b_uncommitted_still_charged_once) ... preview gems cost/held, token cost/held (20, 50, 4, 4) actual (50, 0, [1, 1], 4, [(0, 0)])
+after retry and replay (30, 1, [2, 1], 0, [(2, 1)])
+ok
+test_c_other_member_spent_last_tokens (__main__.Checkpoint.test_c_other_member_spent_last_tokens) ... preview gems cost/held, token cost/held (20, 50, 4, 4) actual (30, 1, [1, 2], 0, [(0, 0)])
+FAIL
+test_d_invalid_training_id (__main__.Checkpoint.test_d_invalid_training_id) ... identifier length 91 refused invalid synthetic operation identifier after (30, 1, [1, 1], 4, [(1, 0)])
+FAIL
+test_e_old_paid_invalid_id (__main__.Checkpoint.test_e_old_paid_invalid_id) ... preview gems cost/held, token cost/held (0, 30, 4, 4) actual (30, 1, [1, 1], 4, [(1, 0)])
+FAIL
+test_f_old_unpaid_invalid_id (__main__.Checkpoint.test_f_old_unpaid_invalid_id) ... FAIL
+test_g_other_equipment_receipt (__main__.Checkpoint.test_g_other_equipment_receipt) ... FAIL
+test_h_legacy_commit_without_checkpoint (__main__.Checkpoint.test_h_legacy_commit_without_checkpoint) ... preview gems cost/held, token cost/held (20, 50, 4, 4) actual (30, 1, [1, 1], 4, [(0, 0)])
+FAIL
+test_i_stage_one_missing_receipt (__main__.Checkpoint.test_i_stage_one_missing_receipt) ... FAIL
+test_j_skill_only_long_id (__main__.Checkpoint.test_j_skill_only_long_id) ... after retry and replay (30, 1, [1, 1], 4, [(2, 1)])
+ok
+
+======================================================================
+FAIL: test_a_commit_before_checkpoint (__main__.Checkpoint.test_a_commit_before_checkpoint)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_checkpoint.py", line 83, in test_a_commit_before_checkpoint
+    self.assertEqual(price,(0,30,4,4))
+AssertionError: Tuples differ: (20, 50, 4, 4) != (0, 30, 4, 4)
+
+First differing element 0:
+20
+0
+
+- (20, 50, 4, 4)
+?  -   ^
+
++ (0, 30, 4, 4)
+?     ^
+
+
+======================================================================
+FAIL: test_c_other_member_spent_last_tokens (__main__.Checkpoint.test_c_other_member_spent_last_tokens)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_checkpoint.py", line 96, in test_c_other_member_spent_last_tokens
+    self.assertEqual(price,(0,30,4,0))
+AssertionError: Tuples differ: (20, 50, 4, 4) != (0, 30, 4, 0)
+
+First differing element 0:
+20
+0
+
+- (20, 50, 4, 4)
+?  -   ^      ^
+
++ (0, 30, 4, 0)
+?     ^      ^
+
+
+======================================================================
+FAIL: test_d_invalid_training_id (__main__.Checkpoint.test_d_invalid_training_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_checkpoint.py", line 110, in test_d_invalid_training_id
+    self.assertEqual(self.state(), before)
+AssertionError: Tuples differ: (30, 1, [1, 1], 4, [(1, 0)]) != (50, 0, [1, 1], 4, [])
+
+First differing element 0:
+30
+50
+
+- (30, 1, [1, 1], 4, [(1, 0)])
+?  ^   ^              ------
+
++ (50, 0, [1, 1], 4, [])
+?  ^   ^
+
+
+======================================================================
+FAIL: test_e_old_paid_invalid_id (__main__.Checkpoint.test_e_old_paid_invalid_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_checkpoint.py", line 121, in test_e_old_paid_invalid_id
+    self.assertIn('单独',restored['note'])
+AssertionError: '单独' not found in '已完成的强化不会再扣费。请重试原操作，完成剩余步骤。'
+
+======================================================================
+FAIL: test_f_old_unpaid_invalid_id (__main__.Checkpoint.test_f_old_unpaid_invalid_id)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_checkpoint.py", line 136, in test_f_old_unpaid_invalid_id
+    self.assertEqual(other['character_id'],self.other)
+AssertionError: 'MOCK_P04_CHAR_001' != 'MOCK_P04_CHAR_002'
+- MOCK_P04_CHAR_001
+?                 ^
++ MOCK_P04_CHAR_002
+?                 ^
+
+
+======================================================================
+FAIL: test_g_other_equipment_receipt (__main__.Checkpoint.test_g_other_equipment_receipt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_checkpoint.py", line 147, in test_g_other_equipment_receipt
+    with self.assertRaisesRegex(ValueError,'冲突'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_h_legacy_commit_without_checkpoint (__main__.Checkpoint.test_h_legacy_commit_without_checkpoint)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_checkpoint.py", line 153, in test_h_legacy_commit_without_checkpoint
+    self.assertIn('单独', self.preview()[0]['note'])
+AssertionError: '单独' not found in '仅执行勾选且可用的项目。装备强化等级由同名装备共享。'
+
+======================================================================
+FAIL: test_i_stage_one_missing_receipt (__main__.Checkpoint.test_i_stage_one_missing_receipt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "test_checkpoint.py", line 164, in test_i_stage_one_missing_receipt
+    with self.assertRaisesRegex(ValueError,'凭据缺失'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 10 tests in 109.230s
+
+FAILED (failures=8)

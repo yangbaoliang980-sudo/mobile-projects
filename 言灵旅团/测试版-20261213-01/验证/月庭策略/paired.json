@@ -1,0 +1,4238 @@
+{
+ "games": 96,
+ "pairs": {
+  "ai / ai": 40,
+  "ai / player": 6,
+  "player / player": 2
+ },
+ "totals": {
+  "plays": 1039,
+  "attacks": 540,
+  "evolve": 150,
+  "superEvolve": 80,
+  "bonus": 89,
+  "cancel": 96,
+  "good": 745,
+  "forgot": 294,
+  "retries": 1039,
+  "opponentSteps": 3118
+ },
+ "rows": [
+  {
+   "seed": 20261212,
+   "deck": "林灯守线",
+   "opponent": "星墨研社",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 10,
+    "ai": 11
+   },
+   "attacks": 7,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 16,
+   "good": 12,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 16,
+   "opponentSteps": 50,
+   "bonus": 2,
+   "hand": [
+    "sentry",
+    "sentry",
+    "watchtower",
+    "shieldkit"
+   ],
+   "curve": [
+    0,
+    0,
+    2,
+    2
+   ],
+   "redraw": [],
+   "after": [
+    "sentry",
+    "sentry",
+    "watchtower",
+    "shieldkit"
+   ]
+  },
+  {
+   "seed": 20261212,
+   "deck": "林灯守线",
+   "opponent": "星墨研社",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 11,
+    "ai": 12
+   },
+   "attacks": 7,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 17,
+   "good": 12,
+   "forgot": 5,
+   "cancel": 1,
+   "retries": 17,
+   "opponentSteps": 56,
+   "bonus": 2,
+   "hand": [
+    "sentry",
+    "sentry",
+    "watchtower",
+    "shieldkit"
+   ],
+   "curve": [
+    0,
+    0,
+    2,
+    2
+   ],
+   "redraw": [],
+   "after": [
+    "sentry",
+    "sentry",
+    "watchtower",
+    "shieldkit"
+   ]
+  },
+  {
+   "seed": 20261213,
+   "deck": "逐潮突进",
+   "opponent": "回声灯会",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 8
+   },
+   "attacks": 4,
+   "evolve": 1,
+   "superEvolve": 1,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 33,
+   "bonus": 3,
+   "hand": [
+    "spear",
+    "windslash",
+    "flare",
+    "duel_2_25"
+   ],
+   "curve": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "spear",
+    "windslash",
+    "crosswind",
+    "duel_2_25"
+   ]
+  },
+  {
+   "seed": 20261213,
+   "deck": "逐潮突进",
+   "opponent": "回声灯会",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 8
+   },
+   "attacks": 4,
+   "evolve": 1,
+   "superEvolve": 1,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 31,
+   "bonus": 3,
+   "hand": [
+    "spear",
+    "windslash",
+    "flare",
+    "duel_2_25"
+   ],
+   "curve": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "spear",
+    "windslash",
+    "crosswind",
+    "duel_2_25"
+   ]
+  },
+  {
+   "seed": 20261214,
+   "deck": "符灯术阵",
+   "opponent": "暮林萌芽",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 5
+   },
+   "attacks": 1,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 6,
+   "good": 4,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 6,
+   "opponentSteps": 22,
+   "bonus": 0,
+   "hand": [
+    "duel_1_04",
+    "duel_3_10",
+    "duel_3_21",
+    "dart"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "redraw": [
+    1
+   ],
+   "after": [
+    "duel_1_04",
+    "leap",
+    "duel_3_21",
+    "dart",
+    "inkscribe"
+   ]
+  },
+  {
+   "seed": 20261214,
+   "deck": "符灯术阵",
+   "opponent": "暮林萌芽",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 9,
+    "ai": 9
+   },
+   "attacks": 7,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 13,
+   "good": 9,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 13,
+   "opponentSteps": 48,
+   "bonus": 0,
+   "hand": [
+    "duel_1_04",
+    "duel_3_10",
+    "duel_3_21",
+    "dart"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "redraw": [
+    1
+   ],
+   "after": [
+    "duel_1_04",
+    "leap",
+    "duel_3_21",
+    "dart",
+    "inkscribe"
+   ]
+  },
+  {
+   "seed": 20261215,
+   "deck": "卫垒军阵",
+   "opponent": "回春守望",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 9,
+    "ai": 10
+   },
+   "attacks": 11,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 19,
+   "good": 14,
+   "forgot": 5,
+   "cancel": 1,
+   "retries": 19,
+   "opponentSteps": 41,
+   "bonus": 2,
+   "hand": [
+    "duel_1_04",
+    "duel_1_26",
+    "duel_1_11",
+    "duel_1_26"
+   ],
+   "curve": [
+    2,
+    1,
+    0,
+    1
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_1_04",
+    "duel_1_26",
+    "duel_1_26",
+    "duel_1_26"
+   ]
+  },
+  {
+   "seed": 20261215,
+   "deck": "卫垒军阵",
+   "opponent": "回春守望",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "player",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 16,
+    "ai": 16
+   },
+   "attacks": 23,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 24,
+   "good": 18,
+   "forgot": 6,
+   "cancel": 1,
+   "retries": 24,
+   "opponentSteps": 51,
+   "bonus": 2,
+   "hand": [
+    "duel_1_04",
+    "duel_1_26",
+    "duel_1_11",
+    "duel_1_26"
+   ],
+   "curve": [
+    2,
+    1,
+    0,
+    1
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_1_04",
+    "duel_1_26",
+    "duel_1_26",
+    "duel_1_26"
+   ]
+  },
+  {
+   "seed": 20261216,
+   "deck": "破风先锋",
+   "opponent": "纸偶巡游",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 5
+   },
+   "attacks": 10,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 21,
+   "bonus": 0,
+   "hand": [
+    "duel_2_24",
+    "duel_2_07",
+    "duel_2_33",
+    "duel_2_26"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_2_24",
+    "duel_2_07",
+    "duel_2_25",
+    "duel_2_26",
+    "duel_2_03"
+   ]
+  },
+  {
+   "seed": 20261216,
+   "deck": "破风先锋",
+   "opponent": "纸偶巡游",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 5
+   },
+   "attacks": 5,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 21,
+   "bonus": 0,
+   "hand": [
+    "duel_2_24",
+    "duel_2_07",
+    "duel_2_33",
+    "duel_2_26"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_2_24",
+    "duel_2_07",
+    "duel_2_25",
+    "duel_2_26",
+    "duel_2_03"
+   ]
+  },
+  {
+   "seed": 20261217,
+   "deck": "星墨研社",
+   "opponent": "反锋镜阵",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 2,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 8,
+   "good": 6,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 8,
+   "opponentSteps": 26,
+   "bonus": 0,
+   "hand": [
+    "duel_3_36",
+    "duel_3_21",
+    "duel_3_22",
+    "duel_3_02"
+   ],
+   "curve": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "redraw": [
+    0
+   ],
+   "after": [
+    "duel_3_17",
+    "duel_3_21",
+    "duel_3_22",
+    "duel_3_02",
+    "duel_3_40"
+   ]
+  },
+  {
+   "seed": 20261217,
+   "deck": "星墨研社",
+   "opponent": "反锋镜阵",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 3,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 8,
+   "good": 6,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 8,
+   "opponentSteps": 24,
+   "bonus": 0,
+   "hand": [
+    "duel_3_36",
+    "duel_3_21",
+    "duel_3_22",
+    "duel_3_02"
+   ],
+   "curve": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "redraw": [
+    0
+   ],
+   "after": [
+    "duel_3_17",
+    "duel_3_21",
+    "duel_3_22",
+    "duel_3_02",
+    "duel_3_40"
+   ]
+  },
+  {
+   "seed": 20261218,
+   "deck": "回声灯会",
+   "opponent": "冻河裁时",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 11,
+    "ai": 12
+   },
+   "attacks": 6,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 18,
+   "good": 13,
+   "forgot": 5,
+   "cancel": 1,
+   "retries": 18,
+   "opponentSteps": 50,
+   "bonus": 2,
+   "hand": [
+    "duel_4_01",
+    "duel_4_26",
+    "duel_4_08",
+    "duel_4_26"
+   ],
+   "curve": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_4_01",
+    "duel_4_26",
+    "duel_4_08",
+    "duel_4_26"
+   ]
+  },
+  {
+   "seed": 20261218,
+   "deck": "回声灯会",
+   "opponent": "冻河裁时",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 10,
+    "ai": 11
+   },
+   "attacks": 5,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 17,
+   "good": 12,
+   "forgot": 5,
+   "cancel": 1,
+   "retries": 17,
+   "opponentSteps": 46,
+   "bonus": 2,
+   "hand": [
+    "duel_4_01",
+    "duel_4_26",
+    "duel_4_08",
+    "duel_4_26"
+   ],
+   "curve": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_4_01",
+    "duel_4_26",
+    "duel_4_08",
+    "duel_4_26"
+   ]
+  },
+  {
+   "seed": 20261219,
+   "deck": "暮林萌芽",
+   "opponent": "林灯守线",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 7
+   },
+   "attacks": 4,
+   "evolve": 2,
+   "superEvolve": 1,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 36,
+   "bonus": 2,
+   "hand": [
+    "duel_5_14",
+    "duel_5_37",
+    "duel_5_37",
+    "duel_5_23"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    2
+   ],
+   "redraw": [
+    0,
+    1,
+    2
+   ],
+   "after": [
+    "duel_5_02",
+    "duel_5_08",
+    "duel_5_08",
+    "duel_5_23"
+   ]
+  },
+  {
+   "seed": 20261219,
+   "deck": "暮林萌芽",
+   "opponent": "林灯守线",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 7
+   },
+   "attacks": 4,
+   "evolve": 2,
+   "superEvolve": 1,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 36,
+   "bonus": 2,
+   "hand": [
+    "duel_5_14",
+    "duel_5_37",
+    "duel_5_37",
+    "duel_5_23"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    2
+   ],
+   "redraw": [
+    0,
+    1,
+    2
+   ],
+   "after": [
+    "duel_5_02",
+    "duel_5_08",
+    "duel_5_08",
+    "duel_5_23"
+   ]
+  },
+  {
+   "seed": 20261220,
+   "deck": "回春守望",
+   "opponent": "逐潮突进",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 1,
+   "evolve": 0,
+   "superEvolve": 0,
+   "plays": 6,
+   "good": 4,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 6,
+   "opponentSteps": 23,
+   "bonus": 0,
+   "hand": [
+    "duel_2_16",
+    "watchtower",
+    "duel_5_08",
+    "duel_3_34"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    0,
+    3
+   ],
+   "after": [
+    "duel_2_16",
+    "watchtower",
+    "duel_5_08",
+    "duel_1_28",
+    "duel_1_29"
+   ]
+  },
+  {
+   "seed": 20261220,
+   "deck": "回春守望",
+   "opponent": "逐潮突进",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 1,
+   "evolve": 0,
+   "superEvolve": 0,
+   "plays": 6,
+   "good": 4,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 6,
+   "opponentSteps": 22,
+   "bonus": 0,
+   "hand": [
+    "duel_2_16",
+    "watchtower",
+    "duel_5_08",
+    "duel_3_34"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    0,
+    3
+   ],
+   "after": [
+    "duel_2_16",
+    "watchtower",
+    "duel_5_08",
+    "duel_1_28",
+    "duel_1_29"
+   ]
+  },
+  {
+   "seed": 20261221,
+   "deck": "纸偶巡游",
+   "opponent": "符灯术阵",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 4,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 31,
+   "bonus": 0,
+   "hand": [
+    "duel_4_01",
+    "duel_1_35",
+    "duel_5_16",
+    "duel_5_29"
+   ],
+   "curve": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_4_01",
+    "duel_1_35",
+    "duel_5_23",
+    "duel_5_29",
+    "duel_5_16"
+   ]
+  },
+  {
+   "seed": 20261221,
+   "deck": "纸偶巡游",
+   "opponent": "符灯术阵",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 4,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 31,
+   "bonus": 0,
+   "hand": [
+    "duel_4_01",
+    "duel_1_35",
+    "duel_5_16",
+    "duel_5_29"
+   ],
+   "curve": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_4_01",
+    "duel_1_35",
+    "duel_5_23",
+    "duel_5_29",
+    "duel_5_16"
+   ]
+  },
+  {
+   "seed": 20261222,
+   "deck": "反锋镜阵",
+   "opponent": "卫垒军阵",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 4,
+    "ai": 5
+   },
+   "attacks": 1,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 5,
+   "good": 3,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 5,
+   "opponentSteps": 19,
+   "bonus": 1,
+   "hand": [
+    "duel_1_07",
+    "lantern",
+    "duel_3_23",
+    "duel_1_07"
+   ],
+   "curve": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "redraw": [
+    0,
+    3
+   ],
+   "after": [
+    "duel_1_11",
+    "lantern",
+    "duel_3_23",
+    "duel_1_38"
+   ]
+  },
+  {
+   "seed": 20261222,
+   "deck": "反锋镜阵",
+   "opponent": "卫垒军阵",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 4,
+    "ai": 5
+   },
+   "attacks": 1,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 5,
+   "good": 3,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 5,
+   "opponentSteps": 19,
+   "bonus": 1,
+   "hand": [
+    "duel_1_07",
+    "lantern",
+    "duel_3_23",
+    "duel_1_07"
+   ],
+   "curve": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "redraw": [
+    0,
+    3
+   ],
+   "after": [
+    "duel_1_11",
+    "lantern",
+    "duel_3_23",
+    "duel_1_38"
+   ]
+  },
+  {
+   "seed": 20261223,
+   "deck": "冻河裁时",
+   "opponent": "破风先锋",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "player",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 9,
+    "ai": 8
+   },
+   "attacks": 8,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 13,
+   "good": 9,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 13,
+   "opponentSteps": 31,
+   "bonus": 0,
+   "hand": [
+    "duel_2_10",
+    "duel_2_28",
+    "duel_3_02",
+    "duel_2_28"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "redraw": [
+    0
+   ],
+   "after": [
+    "duel_3_16",
+    "duel_2_28",
+    "duel_3_02",
+    "duel_2_28",
+    "duel_1_04"
+   ]
+  },
+  {
+   "seed": 20261223,
+   "deck": "冻河裁时",
+   "opponent": "破风先锋",
+   "strategy": "控场",
+   "first": "player",
+   "result": "player",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 10,
+    "ai": 9
+   },
+   "attacks": 10,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 14,
+   "good": 10,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 14,
+   "opponentSteps": 34,
+   "bonus": 0,
+   "hand": [
+    "duel_2_10",
+    "duel_2_28",
+    "duel_3_02",
+    "duel_2_28"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "redraw": [
+    0
+   ],
+   "after": [
+    "duel_3_16",
+    "duel_2_28",
+    "duel_3_02",
+    "duel_2_28",
+    "duel_1_04"
+   ]
+  },
+  {
+   "seed": 20261313,
+   "deck": "林灯守线",
+   "opponent": "回声灯会",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 10,
+    "ai": 11
+   },
+   "attacks": 10,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 18,
+   "good": 13,
+   "forgot": 5,
+   "cancel": 1,
+   "retries": 18,
+   "opponentSteps": 57,
+   "bonus": 2,
+   "hand": [
+    "duel_1_36",
+    "ford",
+    "bulwark",
+    "lantern"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "redraw": [],
+   "after": [
+    "duel_1_36",
+    "ford",
+    "bulwark",
+    "lantern"
+   ]
+  },
+  {
+   "seed": 20261313,
+   "deck": "林灯守线",
+   "opponent": "回声灯会",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "player",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 11,
+    "ai": 11
+   },
+   "attacks": 23,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 20,
+   "good": 15,
+   "forgot": 5,
+   "cancel": 1,
+   "retries": 20,
+   "opponentSteps": 42,
+   "bonus": 2,
+   "hand": [
+    "duel_1_36",
+    "ford",
+    "bulwark",
+    "lantern"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "redraw": [],
+   "after": [
+    "duel_1_36",
+    "ford",
+    "bulwark",
+    "lantern"
+   ]
+  },
+  {
+   "seed": 20261314,
+   "deck": "逐潮突进",
+   "opponent": "暮林萌芽",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 7
+   },
+   "attacks": 3,
+   "evolve": 1,
+   "superEvolve": 1,
+   "plays": 11,
+   "good": 8,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 11,
+   "opponentSteps": 26,
+   "bonus": 2,
+   "hand": [
+    "duel_2_32",
+    "duel_2_25",
+    "crosswind",
+    "windslash"
+   ],
+   "curve": [
+    2,
+    0,
+    0,
+    2
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_2_32",
+    "duel_2_25",
+    "pursuit",
+    "windslash"
+   ]
+  },
+  {
+   "seed": 20261314,
+   "deck": "逐潮突进",
+   "opponent": "暮林萌芽",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 8
+   },
+   "attacks": 6,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 15,
+   "good": 11,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 15,
+   "opponentSteps": 33,
+   "bonus": 2,
+   "hand": [
+    "duel_2_32",
+    "duel_2_25",
+    "crosswind",
+    "windslash"
+   ],
+   "curve": [
+    2,
+    0,
+    0,
+    2
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_2_32",
+    "duel_2_25",
+    "pursuit",
+    "windslash"
+   ]
+  },
+  {
+   "seed": 20261315,
+   "deck": "符灯术阵",
+   "opponent": "回春守望",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 5
+   },
+   "attacks": 3,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 22,
+   "bonus": 0,
+   "hand": [
+    "lantern",
+    "duel_5_04",
+    "inkverdict",
+    "lantern"
+   ],
+   "curve": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "redraw": [],
+   "after": [
+    "lantern",
+    "duel_5_04",
+    "inkverdict",
+    "lantern",
+    "inkscribe"
+   ]
+  },
+  {
+   "seed": 20261315,
+   "deck": "符灯术阵",
+   "opponent": "回春守望",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 3,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 28,
+   "bonus": 0,
+   "hand": [
+    "lantern",
+    "duel_5_04",
+    "inkverdict",
+    "lantern"
+   ],
+   "curve": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "redraw": [],
+   "after": [
+    "lantern",
+    "duel_5_04",
+    "inkverdict",
+    "lantern",
+    "inkscribe"
+   ]
+  },
+  {
+   "seed": 20261316,
+   "deck": "卫垒军阵",
+   "opponent": "纸偶巡游",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 8,
+    "ai": 9
+   },
+   "attacks": 11,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 12,
+   "good": 9,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 12,
+   "opponentSteps": 39,
+   "bonus": 2,
+   "hand": [
+    "duel_1_16",
+    "duel_1_16",
+    "duel_1_03",
+    "duel_1_17"
+   ],
+   "curve": [
+    0,
+    0,
+    2,
+    0
+   ],
+   "redraw": [
+    0,
+    1
+   ],
+   "after": [
+    "duel_1_22",
+    "duel_1_01",
+    "duel_1_03",
+    "duel_1_17"
+   ]
+  },
+  {
+   "seed": 20261316,
+   "deck": "卫垒军阵",
+   "opponent": "纸偶巡游",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "player",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 9,
+    "ai": 9
+   },
+   "attacks": 18,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 13,
+   "good": 9,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 13,
+   "opponentSteps": 30,
+   "bonus": 2,
+   "hand": [
+    "duel_1_16",
+    "duel_1_16",
+    "duel_1_03",
+    "duel_1_17"
+   ],
+   "curve": [
+    0,
+    0,
+    2,
+    0
+   ],
+   "redraw": [
+    0,
+    1
+   ],
+   "after": [
+    "duel_1_22",
+    "duel_1_01",
+    "duel_1_03",
+    "duel_1_17"
+   ]
+  },
+  {
+   "seed": 20261317,
+   "deck": "破风先锋",
+   "opponent": "反锋镜阵",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 4,
+    "ai": 5
+   },
+   "attacks": 2,
+   "evolve": 0,
+   "superEvolve": 0,
+   "plays": 5,
+   "good": 3,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 5,
+   "opponentSteps": 19,
+   "bonus": 1,
+   "hand": [
+    "duel_2_03",
+    "duel_2_33",
+    "duel_2_33",
+    "duel_2_03"
+   ],
+   "curve": [
+    2,
+    0,
+    0,
+    2
+   ],
+   "redraw": [
+    1,
+    2
+   ],
+   "after": [
+    "duel_2_03",
+    "duel_2_08",
+    "duel_2_24",
+    "duel_2_03"
+   ]
+  },
+  {
+   "seed": 20261317,
+   "deck": "破风先锋",
+   "opponent": "反锋镜阵",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 4,
+    "ai": 5
+   },
+   "attacks": 2,
+   "evolve": 0,
+   "superEvolve": 0,
+   "plays": 5,
+   "good": 3,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 5,
+   "opponentSteps": 19,
+   "bonus": 1,
+   "hand": [
+    "duel_2_03",
+    "duel_2_33",
+    "duel_2_33",
+    "duel_2_03"
+   ],
+   "curve": [
+    2,
+    0,
+    0,
+    2
+   ],
+   "redraw": [
+    1,
+    2
+   ],
+   "after": [
+    "duel_2_03",
+    "duel_2_08",
+    "duel_2_24",
+    "duel_2_03"
+   ]
+  },
+  {
+   "seed": 20261318,
+   "deck": "星墨研社",
+   "opponent": "冻河裁时",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 7
+   },
+   "attacks": 0,
+   "evolve": 0,
+   "superEvolve": 0,
+   "plays": 8,
+   "good": 6,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 8,
+   "opponentSteps": 26,
+   "bonus": 2,
+   "hand": [
+    "duel_3_31",
+    "duel_3_22",
+    "duel_3_31",
+    "duel_3_22"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_3_31",
+    "duel_3_22",
+    "duel_3_31",
+    "duel_3_22"
+   ]
+  },
+  {
+   "seed": 20261318,
+   "deck": "星墨研社",
+   "opponent": "冻河裁时",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 7
+   },
+   "attacks": 1,
+   "evolve": 0,
+   "superEvolve": 1,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 25,
+   "bonus": 2,
+   "hand": [
+    "duel_3_31",
+    "duel_3_22",
+    "duel_3_31",
+    "duel_3_22"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_3_31",
+    "duel_3_22",
+    "duel_3_31",
+    "duel_3_22"
+   ]
+  },
+  {
+   "seed": 20261319,
+   "deck": "回声灯会",
+   "opponent": "林灯守线",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 8
+   },
+   "attacks": 6,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 16,
+   "good": 12,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 16,
+   "opponentSteps": 35,
+   "bonus": 2,
+   "hand": [
+    "duel_4_26",
+    "duel_4_06",
+    "duel_4_14",
+    "duel_4_02"
+   ],
+   "curve": [
+    0,
+    2,
+    0,
+    1
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_4_26",
+    "duel_4_06",
+    "duel_4_21",
+    "duel_4_02"
+   ]
+  },
+  {
+   "seed": 20261319,
+   "deck": "回声灯会",
+   "opponent": "林灯守线",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 8
+   },
+   "attacks": 6,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 16,
+   "good": 12,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 16,
+   "opponentSteps": 39,
+   "bonus": 2,
+   "hand": [
+    "duel_4_26",
+    "duel_4_06",
+    "duel_4_14",
+    "duel_4_02"
+   ],
+   "curve": [
+    0,
+    2,
+    0,
+    1
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_4_26",
+    "duel_4_06",
+    "duel_4_21",
+    "duel_4_02"
+   ]
+  },
+  {
+   "seed": 20261320,
+   "deck": "暮林萌芽",
+   "opponent": "逐潮突进",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 5
+   },
+   "attacks": 8,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 5,
+   "good": 3,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 5,
+   "opponentSteps": 23,
+   "bonus": 0,
+   "hand": [
+    "duel_5_03",
+    "duel_5_01",
+    "duel_5_02",
+    "duel_5_07"
+   ],
+   "curve": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_5_03",
+    "duel_5_01",
+    "duel_5_02",
+    "duel_5_07",
+    "duel_5_23"
+   ]
+  },
+  {
+   "seed": 20261320,
+   "deck": "暮林萌芽",
+   "opponent": "逐潮突进",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 8,
+    "ai": 8
+   },
+   "attacks": 9,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 12,
+   "good": 9,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 12,
+   "opponentSteps": 36,
+   "bonus": 0,
+   "hand": [
+    "duel_5_03",
+    "duel_5_01",
+    "duel_5_02",
+    "duel_5_07"
+   ],
+   "curve": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_5_03",
+    "duel_5_01",
+    "duel_5_02",
+    "duel_5_07",
+    "duel_5_23"
+   ]
+  },
+  {
+   "seed": 20261321,
+   "deck": "回春守望",
+   "opponent": "符灯术阵",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 8,
+    "ai": 9
+   },
+   "attacks": 5,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 12,
+   "good": 9,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 12,
+   "opponentSteps": 43,
+   "bonus": 2,
+   "hand": [
+    "duel_1_29",
+    "duel_1_29",
+    "duel_3_34",
+    "bulwark"
+   ],
+   "curve": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_1_29",
+    "duel_1_29",
+    "duel_1_28",
+    "bulwark"
+   ]
+  },
+  {
+   "seed": 20261321,
+   "deck": "回春守望",
+   "opponent": "符灯术阵",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 8,
+    "ai": 9
+   },
+   "attacks": 5,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 12,
+   "good": 9,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 12,
+   "opponentSteps": 43,
+   "bonus": 2,
+   "hand": [
+    "duel_1_29",
+    "duel_1_29",
+    "duel_3_34",
+    "bulwark"
+   ],
+   "curve": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_1_29",
+    "duel_1_29",
+    "duel_1_28",
+    "bulwark"
+   ]
+  },
+  {
+   "seed": 20261322,
+   "deck": "纸偶巡游",
+   "opponent": "卫垒军阵",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 6,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 22,
+   "bonus": 0,
+   "hand": [
+    "duel_5_35",
+    "duel_4_01",
+    "duel_5_32",
+    "duel_5_03"
+   ],
+   "curve": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "redraw": [
+    0,
+    2
+   ],
+   "after": [
+    "duel_1_29",
+    "duel_4_01",
+    "duel_5_29",
+    "duel_5_03",
+    "duel_5_29"
+   ]
+  },
+  {
+   "seed": 20261322,
+   "deck": "纸偶巡游",
+   "opponent": "卫垒军阵",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 6,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 22,
+   "bonus": 0,
+   "hand": [
+    "duel_5_35",
+    "duel_4_01",
+    "duel_5_32",
+    "duel_5_03"
+   ],
+   "curve": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "redraw": [
+    0,
+    2
+   ],
+   "after": [
+    "duel_1_29",
+    "duel_4_01",
+    "duel_5_29",
+    "duel_5_03",
+    "duel_5_29"
+   ]
+  },
+  {
+   "seed": 20261323,
+   "deck": "反锋镜阵",
+   "opponent": "破风先锋",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 8,
+    "ai": 8
+   },
+   "attacks": 6,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 14,
+   "good": 10,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 14,
+   "opponentSteps": 40,
+   "bonus": 0,
+   "hand": [
+    "duel_1_36",
+    "bulwark",
+    "duel_3_23",
+    "duel_1_36"
+   ],
+   "curve": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_1_36",
+    "bulwark",
+    "duel_3_23",
+    "duel_1_36",
+    "lantern"
+   ]
+  },
+  {
+   "seed": 20261323,
+   "deck": "反锋镜阵",
+   "opponent": "破风先锋",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 4,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 9,
+   "good": 6,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 9,
+   "opponentSteps": 24,
+   "bonus": 0,
+   "hand": [
+    "duel_1_36",
+    "bulwark",
+    "duel_3_23",
+    "duel_1_36"
+   ],
+   "curve": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_1_36",
+    "bulwark",
+    "duel_3_23",
+    "duel_1_36",
+    "lantern"
+   ]
+  },
+  {
+   "seed": 20261324,
+   "deck": "冻河裁时",
+   "opponent": "星墨研社",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 8,
+    "ai": 8
+   },
+   "attacks": 9,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 12,
+   "good": 9,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 12,
+   "opponentSteps": 35,
+   "bonus": 0,
+   "hand": [
+    "duel_1_04",
+    "duel_3_39",
+    "duel_5_02",
+    "duel_2_19"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "redraw": [
+    3
+   ],
+   "after": [
+    "duel_1_04",
+    "duel_3_39",
+    "duel_5_02",
+    "duel_4_06",
+    "duel_2_10"
+   ]
+  },
+  {
+   "seed": 20261324,
+   "deck": "冻河裁时",
+   "opponent": "星墨研社",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 9,
+    "ai": 9
+   },
+   "attacks": 7,
+   "evolve": 2,
+   "superEvolve": 1,
+   "plays": 14,
+   "good": 10,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 14,
+   "opponentSteps": 34,
+   "bonus": 0,
+   "hand": [
+    "duel_1_04",
+    "duel_3_39",
+    "duel_5_02",
+    "duel_2_19"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "redraw": [
+    3
+   ],
+   "after": [
+    "duel_1_04",
+    "duel_3_39",
+    "duel_5_02",
+    "duel_4_06",
+    "duel_2_10"
+   ]
+  },
+  {
+   "seed": 20261414,
+   "deck": "林灯守线",
+   "opponent": "暮林萌芽",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 10,
+    "ai": 10
+   },
+   "attacks": 14,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 15,
+   "good": 11,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 15,
+   "opponentSteps": 55,
+   "bonus": 0,
+   "hand": [
+    "ford",
+    "duel_1_30",
+    "bulwark",
+    "bulwark"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "redraw": [],
+   "after": [
+    "ford",
+    "duel_1_30",
+    "bulwark",
+    "bulwark",
+    "quiet"
+   ]
+  },
+  {
+   "seed": 20261414,
+   "deck": "林灯守线",
+   "opponent": "暮林萌芽",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 9,
+    "ai": 9
+   },
+   "attacks": 11,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 14,
+   "good": 10,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 14,
+   "opponentSteps": 47,
+   "bonus": 0,
+   "hand": [
+    "ford",
+    "duel_1_30",
+    "bulwark",
+    "bulwark"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "redraw": [],
+   "after": [
+    "ford",
+    "duel_1_30",
+    "bulwark",
+    "bulwark",
+    "quiet"
+   ]
+  },
+  {
+   "seed": 20261415,
+   "deck": "逐潮突进",
+   "opponent": "回春守望",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 8,
+    "ai": 8
+   },
+   "attacks": 6,
+   "evolve": 2,
+   "superEvolve": 1,
+   "plays": 16,
+   "good": 12,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 16,
+   "opponentSteps": 33,
+   "bonus": 0,
+   "hand": [
+    "gather",
+    "hope",
+    "hope",
+    "spear"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "gather",
+    "hope",
+    "hope",
+    "spear",
+    "leap"
+   ]
+  },
+  {
+   "seed": 20261415,
+   "deck": "逐潮突进",
+   "opponent": "回春守望",
+   "strategy": "控场",
+   "first": "player",
+   "result": "player",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 16,
+    "ai": 15
+   },
+   "attacks": 13,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 30,
+   "good": 22,
+   "forgot": 8,
+   "cancel": 1,
+   "retries": 30,
+   "opponentSteps": 47,
+   "bonus": 0,
+   "hand": [
+    "gather",
+    "hope",
+    "hope",
+    "spear"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "gather",
+    "hope",
+    "hope",
+    "spear",
+    "leap"
+   ]
+  },
+  {
+   "seed": 20261416,
+   "deck": "符灯术阵",
+   "opponent": "纸偶巡游",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 2,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 27,
+   "bonus": 1,
+   "hand": [
+    "duel_3_32",
+    "inkscribe",
+    "until",
+    "moonchannel_timer"
+   ],
+   "curve": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_3_32",
+    "inkscribe",
+    "inkscribe",
+    "moonchannel_timer"
+   ]
+  },
+  {
+   "seed": 20261416,
+   "deck": "符灯术阵",
+   "opponent": "纸偶巡游",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 2,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 27,
+   "bonus": 1,
+   "hand": [
+    "duel_3_32",
+    "inkscribe",
+    "until",
+    "moonchannel_timer"
+   ],
+   "curve": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_3_32",
+    "inkscribe",
+    "inkscribe",
+    "moonchannel_timer"
+   ]
+  },
+  {
+   "seed": 20261417,
+   "deck": "卫垒军阵",
+   "opponent": "反锋镜阵",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 3,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 6,
+   "good": 4,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 6,
+   "opponentSteps": 26,
+   "bonus": 1,
+   "hand": [
+    "duel_1_07",
+    "duel_1_16",
+    "duel_1_29",
+    "duel_1_28"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "redraw": [
+    0,
+    1,
+    3
+   ],
+   "after": [
+    "duel_1_01",
+    "duel_1_12",
+    "duel_1_29",
+    "duel_1_07"
+   ]
+  },
+  {
+   "seed": 20261417,
+   "deck": "卫垒军阵",
+   "opponent": "反锋镜阵",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 3,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 6,
+   "good": 4,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 6,
+   "opponentSteps": 26,
+   "bonus": 1,
+   "hand": [
+    "duel_1_07",
+    "duel_1_16",
+    "duel_1_29",
+    "duel_1_28"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "redraw": [
+    0,
+    1,
+    3
+   ],
+   "after": [
+    "duel_1_01",
+    "duel_1_12",
+    "duel_1_29",
+    "duel_1_07"
+   ]
+  },
+  {
+   "seed": 20261418,
+   "deck": "破风先锋",
+   "opponent": "冻河裁时",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 4,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 24,
+   "bonus": 0,
+   "hand": [
+    "duel_2_22",
+    "duel_2_15",
+    "duel_2_21",
+    "duel_2_21"
+   ],
+   "curve": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "redraw": [
+    1
+   ],
+   "after": [
+    "duel_2_22",
+    "duel_2_22",
+    "duel_2_21",
+    "duel_2_21",
+    "duel_2_01"
+   ]
+  },
+  {
+   "seed": 20261418,
+   "deck": "破风先锋",
+   "opponent": "冻河裁时",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 4,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 22,
+   "bonus": 0,
+   "hand": [
+    "duel_2_22",
+    "duel_2_15",
+    "duel_2_21",
+    "duel_2_21"
+   ],
+   "curve": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "redraw": [
+    1
+   ],
+   "after": [
+    "duel_2_22",
+    "duel_2_22",
+    "duel_2_21",
+    "duel_2_21",
+    "duel_2_01"
+   ]
+  },
+  {
+   "seed": 20261419,
+   "deck": "星墨研社",
+   "opponent": "林灯守线",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 2,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 25,
+   "bonus": 1,
+   "hand": [
+    "duel_3_01",
+    "duel_3_21",
+    "duel_3_24",
+    "duel_3_07"
+   ],
+   "curve": [
+    1,
+    1,
+    2,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_3_01",
+    "duel_3_21",
+    "duel_3_24",
+    "duel_3_07"
+   ]
+  },
+  {
+   "seed": 20261419,
+   "deck": "星墨研社",
+   "opponent": "林灯守线",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 2,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 9,
+   "good": 6,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 9,
+   "opponentSteps": 26,
+   "bonus": 1,
+   "hand": [
+    "duel_3_01",
+    "duel_3_21",
+    "duel_3_24",
+    "duel_3_07"
+   ],
+   "curve": [
+    1,
+    1,
+    2,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_3_01",
+    "duel_3_21",
+    "duel_3_24",
+    "duel_3_07"
+   ]
+  },
+  {
+   "seed": 20261420,
+   "deck": "回声灯会",
+   "opponent": "逐潮突进",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 7
+   },
+   "attacks": 5,
+   "evolve": 2,
+   "superEvolve": 1,
+   "plays": 11,
+   "good": 8,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 11,
+   "opponentSteps": 31,
+   "bonus": 2,
+   "hand": [
+    "duel_4_25",
+    "duel_4_09",
+    "duel_4_21",
+    "duel_4_01"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "redraw": [],
+   "after": [
+    "duel_4_25",
+    "duel_4_09",
+    "duel_4_21",
+    "duel_4_01"
+   ]
+  },
+  {
+   "seed": 20261420,
+   "deck": "回声灯会",
+   "opponent": "逐潮突进",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 8
+   },
+   "attacks": 7,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 12,
+   "good": 9,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 12,
+   "opponentSteps": 32,
+   "bonus": 3,
+   "hand": [
+    "duel_4_25",
+    "duel_4_09",
+    "duel_4_21",
+    "duel_4_01"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "redraw": [],
+   "after": [
+    "duel_4_25",
+    "duel_4_09",
+    "duel_4_21",
+    "duel_4_01"
+   ]
+  },
+  {
+   "seed": 20261421,
+   "deck": "暮林萌芽",
+   "opponent": "符灯术阵",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 1,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 5,
+   "good": 3,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 5,
+   "opponentSteps": 26,
+   "bonus": 0,
+   "hand": [
+    "duel_5_29",
+    "duel_5_15",
+    "duel_5_15",
+    "duel_5_29"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    1,
+    2
+   ],
+   "after": [
+    "duel_5_29",
+    "duel_5_08",
+    "duel_5_37",
+    "duel_5_29",
+    "duel_5_08"
+   ]
+  },
+  {
+   "seed": 20261421,
+   "deck": "暮林萌芽",
+   "opponent": "符灯术阵",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 1,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 5,
+   "good": 3,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 5,
+   "opponentSteps": 26,
+   "bonus": 0,
+   "hand": [
+    "duel_5_29",
+    "duel_5_15",
+    "duel_5_15",
+    "duel_5_29"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    1,
+    2
+   ],
+   "after": [
+    "duel_5_29",
+    "duel_5_08",
+    "duel_5_37",
+    "duel_5_29",
+    "duel_5_08"
+   ]
+  },
+  {
+   "seed": 20261422,
+   "deck": "回春守望",
+   "opponent": "卫垒军阵",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 3,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 6,
+   "good": 4,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 6,
+   "opponentSteps": 26,
+   "bonus": 0,
+   "hand": [
+    "duel_1_36",
+    "duel_1_03",
+    "duel_4_29",
+    "duel_5_08"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_1_36",
+    "duel_1_03",
+    "duel_4_29",
+    "duel_5_08",
+    "duel_4_06"
+   ]
+  },
+  {
+   "seed": 20261422,
+   "deck": "回春守望",
+   "opponent": "卫垒军阵",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 3,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 6,
+   "good": 4,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 6,
+   "opponentSteps": 26,
+   "bonus": 0,
+   "hand": [
+    "duel_1_36",
+    "duel_1_03",
+    "duel_4_29",
+    "duel_5_08"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_1_36",
+    "duel_1_03",
+    "duel_4_29",
+    "duel_5_08",
+    "duel_4_06"
+   ]
+  },
+  {
+   "seed": 20261423,
+   "deck": "纸偶巡游",
+   "opponent": "破风先锋",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 4,
+    "ai": 5
+   },
+   "attacks": 4,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 4,
+   "good": 3,
+   "forgot": 1,
+   "cancel": 1,
+   "retries": 4,
+   "opponentSteps": 16,
+   "bonus": 2,
+   "hand": [
+    "duel_4_01",
+    "duel_5_09",
+    "duel_5_07",
+    "duel_5_29"
+   ],
+   "curve": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_4_01",
+    "duel_5_09",
+    "duel_5_07",
+    "duel_5_29"
+   ]
+  },
+  {
+   "seed": 20261423,
+   "deck": "纸偶巡游",
+   "opponent": "破风先锋",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "player",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 10,
+    "ai": 10
+   },
+   "attacks": 13,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 14,
+   "good": 10,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 14,
+   "opponentSteps": 38,
+   "bonus": 3,
+   "hand": [
+    "duel_4_01",
+    "duel_5_09",
+    "duel_5_07",
+    "duel_5_29"
+   ],
+   "curve": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_4_01",
+    "duel_5_09",
+    "duel_5_07",
+    "duel_5_29"
+   ]
+  },
+  {
+   "seed": 20261424,
+   "deck": "反锋镜阵",
+   "opponent": "星墨研社",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 2,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 26,
+   "bonus": 1,
+   "hand": [
+    "duel_1_33",
+    "lantern",
+    "duel_1_33",
+    "duel_1_38"
+   ],
+   "curve": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_1_33",
+    "lantern",
+    "duel_1_33",
+    "duel_1_38"
+   ]
+  },
+  {
+   "seed": 20261424,
+   "deck": "反锋镜阵",
+   "opponent": "星墨研社",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 2,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 26,
+   "bonus": 1,
+   "hand": [
+    "duel_1_33",
+    "lantern",
+    "duel_1_33",
+    "duel_1_38"
+   ],
+   "curve": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_1_33",
+    "lantern",
+    "duel_1_33",
+    "duel_1_38"
+   ]
+  },
+  {
+   "seed": 20261425,
+   "deck": "冻河裁时",
+   "opponent": "回声灯会",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 12,
+    "ai": 13
+   },
+   "attacks": 6,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 18,
+   "good": 13,
+   "forgot": 5,
+   "cancel": 1,
+   "retries": 18,
+   "opponentSteps": 64,
+   "bonus": 2,
+   "hand": [
+    "duel_3_12",
+    "duel_3_11",
+    "duel_1_08",
+    "duel_5_02"
+   ],
+   "curve": [
+    0,
+    0,
+    2,
+    1
+   ],
+   "redraw": [
+    0,
+    1
+   ],
+   "after": [
+    "duel_1_25",
+    "duel_4_06",
+    "duel_1_08",
+    "duel_5_02"
+   ]
+  },
+  {
+   "seed": 20261425,
+   "deck": "冻河裁时",
+   "opponent": "回声灯会",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 14,
+    "ai": 15
+   },
+   "attacks": 10,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 20,
+   "good": 15,
+   "forgot": 5,
+   "cancel": 1,
+   "retries": 20,
+   "opponentSteps": 71,
+   "bonus": 2,
+   "hand": [
+    "duel_3_12",
+    "duel_3_11",
+    "duel_1_08",
+    "duel_5_02"
+   ],
+   "curve": [
+    0,
+    0,
+    2,
+    1
+   ],
+   "redraw": [
+    0,
+    1
+   ],
+   "after": [
+    "duel_1_25",
+    "duel_4_06",
+    "duel_1_08",
+    "duel_5_02"
+   ]
+  },
+  {
+   "seed": 20261515,
+   "deck": "林灯守线",
+   "opponent": "回春守望",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 12,
+    "ai": 12
+   },
+   "attacks": 11,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 20,
+   "good": 15,
+   "forgot": 5,
+   "cancel": 1,
+   "retries": 20,
+   "opponentSteps": 63,
+   "bonus": 0,
+   "hand": [
+    "bulwark",
+    "duel_1_36",
+    "sturdy",
+    "duel_1_30"
+   ],
+   "curve": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "bulwark",
+    "duel_1_36",
+    "shieldkit",
+    "duel_1_30",
+    "frostwarden"
+   ]
+  },
+  {
+   "seed": 20261515,
+   "deck": "林灯守线",
+   "opponent": "回春守望",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 12,
+    "ai": 12
+   },
+   "attacks": 11,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 20,
+   "good": 15,
+   "forgot": 5,
+   "cancel": 1,
+   "retries": 20,
+   "opponentSteps": 63,
+   "bonus": 0,
+   "hand": [
+    "bulwark",
+    "duel_1_36",
+    "sturdy",
+    "duel_1_30"
+   ],
+   "curve": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "bulwark",
+    "duel_1_36",
+    "shieldkit",
+    "duel_1_30",
+    "frostwarden"
+   ]
+  },
+  {
+   "seed": 20261516,
+   "deck": "逐潮突进",
+   "opponent": "纸偶巡游",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 5
+   },
+   "attacks": 1,
+   "evolve": 0,
+   "superEvolve": 0,
+   "plays": 8,
+   "good": 6,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 8,
+   "opponentSteps": 19,
+   "bonus": 0,
+   "hand": [
+    "duel_2_32",
+    "duel_2_23",
+    "windslash",
+    "dart"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "redraw": [],
+   "after": [
+    "duel_2_32",
+    "duel_2_23",
+    "windslash",
+    "dart",
+    "gather"
+   ]
+  },
+  {
+   "seed": 20261516,
+   "deck": "逐潮突进",
+   "opponent": "纸偶巡游",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 2,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 12,
+   "good": 9,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 12,
+   "opponentSteps": 21,
+   "bonus": 0,
+   "hand": [
+    "duel_2_32",
+    "duel_2_23",
+    "windslash",
+    "dart"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "redraw": [],
+   "after": [
+    "duel_2_32",
+    "duel_2_23",
+    "windslash",
+    "dart",
+    "gather"
+   ]
+  },
+  {
+   "seed": 20261517,
+   "deck": "符灯术阵",
+   "opponent": "反锋镜阵",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 5
+   },
+   "attacks": 2,
+   "evolve": 0,
+   "superEvolve": 0,
+   "plays": 5,
+   "good": 3,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 5,
+   "opponentSteps": 19,
+   "bonus": 0,
+   "hand": [
+    "duel_3_08",
+    "duel_3_34",
+    "duel_3_21",
+    "inkscribe"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "redraw": [
+    1
+   ],
+   "after": [
+    "duel_3_08",
+    "duel_3_15",
+    "duel_3_21",
+    "inkscribe",
+    "duel_3_34"
+   ]
+  },
+  {
+   "seed": 20261517,
+   "deck": "符灯术阵",
+   "opponent": "反锋镜阵",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 5
+   },
+   "attacks": 2,
+   "evolve": 0,
+   "superEvolve": 0,
+   "plays": 5,
+   "good": 3,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 5,
+   "opponentSteps": 20,
+   "bonus": 0,
+   "hand": [
+    "duel_3_08",
+    "duel_3_34",
+    "duel_3_21",
+    "inkscribe"
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "redraw": [
+    1
+   ],
+   "after": [
+    "duel_3_08",
+    "duel_3_15",
+    "duel_3_21",
+    "inkscribe",
+    "duel_3_34"
+   ]
+  },
+  {
+   "seed": 20261518,
+   "deck": "卫垒军阵",
+   "opponent": "冻河裁时",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "player",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 9,
+    "ai": 9
+   },
+   "attacks": 10,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 14,
+   "good": 10,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 14,
+   "opponentSteps": 40,
+   "bonus": 2,
+   "hand": [
+    "duel_1_08",
+    "duel_1_05",
+    "duel_1_01",
+    "duel_1_07"
+   ],
+   "curve": [
+    2,
+    0,
+    1,
+    0
+   ],
+   "redraw": [
+    3
+   ],
+   "after": [
+    "duel_1_08",
+    "duel_1_05",
+    "duel_1_01",
+    "duel_1_16"
+   ]
+  },
+  {
+   "seed": 20261518,
+   "deck": "卫垒军阵",
+   "opponent": "冻河裁时",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "player",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 10,
+    "ai": 10
+   },
+   "attacks": 16,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 13,
+   "good": 9,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 13,
+   "opponentSteps": 40,
+   "bonus": 2,
+   "hand": [
+    "duel_1_08",
+    "duel_1_05",
+    "duel_1_01",
+    "duel_1_07"
+   ],
+   "curve": [
+    2,
+    0,
+    1,
+    0
+   ],
+   "redraw": [
+    3
+   ],
+   "after": [
+    "duel_1_08",
+    "duel_1_05",
+    "duel_1_01",
+    "duel_1_16"
+   ]
+  },
+  {
+   "seed": 20261519,
+   "deck": "破风先锋",
+   "opponent": "林灯守线",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 8
+   },
+   "attacks": 7,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 9,
+   "good": 6,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 9,
+   "opponentSteps": 30,
+   "bonus": 2,
+   "hand": [
+    "duel_2_24",
+    "duel_2_33",
+    "duel_2_04",
+    "duel_2_06"
+   ],
+   "curve": [
+    0,
+    0,
+    2,
+    0
+   ],
+   "redraw": [
+    1
+   ],
+   "after": [
+    "duel_2_24",
+    "duel_2_04",
+    "duel_2_04",
+    "duel_2_06"
+   ]
+  },
+  {
+   "seed": 20261519,
+   "deck": "破风先锋",
+   "opponent": "林灯守线",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 8
+   },
+   "attacks": 6,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 9,
+   "good": 6,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 9,
+   "opponentSteps": 31,
+   "bonus": 2,
+   "hand": [
+    "duel_2_24",
+    "duel_2_33",
+    "duel_2_04",
+    "duel_2_06"
+   ],
+   "curve": [
+    0,
+    0,
+    2,
+    0
+   ],
+   "redraw": [
+    1
+   ],
+   "after": [
+    "duel_2_24",
+    "duel_2_04",
+    "duel_2_04",
+    "duel_2_06"
+   ]
+  },
+  {
+   "seed": 20261520,
+   "deck": "星墨研社",
+   "opponent": "逐潮突进",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 3,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 22,
+   "bonus": 1,
+   "hand": [
+    "duel_3_31",
+    "duel_3_06",
+    "duel_3_24",
+    "duel_3_03"
+   ],
+   "curve": [
+    0,
+    0,
+    2,
+    2
+   ],
+   "redraw": [],
+   "after": [
+    "duel_3_31",
+    "duel_3_06",
+    "duel_3_24",
+    "duel_3_03"
+   ]
+  },
+  {
+   "seed": 20261520,
+   "deck": "星墨研社",
+   "opponent": "逐潮突进",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 7
+   },
+   "attacks": 3,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 8,
+   "good": 6,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 8,
+   "opponentSteps": 30,
+   "bonus": 2,
+   "hand": [
+    "duel_3_31",
+    "duel_3_06",
+    "duel_3_24",
+    "duel_3_03"
+   ],
+   "curve": [
+    0,
+    0,
+    2,
+    2
+   ],
+   "redraw": [],
+   "after": [
+    "duel_3_31",
+    "duel_3_06",
+    "duel_3_24",
+    "duel_3_03"
+   ]
+  },
+  {
+   "seed": 20261521,
+   "deck": "回声灯会",
+   "opponent": "符灯术阵",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 7
+   },
+   "attacks": 3,
+   "evolve": 2,
+   "superEvolve": 1,
+   "plays": 11,
+   "good": 8,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 11,
+   "opponentSteps": 32,
+   "bonus": 0,
+   "hand": [
+    "duel_4_08",
+    "duel_4_25",
+    "duel_4_06",
+    "duel_4_03"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_4_08",
+    "duel_4_25",
+    "duel_4_06",
+    "duel_4_03",
+    "duel_4_36"
+   ]
+  },
+  {
+   "seed": 20261521,
+   "deck": "回声灯会",
+   "opponent": "符灯术阵",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 7
+   },
+   "attacks": 3,
+   "evolve": 2,
+   "superEvolve": 1,
+   "plays": 11,
+   "good": 8,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 11,
+   "opponentSteps": 32,
+   "bonus": 0,
+   "hand": [
+    "duel_4_08",
+    "duel_4_25",
+    "duel_4_06",
+    "duel_4_03"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_4_08",
+    "duel_4_25",
+    "duel_4_06",
+    "duel_4_03",
+    "duel_4_36"
+   ]
+  },
+  {
+   "seed": 20261522,
+   "deck": "暮林萌芽",
+   "opponent": "卫垒军阵",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 5,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 8,
+   "good": 6,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 8,
+   "opponentSteps": 25,
+   "bonus": 0,
+   "hand": [
+    "duel_5_01",
+    "duel_5_05",
+    "duel_5_01",
+    "duel_5_08"
+   ],
+   "curve": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_5_01",
+    "duel_5_05",
+    "duel_5_01",
+    "duel_5_08",
+    "duel_5_29"
+   ]
+  },
+  {
+   "seed": 20261522,
+   "deck": "暮林萌芽",
+   "opponent": "卫垒军阵",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 6
+   },
+   "attacks": 5,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 8,
+   "good": 6,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 8,
+   "opponentSteps": 25,
+   "bonus": 0,
+   "hand": [
+    "duel_5_01",
+    "duel_5_05",
+    "duel_5_01",
+    "duel_5_08"
+   ],
+   "curve": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "duel_5_01",
+    "duel_5_05",
+    "duel_5_01",
+    "duel_5_08",
+    "duel_5_29"
+   ]
+  },
+  {
+   "seed": 20261523,
+   "deck": "回春守望",
+   "opponent": "破风先锋",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 7
+   },
+   "attacks": 4,
+   "evolve": 1,
+   "superEvolve": 1,
+   "plays": 10,
+   "good": 7,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 10,
+   "opponentSteps": 36,
+   "bonus": 0,
+   "hand": [
+    "duel_1_36",
+    "duel_1_28",
+    "duel_5_08",
+    "duel_4_06"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    1
+   ],
+   "after": [
+    "duel_1_36",
+    "duel_1_04",
+    "duel_5_08",
+    "duel_4_06",
+    "duel_1_36"
+   ]
+  },
+  {
+   "seed": 20261523,
+   "deck": "回春守望",
+   "opponent": "破风先锋",
+   "strategy": "控场",
+   "first": "player",
+   "result": "player",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 12,
+    "ai": 11
+   },
+   "attacks": 11,
+   "evolve": 2,
+   "superEvolve": 2,
+   "plays": 16,
+   "good": 12,
+   "forgot": 4,
+   "cancel": 1,
+   "retries": 16,
+   "opponentSteps": 43,
+   "bonus": 0,
+   "hand": [
+    "duel_1_36",
+    "duel_1_28",
+    "duel_5_08",
+    "duel_4_06"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    1
+   ],
+   "after": [
+    "duel_1_36",
+    "duel_1_04",
+    "duel_5_08",
+    "duel_4_06",
+    "duel_1_36"
+   ]
+  },
+  {
+   "seed": 20261524,
+   "deck": "纸偶巡游",
+   "opponent": "星墨研社",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 7
+   },
+   "attacks": 4,
+   "evolve": 1,
+   "superEvolve": 1,
+   "plays": 7,
+   "good": 5,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 7,
+   "opponentSteps": 24,
+   "bonus": 2,
+   "hand": [
+    "duel_5_03",
+    "duel_5_24",
+    "duel_5_35",
+    "duel_5_23"
+   ],
+   "curve": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_5_03",
+    "duel_5_24",
+    "duel_1_29",
+    "duel_5_23"
+   ]
+  },
+  {
+   "seed": 20261524,
+   "deck": "纸偶巡游",
+   "opponent": "星墨研社",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 3,
+   "evolve": 1,
+   "superEvolve": 0,
+   "plays": 5,
+   "good": 3,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 5,
+   "opponentSteps": 19,
+   "bonus": 1,
+   "hand": [
+    "duel_5_03",
+    "duel_5_24",
+    "duel_5_35",
+    "duel_5_23"
+   ],
+   "curve": [
+    2,
+    2,
+    0,
+    2
+   ],
+   "redraw": [
+    2
+   ],
+   "after": [
+    "duel_5_03",
+    "duel_5_24",
+    "duel_1_29",
+    "duel_5_23"
+   ]
+  },
+  {
+   "seed": 20261525,
+   "deck": "反锋镜阵",
+   "opponent": "回声灯会",
+   "strategy": "快攻",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 6,
+    "ai": 7
+   },
+   "attacks": 3,
+   "evolve": 2,
+   "superEvolve": 1,
+   "plays": 11,
+   "good": 8,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 11,
+   "opponentSteps": 36,
+   "bonus": 2,
+   "hand": [
+    "lantern",
+    "duel_3_23",
+    "duel_1_04",
+    "duel_1_33"
+   ],
+   "curve": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "lantern",
+    "duel_3_23",
+    "duel_1_04",
+    "duel_1_33"
+   ]
+  },
+  {
+   "seed": 20261525,
+   "deck": "反锋镜阵",
+   "opponent": "回声灯会",
+   "strategy": "控场",
+   "first": "ai",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 5,
+    "ai": 6
+   },
+   "attacks": 2,
+   "evolve": 2,
+   "superEvolve": 0,
+   "plays": 8,
+   "good": 6,
+   "forgot": 2,
+   "cancel": 1,
+   "retries": 8,
+   "opponentSteps": 31,
+   "bonus": 1,
+   "hand": [
+    "lantern",
+    "duel_3_23",
+    "duel_1_04",
+    "duel_1_33"
+   ],
+   "curve": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "redraw": [],
+   "after": [
+    "lantern",
+    "duel_3_23",
+    "duel_1_04",
+    "duel_1_33"
+   ]
+  },
+  {
+   "seed": 20261526,
+   "deck": "冻河裁时",
+   "opponent": "暮林萌芽",
+   "strategy": "快攻",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 7
+   },
+   "attacks": 4,
+   "evolve": 2,
+   "superEvolve": 1,
+   "plays": 11,
+   "good": 8,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 11,
+   "opponentSteps": 30,
+   "bonus": 0,
+   "hand": [
+    "duel_1_25",
+    "duel_3_39",
+    "duel_1_08",
+    "duel_2_10"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    3
+   ],
+   "after": [
+    "duel_1_25",
+    "duel_3_39",
+    "duel_1_08",
+    "duel_1_04",
+    "duel_3_12"
+   ]
+  },
+  {
+   "seed": 20261526,
+   "deck": "冻河裁时",
+   "opponent": "暮林萌芽",
+   "strategy": "控场",
+   "first": "player",
+   "result": "ai",
+   "reason": "leader_depleted",
+   "turns": {
+    "player": 7,
+    "ai": 7
+   },
+   "attacks": 4,
+   "evolve": 2,
+   "superEvolve": 1,
+   "plays": 12,
+   "good": 9,
+   "forgot": 3,
+   "cancel": 1,
+   "retries": 12,
+   "opponentSteps": 30,
+   "bonus": 0,
+   "hand": [
+    "duel_1_25",
+    "duel_3_39",
+    "duel_1_08",
+    "duel_2_10"
+   ],
+   "curve": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "redraw": [
+    3
+   ],
+   "after": [
+    "duel_1_25",
+    "duel_3_39",
+    "duel_1_08",
+    "duel_1_04",
+    "duel_3_12"
+   ]
+  }
+ ]
+}

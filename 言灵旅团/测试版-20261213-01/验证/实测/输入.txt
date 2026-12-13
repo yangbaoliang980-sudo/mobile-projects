@@ -1,0 +1,173 @@
+02:27:33 1797128853 start first
+02:27:44 1797128864 record first 1360 850 120 88
+02:28:00 firstview
+02:28:05 firstcamp
+02:28:09 firstcamp
+02:28:23 readyb1
+02:28:32 exit b1
+02:29:22 b2end
+02:30:53 peek
+02:30:59 click 147 375
+02:30:59 oldgo
+02:31:04 front05
+02:31:10 front05
+02:31:14 front05
+02:31:20 front05
+02:31:26 front05
+02:31:31 front05
+02:31:37 front05
+02:31:55 front05
+02:32:09 front05
+02:32:13 key space
+02:32:14 flip05
+02:32:15 key 8
+02:32:17 forgot05
+02:32:24 flip05
+02:32:35 key 8
+02:32:36 retry05
+02:32:45 rated05
+02:32:52 key ctrl+z
+02:32:53 undo05
+02:32:57 undo05
+02:33:00 1797129180 record plaza05 1360 850 120 88
+02:33:04 checkold
+02:33:44 win05
+02:33:53 win05
+02:34:18 win05
+02:34:25 doubleclick 1136 749
+02:34:26 claiming05
+02:34:31 prize05
+02:34:48 prize05
+02:34:53 click 271 179
+02:34:54 book05
+02:35:01 book05
+02:35:07 book05
+02:35:16 click 680 576
+02:35:17 map05
+02:35:22 map05
+02:35:37 click 1010 697
+02:35:38 studygo05
+02:35:44 study05
+02:35:49 key space
+02:35:50 studyback05
+02:35:56 studyback05
+02:36:02 key 8
+02:36:02 study8wait05
+02:36:07 study8-05
+02:36:10 study8-05
+02:36:26 click 483 657
+02:36:26 studyClick05
+02:36:31 studyFlip05
+02:36:37 doubleclick 696 661
+02:36:38 studyDbl05
+02:36:43 study2-05
+02:36:52 study2-05
+02:36:57 click 1014 655
+02:36:57 exit05
+02:37:02 exit05
+02:37:08 click 299 793
+02:37:09 roster05
+02:37:13 roster05
+02:37:18 roster05
+02:37:21 click 675 215
+02:37:23 stat05
+02:37:26 click 1156 664
+02:37:28 equip05
+02:37:33 equip05
+02:37:37 click 865 710
+02:37:38 equipping05
+02:37:42 equipped05
+02:37:47 click 116 798
+02:37:48 back05
+02:37:52 back05
+02:37:58 back05
+02:38:07 back05
+02:38:13 back05
+02:38:16 click 147 375
+02:38:17 oldAgain
+02:38:37 again05
+02:39:12 replay05
+02:39:27 replay05
+02:39:34 doubleclick 1136 749
+02:39:35 reclaim05
+02:39:50 rewardsAgain05
+02:39:56 rewardsAgain05
+02:40:05 rewardsAgain05
+02:40:06 exit b3
+02:41:14 1797129674 record flipbook 1360 850 120 88
+02:42:36 progress06
+02:47:21.891548 back delta 1.8
+02:47:22.113382 click 147 375 twice=False
+02:47:37.543203 front delta 3.3
+02:47:37.557393 key space
+02:47:40.192313 flip delta 3.1
+02:47:40.204174 key 8
+02:47:51 see06
+02:48:07.674284 lastrated
+02:48:08.182113 rated delta 1.4
+02:48:08.198386 key ctrl+z
+02:48:09.862399 undo delta 1.5
+02:48:10 1797130090 record plaza06 1360 850 120 88
+02:48:40.966719 winnewplay delta 1.7
+02:48:41.205351 click 1136 749 twice=True
+02:48:49.947231 rewardnewplay delta 2.1
+02:48:51.013132 prizenewplay
+02:48:51.228612 click 271 179 twice=False
+02:48:56.601973 book delta 1.5
+02:48:56.826369 click 680 576 twice=False
+02:48:57.801117 map delta 2.4
+02:48:58.025758 click 1010 697 twice=False
+02:49:00.887403 study delta 1.0
+02:49:00.904332 key space
+02:49:02.594014 studyback delta 0.8
+02:49:02.600293 key 8
+02:49:06.507244 study8- delta 1.7
+02:49:06.813506 study8ok delta 1.0
+02:49:07.024361 click 483 657 twice=False
+02:49:10.100164 studyFlip delta 0.8
+02:49:10.326102 click 696 661 twice=True
+02:49:13.441943 study2- delta 1.8
+02:49:13.494072 study2ok delta 1.0
+02:49:13.717567 click 1014 655 twice=False
+02:49:16.966333 exit delta 2.4
+02:49:17.201391 click 299 793 twice=False
+02:49:18 statLook
+02:49:20.395600 roster delta 3.3
+02:49:20.636489 click 675 215 twice=False
+02:49:23 statLook
+02:49:26 click 205 500
+02:49:26.748729 laststat
+02:49:27 ring06
+02:49:32 click 1156 664
+02:49:34 equip06
+02:49:38 click 483 710
+02:49:39 cancelEquip06
+02:49:39 click 1156 664
+02:49:41 reconfirm06
+02:49:46 click 865 710
+02:49:48 equipping06
+02:49:54 click 116 798
+02:49:55 return06
+02:50:03.446231 homeAgain delta 2.0
+02:50:03.693591 click 147 375 twice=False
+02:50:11.507355 replayfront delta 3.3
+02:50:12.397819 party
+02:50:36.732014 winnewreplay delta 1.7
+02:50:36.954107 click 1136 749 twice=True
+02:50:42.335578 rewardnewreplay delta 2.1
+02:50:43.413065 prizenewreplay
+02:50:43.631926 click 271 179 twice=False
+02:50:48.502510 bookagain delta 1.5
+02:50:48.750118 click 680 576 twice=False
+02:50:49.911968 mapagain delta 2.4
+02:50:54 click 176 192
+02:50:55 frommap06
+02:50:58 exit new3
+02:51:57.989619 reopened
+02:51:58.211474 click 299 793 twice=False
+02:52:00.215424 rosterReload delta 3.3
+02:52:00.437383 click 675 215 twice=False
+02:52:01.894464 statsReload delta 2.7
+02:52:02.816002 click 205 500 twice=False
+02:52:04 exit reopened
+02:52:04.438946 slotReload

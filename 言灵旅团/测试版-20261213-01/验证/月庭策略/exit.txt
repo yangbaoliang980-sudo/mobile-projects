@@ -1,0 +1,29 @@
+w36-after.txt 0
+w23-after.txt 0
+shield-after.txt 0
+test_turn_hints.txt 0
+opening.json 0
+decisions.txt 0
+undo.txt 0
+native-undo.txt 0
+replay.json 0
+upgrade.txt 0
+ui-upgrade.txt 0
+regression.txt 0
+revision_guard.txt 0
+rematch_loop.txt 0
+w36-before.txt 0
+w23-before.txt 0
+shield-before.txt 0
+w43-before.txt 1 (expected: hint did not distinguish different opportunities)
+w43-after.txt 0
+order-before.txt 0
+order-after.txt 0
+protocol-before.txt 0
+protocol-after.txt 0
+clock-before.txt 0
+clock-after.txt 0
+paired.py 05 0
+paired.py candidate 0
+summarize.py candidate 0
+cmp before.json release.json 0

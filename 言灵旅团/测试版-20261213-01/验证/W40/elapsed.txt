@@ -1,0 +1,26 @@
+linux 3.12.14 backend milliseconds, individual fresh processes
+1 05 {'init_cpu': [1482.11], 'init_wall': [5039.96], 'camp_cpu': [1514.21], 'camp_wall': [7612.46], 'again_cpu': [1344.34], 'again_wall': [5488.82], 'party_cpu': [541.11], 'party_wall': [3536.59], 'battle_cpu': [500.45], 'battle_wall': [10082.76], 'front_cpu': [4.7, 2.92, 3.69, 3.97], 'front_wall': [130.03, 195.14, 124.59, 300.64], 'back_cpu': [3.88, 3.29, 5.06, 4.22], 'back_wall': [130.17, 165.31, 156.6, 86.4], 'rate_cpu': [145.52, 159.07, 153.45, 139.07], 'rate_wall': [1069.37, 1332.5, 1118.07, 1109.44]} [3, 1, 3, 3]
+1 candidate {'init_cpu': [550.12], 'init_wall': [1873.76], 'camp_cpu': [406.43], 'camp_wall': [2429.04], 'again_cpu': [461.23], 'again_wall': [1642.24], 'party_cpu': [121.59], 'party_wall': [682.8], 'battle_cpu': [97.44], 'battle_wall': [6700.34], 'front_cpu': [2.75, 3.87, 3.35, 4.04], 'front_wall': [87.52, 97.42, 103.12, 101.12], 'back_cpu': [1.95, 3.28, 11.91, 3.04], 'back_wall': [78.89, 45.96, 101.01, 39.51], 'rate_cpu': [54.75, 55.54, 61.2, 57.84], 'rate_wall': [604.11, 625.3, 795.4, 669.68]} [3, 1, 3, 3]
+2 candidate {'init_cpu': [623.48], 'init_wall': [4075.03], 'camp_cpu': [386.89], 'camp_wall': [5365.71], 'again_cpu': [335.9], 'again_wall': [2336.0], 'party_cpu': [115.57], 'party_wall': [764.06], 'battle_cpu': [114.28], 'battle_wall': [6010.99], 'front_cpu': [3.86, 3.47, 3.65, 5.08], 'front_wall': [117.03, 80.34, 57.54, 173.93], 'back_cpu': [4.84, 3.79, 3.15, 5.61], 'back_wall': [105.71, 47.86, 33.73, 169.31], 'rate_cpu': [67.53, 60.86, 60.88, 62.82], 'rate_wall': [713.41, 500.88, 934.52, 1097.79]} [3, 1, 3, 3]
+2 05 {'init_cpu': [850.94], 'init_wall': [2331.53], 'camp_cpu': [803.15], 'camp_wall': [3150.01], 'again_cpu': [740.04], 'again_wall': [1893.13], 'party_cpu': [303.14], 'party_wall': [808.93], 'battle_cpu': [242.31], 'battle_wall': [5450.96], 'front_cpu': [4.34, 4.18, 4.69, 4.14], 'front_wall': [184.75, 105.76, 160.25, 118.27], 'back_cpu': [3.79, 3.29, 3.55, 3.47], 'back_wall': [217.86, 98.21, 104.49, 84.64], 'rate_cpu': [163.79, 157.44, 158.94, 155.87], 'rate_wall': [1085.17, 1001.17, 1077.83, 926.47]} [3, 1, 3, 3]
+3 05 {'init_cpu': [1556.33], 'init_wall': [5458.29], 'camp_cpu': [1555.07], 'camp_wall': [7279.82], 'again_cpu': [1420.35], 'again_wall': [5267.77], 'party_cpu': [568.58], 'party_wall': [2200.08], 'battle_cpu': [286.15], 'battle_wall': [5454.48], 'front_cpu': [2.13, 3.0, 2.7, 3.2], 'front_wall': [111.1, 146.48, 160.74, 92.34], 'back_cpu': [2.56, 3.08, 3.84, 3.39], 'back_wall': [92.6, 143.15, 172.9, 60.03], 'rate_cpu': [89.79, 95.41, 153.04, 168.13], 'rate_wall': [644.48, 702.16, 714.75, 1053.76]} [3, 1, 3, 3]
+3 candidate {'init_cpu': [595.56], 'init_wall': [2265.57], 'camp_cpu': [424.81], 'camp_wall': [1700.59], 'again_cpu': [283.5], 'again_wall': [1304.52], 'party_cpu': [93.2], 'party_wall': [323.56], 'battle_cpu': [102.78], 'battle_wall': [4214.91], 'front_cpu': [2.87, 3.04, 2.32, 2.86], 'front_wall': [93.37, 71.84, 27.03, 70.74], 'back_cpu': [3.22, 2.63, 2.69, 2.42], 'back_wall': [104.34, 51.48, 20.88, 45.42], 'rate_cpu': [61.9, 54.82, 48.04, 36.58], 'rate_wall': [428.18, 362.71, 371.46, 347.64]} [3, 1, 3, 3]
+4 candidate {'init_cpu': [454.18], 'init_wall': [1046.14], 'camp_cpu': [276.71], 'camp_wall': [1520.01], 'again_cpu': [180.82], 'again_wall': [460.96], 'party_cpu': [55.25], 'party_wall': [132.23], 'battle_cpu': [56.13], 'battle_wall': [2335.0], 'front_cpu': [2.9, 3.37, 3.3, 2.11], 'front_wall': [66.22, 75.82, 44.06, 35.69], 'back_cpu': [2.88, 3.25, 2.42, 1.93], 'back_wall': [31.57, 47.61, 48.17, 41.57], 'rate_cpu': [57.4, 32.5, 34.2, 33.17], 'rate_wall': [359.5, 213.69, 368.9, 359.7]} [3, 1, 3, 3]
+4 05 {'init_cpu': [1115.97], 'init_wall': [2743.07], 'camp_cpu': [1255.19], 'camp_wall': [3064.48], 'again_cpu': [1181.66], 'again_wall': [1667.66], 'party_cpu': [517.9], 'party_wall': [1009.87], 'battle_cpu': [321.64], 'battle_wall': [3602.46], 'front_cpu': [11.73, 3.39, 3.98, 2.91], 'front_wall': [98.06, 97.68, 132.92, 52.36], 'back_cpu': [5.65, 2.85, 3.87, 2.48], 'back_wall': [99.11, 52.38, 61.57, 13.5], 'rate_cpu': [147.71, 154.35, 161.77, 136.6], 'rate_wall': [609.86, 702.69, 398.91, 514.53]} [3, 1, 3, 3]
+PASS same roster, party, chapter, navigation, learning view and growth previews 738302d57df145b1941c96c19098bba5851107314ad58320b3201161fa232e6f
+init_cpu N 4 median_ms 1299.04 572.84
+init_wall N 4 median_ms 3891.52 2069.66
+camp_cpu N 4 median_ms 1384.7 396.66
+camp_wall N 4 median_ms 5214.91 2064.82
+again_cpu N 4 median_ms 1263.0 309.7
+again_wall N 4 median_ms 3580.45 1473.38
+party_cpu N 4 median_ms 529.5 104.38
+party_wall N 4 median_ms 1604.97 503.18
+battle_cpu N 4 median_ms 303.89 100.11
+battle_wall N 4 median_ms 5452.72 5112.95
+front_cpu N 16 median_ms 3.83 3.33
+front_wall N 16 median_ms 127.31 78.08
+back_cpu N 16 median_ms 3.51 3.09
+back_wall N 16 median_ms 98.66 47.73
+rate_cpu N 16 median_ms 153.9 56.47
+rate_wall N 16 median_ms 963.82 464.53

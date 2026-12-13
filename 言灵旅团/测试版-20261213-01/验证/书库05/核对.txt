@@ -1,0 +1,13 @@
+ONGOING round 1 settled False
+last battle reviews 12 changes [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+distinct review requests 12
+round,action,boss_before,boss_after
+1,normal,620,602
+1,normal,602,592
+1,normal,592,564
+1,normal,564,554
+1,normal,554,544
+1,ub,544,508
+1,ub,508,472
+total reward receipts 3
+total revlog by ease [(0, 93), (3, 45)]

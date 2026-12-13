@@ -1,0 +1,19 @@
+preset party 3
+125 -> 76 no transition
+125 -> 75 phases [2] one wait, HP unchanged
+125 -> 38 phases [2] one wait, HP unchanged
+125 -> 37 phases [2, 3] one wait, HP unchanged
+125 -> 0: lethal preempts both phases
+Dawn difficulty 1 health 560 initial armour 12 enrage on turn 8
+next team 504 phase 1
+next team 336 phase 2
+next team 168 phase 3
+Dawn difficulty 8 health 11445 initial armour 26 enrage on turn 6
+next team 10300 phase 1
+next team 6867 phase 2
+next team 3433 phase 3
+Dawn difficulty 10 health 15382 initial armour 30 enrage on turn 6
+next team 13843 phase 1
+next team 9229 phase 2
+next team 4614 phase 3
+PASS

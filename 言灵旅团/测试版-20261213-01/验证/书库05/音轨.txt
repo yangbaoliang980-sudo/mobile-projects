@@ -1,0 +1,15 @@
+佩可莉姆.mp4
+h264,video,1088,680,15/1,8.000000,120
+aac,audio,48000,0/0,8.000000,376
+mean_volume: -22.7 dB
+max_volume: -8.2 dB
+原速.mp4
+h264,video,1088,680,15/1,11.000000,165
+aac,audio,48000,0/0,11.000000,517
+mean_volume: -21.9 dB
+max_volume: -8.3 dB
+怜.mp4
+h264,video,1088,680,15/1,8.000000,120
+aac,audio,48000,0/0,8.000000,376
+mean_volume: -32.4 dB
+max_volume: -14.3 dB
