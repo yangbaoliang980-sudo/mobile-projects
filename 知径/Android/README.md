@@ -1,0 +1,18 @@
+# 知径 Android 1.11.0
+
+[下载 1.11.0 共存版](https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/zhijing-v1.11.0/Zhijing-Android-1.11.0.apk) · [安装与迁移](../使用手册.md#安装或打开)
+
+目录中的 1.10.6 APK 是构建基底。构建脚本校验其 SHA-256，在内置页面上应用 branch.patch，保留原生代码，并为共存版设置独立包名 app.zhijing.offline.branch。
+
+在本目录使用 Python 3、GNU patch、Node.js 和 Android SDK 的 apksigner 构建。输出文件必须是新文件。要更新已安装的共存版，须使用同一份发布密钥。请将签名材料放在仓库外。
+
+```sh
+out=$(mktemp -d)
+python3 build.py "$out/unsigned.apk"
+unzip -p "$out/unsigned.apk" assets/index.html > "$out/index.html"
+ZHIJING_ANDROID_HTML="$out/index.html" node --test ../Windows/tests/*.cjs
+apksigner sign --ks "$KEYSTORE" --out "$out/Zhijing-Android-1.11.0.apk" "$out/unsigned.apk"
+apksigner verify --verbose --print-certs "$out/Zhijing-Android-1.11.0.apk"
+```
+
+1.11.0 发布证书 SHA-256 为 `0db4d368a685e29a30b8b67957fb7a0ecde5e4cb1e405041771535588ee9dc01`。

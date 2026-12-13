@@ -1,0 +1,203 @@
+--- index.html
++++ index.html
+@@ -1008,2 +1008,3 @@
+     <button type="button" class="button button-outline" data-note-action="edit-section">编辑标题及本节正文</button>
++    <button type="button" class="button button-primary" data-note-action="edit-branch">追加子标题</button>
+     <button type="button" class="button button-outline" data-note-action="edit-note">编辑整篇笔记</button>
+@@ -1017,2 +1018,20 @@
+ </dialog>
++<dialog id="branchDialog" class="modal note-tools" aria-labelledby="branchHeading">
++  <header class="modal-header"><h2 id="branchHeading">追加子标题</h2><button type="button" class="icon-button" data-close="branchDialog" aria-label="关闭">×</button></header>
++  <strong id="branchFile" style="overflow-wrap:anywhere"></strong>
++  <form id="branchForm" class="jot-fields">
++    <div class="note-action-grid">
++      <label>父标题级别<select id="branchLevel"><option value="">全部级别</option></select></label>
++      <label>查找父标题<input type="search" id="branchSearch" placeholder="标题或上级路径"></label>
++    </div>
++    <label>追加到此章节末尾<select id="branchParent" required></select></label>
++    <small id="branchPath" style="overflow-wrap:anywhere" aria-live="polite"></small>
++    <label>新增层级<select id="branchMode"><option value="direct">直接追加子标题</option><option value="group">先新建分组，再追加子标题</option></select></label>
++    <label id="branchGroupRow"><span id="branchGroupLabel">分组标题</span><input id="branchGroup" placeholder="只填标题文字"></label>
++    <label><span id="branchTitleLabel">子标题</span><input id="branchTitle" required placeholder="只填标题文字"></label>
++    <label>正文（Markdown）<textarea id="branchBody" rows="5" placeholder="输入新标题下的内容"></textarea></label>
++    <span id="branchStatus" class="jot-status" role="alert"></span>
++    <button type="submit" id="branchSave" class="button button-primary">追加并查看</button>
++  </form>
++</dialog>
+ <dialog id="noteDeleteDialog" class="modal note-tools" aria-labelledby="noteDeleteTitle">
+@@ -5604,2 +5623,42 @@
+
++  function insertBranch(doc, parent, group, title, body, engine) {
++    const names = group === null ? [title] : [group, title];
++    if (!parent || parent.level < 1 || parent.level + names.length > 6) throw Error('请选择可添加下级标题的章节。');
++    const headings = names.map((name, index) => {
++      if (!name.trim() || /[\r\n]/.test(name)) throw Error('请输入单行标题。');
++      return '#'.repeat(parent.level + index + 1) + ' ' + name.trim();
++    });
++    const source = doc.content;
++    const offset = lineOffset(source, parent.endLine);
++    const before = source.slice(0, offset), after = source.slice(offset);
++    const newline = source.match(/\r\n|\r|\n/)?.[0] || '\n';
++    const prefix = appendText(before, '');
++    const block = headings.join('\n\n') + (body.trim() ? '\n\n' + body : '');
++    const content = prefix + block.replace(/\r\n|\r|\n/g, newline) +
++      (after ? newline.repeat(2) : /[\r\n]$/.test(source) ? newline : '') + after;
++
++    // Parse in context so an open fence or an outdented heading cannot swallow a sibling.
++    const parsed = engine.parseMarkdown(content, doc.id);
++    const firstLine = prefix.split(/\r\n|\r|\n/).length - 1;
++    let owner = parent.id, leaf;
++    for (let i = 0; i < names.length; i++) {
++      leaf = parsed.find(s => s.startLine === firstLine + 2*i);
++      if (!leaf || leaf.parentId !== owner || leaf.title !== names[i].trim()) {
++        throw Error('请检查标题文字和前文的代码围栏。');
++      }
++      owner = leaf.id;
++    }
++    const boundary = firstLine + block.split(/\r\n|\r|\n/).length + (after ? 1 : /[\r\n]$/.test(source) ? 1 : 0);
++    if (leaf.endLine !== boundary) throw Error('正文中的标题必须低于新标题，请同时检查代码围栏是否闭合。');
++    return {content, leaf};
++  }
++
++  function lineOffset(source, line) {
++    if (line === 0) return 0;
++    for (const match of source.matchAll(/\r\n|\r|\n/g)) {
++      if (--line === 0) return match.index + match[0].length;
++    }
++    return source.length;
++  }
++
+   function readingLabel(value) {
+@@ -5622,4 +5681,33 @@
+
++  function collapseCopiedSections(results) {
++    const rows = [], byTitle = new Map();
++    for (const item of results) {
++      if (!item.level || !item.body.trim()) {
++        rows.push(item);
++        continue;
++      }
++      const positions = byTitle.get(item.title) || [];
++      const duplicate = positions.find(position => {
++        const previous = rows[position];
++        if (previous.body !== item.body) return false;
++        // Identical references can resolve to different resources in different notes.
++        if (previous.documentId !== item.documentId && /!\[|\]\s*[\[(]|<\s*(?:a|img)\b|^[ \t]*\[[^\]\n]+\]:/im.test(item.body)) return false;
++        const [shorter, longer] = previous.path.length <= item.path.length
++          ? [previous.path, item.path] : [item.path, previous.path];
++        const offset = longer.length - shorter.length;
++        return shorter.every((part, index) => part === longer[offset + index]);
++      });
++      if (duplicate === undefined) {
++        positions.push(rows.length);
++        byTitle.set(item.title, positions);
++        rows.push(item);
++      } else if (item.path.length > rows[duplicate].path.length) {
++        rows[duplicate] = item;
++      }
++    }
++    return rows;
++  }
++
+   function searchTopics(results, documents, engine, options) {
+-    if (!options.includeChildren || options.level!=='all' || options.scope==='title' || options.field==='heading') return results;
++    if (!options.includeChildren || options.level!=='all' || options.scope==='title' || options.field==='heading') return collapseCopiedSections(results);
+     const completed=new Map(results.map(item=>[item.id,item]));
+@@ -5640,3 +5728,3 @@
+     }
+-    return Array.from(visible.values());
++    return collapseCopiedSections(Array.from(visible.values()));
+   }
+@@ -5722,3 +5810,3 @@
+
+-  const api = Object.freeze({locate,patchText,ownMarkdown,appendText,prioritize,searchTopics});
++  const api = Object.freeze({locate,patchText,ownMarkdown,appendText,insertBranch,prioritize,searchTopics});
+   if (typeof module === 'object' && module.exports) module.exports = api;
+@@ -6113,3 +6201,3 @@
+         button.hidden = (!section && ['copy','edit-section','export-section','append-section','delete-heading','delete-section'].includes(action)) ||
+-          (root.ZhijingJotFormat.isDraft(doc) && ['edit-section','delete-heading','delete-section'].includes(action));
++          (root.ZhijingJotFormat.isDraft(doc) && ['edit-section','edit-branch','delete-heading','delete-section'].includes(action));
+         button.disabled = state.readOnly && /^(?:edit|delete)-/.test(action);
+@@ -6145,3 +6233,3 @@
+         }
+-        const revised = mode === 'note' ? null : {...doc,content:Sections.patchText(doc.content,section,mode,text),demo:false};
++        const revised = mode === 'note' ? null : {...doc,content:mode === 'branch' ? text : Sections.patchText(doc.content,section,mode,text),demo:false};
+         const next = revised ? state.documents.map(file=>file.id===doc.id ? revised : file) : state.documents.filter(file=>file.id!==doc.id);
+@@ -6166,2 +6254,68 @@
+
++    const level = $('branchLevel'), query = $('branchSearch'), parent = $('branchParent');
++    const mode = $('branchMode'), group = $('branchGroup'), saveBranch = $('branchSave');
++    const branchStatus = $('branchStatus');
++    let branchDoc, parents;
++    for (let n = 1; n <= 6; n++) level.add(new Option('H' + n, n));
++
++    function updateBranch() {
++      const selected = parents.get(parent.value);
++      const depth = selected?.level || 0;
++      const canGroup = depth > 0 && depth <= 4;
++      mode.options[1].disabled = !canGroup;
++      if (!canGroup) mode.value = 'direct';
++      const grouped = mode.value === 'group';
++      $('branchGroupRow').hidden = group.disabled = !grouped;
++      group.required = grouped;
++      $('branchPath').textContent = selected ? parent.selectedOptions[0].text : '';
++      $('branchGroupLabel').textContent = 'H' + (depth + 1) + ' 分组标题';
++      $('branchTitleLabel').textContent = depth && depth < 6 ? 'H' + (depth + (grouped ? 2 : 1)) + ' 子标题' : '子标题';
++      saveBranch.disabled = mode.disabled = !selected || depth === 6;
++      branchStatus.textContent = !parents.size ? '本文件还没有标题，请先编辑整篇笔记添加标题。'
++        : !selected ? '没有匹配的标题。' : depth === 6 ? 'H6 已是最深层级，请选择 H1 至 H5。' : '';
++    }
++
++    function listParents(preferred = parent.value) {
++      const term = query.value.trim().toLowerCase();
++      const options = document.createDocumentFragment();
++      for (const [id, s] of parents) {
++        const path = s.path.join(' › ');
++        if (level.value && s.level !== Number(level.value) || !path.toLowerCase().includes(term)) continue;
++        options.append(new Option('H' + s.level + ' · 第 ' + (s.startLine + 1) + ' 行 · ' + path, id, false, id === preferred));
++      }
++      parent.replaceChildren(options);
++      updateBranch();
++    }
++
++    function openBranch({doc, section}) {
++      branchDoc = doc;
++      parents = new Map(engine.parseMarkdown(doc.content, doc.id).filter(s => s.level).map(s => [s.id, s]));
++      $('branchForm').reset();
++      $('branchFile').textContent = doc.name;
++      listParents(section?.id || '');
++      api.closeDialog('noteActionsDialog');
++      api.showDialog('branchDialog');
++    }
++
++    level.onchange = query.oninput = () => listParents();
++    parent.onchange = mode.onchange = updateBranch;
++    $('branchForm').onsubmit = async event => {
++      event.preventDefault();
++      if (saveBranch.disabled) return;
++      const doc = branchDoc;
++      try {
++        ensure(doc);
++        const {content, leaf} = Sections.insertBranch(doc, parents.get(parent.value),
++          group.disabled ? null : group.value, $('branchTitle').value, $('branchBody').value, engine);
++        saveBranch.disabled = true;
++        await change({doc}, 'branch', content);
++        api.closeDialog('branchDialog');
++        await api.refreshSearch();
++        api.readDocument(doc.id, leaf.id, leaf.startLine);
++        api.toast('已追加子标题，可在「我的笔记」撤销最近更新。');
++      } catch (error) {
++        branchStatus.textContent = error.message;
++      } finally { saveBranch.disabled = false; }
++    };
++
+     function askDelete(item, mode) {
+@@ -6427,2 +6581,3 @@
+       if (action==='copy') return void copy(target);
++      if (action==='edit-branch') return openBranch(target);
+       if (action==='append-section') return showExport(target,'section','append');
+@@ -7129,3 +7284,3 @@
+     readerResult(){return state.directRead||state.results.find(item=>item.id===state.selectedId);},
+-    openResult(id){selectResult(id,true);},exitDeletedReader(){if(document.body.classList.contains('reader-open'))closeReader();},refreshSearch(){void renderResults();}});
++    openResult(id){selectResult(id,true);},exitDeletedReader(){if(document.body.classList.contains('reader-open'))closeReader();},refreshSearch(){return renderResults();}});
+   async function init() {

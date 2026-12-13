@@ -1,13 +1,22 @@
 # 知径 Windows 同步版
 
-[下载 Windows 同步整包](https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/zhijing-windows-sync-1.10.6-r2/Zhijing-Windows-LAN-Sync.zip)
+[下载 Windows 同步整包](https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/zhijing-v1.11.0/Zhijing-Windows-LAN-Sync.zip)
 
 [查看更新说明和真机验证结果](./更新说明.md)
 
 全部解压后双击 `启动知径局域网同步.cmd`，它会启动接收程序并打开浏览器。同步地址是 `http://127.0.0.1:47276/app`。同步时保持电脑端页面和接收程序开启。
 
-Windows 和 Android 1.10.6 可以使用同一局域网，也可以用数据线开启手机的「USB 网络共享」。在电脑的「局域网同步」面板选「电脑连接」，并点击「复制手机配对码」。在手机粘贴配对码并保存，然后选「全部设备双向同步」。支持笔记文件、随记和接收状态双向交换。[查看完整使用手册](../使用手册.md#和-android-手机版同步)
+Windows 和 Android 1.11.0 可以使用同一局域网，也可以用数据线开启手机的「USB 网络共享」。在电脑的「局域网同步」面板选「电脑连接」，并点击「复制手机配对码」。在手机粘贴配对码并保存，然后选「全部设备双向同步」。支持笔记文件、随记和接收状态双向交换。[查看完整使用手册](../使用手册.md#和-android-手机版同步)
 
 数据线已接通但网络配对超时时，开启并授权手机的 USB 调试，在电脑安装 Android Platform Tools，然后用「复制 USB 直连配对码」配对。[查看 USB 直连步骤](../使用手册.md#usb-网络共享超时时)
 
 开发调试可在此目录用 Node.js 运行 `node --test tests/bidirectional.cjs`。Windows ZIP 已附运行时。配对设置和同步缓存由程序写入当前 Windows 用户的 `%LOCALAPPDATA%\ZhijingLanSync`。
+
+## 在指定章节末尾追加子标题
+
+1. 在阅读页确认文件名，点「章节与笔记操作 → 追加子标题」。默认选中正在阅读的标题。
+2. 选择父标题级别，输入关键词筛选本文件里的标题或上级路径。同名标题可以按路径和行号区分。
+3. 选中 H3 后，直接填写子标题和正文会生成 H4。选「先新建分组，再追加子标题」则会生成 H4 分组和分组里的 H5 标题。标题栏无需填写井号。
+4. 点「追加并查看」。新内容排在这个 H3 已有的所有分支之后、下一个 H3 或更高级标题之前。可在「我的笔记」撤销最近更新。
+
+Markdown 最深为 H6。H5 只能直接追加 H6。若文件中还没有标题，请先编辑整篇笔记。修改保存在知径笔记库中，需要外部文件时再导出。
