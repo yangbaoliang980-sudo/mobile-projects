@@ -1,0 +1,13 @@
+linux 3.12.14 d31d9dd5c33159ca (slots, equipment fragments, memory, rank, stars)
+equipmentEquip (1, 43, 19, 1, 1) Rank 1→2 · 还差 5 件装备 ★1→★2 · 记忆碎片还差 1
+equipmentFillEmpty (5, 3, 19, 1, 1) Rank 1→2 · 还差 1 件装备 ★1→★2 · 记忆碎片还差 1
+equipmentFillEmpty (6, 3, 20, 1, 1) Rank 1→2 · 可晋升，保留装备属性 ★1→★2 · 消耗 20 记忆碎片
+STRIKE equipped (29, 34)
+equipmentRankUp (0, 3, 20, 2, 1) Rank 2→3 · 还差 6 件装备 ★1→★2 · 消耗 20 记忆碎片
+STRIKE equipmentRankUp (32, 38)
+equipmentRankUp 消耗已穿装备 6 件 · 已穿齐，无需原石 六槽清空，属性保留。技能上限 5→10 {'max_hp': 190, 'attack': 29, 'defense': 11} {'max_hp': 202, 'attack': 32, 'defense': 12}
+blossom (0, 3, 0, 2, 2) Rank 2→3 · 还差 6 件装备 ★2→★3 · 记忆碎片还差 40
+STRIKE blossom (35, 42)
+blossom 消耗 20 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 202, 'attack': 32, 'defense': 12} {'max_hp': 222, 'attack': 35, 'defense': 14}
+STRIKE reopened (35, 42)
+PASS reload, stale command, no Anki, no UI strings in admission

@@ -1,0 +1,47 @@
+demo-only, resume at rating 93
+elapsed 2.56 turn 9 reviews 93 actions 24 hand 0 hp [34, 84, 74, 50] ONGOING
+preflight 50 stored message 已到预计复习日。点刷新查看本场可用词卡，实际以牌组换日时间为准。
+refresh 4 available 4
+refresh 0 available 4
+stable after restart
+elapsed 17.63 turn 9 reviews 93 actions 24 hand 4 hp [34, 84, 74, 50] ONGOING
+Traceback (most recent call last):
+  File "resume.py", line 95, in <module>
+    assert count()==prev+1
+           ~~~~~^^
+  File "resume.py", line 49, in count
+    def count():return sum(x[1] for x in native_counts())
+                                         ~~~~~~~~~~~~~^^
+  File "resume.py", line 35, in native_counts
+    return db.execute("select ease,count(*) from revlog where ease>0 group by ease order by ease").fetchall()
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+demo-only, resume at rating 94
+elapsed 6.8 turn 9 reviews 94 actions 24 hand 3 hp [34, 84, 74, 50] ONGOING
+initial real reviews 94
+elapsed 11.2 turn 9 reviews 94 actions 24 hand 3 hp [34, 84, 74, 50] ONGOING
+elapsed 55.52 turn 9 reviews 95 actions 24 hand 2 hp [34, 84, 74, 50] ONGOING
+elapsed 61.23 turn 9 reviews 96 actions 24 hand 1 hp [34, 84, 74, 50] ONGOING
+elapsed 69.95 turn 9 reviews 97 actions 25 hand 4 hp [34, 84, 74, 14] ONGOING
+elapsed 74.4 turn 9 reviews 98 actions 25 hand 3 hp [34, 84, 74, 14] ONGOING
+elapsed 79.42 turn 9 reviews 99 actions 25 hand 2 hp [34, 84, 74, 14] ONGOING
+elapsed 83.29 turn 9 reviews 100 actions 25 hand 1 hp [34, 84, 74, 14] ONGOING
+elapsed 91.23 turn 9 reviews 101 actions 26 hand 4 hp [34, 84, 74, 3] ONGOING
+elapsed 95.28 turn 9 reviews 102 actions 26 hand 3 hp [34, 84, 74, 3] ONGOING
+elapsed 100.05 turn 9 reviews 103 actions 26 hand 2 hp [34, 84, 74, 3] ONGOING
+elapsed 105.41 turn 9 reviews 104 actions 26 hand 1 hp [34, 84, 74, 3] ONGOING
+elapsed 112.45 turn 9 reviews 105 actions 27 hand 0 hp [34, 84, 74, 0] WIN
+Traceback (most recent call last):
+  File "resume.py", line 77, in <module>
+    assert a==play('settle')['settlement']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+demo-only, resume at rating 105
+elapsed 3.85 turn 9 reviews 105 actions 27 hand 0 hp [34, 84, 74, 0] WIN
+initial real reviews 105
+elapsed 5.88 turn 9 reviews 105 actions 27 hand 0 hp [34, 84, 74, 0] WIN
+settlement fields ['transaction', 'decision', 'credited', 'drops', 'player_exp'] ['transaction', 'decision', 'credited', 'drops', 'player_exp'] diff []
+equipment and experience receipts [1, 1]
+settled twice, same receipt FIRST_CLEAR 0
+revlog ease > 0 [(3, 105)]
+PASS unique committed reviews, duplicate requests, native count

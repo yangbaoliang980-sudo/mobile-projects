@@ -1,0 +1,5 @@
+2026-12-15T18:22:52.1235237Z Instance 1 window ms=1676 workingSetMiB=4
+2026-12-15T18:22:57.1176512Z Instance 2 window ms=6550 workingSetMiB=1537
+2026-12-15T18:23:22.5891098Z Instance 2 demo ms=31869
+2026-12-15T18:23:37.8059810Z Instance 1 demo ms=46977
+2026-12-15T18:23:41.6083252Z PASS dual responsive windows with separate demo collections ms=51041

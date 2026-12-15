@@ -1,0 +1,22 @@
+2.0 preflight 1.035
+2.002 worker duelPool
+2.673 injected timeout 抽取词卡超时。本次未下单、未扣 PP。请稍等后点重试。
+2.679 preflight 0.0
+2.681 worker duelPool
+3.122 injected busy 示例牌组被占用。本次未下单、未扣 PP。请关闭使用同一存档的窗口后点重试。
+3.125 preflight 0.0
+3.131 worker duelPool
+3.558 response duelPool
+3.566 play returned
+3.577 preflight 0.0
+3.578 worker back
+3.669 response back
+3.698 preflight 0.0
+3.698 worker rate
+3.751 response rate
+3.755 preflight 0.002
+3.757 worker releaseReview
+3.76 response releaseReview
+revision 1 hand 5 PP 1
+revision 2 hand 4 PP 0
+3.767 PASS one order, one review, duplicate acknowledged

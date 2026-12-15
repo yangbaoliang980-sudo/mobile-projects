@@ -1,0 +1,16 @@
+1.698 preflight 0.486
+1.7 worker duelPool
+2.259 response duelPool
+2.26 play returned
+2.262 preflight 0.0
+2.262 worker back
+2.276 response back
+2.28 preflight 0.0
+2.28 worker rate
+2.341 response rate
+2.342 preflight 0.0
+2.342 worker releaseReview
+2.344 response releaseReview
+revision 1 hand 5 PP 1
+revision 2 hand 4 PP 0
+2.348 PASS one order, one review, duplicate acknowledged

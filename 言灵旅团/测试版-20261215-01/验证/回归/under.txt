@@ -1,0 +1,42 @@
+platform linux 3.12.14 content d31d9dd5c33159ca
+build encounter style ATK bossHP bossLeft turns normals UB enemyAttacks phases maxLoss% alive HP maxHP outcome
+full HP/attack/defense [(127, 23, 5), (165, 11, 16), (135, 11, 7), (120, 25, 5), (135, 11, 7)]
+turn 1 STRIKE bossHP 15083
+hit slot1 postDefense 99 absorbed 0 hpLoss 99
+heal 2 slot5 to slot1 7
+turn 2 CHARGE bossHP 14624
+heal 3 slot1 to slot1 16
+heal 3 slot5 to slot1 7
+turn 3 RELEASE bossHP 13837
+hit slot2 postDefense 105 absorbed 14 hpLoss 91
+turn 4 RECOVER bossHP 13378
+heal 5 slot1 to slot1 16
+heal 5 slot5 to slot1 7
+heal 5 slot5 to slot2 7
+turn 5 STRIKE bossHP 12613
+hit slot3 postDefense 97 absorbed 21 hpLoss 76
+turn 6 CHARGE bossHP 12122
+heal 7 slot1 to slot1 16
+turn 7 RELEASE bossHP 11684
+hit slot4 postDefense 185 absorbed 21 hpLoss 120
+heal 8 slot1 to slot1 16
+heal 8 slot5 to slot3 7
+heal 8 slot5 to slot1 7
+heal 8 slot5 to slot2 7
+heal 8 slot5 to slot3 7
+turn 8 RECOVER bossHP 11096
+turn 9 STRIKE bossHP 10802
+hit slot5 postDefense 213 absorbed 35 hpLoss 135
+heal 10 slot1 to slot1 7
+turn 10 CHARGE bossHP 10328
+turn 11 RELEASE bossHP 10099
+hit slot1 postDefense 301 absorbed 42 hpLoss 127
+turn 12 RECOVER bossHP 9974
+turn 13 STRIKE bossHP 9774
+hit slot2 postDefense 232 absorbed 35 hpLoss 88
+turn 14 CHARGE bossHP 9714
+turn 15 RELEASE bossHP 9614
+hit slot3 postDefense 296 absorbed 28 hpLoss 73
+totals {'incoming': 1528, 'absorbed': 196, 'hp_loss': 809, 'healed': 127, 'shields': 196}
+zero D10 ready 81 15382 9614 15 55 20 8 1 1.0 0 0 682 LOSS
+PASS 1 battles

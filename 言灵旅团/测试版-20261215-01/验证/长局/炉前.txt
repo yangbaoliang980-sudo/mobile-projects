@@ -1,0 +1,6 @@
+2026-12-15T18:07:37.305644+00:00 sample marker, exact demo path and stage ID verified
+reviews, actions, final action cards, hand 93 24 1 0
+turn, enemy hp 9 [50]
+stored prompt 没有可用词卡。下一批预计 2026-12-15 到期，届时可刷新。
+queue 2 day 3 cards 50 UTC date based on collection day zero 2026-12-15
+queue 2 day 4 cards 43 UTC date based on collection day zero 2026-12-16

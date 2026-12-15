@@ -1,0 +1,11 @@
+1 560 560 6 35
+2 728 728 6 35
+3 4357 1568 6 18
+4 5460 2839 4 12
+5 6720 4569 2 8
+6 8137 6835 0 5
+7 9712 9712 0 0
+8 11445 11445 0 0
+9 13335 13335 0 0
+10 15382 15382 0 0
+PASS smooth HP, preserved old snapshots, pinned bosses, edits, low/high tiers, phase

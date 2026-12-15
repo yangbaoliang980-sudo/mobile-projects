@@ -1,0 +1,74 @@
+demo-only, resume at rating 24
+elapsed 4.07 turn 5 reviews 24 actions 33 hand 0 hp [83, 84, 96, 108, 108, 1529] ONGOING
+preflight 37 stored message 已到预计复习日。点刷新查看本场可用词卡，实际以牌组换日时间为准。
+refresh 1 available 1
+refresh 0 available 1
+stable after restart
+elapsed 30.1 turn 5 reviews 24 actions 33 hand 1 hp [83, 84, 96, 108, 108, 1529] ONGOING
+Traceback (most recent call last):
+  File "resume.py", line 95, in <module>
+    prev=len(load()['log'])
+           ^^^^^^^
+  File "resume.py", line 49, in count
+    show(first)
+
+  File "resume.py", line 35, in native_counts
+    with closing(sqlite3.connect(demo.resolve().as_uri()+'?mode=ro',uri=True)) as db:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+demo-only, resume at rating 25
+elapsed 6.78 turn 5 reviews 25 actions 33 hand 0 hp [83, 84, 96, 108, 108, 1529] ONGOING
+initial real reviews 94
+elapsed 51.75 turn 6 reviews 25 actions 34 hand 1 hp [83, 84, 95, 108, 108, 1518] ONGOING
+elapsed 60.05 turn 6 reviews 25 actions 35 hand 1 hp [88, 89, 96, 108, 108, 1499] ONGOING
+elapsed 68.0 turn 6 reviews 26 actions 36 hand 1 hp [88, 89, 96, 108, 108, 1468] ONGOING
+elapsed 75.62 turn 6 reviews 27 actions 37 hand 1 hp [88, 89, 96, 108, 108, 1459] ONGOING
+elapsed 79.6 turn 6 reviews 28 actions 38 hand 1 hp [88, 89, 96, 108, 108, 1438] ONGOING
+elapsed 83.86 turn 6 reviews 29 actions 39 hand 1 hp [88, 89, 96, 108, 108, 1425] ONGOING
+elapsed 88.72 turn 7 reviews 30 actions 40 hand 1 hp [88, 89, 96, 108, 108, 1416] ONGOING
+elapsed 92.58 turn 7 reviews 31 actions 41 hand 1 hp [100, 89, 96, 108, 108, 1398] ONGOING
+elapsed 96.08 turn 7 reviews 32 actions 42 hand 1 hp [100, 89, 96, 108, 108, 1387] ONGOING
+elapsed 99.47 turn 7 reviews 33 actions 43 hand 1 hp [100, 89, 96, 108, 108, 1359] ONGOING
+elapsed 102.8 turn 7 reviews 34 actions 44 hand 1 hp [100, 89, 96, 108, 108, 1348] ONGOING
+elapsed 107.91 turn 8 reviews 35 actions 45 hand 1 hp [100, 89, 96, 54, 108, 1337] ONGOING
+elapsed 111.94 turn 8 reviews 36 actions 46 hand 1 hp [100, 89, 96, 54, 108, 1316] ONGOING
+elapsed 113.84 turn 8 reviews 36 actions 47 hand 1 hp [102, 89, 96, 54, 108, 1274] ONGOING
+elapsed 117.42 turn 8 reviews 37 actions 48 hand 1 hp [102, 89, 96, 54, 108, 1265] ONGOING
+elapsed 120.24 turn 8 reviews 37 actions 49 hand 1 hp [102, 89, 96, 54, 108, 1246] ONGOING
+elapsed 124.34 turn 8 reviews 38 actions 50 hand 1 hp [102, 89, 96, 54, 108, 1214] ONGOING
+elapsed 126.89 turn 8 reviews 38 actions 51 hand 1 hp [102, 89, 96, 54, 108, 1151] ONGOING
+elapsed 131.57 turn 8 reviews 39 actions 52 hand 1 hp [102, 89, 96, 54, 108, 1135] ONGOING
+elapsed 134.57 turn 8 reviews 39 actions 53 hand 1 hp [102, 89, 96, 54, 108, 1102] ONGOING
+elapsed 141.29 turn 9 reviews 40 actions 54 hand 1 hp [102, 89, 96, 59, 108, 1086] ONGOING
+elapsed 144.25 turn 9 reviews 40 actions 55 hand 1 hp [102, 94, 96, 64, 108, 1066] ONGOING
+elapsed 147.65 turn 9 reviews 41 actions 56 hand 1 hp [102, 94, 96, 64, 108, 1033] ONGOING
+elapsed 151.69 turn 9 reviews 42 actions 57 hand 1 hp [102, 94, 96, 64, 108, 1023] ONGOING
+elapsed 155.75 turn 9 reviews 43 actions 58 hand 1 hp [102, 94, 96, 64, 108, 1001] ONGOING
+elapsed 159.94 turn 9 reviews 44 actions 59 hand 1 hp [102, 94, 96, 64, 108, 987] ONGOING
+elapsed 166.08 turn 10 reviews 45 actions 60 hand 1 hp [66, 53, 69, 14, 73, 977] ONGOING
+elapsed 170.24 turn 10 reviews 46 actions 61 hand 1 hp [66, 53, 69, 14, 73, 955] ONGOING
+elapsed 173.28 turn 10 reviews 46 actions 62 hand 1 hp [78, 53, 69, 14, 73, 910] ONGOING
+elapsed 178.39 turn 10 reviews 47 actions 63 hand 1 hp [78, 53, 69, 14, 73, 900] ONGOING
+elapsed 182.02 turn 10 reviews 47 actions 64 hand 1 hp [78, 53, 69, 14, 73, 880] ONGOING
+elapsed 185.75 turn 10 reviews 48 actions 65 hand 1 hp [78, 53, 69, 14, 73, 858] ONGOING
+elapsed 187.8 turn 10 reviews 48 actions 66 hand 1 hp [78, 53, 69, 14, 73, 813] ONGOING
+elapsed 190.53 turn 10 reviews 49 actions 67 hand 1 hp [78, 53, 69, 14, 73, 803] ONGOING
+elapsed 192.92 turn 10 reviews 49 actions 68 hand 1 hp [78, 53, 69, 14, 73, 783] ONGOING
+elapsed 197.62 turn 11 reviews 50 actions 69 hand 1 hp [78, 53, 69, 14, 73, 773] ONGOING
+elapsed 199.68 turn 11 reviews 50 actions 70 hand 1 hp [83, 58, 74, 19, 78, 753] ONGOING
+elapsed 202.91 turn 11 reviews 51 actions 71 hand 1 hp [83, 58, 74, 19, 78, 731] ONGOING
+elapsed 206.75 turn 11 reviews 52 actions 72 hand 1 hp [83, 58, 74, 19, 78, 717] ONGOING
+elapsed 210.6 turn 11 reviews 53 actions 73 hand 1 hp [83, 58, 74, 19, 78, 684] ONGOING
+elapsed 214.32 turn 11 reviews 54 actions 74 hand 1 hp [83, 58, 74, 19, 78, 674] ONGOING
+elapsed 218.56 turn 12 reviews 55 actions 75 hand 1 hp [83, 58, 74, 19, 0, 660] ONGOING
+elapsed 221.29 turn 12 reviews 56 actions 76 hand 1 hp [83, 58, 74, 19, 0, 627] ONGOING
+elapsed 224.21 turn 12 reviews 57 actions 77 hand 1 hp [83, 58, 74, 19, 0, 614] ONGOING
+elapsed 227.43 turn 12 reviews 58 actions 78 hand 1 hp [83, 58, 74, 19, 0, 586] ONGOING
+elapsed 232.33 turn 13 reviews 59 actions 79 hand 1 hp [83, 58, 74, 19, 0, 567] ONGOING
+elapsed 236.01 turn 13 reviews 60 actions 80 hand 1 hp [95, 58, 74, 19, 0, 545] ONGOING
+elapsed 238.43 turn 13 reviews 60 actions 81 hand 1 hp [102, 58, 74, 19, 0, 500] ONGOING
+elapsed 243.85 turn 13 reviews 61 actions 82 hand 0 hp [102, 58, 74, 19, 0, 486] ONGOING
+elapsed 247.82 turn 13 reviews 61 actions 83 hand 0 hp [102, 58, 74, 19, 0, 466] ONGOING
+empty 没有可用词卡。下一批预计 2026-12-16 到期，届时可刷新。
+revlog ease > 0 [(3, 130)]
+PASS unique committed reviews, duplicate requests, native count

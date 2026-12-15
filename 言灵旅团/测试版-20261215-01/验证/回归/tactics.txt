@@ -1,0 +1,8 @@
+3 first hits False HP 20 14 PP 0 wins 0 native ratings [3]
+3 first hits True HP 20 16 PP 0 wins 0 native ratings [3]
+6 first hits False reset 1 当前再攻只能打随从
+6 first hits False reset 2 当前再攻只能打随从
+6 first hits False HP 2 8 PP 0 wins 0 native ratings [3, 1, 3]
+6 first hits True reset 1 可再攻主战者 · 2 选 1
+6 first hits True reset 2 1 名可再攻主战者
+6 first hits True HP 2 0 PP 0 wins 1 native ratings [3, 1, 3]

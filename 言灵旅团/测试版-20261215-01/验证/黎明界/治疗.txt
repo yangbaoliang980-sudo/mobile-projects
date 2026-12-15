@@ -1,0 +1,93 @@
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+turn 1 STRIKE bossHP 12422
+hit slot1 postDefense 45 absorbed 0 hpLoss 45
+heal 2 slot5 to slot1 45
+turn 2 ENTRY_WAIT bossHP 9157
+hit slot1 postDefense 712 absorbed 279 hpLoss 433
+hit slot2 postDefense 692 absorbed 558 hpLoss 134
+hit slot3 postDefense 709 absorbed 558 hpLoss 151
+heal 3 slot5 to slot1 279
+heal 3 slot5 to slot2 134
+heal 3 slot5 to slot3 151
+turn 3 ENTRY_WAIT bossHP 1190
+totals {'incoming': 2158, 'absorbed': 1395, 'hp_loss': 763, 'healed': 609, 'shields': 2790}
+r4plus D10 ready 2021 15382 0 4 17 5 1 3 7.6 5 10053 10207 WIN
+D 10 ready {'requested': 2248, 'effective': 609, 'overheal': 1639} netHP 154
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+turn 1 STRIKE bossHP 12422
+hit slot1 postDefense 45 absorbed 0 hpLoss 45
+heal 2 slot5 to slot1 45
+turn 2 ENTRY_WAIT bossHP 9157
+turn 3 SWEEP bossHP 5577
+hit slot1 postDefense 54 absorbed 54 hpLoss 0
+hit slot2 postDefense 52 absorbed 52 hpLoss 0
+hit slot3 postDefense 54 absorbed 54 hpLoss 0
+hit slot4 postDefense 54 absorbed 54 hpLoss 0
+hit slot5 postDefense 54 absorbed 54 hpLoss 0
+totals {'incoming': 313, 'absorbed': 268, 'hp_loss': 45, 'healed': 45, 'shields': 2790}
+r4plus D10 crack 2021 15382 0 4 17 4 2 3 7.6 5 10207 10207 WIN
+D 10 crack {'requested': 853, 'effective': 45, 'overheal': 808} netHP 0
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+turn 1 STRIKE bossHP 7004
+hit slot1 postDefense 35 absorbed 0 hpLoss 35
+heal 2 slot5 to slot1 35
+turn 2 ENTRY_WAIT bossHP 3671
+hit slot1 postDefense 311 absorbed 279 hpLoss 32
+totals {'incoming': 346, 'absorbed': 279, 'hp_loss': 67, 'healed': 35, 'shields': 2790}
+r4plus D7 ready 2021 9712 0 3 13 2 1 3 10.3 5 10175 10207 WIN
+D 7 ready {'requested': 853, 'effective': 35, 'overheal': 818} netHP 32
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+turn 1 STRIKE bossHP 7004
+hit slot1 postDefense 35 absorbed 0 hpLoss 35
+heal 2 slot5 to slot1 35
+turn 2 ENTRY_WAIT bossHP 3671
+totals {'incoming': 35, 'absorbed': 0, 'hp_loss': 35, 'healed': 35, 'shields': 2790}
+r4plus D7 crack 2021 9712 0 3 13 2 1 3 10.4 5 10207 10207 WIN
+D 7 crack {'requested': 853, 'effective': 35, 'overheal': 818} netHP 0
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+turn 1 STRIKE bossHP 8966
+hit slot1 postDefense 38 absorbed 0 hpLoss 38
+heal 2 slot5 to slot1 38
+turn 2 ENTRY_WAIT bossHP 6038
+hit slot1 postDefense 356 absorbed 279 hpLoss 77
+hit slot2 postDefense 346 absorbed 346 hpLoss 0
+totals {'incoming': 740, 'absorbed': 625, 'hp_loss': 115, 'healed': 38, 'shields': 2790}
+r4plus D8 ready 2021 11445 0 3 15 4 1 3 8.3 5 10130 10207 WIN
+D 8 ready {'requested': 853, 'effective': 38, 'overheal': 815} netHP 77
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+turn 1 STRIKE bossHP 8966
+hit slot1 postDefense 38 absorbed 0 hpLoss 38
+heal 2 slot5 to slot1 38
+turn 2 ENTRY_WAIT bossHP 6038
+totals {'incoming': 38, 'absorbed': 0, 'hp_loss': 38, 'healed': 38, 'shields': 2790}
+r4plus D8 crack 2021 11445 0 3 15 4 1 3 8.3 5 10207 10207 WIN
+D 8 crack {'requested': 853, 'effective': 38, 'overheal': 815} netHP 0
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+turn 1 STRIKE bossHP 10622
+hit slot1 postDefense 42 absorbed 0 hpLoss 42
+heal 2 slot5 to slot1 42
+turn 2 ENTRY_WAIT bossHP 7602
+hit slot1 postDefense 668 absorbed 279 hpLoss 389
+hit slot2 postDefense 649 absorbed 558 hpLoss 91
+hit slot3 postDefense 665 absorbed 558 hpLoss 107
+heal 3 slot5 to slot1 279
+heal 3 slot5 to slot2 91
+heal 3 slot5 to slot3 107
+turn 3 ENTRY_WAIT bossHP 157
+totals {'incoming': 2024, 'absorbed': 1395, 'hp_loss': 629, 'healed': 519, 'shields': 2790}
+r4plus D9 ready 2021 13335 0 4 16 5 1 3 7.9 5 10097 10207 WIN
+D 9 ready {'requested': 2248, 'effective': 519, 'overheal': 1729} netHP 110
+full HP/attack/defense [(2032, 411, 128), (2070, 399, 139), (2040, 399, 130), (2025, 413, 128), (2040, 399, 130)]
+turn 1 STRIKE bossHP 10622
+hit slot1 postDefense 42 absorbed 0 hpLoss 42
+heal 2 slot5 to slot1 42
+turn 2 ENTRY_WAIT bossHP 7602
+turn 3 SWEEP bossHP 4279
+hit slot1 postDefense 50 absorbed 50 hpLoss 0
+hit slot2 postDefense 47 absorbed 47 hpLoss 0
+hit slot3 postDefense 49 absorbed 49 hpLoss 0
+hit slot4 postDefense 50 absorbed 50 hpLoss 0
+hit slot5 postDefense 49 absorbed 49 hpLoss 0
+totals {'incoming': 287, 'absorbed': 245, 'hp_loss': 42, 'healed': 42, 'shields': 2790}
+r4plus D9 crack 2021 13335 0 4 16 4 2 3 7.9 5 10207 10207 WIN
+D 9 crack {'requested': 853, 'effective': 42, 'overheal': 811} netHP 0

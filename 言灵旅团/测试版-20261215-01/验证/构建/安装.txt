@@ -1,0 +1,5 @@
+base files verified 6006 changed ['Player/Backend/backend-manifest.json', 'Player/Backend/dawn_encounters.py', 'Player/Backend/study_adventure.py', 'Player/Brigade_Data/Managed/Assembly-CSharp.dll', 'README-中文.txt', 'Start-Yanling.cmd']
+backend 695 299eea3d8c1df73c190d01cced11fa6cb3c5ff605b161a80a47814659116ec5d
+DLL a8652df8567b9c65702a6b9a7c1de2b4839c9ab524340bebd21a51a275d62fe5
+PASS existing destination refused
+PASS no Save, demo-only, changes contained

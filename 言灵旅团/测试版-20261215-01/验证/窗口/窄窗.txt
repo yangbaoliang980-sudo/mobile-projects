@@ -1,0 +1,67 @@
+18:15:32.702925 image nopening 960 600
+18:15:49.815889 image nready 960 600
+18:16:00.530100 click 831 284
+18:16:04.109826 image nlobby 960 600
+18:16:04.110043 click 483 429
+18:16:06.518425 image ndeck 960 600
+18:16:06.519901 click 233 504
+18:16:07.152082 reached swap
+18:16:08.159499 opening 1 0 0 20 ['duel_2_25', 'windslash', 'dart', 'dart'] 20
+18:16:08.159581 board [[], []]
+18:16:08.159591 no order
+18:16:08.161279 completed 0 revlog []
+18:16:08.253355 image nswap 960 600
+18:16:08.255934 click 480 429
+18:16:08.889937 reached player
+18:16:10.891737 battle 1 1 1 20 ['duel_2_25', 'windslash', 'dart', 'dart', 'pursuit'] 20
+18:16:10.891816 board [[], []]
+18:16:10.891831 no order
+18:16:10.892985 completed 0 revlog []
+18:16:10.944462 image nhand 960 600
+18:16:15.100788 click 732 513
+18:16:15.971890 click 477 53
+18:16:17.355641 battle 1 1 1 20 ['duel_2_25', 'windslash', 'dart', 'dart', 'pursuit'] 20
+18:16:17.355767 board [[], []]
+18:16:17.355778 no order
+18:16:17.356746 completed 0 revlog []
+18:16:18.075664 image nError 960 600
+18:16:21.568878 click 886 576
+18:16:23.102387 image nPressed 960 600
+18:16:27.378090 reached front
+18:16:27.878690 battle 1 1 1 20 ['duel_2_25', 'windslash', 'dart', 'dart', 'pursuit'] 20
+18:16:27.878790 board [[], []]
+18:16:27.878841 purchase 0326b9f40 2 2a90c6f21 False None
+18:16:27.879887 completed 0 revlog []
+18:16:27.914822 image nFront 960 600
+18:16:27.916924 key space
+18:16:28.207127 key Escape
+18:16:28.378961 image nEsc 960 600
+18:16:28.380483 reached none
+18:16:29.880987 battle 1 1 1 20 ['duel_2_25', 'windslash', 'dart', 'dart', 'pursuit'] 20
+18:16:29.881064 board [[], []]
+18:16:29.881077 no order
+18:16:29.881754 completed 0 revlog []
+18:16:29.927851 image nCancel 960 600
+18:16:29.929143 click 732 513
+18:16:30.903408 click 477 53
+18:16:33.355866 image nWait 960 600
+18:16:41.946433 click 887 575
+18:16:43.850059 image nBusyRetry 960 600
+18:16:55.732137 image nLive 960 600
+18:17:06.148051 click 888 576
+18:17:07.596305 image nAgain 960 600
+18:17:12.628627 reached front
+18:17:13.179594 battle 1 1 1 20 ['duel_2_25', 'windslash', 'dart', 'dart', 'pursuit'] 20
+18:17:13.179697 board [[], []]
+18:17:13.179749 purchase b41eb7d20 2 2a90c6f21 False None
+18:17:13.180984 completed 0 revlog []
+18:17:13.223689 image nSame 960 600
+18:17:13.227884 key space
+18:17:13.871569 reached back
+18:17:14.918945 image nFace 960 600
+18:17:14.919532 key q
+18:17:19.039853 battle 1 2 0 20 ['duel_2_25', 'windslash', 'dart', 'pursuit'] 18
+18:17:19.040028 board [[], []]
+18:17:19.040346 no order
+18:17:19.047421 completed 1 revlog [(3, 1)]
+18:17:19.186107 image nPaid 960 600

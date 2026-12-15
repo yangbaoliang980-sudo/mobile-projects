@@ -1,0 +1,10 @@
+demo False day 1 没有可用词卡。下一批预计 2026-12-16 到期，届时可刷新。
+demo False day -1 没有可用词卡。下一批预计 2026-12-14 到期，届时可刷新。
+demo False day 0 没有可用词卡。下一批预计 2026-12-15 到期，届时可刷新。
+demo True day 1 没有可用词卡。下一批预计 2026-12-16 到期，届时可刷新。
+demo True day -1 没有可用词卡。下一批预计 2026-12-14 到期，届时可刷新。
+Traceback (most recent call last):
+  File "hint.py", line 12, in <module>
+    assert (result!=raw)==(demo and day<=0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

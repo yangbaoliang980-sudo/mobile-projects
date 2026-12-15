@@ -1,0 +1,12 @@
+demo-only, resume at rating 93
+elapsed 2.06 turn 9 reviews 93 actions 24 hand 0 hp [34, 84, 74, 50] ONGOING
+preflight 50 stored message 没有可用词卡。下一批预计 2026-12-15 到期，届时可刷新。
+refresh 4 available 4
+refresh 0 available 4
+stable after restart
+demo-only, resume at rating 24
+elapsed 2.52 turn 5 reviews 24 actions 33 hand 0 hp [83, 84, 96, 108, 108, 1529] ONGOING
+preflight 37 stored message 没有可用词卡。下一批预计 2026-12-15 到期，届时可刷新。
+refresh 1 available 1
+refresh 0 available 1
+stable after restart

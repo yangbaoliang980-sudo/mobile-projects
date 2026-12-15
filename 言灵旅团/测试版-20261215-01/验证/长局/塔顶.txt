@@ -1,0 +1,38 @@
+round | kind | actor | reviews | HP before -> after
+1 normal 1 1 2100 -> 2082
+1 normal 2 1 2082 -> 2071
+1 normal 3 1 2071 -> 2043
+1 normal 4 1 2043 -> 2032
+1 normal 5 1 2032 -> 2021
+2 normal 1 1 2021 -> 2000
+2 normal 2 1 2000 -> 1991
+2 normal 3 1 1991 -> 1970
+2 normal 4 1 1970 -> 1961
+2 normal 5 1 1961 -> 1952
+3 normal 1 1 1952 -> 1924
+3 ub 1 0 1924 -> 1888
+3 normal 2 1 1888 -> 1881
+3 ub 2 0 1881 -> 1867
+3 normal 3 1 1867 -> 1849
+3 ub 3 0 1849 -> 1813
+3 normal 4 1 1813 -> 1802
+3 ub 4 0 1802 -> 1788
+3 normal 5 1 1788 -> 1781
+4 ub 5 0 1781 -> 1762
+4 normal 1 1 1762 -> 1741
+4 normal 2 1 1741 -> 1732
+4 normal 3 1 1732 -> 1711
+4 normal 4 1 1711 -> 1702
+4 normal 5 1 1702 -> 1693
+5 normal 1 1 1693 -> 1675
+5 ub 1 0 1675 -> 1639
+5 normal 2 1 1639 -> 1628
+5 ub 2 0 1628 -> 1614
+5 normal 3 1 1614 -> 1586
+5 ub 3 0 1586 -> 1550
+5 normal 4 1 1550 -> 1543
+5 ub 4 0 1543 -> 1529
+native reviews [(3, 93)]
+stage MOCK_P07_STAGE_005 status ONGOING turn 5 normal 24 UB 9 reviews 24 hand 0
+hint 没有可用词卡。下一批预计 2026-12-15 到期，届时可刷新。
+reward receipts 4

@@ -1,0 +1,9 @@
+D10 crack initial [2032, 2070, 2040, 2025, 2040] [15382] seed 304656221
+['非裂解时，UB 衰减前直击超过 1383，超出部分的 2 倍反震施术者。基础值最多为其生命上限的 80%，可用防御与护盾减免。击败首领免反震。']
+UB 1 turn 4 hp [2032, 2070, 2040, 2025, 2040] enemy [3016] native rows 17
+reopened after first UB, same frame
+UB 2 turn 4 hp [2032, 2070, 2040, 2025, 2040] enemy [1861] native rows 17
+UB 3 turn 4 hp [2032, 2070, 2040, 2025, 2040] enemy [706] native rows 17
+UB 4 turn 4 hp [2032, 2070, 2040, 2025, 2040] enemy [0] native rows 17
+reaction raw after def, absorbed, lost []
+PASS WIN turn 4 team HP 10207 native log and receipts 17 cardless UB 4 settlement stable

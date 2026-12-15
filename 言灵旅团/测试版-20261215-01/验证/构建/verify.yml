@@ -1,0 +1,62 @@
+name: Yanling Windows 20261215-01
+on:
+  push:
+    branches: [ci/yanling-windows-20261215-01]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            言灵旅团/测试版-20261213-03/验证
+            言灵旅团/测试版-20261215-01
+      - name: Verify, extract and install the exact Windows candidate
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          $d = "$PWD\言灵旅团\测试版-20261215-01"
+          $f = "$d\Yanling-Windows-20261215-01.zip"
+          if ((Get-FileHash $f).Hash -ne 'b7fd69ceac4a4fa5bdd4b5f6cf18394ca620a9b9f36bb57825163ef149f7550d') { throw 'candidate hash' }
+          New-Item -ItemType Directory -Path D:\yl | Out-Null
+          Set-Location D:\yl
+          curl.exe -fsSL --retry 3 -o base.zip https://github.com/yangbaoliang980-sudo/mobile-projects/releases/download/yanling-windows-20261213-03/YanlingBrigade-Windows-20261213-03.zip
+          if ((Get-FileHash base.zip).Hash -ne '89d157d03b3e020fe09653afa69b7adf7bf1a24443ab34c928ec4f5950998193') { throw 'base hash' }
+          [IO.Compression.ZipFile]::ExtractToDirectory('D:\yl\base.zip','D:\yl')
+          [IO.Compression.ZipFile]::ExtractToDirectory($f,'D:\yl')
+          $env:YL_INSTALL_NO_PAUSE='1'
+          & .\Windows\Install-Test.cmd
+          if ($LASTEXITCODE) { throw 'installer failed' }
+      - name: Verify Unity startup
+        shell: pwsh
+        run: .\言灵旅团\测试版-20261215-01\验证\构建\smoke.ps1 -Game 'D:\yl\测试版-20261215-01'
+      - name: Check adventure, growth, exploration, duel and study safety
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          $PSNativeCommandUseErrorActionPreference=$true
+          $new="$PWD\言灵旅团\测试版-20261215-01\验证"
+          $q="$PWD\言灵旅团\测试版-20261213-03\验证"
+          $g='D:\yl\测试版-20261215-01'
+          $b="$g\Player\Backend"
+          $py="$g\Runtime\Python\python.exe"
+          $a="$g\Runtime\AnkiPackages"
+          $env:YL_GAME_PYTHON=$env:YL_ANKI_PYTHON=$py
+          $env:YL_ANKI_PACKAGES=$a
+          $env:YL_CANDIDATE_DEMO_ONLY='1'
+          Set-Location D:\yl
+          & $py -B -X utf8 "$new\长局\hint.py" $g
+          & $py -B -X utf8 "$new\黎明界\curve.py" $g
+          foreach ($mode in 'single','pair','fault') {
+            Write-Host "Mode $mode"
+            & $py -B -X utf8 "$new\月庭\cold.py" $g $a $mode
+          }
+          & $py -B -X utf8 "$q\养成\test_gear_api.py" $b
+          & $py -B -X utf8 "$q\学卡\single_native.py" new $g $a
+          & $py -B -X utf8 "$q\黎明界\deep_dawn.py" $g rush 3
+          & $py -B -X utf8 "$q\重选\reselect.py" $g $a
+          & $py -B -X utf8 "$new\冒险\desk_native.py" $g

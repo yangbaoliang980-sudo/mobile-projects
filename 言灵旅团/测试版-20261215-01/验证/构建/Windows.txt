@@ -1,0 +1,100 @@
+2026-12-15T18:18:59.2721855Z 基准 20261213-03，校验并复制 6006 个原版文件，不复制 Save。
+2026-12-15T18:19:14.2258517Z Done. Use Start-Yanling.cmd in the NEW test folder.
+2026-12-15T18:19:36.0924723Z elapsed=11 window=True log=True bytes=2923 demo=False sessionBytes=12288
+2026-12-15T18:19:46.2779763Z elapsed=21 window=True log=True bytes=2923 demo=False sessionBytes=12288
+2026-12-15T18:19:56.6837203Z elapsed=31 window=True log=True bytes=2923 demo=False sessionBytes=12288
+2026-12-15T18:20:06.9944029Z elapsed=42 window=True log=True bytes=2923 demo=True sessionBytes=12288
+2026-12-15T18:20:09.0950587Z PASS Start-Yanling.cmd -> Brigade.exe PID 3512, responsive main window, fresh Unity log and demo database.
+2026-12-15T18:20:11.5134584Z PASS smooth HP, preserved old snapshots, pinned bosses, edits, low/high tiers, phase
+2026-12-15T18:20:11.5445242Z Mode single
+2026-12-15T18:20:13.6731036Z 1.609 preflight 0.653
+2026-12-15T18:20:13.6759206Z 1.612 worker duelPool
+2026-12-15T18:20:15.0972761Z 3.033 response duelPool
+2026-12-15T18:20:15.1056764Z 3.042 play returned
+2026-12-15T18:20:15.1086542Z 3.045 preflight 0.0
+2026-12-15T18:20:15.1089236Z 3.045 worker back
+2026-12-15T18:20:15.1509224Z 3.087 response back
+2026-12-15T18:20:15.1674313Z 3.103 preflight 0.0
+2026-12-15T18:20:15.1676474Z 3.104 worker rate
+2026-12-15T18:20:15.2384840Z 3.174 response rate
+2026-12-15T18:20:15.2388286Z 3.175 preflight 0.0
+2026-12-15T18:20:15.2391405Z 3.175 worker releaseReview
+2026-12-15T18:20:15.2608850Z 3.197 response releaseReview
+2026-12-15T18:20:15.2778175Z revision 1 hand 5 PP 1
+2026-12-15T18:20:15.2778456Z revision 2 hand 4 PP 0
+2026-12-15T18:20:15.2778670Z 3.214 PASS one order, one review, duplicate acknowledged
+2026-12-15T18:20:15.3649657Z Mode pair
+2026-12-15T18:20:21.5540798Z session 0 2.051 preflight 0.622
+2026-12-15T18:20:21.5543802Z 2.053 worker duelPool
+2026-12-15T18:20:21.5544214Z 4.767 response duelPool
+2026-12-15T18:20:21.5544479Z 4.784 play returned
+2026-12-15T18:20:21.5544654Z 4.786 preflight 0.0
+2026-12-15T18:20:21.5544829Z 4.787 worker back
+2026-12-15T18:20:21.5544996Z 4.888 response back
+2026-12-15T18:20:21.5545203Z 4.909 preflight 0.0
+2026-12-15T18:20:21.5545384Z 4.909 worker rate
+2026-12-15T18:20:21.5545589Z 5.065 response rate
+2026-12-15T18:20:21.5545765Z 5.065 preflight 0.0
+2026-12-15T18:20:21.5545988Z 5.065 worker releaseReview
+2026-12-15T18:20:21.5546200Z 5.093 response releaseReview
+2026-12-15T18:20:21.5546427Z revision 1 hand 5 PP 1
+2026-12-15T18:20:21.5546677Z revision 2 hand 4 PP 0
+2026-12-15T18:20:21.5546946Z 5.112 PASS one order, one review, duplicate acknowledged
+2026-12-15T18:20:21.5547310Z session 1 2.06 preflight 0.637
+2026-12-15T18:20:21.5547620Z 2.062 worker duelPool
+2026-12-15T18:20:21.5547865Z 4.792 response duelPool
+2026-12-15T18:20:21.5548101Z 4.8 play returned
+2026-12-15T18:20:21.5548325Z 4.802 preflight 0.0
+2026-12-15T18:20:21.5548522Z 4.802 worker back
+2026-12-15T18:20:21.5548724Z 4.901 response back
+2026-12-15T18:20:21.5548900Z 4.92 preflight 0.0
+2026-12-15T18:20:21.5549069Z 4.92 worker rate
+2026-12-15T18:20:21.5549288Z 5.076 response rate
+2026-12-15T18:20:21.5549527Z 5.077 preflight 0.0
+2026-12-15T18:20:21.5549747Z 5.077 worker releaseReview
+2026-12-15T18:20:21.5549965Z 5.107 response releaseReview
+2026-12-15T18:20:21.5550217Z revision 1 hand 5 PP 1
+2026-12-15T18:20:21.5550449Z revision 2 hand 4 PP 0
+2026-12-15T18:20:21.5550725Z 5.127 PASS one order, one review, duplicate acknowledged
+2026-12-15T18:20:21.5720588Z Mode fault
+2026-12-15T18:20:23.7880590Z 1.654 preflight 0.645
+2026-12-15T18:20:23.7906709Z 1.656 worker duelPool
+2026-12-15T18:20:25.2339171Z 3.099 injected timeout 抽取词卡超时。本次未下单、未扣 PP。请稍等后点重试。
+2026-12-15T18:20:25.2392088Z 3.105 preflight 0.0
+2026-12-15T18:20:25.2412602Z 3.107 worker duelPool
+2026-12-15T18:20:25.8442106Z 3.71 injected busy 示例牌组被占用。本次未下单、未扣 PP。请关闭使用同一存档的窗口后点重试。
+2026-12-15T18:20:25.8476605Z 3.713 preflight 0.0
+2026-12-15T18:20:25.8493908Z 3.715 worker duelPool
+2026-12-15T18:20:26.4375148Z 4.303 response duelPool
+2026-12-15T18:20:26.4441407Z 4.31 play returned
+2026-12-15T18:20:26.4463883Z 4.312 preflight 0.0
+2026-12-15T18:20:26.4466133Z 4.312 worker back
+2026-12-15T18:20:26.4859834Z 4.351 response back
+2026-12-15T18:20:26.5006480Z 4.366 preflight 0.0
+2026-12-15T18:20:26.5008897Z 4.366 worker rate
+2026-12-15T18:20:26.5639082Z 4.429 response rate
+2026-12-15T18:20:26.5641512Z 4.43 preflight 0.0
+2026-12-15T18:20:26.5644202Z 4.43 worker releaseReview
+2026-12-15T18:20:26.5842615Z 4.45 response releaseReview
+2026-12-15T18:20:26.6001156Z revision 1 hand 5 PP 1
+2026-12-15T18:20:26.6001455Z revision 2 hand 4 PP 0
+2026-12-15T18:20:26.6001735Z 4.466 PASS one order, one review, duplicate acknowledged
+2026-12-15T18:20:28.7949801Z equipmentRankUp (0, 3, 20, 2, 1) Rank 2→3 · 还差 6 件装备 ★1→★2 · 消耗 20 记忆碎片
+2026-12-15T18:20:28.7950878Z equipmentRankUp 消耗已穿装备 6 件 · 已穿齐，无需原石 六槽清空，属性保留。技能上限 5→10 {'max_hp': 354, 'attack': 49, 'defense': 20} {'max_hp': 366, 'attack': 52, 'defense': 21}
+2026-12-15T18:20:28.8865158Z blossom (0, 3, 0, 2, 2) Rank 2→3 · 还差 6 件装备 ★2→★3 · 记忆碎片还差 40
+2026-12-15T18:20:28.8866080Z blossom 消耗 20 记忆碎片 · 数量充足 生命+20 攻击+3 防御+2，永久生效 {'max_hp': 366, 'attack': 52, 'defense': 21} {'max_hp': 386, 'attack': 55, 'defense': 23}
+2026-12-15T18:20:29.0115263Z PASS reload, stale command, no Anki, no UI strings in admission
+2026-12-15T18:20:40.8530334Z PASS native undo interruption, same card, no attack, original TP and frame, stale rating denied
+2026-12-15T18:20:40.8531045Z PASS Again, Good x3, four actions, accuracy 3/4, 3 repaired receipts, retries made no extra writes
+2026-12-15T18:20:40.8531738Z PASS TP 12 -> 2, closed after debit, interrupted after combat commit, one UB, same front selection, zero Anki calls
+2026-12-15T18:20:40.8532744Z PASS exact native log, receipts and intents 7
+2026-12-15T18:20:50.6168786Z 战果 WIN 第 6 回合 我方 [87, 120, 111] 敌方 [0, 0, 0] 实际评分 18 含UB评分 0 行动 {'normal': 18, 'ub': 3}
+2026-12-15T18:21:00.6782955Z 战果 WIN 第 4 回合 我方 [71, 151, 124, 124, 131] 敌方 [0] 实际评分 16 含UB评分 0 行动 {'normal': 16, 'ub': 5}
+2026-12-15T18:21:01.3272723Z 重开一致 总评分 34 积分 10220 金币 600 碎片 1022 开放难度 4
+2026-12-15T18:21:01.3273260Z 远征完成 路径 16 胜场 {'normal': 1, 'extreme': 0, 'hell': 0, 'boss': 1} 遗物 ['公主之力', '公主祝福', '狂喜手甲', '魔护长袍', '裂断之拳', '赤红利刃'] 宝箱 4
+2026-12-15T18:21:01.7158069Z 领取任务后 金币 1500 碎片 1122 强化 ['vitality']
+2026-12-15T18:21:05.1363356Z seed 6, revision 1 PP 1 same key in slots 2, 3
+2026-12-15T18:21:07.3744217Z PASS flip/undo/front cancel, duplicate slots, restart, stale requests, PP stable, revlog 0
+2026-12-15T18:21:07.3744873Z PASS interrupted Again, pending cancel refused, reopen PP 1 -> 0, enemy HP 20 -> 18
+2026-12-15T18:21:07.3745445Z PASS 3 replays, 1 grade, 1 native check, 1 exact review = proof = intent
+2026-12-15T18:21:11.6908473Z PASS 4 native reviews, 4 repeated inputs, 1 repaired receipt, 0 duplicate writes

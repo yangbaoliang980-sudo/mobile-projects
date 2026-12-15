@@ -1,0 +1,196 @@
+18:05:42.156809 image baseHome 1360 850
+18:05:45.599865 click 144 376
+18:05:48.377232 image beforeAdv 1360 850
+18:05:53.756482 image beforeForm 1360 850
+18:05:57.323544 key space
+18:05:58.471284 image baseBack 1360 850
+18:05:58.837402 key 2
+18:06:01.126656 image baseAgain 1360 850
+18:07:38.852095 image base2 1360 850
+18:08:01.013821 click 1132 751
+18:08:03.231100 image baseCamp 1360 850
+18:08:08.594142 image bc 1360 850
+18:08:19.352076 click 688 731
+18:08:22.491829 image campr 1360 850
+18:08:28.193756 image camp0 1360 850
+18:08:32.087789 click 112 790
+18:08:33.463845 click 1186 408
+18:08:35.167418 image moon0 1360 850
+18:08:55.828861 image moona 1360 850
+18:09:00.661313 click 1179 405
+18:09:03.797305 image moonl 1360 850
+18:09:08.099725 click 681 601
+18:09:10.226177 image moonstart 1360 850
+18:09:13.402610 click 329 715
+18:09:14.036572 reached swap
+18:09:14.037127 opening 1 0 0 20 ['leap', 'dart', 'duel_2_21', 'pursuit'] 20
+18:09:14.037164 board [[], []]
+18:09:14.037176 no order
+18:09:14.040765 completed 0 revlog [(3, 1)]
+18:09:14.152713 image swap 1360 850
+18:09:14.152792 click 676 607
+18:09:15.784441 reached player
+18:09:15.784666 battle 1 2 1 20 ['leap', 'dart', 'duel_2_21', 'pursuit', 'lantern'] 20
+18:09:15.784685 board [[], []]
+18:09:15.784695 no order
+18:09:15.785225 completed 0 revlog [(3, 1)]
+18:09:15.816898 image player 1360 850
+18:09:26.518402 battle 1 2 1 20 ['leap', 'dart', 'duel_2_21', 'pursuit', 'lantern'] 20
+18:09:26.518562 board [[], []]
+18:09:26.518581 no order
+18:09:26.519934 completed 0 revlog [(3, 1)]
+18:09:27.295497 image beforehand 1360 850
+18:09:32.996046 click 945 730
+18:09:33.964631 click 677 62
+18:09:34.581982 reached front
+18:09:34.582319 battle 1 2 1 20 ['leap', 'dart', 'duel_2_21', 'pursuit', 'lantern'] 20
+18:09:34.582363 board [[], []]
+18:09:34.582431 purchase 6c5bb1b42 1 1546d909d False None
+18:09:34.583981 completed 0 revlog [(3, 1)]
+18:09:34.660197 image bFront 1360 850
+18:09:34.660302 key space
+18:09:34.947167 key Escape
+18:09:35.137888 image bEsc 1360 850
+18:09:35.140111 reached none
+18:09:35.140331 battle 1 2 1 20 ['leap', 'dart', 'duel_2_21', 'pursuit', 'lantern'] 20
+18:09:35.140356 board [[], []]
+18:09:35.140366 no order
+18:09:35.141293 completed 0 revlog [(3, 1)]
+18:09:35.184880 image bCancel 1360 850
+18:09:35.186492 click 946 733
+18:09:36.050022 click 682 60
+18:09:44.249280 image check 1360 850
+18:09:47.531209 click 1258 815
+18:09:48.902355 battle 1 2 1 20 ['leap', 'dart', 'duel_2_21', 'pursuit', 'lantern'] 20
+18:09:48.902438 board [[], []]
+18:09:48.902450 no order
+18:09:48.903769 completed 0 revlog [(3, 1)]
+18:09:49.626682 image bretry 1360 850
+18:09:53.028214 battle 1 2 1 20 ['leap', 'dart', 'duel_2_21', 'pursuit', 'lantern'] 20
+18:09:53.028409 board [[], []]
+18:09:53.028427 no order
+18:09:53.029487 completed 0 revlog [(3, 1)]
+18:09:53.794141 image bretry2 1360 850
+18:09:59.401638 key Escape
+18:09:59.916208 click 1260 817
+18:10:02.037506 image beforeDragged 1360 850
+18:10:44.474556 wait timeout front
+18:10:44.475513 battle 1 2 1 20 ['leap', 'dart', 'duel_2_21', 'pursuit', 'lantern'] 20
+18:10:44.475578 board [[], []]
+18:10:44.475601 no order
+18:10:44.477997 completed 0 revlog [(3, 1)]
+18:13:29.331471 image firstCheck 1360 850
+18:13:48.235116 click 151 376
+18:13:51.101910 image fAdv 1360 850
+18:13:57.432558 image fBattle 1360 850
+18:14:07.626115 image f2 1360 850
+18:14:11.157130 click 1289 544
+18:14:11.852382 key space
+18:14:13.718537 image fback 1360 850
+18:14:19.507688 image fback2 1360 850
+18:14:25.215717 key 2
+18:14:26.493351 image fRate 1360 850
+18:14:29.616700 image fStrike 1360 850
+18:14:34.718426 image fWin 1360 850
+18:14:38.073105 image fWin 1360 850
+18:14:44.472523 click 1129 756
+18:14:50.037666 image fReward 1360 850
+18:14:52.038713 click 474 728
+18:14:55.544631 image fDevelop 1360 850
+18:14:58.224128 image fDevelop 1360 850
+18:15:02.133912 click 463 734
+18:15:05.020930 image fGear 1360 850
+18:15:10.997406 image fTeam 1360 850
+18:15:16.822333 click 1077 247
+18:15:18.964313 image fGirl 1360 850
+18:15:23.229696 click 380 571
+18:15:25.942840 image fFill 1360 850
+18:15:33.435290 click 876 710
+18:15:35.908182 image fEquipped 1360 850
+18:15:41.464836 image fEq 1360 850
+18:15:46.406825 click 775 122
+18:15:48.250850 image fRank 1360 850
+18:18:45.548606 image wide 1376 860
+18:19:03.590176 image wCamp 1376 860
+18:19:09.483368 click 296 790
+18:19:12.261379 click 1080 240
+18:19:15.126003 image wGear 1376 860
+18:19:15.126079 click 773 120
+18:19:17.607242 image wRank 1376 860
+18:19:17.608461 click 1020 122
+18:19:20.032465 image wStars 1376 860
+18:19:20.145028 image wStars 1376 860
+18:19:24.176449 click 45 43
+18:19:26.341544 image wTeam 1376 860
+18:19:31.344162 click 671 218
+18:19:32.736288 click 701 120
+18:19:34.260368 image wEquipped 1376 860
+18:19:34.260466 click 777 119
+18:19:35.713992 image wKnightRank 1376 860
+18:19:35.714951 click 1021 120
+18:19:37.163749 image wKnightStars 1376 860
+18:19:37.165302 click 107 785
+18:19:39.721377 image wHome 1376 860
+18:19:39.727909 click 1183 408
+18:19:43.171017 image wMoon 1376 860
+18:19:43.176418 click 903 731
+18:19:45.715402 image wBuilder 1376 860
+18:19:49.886419 image wBuilder 1376 860
+18:19:54.828598 click 1188 404
+18:19:57.975621 image wDuel 1376 860
+18:20:01.864406 click 889 726
+18:20:04.109973 image wBuild 1376 860
+18:20:08.845975 click 1259 59
+18:20:10.628557 click 687 611
+18:20:12.409257 click 332 720
+18:20:13.317755 reached swap
+18:20:15.318604 opening 1 0 0 20 ['windslash', 'spear', 'flare', 'pursuit'] 20
+18:20:15.318672 board [[], []]
+18:20:15.318683 no order
+18:20:15.319842 completed 0 revlog [(3, 1)]
+18:20:15.408750 image wSwap 1376 860
+18:20:15.408822 click 688 609
+18:20:17.063298 reached player
+18:20:20.063857 battle 1 2 1 20 ['windslash', 'spear', 'flare', 'pursuit', 'hope'] 20
+18:20:20.063938 board [[], []]
+18:20:20.063952 no order
+18:20:20.064884 completed 0 revlog [(3, 1)]
+18:20:20.108569 image wHand 1376 860
+18:20:20.750545 image wHand 1376 860
+18:20:24.231848 click 1231 503
+18:20:25.615679 click 1137 733
+18:20:27.099959 battle 1 3 2 20 ['windslash', 'spear', 'flare', 'pursuit', 'hope'] 20
+18:20:27.100309 board [[], []]
+18:20:27.100420 purchase ca5323588 3 d218cc257 False None
+18:20:27.101945 completed 0 revlog [(3, 1)]
+18:20:27.845855 image wPP 1376 860
+18:20:32.047226 battle 1 3 2 20 ['windslash', 'spear', 'flare', 'pursuit', 'hope'] 20
+18:20:32.047337 board [[], []]
+18:20:32.047389 purchase ca5323588 3 d218cc257 False None
+18:20:32.048990 completed 0 revlog [(3, 1)]
+18:20:32.125443 image wFront 1376 860
+18:20:32.125529 key space
+18:20:32.410334 key Escape
+18:20:32.568864 image wEsc 1376 860
+18:20:32.821543 reached none
+18:20:33.824110 battle 1 3 2 20 ['windslash', 'spear', 'flare', 'pursuit', 'hope'] 20
+18:20:33.824473 board [[], []]
+18:20:33.824489 no order
+18:20:33.829032 completed 0 revlog [(3, 1)]
+18:20:33.898370 image wCancel 1376 860
+18:20:33.900273 click 1137 733
+18:20:34.771593 reached front
+18:20:35.381803 battle 1 3 2 20 ['windslash', 'spear', 'flare', 'pursuit', 'hope'] 20
+18:20:35.382304 board [[], []]
+18:20:35.382635 purchase 5f36bd81a 3 d218cc257 False None
+18:20:35.392365 completed 0 revlog [(3, 1)]
+18:20:35.530121 image wSame 1376 860
+18:20:35.535462 key space
+18:20:35.900430 reached back
+18:20:36.640667 image wFace 1376 860
+18:20:36.642003 key q
+18:20:38.765057 battle 1 4 0 20 ['windslash', 'spear', 'flare', 'hope'] 20
+18:20:38.765363 board [[[2, 2]], []]
+18:20:38.765379 no order
+18:20:38.767703 completed 1 revlog [(3, 2)]
+18:20:38.843407 image wPaid 1376 860

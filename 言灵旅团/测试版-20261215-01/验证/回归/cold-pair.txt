@@ -1,0 +1,33 @@
+session 0 1.371 preflight 0.508
+1.372 worker duelPool
+1.868 response duelPool
+1.869 play returned
+1.872 preflight 0.0
+1.872 worker back
+1.886 response back
+1.891 preflight 0.0
+1.891 worker rate
+1.959 response rate
+1.959 preflight 0.0
+1.959 worker releaseReview
+1.961 response releaseReview
+revision 1 hand 5 PP 1
+revision 2 hand 4 PP 0
+1.966 PASS one order, one review, duplicate acknowledged
+
+session 1 1.288 preflight 0.452
+1.297 worker duelPool
+1.679 response duelPool
+1.68 play returned
+1.681 preflight 0.0
+1.682 worker back
+1.694 response back
+1.698 preflight 0.001
+1.699 worker rate
+1.772 response rate
+1.772 preflight 0.0
+1.772 worker releaseReview
+1.774 response releaseReview
+revision 1 hand 5 PP 1
+revision 2 hand 4 PP 0
+1.776 PASS one order, one review, duplicate acknowledged

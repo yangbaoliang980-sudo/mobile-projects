@@ -1,0 +1,7 @@
+previous run profiles D1-10 c97a6f57f0334b2a69c149588acdad0a459b0b6167509ae1e1b8b4558143ae9b
+new run profiles D1-10 fd21281d09c37ec447e469daf7ad64cf151b9b48ea0910abca409f94302182e2
+D 7 trigger > 1164 max reflected base for 2000 hp 700
+D 8 trigger > 1029 max reflected base for 2000 hp 800
+D 9 trigger > 1200 max reflected base for 2000 hp 1500
+D 10 trigger > 1383 max reflected base for 2000 hp 1600
+PASS snapshot gates, mixed difficulty, authored, non-boss, normal, fracture, enrage and caps

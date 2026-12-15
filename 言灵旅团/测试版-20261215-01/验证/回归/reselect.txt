@@ -1,0 +1,11 @@
+seed 6, revision 1 PP 1 same key in slots 2, 3
+order 1 slot 2 word 1 手
+order 2 slot 2 word 1 手
+order 3 slot 3 word 2 黒い
+order 4 slot 3 word 2 黒い
+order 5 slot 2 word 1 手
+order 6 slot 2 word 1 手
+order 7 slot 2 word 1 手
+PASS flip/undo/front cancel, duplicate slots, restart, stale requests, PP stable, revlog 0
+PASS interrupted Again, pending cancel refused, reopen PP 1 -> 0, enemy HP 20 -> 18
+PASS 3 replays, 1 grade, 1 native check, 1 exact review = proof = intent

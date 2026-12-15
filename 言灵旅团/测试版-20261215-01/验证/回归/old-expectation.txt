@@ -1,0 +1,17 @@
+D10 ready initial [2032, 2070, 2040, 2025, 2040] [15382] seed 304656221
+['非裂解时，UB 衰减前直击超过 1383，超出部分的 2 倍反震施术者。基础值最多为其生命上限的 80%，可用防御与护盾减免。击败首领免反震。']
+UB 1 turn 3 hp [1599, 2070, 2040, 2025, 2040] enemy [7765] native rows 11
+reopened after first UB, same frame
+UB 2 turn 3 hp [1599, 1936, 2040, 2025, 2040] enemy [6419] native rows 12
+UB 3 turn 3 hp [1599, 1936, 1889, 2025, 2040] enemy [5043] native rows 13
+UB 4 turn 3 hp [1599, 1936, 1889, 2025, 2040] enemy [3142] native rows 14
+UB 5 turn 4 hp [1878, 2070, 2040, 2025, 1889] enemy [1693] native rows 15
+reaction raw after def, absorbed, lost [(712, 279, 433), (692, 558, 134), (709, 558, 151), (709, 558, 151)]
+Traceback (most recent call last):
+  File "native_03.py", line 114, in <module>
+    with TemporaryDirectory() as root:run(Path(root)/'demo')
+                                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "native_03.py", line 108, in run
+    else:assert not hits
+                ^^^^^^^^
+AssertionError

@@ -1,0 +1,157 @@
+sample [('wind_boots', 3), ('oak_staff', 2), ('healing_ring', 1), ('star_charm', 1), ('guard_mail', 1)] [('装备合成碎片', 16), ('属性原石', 21), ('远征强化晶石', 16), ('冒险扭蛋券', 4), ('角色记忆碎片', 19)]
+equipped 9
+full HP/attack/defense [(166, 29, 9), (156, 14, 18), (96, 17, 6), (108, 8, 7), (108, 8, 7)]
+turn 1 STRIKE bossHP 1995
+hit slot1 postDefense 51 absorbed 0 hpLoss 51
+heal 2 slot5 to slot1 5
+turn 2 CHARGE bossHP 1903
+heal 3 slot1 to slot1 20
+heal 3 slot5 to slot1 5
+turn 3 RELEASE bossHP 1644
+hit slot2 postDefense 62 absorbed 20 hpLoss 42
+turn 4 RECOVER bossHP 1552
+heal 5 slot1 to slot1 20
+heal 5 slot5 to slot1 1
+heal 5 slot5 to slot2 5
+turn 5 STRIKE bossHP 1292
+hit slot3 postDefense 52 absorbed 52 hpLoss 0
+turn 6 ENTRY_WAIT bossHP 1143
+turn 7 SWEEP bossHP 1017
+hit slot1 postDefense 48 absorbed 30 hpLoss 18
+hit slot2 postDefense 44 absorbed 10 hpLoss 34
+hit slot3 postDefense 50 absorbed 14 hpLoss 36
+hit slot4 postDefense 49 absorbed 30 hpLoss 19
+hit slot5 postDefense 49 absorbed 30 hpLoss 19
+heal 8 slot1 to slot1 18
+heal 8 slot5 to slot2 5
+heal 8 slot5 to slot2 5
+heal 8 slot5 to slot3 5
+heal 8 slot5 to slot4 5
+heal 8 slot5 to slot5 5
+turn 8 CHARGE bossHP 722
+turn 9 ENTRY_WAIT bossHP 594
+heal 10 slot5 to slot2 5
+heal 10 slot5 to slot3 5
+heal 10 slot5 to slot4 5
+heal 10 slot5 to slot5 5
+turn 10 STRIKE bossHP 299
+hit slot4 postDefense 93 absorbed 30 hpLoss 63
+turn 11 SWEEP bossHP 177
+hit slot1 postDefense 83 absorbed 30 hpLoss 53
+hit slot2 postDefense 77 absorbed 30 hpLoss 47
+hit slot3 postDefense 85 absorbed 66 hpLoss 19
+hit slot4 postDefense 85 absorbed 0 hpLoss 36
+hit slot5 postDefense 85 absorbed 30 hpLoss 55
+turn 12 CHARGE bossHP 71
+heal 13 slot1 to slot1 20
+heal 13 slot1 to slot1 20
+totals {'incoming': 913, 'absorbed': 372, 'hp_loss': 492, 'healed': 159, 'shields': 372}
+12345 A5 ready 76 2100 0 13 60 21 6 3 3.6 4 301 634 WIN
+result 12345 WIN 60 normal 21 UB 0 left
+equipped 9
+full HP/attack/defense [(126, 23, 7), (132, 8, 16), (160, 29, 10), (108, 8, 7), (108, 8, 7)]
+turn 1 STRIKE bossHP 1992
+hit slot1 postDefense 52 absorbed 0 hpLoss 52
+heal 2 slot5 to slot1 5
+turn 2 CHARGE bossHP 1901
+heal 3 slot1 to slot1 16
+heal 3 slot5 to slot1 5
+turn 3 RELEASE bossHP 1645
+hit slot2 postDefense 63 absorbed 10 hpLoss 53
+turn 4 RECOVER bossHP 1554
+heal 5 slot1 to slot1 16
+heal 5 slot5 to slot1 5
+heal 5 slot5 to slot2 5
+turn 5 STRIKE bossHP 1291
+hit slot3 postDefense 50 absorbed 50 hpLoss 0
+turn 6 ENTRY_WAIT bossHP 1144
+heal 7 slot1 to slot1 5
+turn 7 SWEEP bossHP 1016
+hit slot1 postDefense 49 absorbed 15 hpLoss 34
+hit slot2 postDefense 45 absorbed 5 hpLoss 40
+hit slot3 postDefense 48 absorbed 25 hpLoss 23
+hit slot4 postDefense 49 absorbed 15 hpLoss 34
+hit slot5 postDefense 49 absorbed 15 hpLoss 34
+heal 8 slot1 to slot1 16
+heal 8 slot5 to slot2 5
+heal 8 slot5 to slot1 5
+heal 8 slot5 to slot2 5
+heal 8 slot5 to slot3 5
+heal 8 slot5 to slot4 5
+heal 8 slot5 to slot5 5
+turn 8 CHARGE bossHP 722
+turn 9 ENTRY_WAIT bossHP 597
+heal 10 slot1 to slot1 13
+heal 10 slot5 to slot2 5
+heal 10 slot5 to slot3 5
+heal 10 slot5 to slot4 5
+heal 10 slot5 to slot5 5
+turn 10 STRIKE bossHP 303
+hit slot4 postDefense 93 absorbed 15 hpLoss 78
+turn 11 SWEEP bossHP 179
+hit slot1 postDefense 85 absorbed 15 hpLoss 70
+hit slot2 postDefense 78 absorbed 15 hpLoss 59
+hit slot3 postDefense 82 absorbed 75 hpLoss 7
+hit slot4 postDefense 85 absorbed 0 hpLoss 6
+hit slot5 postDefense 85 absorbed 15 hpLoss 70
+turn 12 CHARGE bossHP 86
+heal 13 slot1 to slot1 16
+heal 13 slot1 to slot1 16
+totals {'incoming': 913, 'absorbed': 270, 'hp_loss': 560, 'healed': 168, 'shields': 270}
+31254 A5 ready 76 2100 0 13 59 21 6 3 3.6 3 242 634 WIN
+result 31254 WIN 59 normal 21 UB 0 left
+full HP/attack/defense [(102, 17, 5), (132, 8, 16), (96, 17, 6), (108, 8, 7), (108, 8, 7)]
+turn 1 STRIKE bossHP 2021
+hit slot1 postDefense 53 absorbed 0 hpLoss 53
+heal 2 slot5 to slot1 5
+turn 2 CHARGE bossHP 1952
+heal 3 slot1 to slot1 12
+heal 3 slot5 to slot1 5
+turn 3 RELEASE bossHP 1767
+hit slot2 postDefense 63 absorbed 10 hpLoss 53
+turn 4 RECOVER bossHP 1698
+heal 5 slot1 to slot1 12
+heal 5 slot5 to slot1 5
+heal 5 slot5 to slot2 5
+turn 5 STRIKE bossHP 1509
+hit slot3 postDefense 52 absorbed 51 hpLoss 1
+turn 6 CHARGE bossHP 1426
+heal 7 slot1 to slot1 12
+turn 7 RELEASE bossHP 1347
+hit slot4 postDefense 69 absorbed 15 hpLoss 54
+heal 8 slot1 to slot1 2
+heal 8 slot5 to slot4 5
+heal 8 slot5 to slot2 5
+heal 8 slot5 to slot3 1
+heal 8 slot5 to slot4 5
+turn 8 ENTRY_WAIT bossHP 1063
+turn 9 SWEEP bossHP 974
+hit slot1 postDefense 61 absorbed 25 hpLoss 36
+hit slot2 postDefense 56 absorbed 15 hpLoss 41
+hit slot3 postDefense 61 absorbed 34 hpLoss 27
+hit slot4 postDefense 60 absorbed 10 hpLoss 50
+hit slot5 postDefense 60 absorbed 25 hpLoss 35
+heal 10 slot1 to slot1 12
+heal 10 slot5 to slot1 5
+heal 10 slot5 to slot2 5
+heal 10 slot5 to slot3 5
+heal 10 slot5 to slot4 5
+heal 10 slot5 to slot5 5
+turn 10 CHARGE bossHP 750
+turn 11 RELEASE bossHP 657
+hit slot5 postDefense 114 absorbed 5 hpLoss 78
+turn 12 ENTRY_WAIT bossHP 564
+heal 13 slot1 to slot1 12
+heal 13 slot1 to slot1 7
+turn 13 STRIKE bossHP 351
+hit slot1 postDefense 119 absorbed 10 hpLoss 102
+turn 14 SWEEP bossHP 309
+hit slot2 postDefense 90 absorbed 15 hpLoss 53
+hit slot3 postDefense 99 absorbed 39 hpLoss 60
+hit slot4 postDefense 98 absorbed 15 hpLoss 19
+turn 15 CHARGE bossHP 242
+turn 16 RELEASE bossHP 220
+hit slot3 postDefense 147 absorbed 24 hpLoss 14
+totals {'incoming': 1202, 'absorbed': 293, 'hp_loss': 676, 'healed': 130, 'shields': 293}
+unmodified A5 ready 58 2100 220 16 68 25 9 3 3.0 0 0 546 LOSS
+result unmodified LOSS 68 normal 25 UB 220 left
