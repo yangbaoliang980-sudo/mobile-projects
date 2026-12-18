@@ -1,8 +1,16 @@
 # 知径
 
+## 手机测试版 · 20261218-0451
+
+[安卓测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261218-0451/%E7%9F%A5%E5%BE%84/beta-20261218-0451/android/Zhijing-Android-beta-20261218-0451.apk) · [iPhone 测试版](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261218-0451/%E7%9F%A5%E5%BE%84/beta-20261218-0451/ios/Zhijing-iPhone-beta-20261218-0451.scriptable) · [安装与互传图解](./beta-20261218-0451/)
+
+两台手机连同一 Wi-Fi，点首页「手机互传」。安卓创建配对码，iPhone 拍摄二维码或粘贴配对码，安卓确认后双向同步。iPhone 需要 Scriptable。安卓覆盖更新 1.11.0，先导出备份。两端都可在「我的笔记」里直接点文件名旁的「追加子标题」。
+
+## 正式版 1.11.0
+
 - [Android 1.11.0 共存版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Android/Zhijing-Android-1.11.0.apk)
 - [Windows 1.11.0 同步版 ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Windows/Zhijing-Windows-LAN-Sync.zip)
-- [iPhone 版本状态](./iOS/)
+- [iPhone 安装说明](./iOS/)
 
 [使用手册 · 导入、搜索、编辑和备份](./使用手册.md)
 

@@ -1,0 +1,17 @@
+#phoneDialog {width:min(540px,94vw);max-height:90dvh;line-height:1.55}
+#phoneDialog [hidden]{display:none!important}
+#phoneDialog .button{min-height:44px;white-space:normal}
+#phoneDialog .peer-version,#phoneDialog .peer-foot{font-size:12px;color:var(--reader-soft)}
+#phoneDialog .peer-foot{padding-top:12px;border-top:1px solid var(--reader-border);margin-bottom:0}
+#phoneDialog .peer-buttons{display:grid;grid-template-columns:1fr 2fr;gap:10px}
+#phoneDialog textarea{min-height:68px;margin-top:4px;font-size:16px;word-break:break-all}
+#phoneQr{margin:12px auto 6px;width:min(196px,90%);background:#fff;line-height:0;border-radius:10px}
+#phoneQr svg{width:100%;height:auto;border-radius:10px}
+#phoneMessage{font-weight:600;overflow-wrap:anywhere}
+#phoneDone{margin-top:12px;width:100%}
+#phoneConsent{background:var(--fantasy-tint);padding:12px;border-radius:12px}
+#phoneHelp{font-size:14px;margin:10px 0}
+#phoneTop{font-weight:600}
+.library-doc .document-open{flex:1;min-width:0}
+.library-doc [data-doc-branch]{flex-shrink:0;font-size:13px;min-height:44px;padding-inline:8px}
+@media(max-width:400px){.library-doc{gap:5px}}

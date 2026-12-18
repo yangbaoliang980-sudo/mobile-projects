@@ -1,0 +1,39 @@
+<dialog class="modal jot-dialog" id="phoneDialog" aria-labelledby="phoneTitle">
+  <header class="modal-header">
+    <h2 id="phoneTitle">手机互传</h2>
+    <button class="icon-button" type="button" id="phoneClose" aria-label="关闭手机互传">×</button>
+  </header>
+  <div class="peer-version">知径 · 测试版 · __BUILD__</div>
+  <p id="phoneHelp"></p>
+  <div id="phoneHost" class="jot-fields" hidden>
+    <label id="phoneAddressLabel">本机局域网地址<select id="phoneAddress"></select></label>
+    <button type="button" class="button button-primary" id="phoneStart">创建一次性配对码</button>
+  </div>
+  <div id="phoneShare" hidden>
+    <div id="phoneQr" aria-label="一次性互传二维码"></div>
+    <p class="jot-status">在 iPhone 的「手机互传」中点「拍摄二维码」，或私下发送配对码。仅限一台设备，10 分钟有效。</p>
+    <div class="jot-fields">
+      <textarea readonly id="phoneCode" rows="2" aria-label="本次配对码"></textarea>
+      <button type="button" id="phoneCopy" class="button button-outline">复制配对码</button>
+    </div>
+  </div>
+  <div id="phoneJoin" class="jot-fields">
+    <button type="button" id="phoneScan" class="button button-outline" hidden>拍摄二维码</button>
+    <input id="phonePhoto" type="file" accept="image/*" capture="environment" hidden>
+    <label>加入另一台安卓手机<textarea id="phoneInput" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" rows="2" placeholder="在这里粘贴 ZJM1 开头的配对码"></textarea></label>
+    <div class="peer-buttons">
+      <button type="button" id="phonePaste" class="button button-outline">粘贴</button>
+      <button type="button" id="phoneConnect" class="button button-primary">开始双向同步</button>
+    </div>
+  </div>
+  <div id="phoneConsent" hidden>
+    <p id="phoneCounts"></p>
+    <div class="peer-buttons">
+      <button id="phoneReject" type="button" class="button button-outline">拒绝</button>
+      <button id="phoneAccept" type="button" class="button button-primary">允许本次互传</button>
+    </div>
+  </div>
+  <p role="status" class="jot-status" id="phoneMessage"></p>
+  <button type="button" id="phoneDone" class="button button-primary" hidden>完成</button>
+  <p class="peer-foot">双方将共享全部笔记、随记和笔记内图片。两边都改过的同名笔记保留冲突副本。删除不会传到另一台手机，缺少的文件将重新补回。</p>
+</dialog>

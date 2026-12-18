@@ -1,0 +1,5 @@
+*.scriptable binary
+*.apk binary
+*.zip binary
+ios/vendor/* linguist-vendored
+ios/vendor/jsQR-LICENSE.txt whitespace=-blank-at-eof

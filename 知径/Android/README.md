@@ -1,4 +1,12 @@
-# 知径 Android 1.11.0
+# 知径 Android
+
+## 测试版 20261218-0451
+
+[下载安卓测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261218-0451/%E7%9F%A5%E5%BE%84/beta-20261218-0451/android/Zhijing-Android-beta-20261218-0451.apk) · [iPhone 互传图解](../beta-20261218-0451/) · [测试版构建和验证](../beta-20261218-0451/开发手册.md)
+
+请在 1.11.0 先导出备份再覆盖安装。测试版支持安卓与 iPhone 双向互传，也支持两台安卓互传。
+
+## 正式版 1.11.0
 
 [下载 1.11.0 共存版](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Android/Zhijing-Android-1.11.0.apk) · [安装与迁移](../使用手册.md#安装或打开)
 
