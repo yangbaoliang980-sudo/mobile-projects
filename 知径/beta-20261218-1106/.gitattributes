@@ -1,0 +1,3 @@
+*.zip binary
+src/vendor/* linguist-vendored
+src/vendor/*LICENSE* whitespace=-blank-at-eof
