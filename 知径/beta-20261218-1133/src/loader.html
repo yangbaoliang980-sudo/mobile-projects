@@ -1,0 +1,73 @@
+<style>
+#zjWait{position:fixed;inset:0;z-index:2147483600;display:grid;align-content:center;justify-items:center;
+  background:linear-gradient(160deg,#e6f2ff,#f8fbff 65%);color:#173658;font:16px/1.6 -apple-system,sans-serif;
+  padding:0 8vw 12vh;text-align:center}
+#zjWait strong{font-size:30px;letter-spacing:.1em}
+#zjWait progress{width:min(64vw,280px);accent-color:#1264d2}
+#zjWait small{margin-top:22px;color:#516477}
+</style></head><body>
+<div id="zjWait" role="status">
+  <strong>知径</strong>
+  <p id="zjWaitText">正在打开离线首页…</p>
+  <progress max="100" value="5"></progress>
+  <small>点「完成」可返回本机菜单</small>
+</div>
+<script>__INFLATE__
+</script>
+<script>
+(()=>{
+  const wait=document.getElementById('zjWait'), status=document.getElementById('zjWaitText');
+  const meter=wait.querySelector('progress');
+  const timer=setTimeout(()=>window.zjBootFail('打开超时。点「完成」后可先用本机菜单。'),18000);
+  window.zjBootFail=msg=>{
+    clearTimeout(timer);
+    wait.style.display='grid';
+    status.textContent=msg;
+    meter.hidden=true;
+    return true;
+  };
+  window.zjBootDone=()=>{
+    clearTimeout(timer);
+    wait.style.display='none';
+    document.getElementById('phoneScan').disabled=true;
+    return true;
+  };
+  const parts=[];
+  window.zjReceive=(part,index,count,extra)=>{
+    parts.push(part);
+    if(!extra)meter.value=10+Math.floor(60*(index+1)/count);
+    if(index+1<count)return true;
+    try {
+      const raw=atob(parts.join(''));
+      parts.length=0;
+      const bytes=new Uint8Array(raw.length);
+      for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+      const pkg=JSON.parse(window.pako.ungzip(bytes,{to:'string'}));
+      if(extra){
+        const style=document.createElement('style');
+        style.textContent=pkg.css;
+        document.head.appendChild(style);
+      }else{
+        status.textContent='正在读取本机笔记…';
+        meter.value=85;
+        const page=new DOMParser().parseFromString(pkg.html,'text/html');
+        for(const style of page.head.querySelectorAll('style'))document.head.appendChild(style);
+        const fragment=document.createDocumentFragment();
+        while(page.body.firstChild)fragment.appendChild(page.body.firstChild);
+        document.body.appendChild(fragment);
+      }
+      for(const code of pkg.scripts){
+        const script=document.createElement('script');
+        script.textContent=code;
+        document.body.appendChild(script);
+        script.remove();
+      }
+      if(extra){
+        document.getElementById('phoneScan').disabled=!window.jsQR;
+        delete window.zjReceive;
+      }
+      return true;
+    }catch(e){return String(e.message||e);}
+  };
+})();
+</script></body></html>
