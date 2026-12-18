@@ -1,0 +1,20 @@
+<div id="zjWait" style="position:fixed;inset:0;z-index:2147483600;background:#f3f8ff;color:#16355b;padding:18vh 8vw;font:17px/1.65 -apple-system,sans-serif">
+  <strong style="font-size:28px">知径</strong>
+  <p id="zjWaitText">正在连接本机笔记库…</p>
+  <progress style="width:100%"></progress>
+  <p style="font-size:14px">点左上角「完成」即可回到直开菜单。</p>
+</div>
+<script>
+window.zjBootFail=function(msg){
+  document.getElementById('zjWait').style.display='block';
+  document.getElementById('zjWaitText').textContent=msg;
+  document.querySelector('#zjWait progress').hidden=true;
+  return true;
+};
+window.zjBootTimer=setTimeout(function(){window.zjBootFail('页面未就绪，请关闭此窗口，改用「我的笔记」或「手机互传」。');},15000);
+window.zjBootDone=function(){
+  clearTimeout(window.zjBootTimer);
+  document.getElementById('zjWait').style.display='none';
+  return true;
+};
+</script>

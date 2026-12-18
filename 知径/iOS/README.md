@@ -1,25 +1,21 @@
-# 知径 iPhone 测试版 · 20261218-1106
+# 知径直开 · iPhone 测试版 20261218-1122
 
-## 在 iPhone 上打开
+## 打开知径直开
 
-1. 先安装 [Scriptable](https://apps.apple.com/cn/app/scriptable/id1405459188)，安装后打开一次。已安装的用户直接继续，请勿卸载。
-2. [下载知径 iPhone 安装包](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261218-1106/%E7%9F%A5%E5%BE%84/beta-20261218-1106/Zhijing-iPhone-20261218-1106.zip)。如果在聊天窗口预览，点「分享 → 存储到‘文件’」。
-3. 在 iPhone 的「文件」App 里打开保存位置，点一次 ZIP 解压，再点 **知径测试版.scriptable**。如果没有自动进入 Scriptable，长按该文件，点「共享 → Scriptable」。
-4. 确认导入后，在 Scriptable 首页点 **知径测试版** 卡片运行。点右上角的省略号会进入编辑界面，在编辑界面也可以点右下角的三角形运行。
-5. 看到「章节检索」「我的笔记」和版本号 **20261218-1106** 就已打开。第一次可以先点「随记」，保存一条文字，关闭后重开核对。
+1. 退出卡住的页面。如果没有「完成」，从多任务界面划掉 Scriptable 再打开。请勿卸载，卸载可能会删除本地笔记。
+2. [下载知径直开 ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261218-1122/%E7%9F%A5%E5%BE%84/beta-20261218-1122/Zhijing-Direct-20261218-1122.zip)。在 iPhone 的「文件」里点一次 ZIP 解压，打开解压后的文件夹。
+3. 点 **知径直开.scriptable**，确认导入 [Scriptable](https://apps.apple.com/cn/app/scriptable/id1405459188)。若没有自动进入 Scriptable，长按文件，选择「共享 → Scriptable」。
+4. 在 Scriptable 首页点新卡片 **知径直开**。出现「我的笔记、新建笔记、手机互传」菜单就已启动。旧卡片「知径测试版」仍是原来的启动方式。
 
-## 如果导入不了或打开后停在白屏
+建议先点「我的笔记」检查现有文件，或点「新建笔记」写一条测试内容。直开版与旧版共用同一份本机笔记。请避免同时运行两个版本。
 
-[下载备用启动包](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261218-1106/%E7%9F%A5%E5%BE%84/beta-20261218-1106/Zhijing-Backup-20261218-1106.zip)。解压后，请先点 **知径备用启动.scriptable** 并导入，运行「知径备用启动」卡片。按提示选择同一文件夹里的 **知径页面.html**。只在第一次需要选择，以后直接点卡片即可。不要直接用浏览器打开 HTML。
+## 本机菜单
 
-如果系统无法识别任何 .scriptable 文件，可用备用包中「仅在无法导入时使用」文件夹的 **知径备用启动.js**。启用 iCloud 云盘并打开过 Scriptable 后，把该 JS 文件移到「文件 → iCloud 云盘 → Scriptable」，回到 Scriptable 点「知径备用启动」，选择同一份 HTML。
+- 直接查看、新建、复制笔记，导入 UTF-8 的 Markdown 或 TXT，导出整库备份。新建时支持粘贴长正文。打开普通笔记后可点「追加子标题」，按标题级别或关键词筛选，支持可选分组。
+- 「手机互传」无需打开完整版。两台手机连同一 Wi-Fi，安卓测试版 20261218-0451 创建临时配对码。将整段 ZJM1 配对码私下传给 iPhone，回到安卓互传页面，再在 iPhone 粘贴、开始同步，立即在安卓端确认。双方保持前台。仅与自己的设备配对，互传会共享所有普通笔记、随记及库内图片。单端删除不会同步，同名冲突会保留副本。
+- 点「打开完整版」可使用章节检索、二维码识别、完整编辑和 Windows 配对。首次在系统文件选择器选「可选资源 → 知径页面.html」，无需用 Safari 单独打开。首次导入 ZIP / 7z 时再按提示选「压缩包组件.txt」。若完整版没有响应，点「完成」回到直开菜单。
+- 如果手机无法导入 .scriptable 文件，启用 iCloud 云盘后可把「可选资源 → 仅供手动导入 → 知径直开.js」复制到「iCloud 云盘 → Scriptable」再点同名卡片。
 
-## 笔记和同步
+本版绕过原来的网页启动流程。尚未在出现白屏的实体 iPhone 上确认根因。已在模拟 Scriptable 接口、完全禁用网页组件的条件下验证菜单、笔记保存和重开、追加标题与安卓双向同步协议。完整版另经 WebKit 联测。
 
-沿用原 iPhone 测试版在 Scriptable 的本地资料库。新旧脚本不要同时运行。旧版能打开时可先在「我的笔记」中导出备份。卸载 Scriptable 会删除其中的本机笔记。
-
-安卓继续使用 [20261218-0451 测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261218-0451/%E7%9F%A5%E5%BE%84/beta-20261218-0451/android/Zhijing-Android-beta-20261218-0451.apk)。两边连同一 Wi-Fi，安卓「手机互传」创建配对码，iPhone 拍摄二维码或粘贴、点「开始双向同步」。安卓确认后双方保持前台。iPhone 首次使用需同意本地网络权限。与 Windows 1.11.0 同步仍从「局域网同步」进入。
-
-已使用 WebKit 和模拟的 Scriptable 系统接口验证首次启动、保存后重开、备用载入、二维码识别、安卓和 Windows 双向同步。没有在实体 iPhone 上验证系统导入和权限弹窗。遇到「知径未能启动」提示时，请记录上面的步骤和错误文字，避免在截图中露出笔记或配对码。
-
-[首页截图与构建说明](../beta-20261218-1106/)
+[安卓测试版](../beta-20261218-0451/) · [直开版构建和验证](../beta-20261218-1122/开发手册.md)
