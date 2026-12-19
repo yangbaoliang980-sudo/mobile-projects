@@ -1,10 +1,10 @@
 # 知径
 
-## 手机测试版 · Android 20261219-0612 / iPhone 20261219-0634
+## 手机测试版 · Android 20261219-0612 / iPhone 20261219-0650
 
-[安卓测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0612/%E7%9F%A5%E5%BE%84/beta-20261219-0612/android/Zhijing-Android-20261219-0612.apk) · [iPhone 测试版](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0634/%E7%9F%A5%E5%BE%84/beta-20261219-0634/Zhijing-iPhone-20261219-0634.zip) · [iPhone 安装说明](./beta-20261219-0634/) · [手机互传说明](./iOS/README.md#怎么选)
+[安卓测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0612/%E7%9F%A5%E5%BE%84/beta-20261219-0612/android/Zhijing-Android-20261219-0612.apk) · [iPhone 测试版](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0650/%E7%9F%A5%E5%BE%84/beta-20261219-0650/Zhijing-iPhone-20261219-0650.zip) · [iPhone 安装说明](./beta-20261219-0650/) · [手机互传说明](./iOS/README.md#怎么选)
 
-更新前建议先备份。安卓已安装 20261219-0612 时只需更新 iPhone。在「手机互传」中选择相同方式。同一 Wi-Fi 默认直连，VPN 隔开局域网时可授权使用加密中转，也可手动传递离线加密包。iPhone 导入 Scriptable 后点「知径直开修复版」。
+更新前建议先备份。安卓已安装 20261219-0612 时只需更新 iPhone。在「手机互传」中选择相同方式。同一 Wi-Fi 默认直连，VPN 隔开局域网时可授权使用加密中转，也可手动传递离线加密包。iPhone 导入 Scriptable 后点「知径启动版」。
 
 ## 正式版 1.11.0
 

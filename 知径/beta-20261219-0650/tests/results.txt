@@ -1,0 +1,18 @@
+WebView disabled: initial menu, write, reopen, H3 → H4 → H5 and undo snapshot passed
+WebView disabled: Android encrypted two-way join, chunking and repeat passed
+Export, cancel, merge, deduplicate, wrong passcode and backup OK
+disabled native fallback reached
+lost native fallback reached
+close native fallback reached
+normal full view saved
+启动、库加载和首页就绪通过 知径启动版
+二维码识别通过
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 0 份，对方 0 份。
+双向同步完成 · 本机新增或更新 0 份，对方 0 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+Windows ↔ iPhone 配对、双向随记与回执通过
+Offline encrypted roundtrip OK, rejects tamper, no duplicates, no relay
+Isolated MQTT broker: bidirectional, both opt-ins, no Wi-Fi address, no retained messages, encrypted frames 48

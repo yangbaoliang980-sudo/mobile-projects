@@ -1,10 +1,10 @@
-# 知径 iPhone 测试版 20261219-0634
+# 知径 iPhone 测试版 20261219-0650
 
-[安卓 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0612/%E7%9F%A5%E5%BE%84/beta-20261219-0612/android/Zhijing-Android-20261219-0612.apk) · [iPhone ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0634/%E7%9F%A5%E5%BE%84/beta-20261219-0634/Zhijing-iPhone-20261219-0634.zip)
+[安卓 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0612/%E7%9F%A5%E5%BE%84/beta-20261219-0612/android/Zhijing-Android-20261219-0612.apk) · [iPhone ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0650/%E7%9F%A5%E5%BE%84/beta-20261219-0650/Zhijing-iPhone-20261219-0650.zip)
 
-先在两台手机上备份笔记。**安卓已安装 20261219-0612 时，只需更新 iPhone。** 安卓按提示覆盖安装，签名与 20261218-0451 相同。iPhone 保留 [Scriptable](https://apps.apple.com/cn/app/scriptable/id1405459188)，关闭旧卡片，用 Safari 下载 ZIP。在「文件」里解压并点 **知径直开修复版.scriptable** 导入，再点 **知径直开修复版**。旧卡片不会自动更新，请勿同时运行。
+先在两台手机上备份笔记。**安卓已安装 20261219-0612 时，只需更新 iPhone。** 安卓按提示覆盖安装，签名与 20261218-0451 相同。iPhone 保留 [Scriptable](https://apps.apple.com/cn/app/scriptable/id1405459188)，关闭旧卡片，用 Safari 下载 ZIP。在「文件」里解压并点 **知径启动版.scriptable** 导入，再点 **知径启动版**。旧卡片不会自动更新，请勿同时运行。
 
-若启动后只见叉和分享按钮，请稍等一次自动恢复。如仍白屏，点叉退出，导入 ZIP 内「备用」文件夹下的 **知径兼容启动.scriptable**。请勿卸载 Scriptable，以免丢失本机笔记。
+如果启动后仍是白屏，直接点左上角的叉。在页面没有收到操作时可回到本机菜单。还可以导入 ZIP 内「备用」文件夹的 **知径本机直开.scriptable**，或[下载本机直开小包](../beta-20261219-0650/README.md)。本机菜单可检索、追加、备份、局域网直连和使用离线加密包。扫码、加密中转和 Windows 同步请用完整版。请勿卸载 Scriptable，以免丢失本机笔记。
 
 iPhone 继续使用竖屏全屏布局，无需手选 HTML。顶部的关闭、分享按钮由 Scriptable 控制。只有导入 ZIP 或 7z 笔记时才可能提示选择「可选资源 → 压缩包组件.txt」。
 
@@ -39,4 +39,4 @@ iPhone 继续使用竖屏全屏布局，无需手选 HTML。顶部的关闭、�
 
 离线导入不覆盖已有笔记，内容不同的同路径文件保留为副本。加密包上限 155 MB，内存不足时建议分批整理后再传。无网络时仍需有实际传送文件的途径。
 
-[测试与构建记录](../beta-20261219-0634/README.md) · [校验值](../beta-20261219-0634/SHA256SUMS)
+[测试与构建记录](../beta-20261219-0650/README.md) · [校验值](../beta-20261219-0650/SHA256SUMS)
