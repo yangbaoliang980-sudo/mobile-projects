@@ -1,16 +1,16 @@
-# 知径 iPhone 测试版 20261219-0650
+# 知径 iPhone 测试版 20261219-0751
 
-[安卓 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0612/%E7%9F%A5%E5%BE%84/beta-20261219-0612/android/Zhijing-Android-20261219-0612.apk) · [iPhone ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0650/%E7%9F%A5%E5%BE%84/beta-20261219-0650/Zhijing-iPhone-20261219-0650.zip)
+[安卓 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0751/%E7%9F%A5%E5%BE%84/beta-20261219-0751/android/Zhijing-Android-20261219-0751.apk) · [iPhone ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0751/%E7%9F%A5%E5%BE%84/beta-20261219-0751/Zhijing-iPhone-20261219-0751.zip)
 
-先在两台手机上备份笔记。**安卓已安装 20261219-0612 时，只需更新 iPhone。** 安卓按提示覆盖安装，签名与 20261218-0451 相同。iPhone 保留 [Scriptable](https://apps.apple.com/cn/app/scriptable/id1405459188)，关闭旧卡片，用 Safari 下载 ZIP。在「文件」里解压并点 **知径启动版.scriptable** 导入，再点 **知径启动版**。旧卡片不会自动更新，请勿同时运行。
+先在两台手机上备份笔记。**安卓已安装 0612 且由安卓创建中转码时，可以只更新 iPhone。** 安卓按提示覆盖安装，签名与 20261218-0451 相同。iPhone 保留 [Scriptable](https://apps.apple.com/cn/app/scriptable/id1405459188)，关闭旧卡片，用 Safari 下载 ZIP。在「文件」里解压并点 **知径互传直达.scriptable** 导入，再点 **知径互传直达**。旧卡片不会自动更新，请勿同时运行。
 
-如果启动后仍是白屏，直接点左上角的叉。在页面没有收到操作时可回到本机菜单。还可以导入 ZIP 内「备用」文件夹的 **知径本机直开.scriptable**，或[下载本机直开小包](../beta-20261219-0650/README.md)。本机菜单可检索、追加、备份、局域网直连和使用离线加密包。扫码、加密中转和 Windows 同步请用完整版。请勿卸载 Scriptable，以免丢失本机笔记。
+如果启动后仍是白屏，直接点左上角的叉。在页面没有收到操作时可回到本机菜单。还可以导入 ZIP 内「备用」文件夹的 **知径本机互传.scriptable**，或[下载本机直开小包](../beta-20261219-0751/README.md)。本机菜单可检索、追加、备份、局域网直连和使用离线加密包。本机菜单也能粘贴 ZJR1 中转码，授权后加入。扫码、创建中转码和 Windows 同步请用完整版。请勿卸载 Scriptable，以免丢失本机笔记。
 
 iPhone 继续使用竖屏全屏布局，无需手选 HTML。顶部的关闭、分享按钮由 Scriptable 控制。只有导入 ZIP 或 7z 笔记时才可能提示选择「可选资源 → 压缩包组件.txt」。
 
 ## 怎么选
 
-| 使用环境 | 两台手机都打开「手机互传 → 传输方式」 |
+| 使用环境 | 在完整版「手机互传」中选择 |
 | --- | --- |
 | 同一 Wi-Fi，允许访问局域网 | 同一 Wi-Fi 直连 |
 | VPN 隔离了局域网、不同 Wi-Fi 或使用移动数据 | 加密中转（跨网络） |
@@ -22,9 +22,11 @@ iPhone 继续使用竖屏全屏布局，无需手选 HTML。顶部的关闭、�
 
 ### 加密中转
 
-1. 两端都选择「加密中转（跨网络）」并勾选本次中转授权。无需同一 Wi-Fi。
-2. 安卓点「创建中转配对码」，iPhone 拍摄二维码或粘贴 ZJR1 码。
-3. iPhone 点「开始双向同步」。安卓核对笔记数量，在 40 秒内点「允许本次互传」。两台都保持前台，等双方显示完成。
+1. 安卓打开「手机互传」，选择「加密中转（跨网络）」，勾选授权并点「创建中转配对码」。应看到 **ZJR1** 开头的码。若看到 ZJM1，请关闭旧码后重新创建。
+2. iPhone 运行「知径互传直达」，打开「手机互传」，扫码或粘贴。收到有效中转码后自动选择加密中转，无需重复扫码。勾选本次授权，点「开始加密双向同步」。
+3. 安卓核对笔记数量，在 40 秒内点「允许本次互传」。双方保持前台直到完成。只需一台创建配对码。
+
+两端都用 0751 时，iPhone 完整版也能创建中转码，由安卓粘贴加入。如果 iPhone 全屏界面无法打开，可从 ZIP 的「备用」文件夹导入 **知径本机互传.scriptable**，或解压本机菜单小包并导入 Zhijing.scriptable。点「知径本机互传 → 手机互传」，粘贴安卓的 ZJR1 码，点「开始双向同步」并选「同意并开始中转」。两个入口共用笔记库，请勿同时运行。
 
 本模式使用 EMQX 公共测试服务（broker.emqx.io，WSS 8084）。默认直连和离线加密包不连接中转。加密在设备上完成。服务方可以看到 IP、时间和流量，公开频道上的密文可能被第三方保存。配对码含密钥，请只向自己的设备展示。中转不要求服务器保留消息，使用临时会话，不能保证第三方不记录数据。敏感笔记建议用直连。若连接失败或服务不可达，改用离线加密包。
 
@@ -39,4 +41,4 @@ iPhone 继续使用竖屏全屏布局，无需手选 HTML。顶部的关闭、�
 
 离线导入不覆盖已有笔记，内容不同的同路径文件保留为副本。加密包上限 155 MB，内存不足时建议分批整理后再传。无网络时仍需有实际传送文件的途径。
 
-[测试与构建记录](../beta-20261219-0650/README.md) · [校验值](../beta-20261219-0650/SHA256SUMS)
+[测试与构建记录](../beta-20261219-0751/README.md) · [校验值](../beta-20261219-0751/SHA256SUMS)

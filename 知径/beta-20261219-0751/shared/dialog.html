@@ -1,0 +1,65 @@
+<dialog class="modal jot-dialog" id="phoneDialog" aria-labelledby="phoneTitle">
+  <header class="modal-header">
+    <h2 id="phoneTitle">手机互传</h2>
+    <button class="icon-button" type="button" id="phoneClose" aria-label="关闭手机互传">×</button>
+  </header>
+  <div class="peer-version">知径 · 测试版 · __BUILD__</div>
+  <label id="phoneModeLabel">传输方式
+    <select id="phoneMode">
+      <option value="lan">同一 Wi-Fi 直连</option>
+      <option value="relay">加密中转（跨网络）</option>
+      <option value="file">离线加密包</option>
+    </select>
+  </label>
+  <div id="relayInfo" hidden>
+    <p>一台创建 ZJR1 中转码，另一台扫码或粘贴。请仅与自己的设备配对，不要公开配对码。</p>
+    <label><input type="checkbox" id="relayConsent"> 同意本次通过 EMQX 公共测试服务中转。服务方可见 IP、时间和流量，公开频道可被订阅。仅发送端到端加密的内容，服务不保证可用。敏感资料建议用直连。</label>
+  </div>
+  <div id="offlineTransfer" class="jot-fields" hidden>
+    <p>无法直连时，可用 U 盘或其他方式传送加密包。导出包含全部普通笔记、随记和库内图片。口令和文件要分开传递。</p>
+    <button type="button" id="transferMake" class="button button-primary">导出加密包</button>
+    <div id="transferSent" hidden>
+      <label>本次文件口令<textarea readonly id="transferKey" rows="2"></textarea></label>
+      <button type="button" id="transferCopy" class="button button-outline">复制文件口令</button>
+    </div>
+    <label>接收文件<textarea id="receiveKey" rows="2" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="先粘贴 ZJF1 文件口令"></textarea></label>
+    <button type="button" class="button button-outline" id="transferPick">选择加密包并预览</button>
+    <div id="transferReview" hidden>
+      <p id="transferSummary"></p>
+      <div class="peer-buttons"><button id="transferCancel" class="button button-outline">取消</button><button id="transferSave" class="button button-primary">确认合并</button></div>
+    </div>
+  </div>
+  <p id="phoneHelp"></p>
+  <div id="phoneHost" class="jot-fields" hidden>
+    <label id="phoneAddressLabel">本机局域网地址<select id="phoneAddress"></select></label>
+    <button type="button" class="button button-primary" id="phoneStart">创建一次性配对码</button>
+  </div>
+  <div id="phoneShare" hidden>
+    <strong id="phoneKind"></strong>
+    <div id="phoneQr" aria-label="一次性互传二维码"></div>
+    <p class="jot-status">另一台手机可在「手机互传」中粘贴配对码，iPhone 也可扫码。仅限一台设备，10 分钟有效。</p>
+    <div class="jot-fields">
+      <textarea readonly id="phoneCode" rows="2" aria-label="本次配对码"></textarea>
+      <button type="button" id="phoneCopy" class="button button-outline">复制配对码</button>
+    </div>
+  </div>
+  <div id="phoneJoin" class="jot-fields">
+    <button type="button" id="phoneScan" class="button button-outline" hidden>拍摄二维码</button>
+    <input id="phonePhoto" type="file" accept="image/*" capture="environment" hidden>
+    <label>加入另一台手机<textarea id="phoneInput" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" rows="2" placeholder="在这里粘贴 ZJM1 开头的配对码"></textarea></label>
+    <div class="peer-buttons">
+      <button type="button" id="phonePaste" class="button button-outline">粘贴</button>
+      <button type="button" id="phoneConnect" class="button button-primary">开始双向同步</button>
+    </div>
+  </div>
+  <div id="phoneConsent" hidden>
+    <p id="phoneCounts"></p>
+    <div class="peer-buttons">
+      <button id="phoneReject" type="button" class="button button-outline">拒绝</button>
+      <button id="phoneAccept" type="button" class="button button-primary">允许本次互传</button>
+    </div>
+  </div>
+  <p role="status" class="jot-status" id="phoneMessage"></p>
+  <button type="button" id="phoneDone" class="button button-primary" hidden>完成</button>
+  <p class="peer-foot">双方将共享全部笔记、随记和笔记内图片。两边都改过的同名笔记保留冲突副本。删除不会传到另一台手机，缺少的文件将重新补回。</p>
+</dialog>
