@@ -1,0 +1,75 @@
+@media (max-width:760px) and (orientation:portrait) {
+  :root {
+    --zj-safe-top:env(safe-area-inset-top,0px);
+    --zj-safe-bottom:env(safe-area-inset-bottom,0px);
+    --ios-tabs:calc(61px + var(--zj-safe-bottom));
+    --ios-blue:var(--reader-link);
+    --ios-ink:var(--reader-title);
+    --ios-line:var(--reader-border);
+    -webkit-text-size-adjust:100%;
+    scroll-padding:calc(var(--zj-safe-top) + 75px) 0 calc(var(--ios-tabs) + 12px);
+  }
+  :root.ios-status{--zj-safe-top:max(22px,env(safe-area-inset-top,0px))}
+  :root.ios-edge {
+    --zj-safe-top:max(58px,env(safe-area-inset-top,0px));
+    --zj-safe-bottom:max(32px,env(safe-area-inset-bottom,0px));
+  }
+  :root:root{--fantasy-card:var(--reader-paper);--fantasy-gold-soft:var(--ios-line);--fantasy-sidebar:var(--bg);--fantasy-shadow:none}
+  :root:not([data-reader-theme=dark]):not([data-reader-theme=system]){--reader-link:#135fc1;--reader-paper:#fff;--bg:#f3f6fb}
+  @media (prefers-color-scheme:light){:root[data-reader-theme=system]{--reader-link:#135fc1;--reader-paper:#fff;--bg:#f3f6fb}}
+  html,body,.app-shell {background:var(--bg);color:var(--ios-ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+  .app-shell {padding-top:0;padding-bottom:var(--ios-tabs);min-height:100dvh}
+  .app-shell .sidebar {
+    position:sticky;top:0;z-index:30;min-height:0;
+    padding:calc(10px + var(--zj-safe-top)) 16px 10px;
+    background:var(--bg);box-shadow:none;border:0;justify-content:space-between
+  }
+  .sidebar .brand-type{display:block;letter-spacing:.04em;color:var(--ios-ink);font-size:21px}
+  .brand-type small{font-size:9px;letter-spacing:0}
+  .ios-heading{display:flex;align-items:center;gap:10px;margin-left:auto}
+  .ios-heading .last-import-status{font-size:11px;align-items:flex-end;gap:0;color:var(--reader-soft)}
+  .ios-heading #helpTop{display:flex;background:none;border:0;box-shadow:none;font-size:0;gap:0;width:44px;height:44px;padding:0;margin-right:-8px;color:var(--ios-blue)}
+  .ios-heading #helpTop svg{display:block;width:24px;height:24px}
+  .main .topbar,.intro.search-hero h1,.intro.search-hero .intro-graphic,.intro.search-hero::before,.intro.search-hero::after,#installButton{display:none}
+  .workspace{padding:3px 16px 18px}
+  .workspace .intro.search-hero{padding:0;min-height:0;margin:0;background:none;box-shadow:none;border:0;overflow:visible}
+  .search-hero #searchForm{border-radius:15px;background:var(--reader-paper);border:1px solid var(--ios-line);box-shadow:0 3px 10px #16489608;padding:5px 5px 5px 13px}
+  .search-hero #searchForm:focus-within{border-color:#5899ea}
+  #searchForm .button{background:#1565c9;color:white;border:0;box-shadow:none;border-radius:11px;font-size:14px}
+  .workspace .search-controls{margin:3px 2px 0}
+  .workspace .search-methods,.workspace .search-settings,.workspace .onboarding,.results-workspace .results-panel{background:var(--reader-paper);border:1px solid var(--ios-line);box-shadow:none;border-radius:16px;margin:0 0 14px}
+  .workspace .search-mode-row,.workspace .panel-header{background:var(--reader-paper);color:var(--ios-ink);border-color:var(--ios-line)}
+  .workspace #matchMode{width:144px;max-width:none;padding-left:8px;background-color:var(--reader-tool);color:var(--reader-title);font-size:16px;border-color:var(--ios-line);border-radius:9px}
+  :root:root .workspace .button-outline{box-shadow:none}
+  .workspace .onboarding .button-primary{background:#1565c9;box-shadow:none}
+  .workspace .inp-top-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--reader-paper);border:1px solid var(--ios-line);border-radius:16px;gap:0;padding:5px 0;margin:0 0 14px}
+  .workspace .inp-top-tools button.button{color:var(--reader-title);background:none;border:0;box-shadow:none;border-radius:12px;flex-direction:column;min-height:67px;gap:5px;padding:6px 0;font-size:13px;white-space:normal}
+  .inp-top-tools button.button svg{display:block;width:23px;height:23px;stroke-width:1.7;color:var(--ios-blue)}
+  .workspace .inp-top-tools button.button:active,:root body .ios-tabs button.button:active{background:var(--fantasy-selected);transform:none}
+  .ios-tabs{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;z-index:40;inset:auto 0 0;height:var(--ios-tabs);padding:0 3px var(--zj-safe-bottom);background:var(--reader-paper);border-top:1px solid var(--ios-line)}
+  :root body .ios-tabs button:is(.nav-item,.button){color:var(--reader-soft);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;font-size:11px;line-height:1.3;padding:0;min-width:0;border:0;box-shadow:none;border-radius:0;background:none;margin:0;white-space:nowrap}
+  :root body .ios-tabs button.nav-item.active{color:var(--ios-blue);background:none;box-shadow:none}
+  .ios-tabs button svg{display:block;width:24px;height:24px;stroke-width:1.8}
+  .ios-tabs .nav-dot,.ios-tabs .nav-count,.reader-open .ios-tabs{display:none}
+  .reader-open .sidebar{visibility:hidden}
+  .workspace-footnote{justify-content:center}
+  .toast{bottom:calc(var(--ios-tabs) + 10px)}
+  dialog.modal,dialog#phoneDialog{max-height:calc(100dvh - 24px - var(--zj-safe-top) - var(--zj-safe-bottom));top:var(--zj-safe-top);bottom:var(--zj-safe-bottom);overscroll-behavior:contain}
+  dialog:is(#libraryDialog,#jotDialog,#phoneDialog){
+    inset:0;margin:0;width:100%;max-width:100%;height:100dvh;max-height:100dvh;
+    border:0;border-radius:0;box-shadow:none;
+    padding:calc(15px + var(--zj-safe-top)) 16px calc(22px + var(--zj-safe-bottom));
+    overflow-y:auto
+  }
+  :root:root dialog:is(#libraryDialog,#jotDialog,#phoneDialog) .button-outline{box-shadow:none}
+  dialog:is(#libraryDialog,#jotDialog,#phoneDialog) .button-primary{background:#1565c9;box-shadow:none;border:0}
+  dialog .modal-header .icon-button{min-height:44px;min-width:44px}
+  dialog :is(input:not([type=checkbox]):not([type=radio]),textarea,select){font-size:16px}
+  #libraryDialog .modal-header .eyebrow{display:none}
+  @media (max-width:360px){
+    .workspace{padding-inline:10px}
+    .app-shell .sidebar{padding-inline:12px}
+    .ios-heading{gap:4px}
+    .workspace .inp-top-tools button.button{font-size:12px}
+  }
+}
