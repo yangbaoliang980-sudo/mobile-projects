@@ -1,0 +1,35 @@
+No VPN: bidirectional OK, messages 8
+iPhone WireGuard tunnel UDP verified
+iPhone VPN with LAN access: bidirectional OK, messages 8
+iPhone VPN with LAN sent into tunnel: unreachable, Android messages 0, both libraries unchanged
+iPhone VPN LAN restored: bidirectional OK, messages 8
+Android WireGuard tunnel UDP verified
+Android VPN with LAN access: bidirectional OK, messages 8
+Android VPN with LAN sent into tunnel: unreachable, Android messages 0, both libraries unchanged
+Android VPN LAN restored: bidirectional OK, messages 8
+Both VPNs + LAN: bidirectional OK, messages 8
+Both VPNs force LAN into tunnels: unreachable, Android messages 0, both libraries unchanged
+iPhone WireGuard tunnel UDP verified
+Android WireGuard tunnel UDP verified
+Both VPNs force LAN into tunnels: unreachable, Android messages 0, both libraries unchanged
+Relay via 10.50.2.2
+Relay via 10.50.3.2
+android VPN relay success: 2 notes verified
+ios VPN relay success: 2 notes verified
+Offline encrypted roundtrip OK, rejects tamper, no duplicates, no relay
+Isolated MQTT broker: bidirectional, both opt-ins, no Wi-Fi address, no retained messages, encrypted frames 48
+Live WSS MQTT: synthetic two-way session completed and both stores have 2 notes
+启动、库加载和首页就绪通过 知径互传版
+二维码识别通过
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 0 份，对方 0 份。
+双向同步完成 · 本机新增或更新 0 份，对方 0 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+Windows ↔ iPhone 配对、双向随记与回执通过
+OK 390 844
+OK 320 568
+OK 430 932
+WebView disabled: initial menu, write, reopen, H3 → H4 → H5 and undo snapshot passed
+WebView disabled: Android encrypted two-way join, chunking and repeat passed

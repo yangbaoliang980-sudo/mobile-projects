@@ -1,0 +1,8 @@
+#phoneModeLabel{display:flex;align-items:center;justify-content:space-between;font-size:14px;gap:6px}
+#phoneMode{font-size:16px;min-height:44px;padding:6px;max-width:75%;color:var(--reader-title);background:var(--reader-tool);border:1px solid var(--reader-border);border-radius:10px}
+#offlineTransfer p{font-size:14px;overflow-wrap:anywhere}
+#offlineTransfer button{width:100%}
+#relayInfo{background:var(--reader-tool);padding:10px 12px;border-radius:12px;font-size:13px;margin:10px 0}
+#relayInfo p{margin:0 0 6px}
+#relayInfo label{display:block;padding:5px 0;line-height:1.6}
+#relayConsent{width:19px;height:19px;vertical-align:middle;accent-color:var(--reader-link)}

@@ -1,10 +1,10 @@
 # 知径
 
-## 手机测试版 · iPhone 20261219-0555 / Android 20261218-0451
+## 手机测试版 · Android / iPhone 20261219-0612
 
-[安卓测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261218-0451/%E7%9F%A5%E5%BE%84/beta-20261218-0451/android/Zhijing-Android-beta-20261218-0451.apk) · [iPhone 测试版](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0555/%E7%9F%A5%E5%BE%84/beta-20261219-0555/Zhijing-Fullscreen-20261219-0555.zip) · [iPhone 安装说明](./beta-20261219-0555/) · [手机互传图解](./beta-20261218-0451/)
+[安卓测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0612/%E7%9F%A5%E5%BE%84/beta-20261219-0612/android/Zhijing-Android-20261219-0612.apk) · [iPhone 测试版](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20261219-0612/%E7%9F%A5%E5%BE%84/beta-20261219-0612/Zhijing-Sync-20261219-0612.zip) · [iPhone 安装说明](./beta-20261219-0612/) · [手机互传说明](./beta-20261219-0612/)
 
-两台手机连同一 Wi-Fi，点首页「手机互传」。安卓创建配对码，iPhone 在「知径全屏版」中粘贴配对码或拍摄二维码，安卓确认后双向同步。iPhone 需要 Scriptable。安卓覆盖更新 1.11.0，先导出备份。在「我的笔记」里找到目标文件，点「追加子标题」。
+两端先备份并更新。在「手机互传」中选择相同方式。同一 Wi-Fi 默认直连，VPN 隔开局域网时可授权使用加密中转，也可手动传递离线加密包。iPhone 导入 Scriptable 后点「知径互传版」。
 
 ## 正式版 1.11.0
 
