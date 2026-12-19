@@ -1,0 +1,43 @@
+[443]
+qr two-way transfer passed, explicit relay consent
+Native menu relay: cancel, grant, send, receive, no displayed WebView
+[8084]
+paste two-way transfer passed, explicit relay consent
+legacy two-way transfer passed, explicit relay consent
+[both]
+reverse two-way transfer passed, explicit relay consent
+mismatch two-way transfer passed, explicit relay consent
+[neither]
+Both endpoints stalled, cancellation and timeout restored form and kept library intact
+[transport]
+Offline encrypted roundtrip OK, rejects tamper, no duplicates, no relay
+Isolated MQTT broker: bidirectional, both opt-ins, no Wi-Fi address, no retained messages, encrypted frames 71
+[window]
+disabled native fallback reached
+lost native fallback reached
+close native fallback reached
+normal full view saved
+[local]
+WebView disabled: initial menu, write, reopen, H3 → H4 → H5 and undo snapshot passed
+WebView disabled: Android encrypted two-way join, chunking and repeat passed
+[check-local]
+Export, cancel, merge, deduplicate, wrong passcode and backup OK
+[cross]
+启动、库加载和首页就绪通过 知径双线互传
+二维码识别通过
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 0 份，对方 0 份。
+双向同步完成 · 本机新增或更新 0 份，对方 0 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+Windows ↔ iPhone 配对、双向随记与回执通过
+[live443]
+qr two-way transfer passed, explicit relay consent
+Native menu relay: cancel, grant, send, receive, no displayed WebView
+[live-android]
+qr two-way transfer passed, explicit relay consent
+[live-ios]
+reverse two-way transfer passed, explicit relay consent
+[live8084]
+paste two-way transfer passed, explicit relay consent
