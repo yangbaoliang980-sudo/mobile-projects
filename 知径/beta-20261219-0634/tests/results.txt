@@ -1,0 +1,24 @@
+old blank reproduced 1 load(s), original library intact
+reset passed 2 load(s), original library intact
+invisible passed 2 load(s), original library intact
+editing passed 1 load(s), original library intact
+compact passed 1 load(s), original library intact
+WebKit JS card → offline WebKit UI, no alerts, menu, file picker or external UI file
+Offline startup with no prompts, first install, cache repair, warm launch, file API unavailable
+Full UI WebKit: load failure recovery → native → full → saved note → offline reopen OK
+OK 390 844
+OK 320 568
+OK 430 932
+WebView disabled: initial menu, write, reopen, H3 → H4 → H5 and undo snapshot passed
+WebView disabled: Android encrypted two-way join, chunking and repeat passed
+启动、库加载和首页就绪通过 知径直开修复版
+二维码识别通过
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 0 份，对方 0 份。
+双向同步完成 · 本机新增或更新 0 份，对方 0 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+Windows ↔ iPhone 配对、双向随记与回执通过
+Offline encrypted roundtrip OK, rejects tamper, no duplicates, no relay
+Isolated MQTT broker: bidirectional, both opt-ins, no Wi-Fi address, no retained messages, encrypted frames 48
