@@ -1,0 +1,33 @@
+<main id="capture" class="q-ui" aria-label="随记">
+  <header class="q-head"><div><p id="qDate"></p><h1>随记</h1></div><button id="qTools" aria-label="随记工具" title="随记工具"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg></button></header>
+  <form id="qForm">
+    <input id="qQuestion" aria-label="问题或标题" maxlength="180" placeholder="记个问题，或写下标题" autocomplete="off">
+    <textarea id="qAnswer" aria-label="回答或想法（选填）" rows="3" placeholder="回答或自己的理解（选填）"></textarea>
+    <footer><span id="qFeedback" role="status">只写标题也能保存</span><button class="q-main" id="qSave" type="submit" disabled><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>记下</button></footer>
+  </form>
+  <div class="q-row"><h2>我的随记 <small id="qCount"></small></h2><label><select id="qFilter" aria-label="按状态筛选"><option value="all">全部状态</option><option value="0">未润色</option><option value="1">已润色</option><option value="2">已废弃</option></select></label></div>
+  <label class="q-query"><svg viewBox="0 0 24 24"><use href="#i-search"/></svg><input id="qSearch" type="search" placeholder="搜索标题或回答" aria-label="搜索随记"></label>
+  <div id="qList"></div>
+  <button type="button" id="qMore" hidden>显示更多随记</button>
+</main>
+<nav id="qNav" class="q-ui" aria-label="常用功能">
+  <button id="qHome" aria-current="page"><svg viewBox="0 0 24 24"><path d="M20 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h6M16 4l4 4M9 15l1-4 8-8a2.8 2.8 0 0 1 4 4l-8 8-5 1Z"/></svg>随记</button>
+  <button id="qLookup"><svg viewBox="0 0 24 24"><use href="#i-search"/></svg>检索</button>
+  <button id="qPhone"><svg viewBox="0 0 24 24"><path d="M3 7h18l-4-4M21 17H3l4 4"/></svg>互传</button>
+  <button id="qLibrary"><svg viewBox="0 0 24 24"><use href="#i-book"/></svg>笔记</button>
+</nav>
+<dialog id="qDetail" class="q-ui" aria-labelledby="qLabel">
+  <header class="q-row"><h2 id="qLabel">编辑随记</h2><button id="qClose" aria-label="关闭">×</button></header>
+  <div id="qInfo"></div>
+  <label>问题或标题<input id="qTitle" maxlength="180"></label>
+  <label>回答或理解（选填）<textarea id="qBody" rows="4"></textarea></label>
+  <section id="qDestination" hidden>
+    <label>追加到<select id="qFile"></select></label>
+    <label id="qNewLabel">新文件名<input id="qNewName" maxlength="100" placeholder="例：学习笔记"></label>
+    <label id="qParentLabel">放在哪个标题下<select id="qParent"></select></label>
+    <label id="qGroupLabel">中间分组（选填）<input id="qGroup" maxlength="120" placeholder="不填则直接追加小一级标题"></label>
+  </section>
+  <p id="qError" role="alert"></p>
+  <div class="q-actions"><button id="qTrash">废弃</button><button id="qEdit">保存修改</button><button class="q-main" id="qPolish">润色并追加</button></div>
+  <div id="qConfirm" hidden><p>确认废弃这条随记？仍可搜索和恢复，已追加的内容不会被删除。</p><div class="q-actions"><button id="qNo">取消</button><button id="qYes">确认废弃</button></div></div>
+</dialog>

@@ -1,0 +1,65 @@
+[repro]
+Android bottom bar 0 { x: 14, y: 443, width: 50.203125, height: 42 }
+0903: peer.load stalled: 0 socket attempts 连接超时。请确认两台手机均已更新并保持前台，再勾选授权重试。
+[quick]
+android title only, optional answer, grouped append, restore, new file, reload, global search and ordering OK
+ios title only, optional answer, grouped append, restore, new file, reload, global search and ordering OK
+[443]
+qr two-way transfer passed, explicit relay consent
+Native menu relay: cancel, grant, send, receive, no displayed WebView
+[8084]
+paste two-way transfer passed, explicit relay consent
+legacy two-way transfer passed, explicit relay consent
+[both]
+reverse two-way transfer passed, explicit relay consent
+mismatch two-way transfer passed, explicit relay consent
+Journal: both directions, three sessions, status, restore, timestamps and deduplication OK
+[retrycheck]
+Scriptable WebKit + Android Chromium: QR and reverse pairing, no peer.load, persisted history, no duplicates, route mode flaky
+[split]
+Disjoint routes: no false confirmation, both libraries intact
+[neither]
+Both endpoints stalled, cancellation and timeout restored form and kept library intact
+[transport]
+Offline encrypted roundtrip OK, rejects tamper, no duplicates, no relay
+Isolated MQTT broker: bidirectional, both opt-ins, no Wi-Fi address, no retained messages, encrypted frames 71
+[window]
+disabled native fallback reached
+lost native fallback reached
+close native fallback reached
+normal full view saved
+[local]
+WebView disabled: initial menu, write, reopen, H3 → H4 → H5 and undo snapshot passed
+WebView disabled: Android encrypted two-way join, chunking and repeat passed
+[check-local]
+Export, cancel, merge, deduplicate, wrong passcode and backup OK
+[cross]
+启动、库加载和首页就绪通过 知径随记新版
+二维码识别通过
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 0 份，对方 0 份。
+双向同步完成 · 本机新增或更新 0 份，对方 0 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+Windows ↔ iPhone 配对、双向随记与回执通过
+[final443]
+iPhone WireGuard tunnel UDP verified
+Android WireGuard tunnel UDP verified
+Both VPNs force LAN into tunnels: unreachable, Android messages 0, both libraries unchanged
+Host available 中转在线 · 443。请在另一台扫码或粘贴，双方保持亮屏。
+Host available 中转在线 · 443。请在另一台扫码或粘贴，双方保持亮屏。
+Both interfaces show two journals including answer, creation times and status.
+Scriptable WebKit + Android Chromium: QR and reverse pairing, no peer.load, persisted history, no duplicates, over WireGuard
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+[final8084]
+iPhone WireGuard tunnel UDP verified
+Android WireGuard tunnel UDP verified
+Both VPNs force LAN into tunnels: unreachable, Android messages 0, both libraries unchanged
+Host available 中转在线 · 8084。请在另一台扫码或粘贴，双方保持亮屏。
+Host available 中转在线 · 8084。请在另一台扫码或粘贴，双方保持亮屏。
+Both interfaces show two journals including answer, creation times and status.
+Scriptable WebKit + Android Chromium: QR and reverse pairing, no peer.load, persisted history, no duplicates, over WireGuard
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
+双向同步完成 · 本机新增或更新 1 份，对方 1 份。
