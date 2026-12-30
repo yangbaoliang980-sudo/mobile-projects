@@ -9,7 +9,7 @@
 ## 正式版 1.11.0
 
 - [Android 1.11.0 共存版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Android/Zhijing-Android-1.11.0.apk)
-- [Windows 1.11.0 同步版 ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Windows/Zhijing-Windows-LAN-Sync.zip)
+- [Windows 20261230-1001 同步版 ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-windows-20261230-1001/%E7%9F%A5%E5%BE%84/Windows/Zhijing-Windows-LAN-Sync.zip)
 - [iPhone 安装说明](./iOS/)
 
 [使用手册 · 导入、搜索、编辑和备份](./使用手册.md)

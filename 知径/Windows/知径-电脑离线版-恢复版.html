@@ -513,7 +513,8 @@ dialog.inp-prompt{width:min(780px,calc(100vw - 32px));max-width:none}
 .search-symbol-notes{margin:6px 0}
 .search-symbol-notes summary{cursor:pointer;color:var(--reader-link)}
 .result-card .search-match-note{margin:5px 0;color:var(--reader-soft);font-size:11px;line-height:1.55;overflow-wrap:anywhere}
-.result-title-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px;width:100%;min-width:0}
+.edit-hit{background:transparent;border:0;color:var(--reader-link);cursor:pointer;min-height:40px;font-size:14px}.edit-hit:hover{text-decoration:underline}
+.result-title-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:6px;width:100%;min-width:0}
 .result-title-row .result-card{min-width:0;width:100%;margin:0;touch-action:pan-y;text-align:left}
 .result-title-row .result-card h3{display:block;margin:0;white-space:normal;overflow:visible;overflow-wrap:anywhere;text-overflow:clip}
 .result-row-actions{min-width:44px;min-height:44px;border:1px solid transparent;border-radius:10px;background:transparent;color:var(--reader-soft);font:inherit;cursor:pointer}
@@ -766,7 +767,7 @@ dialog.jot-confirm{width:min(510px,calc(100vw - 28px))}
       <div id="storageWarning" class="storage-warning" hidden>当前浏览器无法持久保存笔记；关闭页面后可能丢失。请从「我的笔记」导出备份。</div>
       <section class="results-workspace" aria-label="目录与章节阅读">
         <div class="results-panel"><div class="panel-header"><div><h2>匹配目录 <span id="resultCount">0</span></h2><p id="resultSummary">正在准备笔记库…</p></div><span class="panel-header-icon"><svg><use href="#i-book"/></svg></span></div><div class="result-list" id="resultList" role="list" aria-label="匹配的章节目录" aria-live="polite" aria-busy="true"><div class="list-empty startup-loading"><span class="loading-dot"></span><h3>正在打开本地笔记库</h3><p>界面已就绪，正在恢复你保存的笔记…</p></div></div><div class="results-footer"><svg><use href="#i-shield"/></svg><span>正文命中，目录定位</span></div></div>
-        <article class="reader-panel" id="reader" aria-label="章节内容"><div class="reader-empty" id="readerEmpty"><div class="empty-book"><svg><use href="#i-book"/></svg></div><h3>知识就在下一次点击里</h3><p>输入一个关键词，再选择左侧目录。<br>完整章节会在这里展开。</p><div class="empty-steps"><span>关键词</span><svg><use href="#i-arrow"/></svg><span>目录</span><svg><use href="#i-arrow"/></svg><span>知识</span></div></div><div id="readerContent" class="reader-content" hidden><div class="reader-toolbar"><button class="text-button mobile-back" id="backToResults"><svg><use href="#i-left"/></svg>返回结果</button><div class="reader-file"><svg><use href="#i-file"/></svg><span id="readerFile"></span></div><button type="button" class="inp-button" id="inpEditReader">编辑笔记</button><button class="icon-button" id="exportDocument" aria-label="下载当前 Markdown 笔记" title="下载当前 Markdown 笔记"><svg><use href="#i-download"/></svg></button></div><details class="document-outline" id="documentOutline"><summary>展开笔记目录</summary><nav id="outlineList" aria-label="笔记目录"></nav></details><div id="attachmentNotice" class="attachment-notice" hidden></div><div class="reader-scroll" id="readerScroll"><div class="reader-meta"><span class="level-badge" id="readerLevel"></span><span id="readerLine"></span><span id="readerHits"></span></div><div class="reader-path" id="readerPath"></div><div class="reader-note-actions"><button type="button" class="inp-button" id="readerCopySection">复制本节正文</button><button type="button" class="inp-button" id="readerNoteActions">章节与笔记操作</button></div><p id="readerSearchMatch" class="search-match-note" hidden></p><div class="markdown-body" id="markdownBody"></div></div><footer class="reader-navigation"><button class="button button-outline" id="prevResult"><svg><use href="#i-left"/></svg>上一个目录</button><span id="readerPosition">1 / 1</span><button class="button button-outline" id="nextResult">下一个目录<svg><use href="#i-chevron"/></svg></button></footer></div></article>
+        <article class="reader-panel" id="reader" aria-label="章节内容"><div class="reader-empty" id="readerEmpty"><div class="empty-book"><svg><use href="#i-book"/></svg></div><h3>知识就在下一次点击里</h3><p>输入一个关键词，再选择左侧目录。<br>完整章节会在这里展开。</p><div class="empty-steps"><span>关键词</span><svg><use href="#i-arrow"/></svg><span>目录</span><svg><use href="#i-arrow"/></svg><span>知识</span></div></div><div id="readerContent" class="reader-content" hidden><div class="reader-toolbar"><button class="text-button mobile-back" id="backToResults"><svg><use href="#i-left"/></svg>返回结果</button><div class="reader-file"><svg><use href="#i-file"/></svg><span id="readerFile"></span></div><button type="button" class="inp-button" id="inpEditReader">编辑笔记</button><button class="icon-button" id="exportDocument" aria-label="下载当前 Markdown 笔记" title="下载当前 Markdown 笔记"><svg><use href="#i-download"/></svg></button></div><details class="document-outline" id="documentOutline"><summary>展开笔记目录</summary><nav id="outlineList" aria-label="笔记目录"></nav></details><div id="attachmentNotice" class="attachment-notice" hidden></div><div class="reader-scroll" id="readerScroll"><div class="reader-meta"><span class="level-badge" id="readerLevel"></span><span id="readerLine"></span><span id="readerHits"></span></div><div class="reader-path" id="readerPath"></div><div class="reader-note-actions"><button type="button" class="inp-button" id="readerCopySection">复制本节正文</button><button type="button" class="inp-button" id="editCurrentSection">编辑本节</button><button type="button" class="inp-button" id="readerNoteActions">章节与笔记操作</button></div><p id="readerSearchMatch" class="search-match-note" hidden></p><div class="markdown-body" id="markdownBody"></div></div><footer class="reader-navigation"><button class="button button-outline" id="prevResult"><svg><use href="#i-left"/></svg>上一个目录</button><span id="readerPosition">1 / 1</span><button class="button button-outline" id="nextResult">下一个目录<svg><use href="#i-chevron"/></svg></button></footer></div></article>
       </section>
       <div class="workspace-footnote"><span id="localStatus">笔记保存在当前设备，关闭后可继续使用。</span><button class="text-button" id="installButton"><svg><use href="#i-download"/></svg>添加到手机桌面</button></div>
     </div>
@@ -4338,6 +4339,8 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
   function managed(doc){return marker.exec(doc.id);}
   function normal(doc){return !doc.demo&&!Jot.isDraft(doc);}
   const readableContent=doc=>Jot.isDraft(doc)?doc.content.replace(/^<!-- zhijing-jot:(?:begin|end):[A-Za-z0-9_-]+ -->\r?\n?/gm,''):doc.content;
+  // Keep wire hashes unchanged. Only compare related text after transport normalization.
+  const comparableText=text=>text.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').replace(/\n$/,'');
   function sameAssets(first,second){
     const left=first.attachments||{},right=second.attachments||{};
     const names=Object.keys(left);
@@ -4485,10 +4488,12 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
       const at=[entry.versionSource?.at,entry.publishedAt].find(Number.isFinite)||null;
       const version={story,hash,label,at};
       const readable=full?readableContent(doc):doc.content;
-      const same=candidates.find(item=>contentHash(item)===contentHash(doc)||full&&Jot.isDraft(doc)&&Jot.isDraft(item)&&
-        readableContent(item)===readable&&sameAssets(item,doc));
+      const comparable=comparableText(readable);
+      const same=candidates.find(item=>contentHash(item)===hash||
+        (normal(doc)&&normal(item)||full&&Jot.isDraft(doc)&&Jot.isDraft(item))&&
+        sameAssets(item,doc)&&comparableText(full?readableContent(item):item.content)===comparable);
       if(same)return {changed:false,comparison:full?{kind:'exact',name:doc.name,localName:same.name}:undefined,
-        metadata:normal(same)&&!ledger.get(same.id)?[same.id,version]:null};
+        metadata:normal(same)&&!ledger.get(same.id)?[same.id,{...version,hash:contentHash(same)}]:null};
       const hasNewer=candidates.some(item=>(related(item)||sameName(item))&&ledger.get(item.id)?.story.parents.includes(hash));
       if(hasNewer)return {changed:false};
       const previous=candidates.find(item=>{
@@ -6393,6 +6398,21 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
       });
     }
 
+    function editable(result) {
+      const doc=state.documents.find(d=>d.id===result?.documentId);
+      return doc && result.level>0 && !state.readOnly && !root.ZhijingJotFormat.isDraft(doc);
+    }
+    function directEdit(result){
+      if(!editable(result))return;
+      const item=context(result);
+      if(!item?.section)return api.toast('章节已变化，请重新检索。');
+      editSection(item);
+    }
+    $('editCurrentSection').onclick=()=>directEdit(api.readerResult());
+    $('resultList').addEventListener('click',event=>{
+      const button=event.target.closest('[data-edit-hit]');
+      if(button)directEdit(state.results.find(r=>r.id===button.dataset.editHit));
+    });
     function editSection(item) {
       const {doc,section} = item;
       interactive.openEditor(null,{
@@ -7141,7 +7161,7 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
   function renderResultCards() {
     $('resultList').innerHTML=state.results.slice(0,state.visibleResults).map(result=>{
       const id=escape(result.id), title=escape(result.title), active=result.id===state.selectedId;
-      return '<div class="result-title-row" role="listitem"><button type="button" class="result-card'+(active?' selected':'')+'" data-result="'+id+'" aria-label="查看章节：'+title+'" aria-current="'+active+'"><h3>'+highlight(result.title,result.matches)+'</h3></button><button type="button" class="result-row-actions" data-notebook-actions="'+id+'" aria-label="管理：'+title+'">⋯</button></div>';
+      return '<div class="result-title-row" role="listitem"><button type="button" class="result-card'+(active?' selected':'')+'" data-result="'+id+'" aria-label="查看章节：'+title+'" aria-current="'+active+'"><h3>'+highlight(result.title,result.matches)+'</h3></button>'+(result.level>0&&!state.readOnly&&!window.ZhijingJotFormat.isDraft(state.documents.find(d=>d.id===result.documentId))?'<button class="edit-hit" type="button" data-edit-hit="'+id+'">编辑</button>':'')+'<button type="button" class="result-row-actions" data-notebook-actions="'+id+'" aria-label="管理：'+title+'">⋯</button></div>';
     }).join('')+(state.visibleResults<state.results.length?'<button class="button button-outline load-more" id="loadMoreResults">显示更多目录（剩余 '+(state.results.length-state.visibleResults)+' 个）</button>':'');
     if($('loadMoreResults'))$('loadMoreResults').onclick=()=>{state.visibleResults+=RESULT_PAGE_SIZE;renderResultCards();};
   }
@@ -7174,6 +7194,7 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
     const matchedRegion=window.ZhijingSections.markSearchRanges($('markdownBody'),result,MuluEngine);
     const folded=window.ZhijingSections.prioritize($('markdownBody'),{section:result.level>0});
     notebook.reader(result);
+    $('editCurrentSection').hidden=state.readOnly||!result.level||window.ZhijingJotFormat.isDraft(doc);
     if($('attachmentNotice')){
       const pending=[...new Map(missing.map(item=>[item.reference,item])).values()],notice=$('attachmentNotice');notice.hidden=!pending.length;
       notice.innerHTML=pending.length?'<details><summary>附件 '+pending.length+' 项未就绪</summary><div class="attachment-details"><p>正文已略过未就绪的配图，原笔记内容保持完整。</p><ul>'+pending.map(item=>'<li><span class="attachment-reference">'+escape(item.reference)+'</span><p>'+escape(item.reason||'图片尚未离线保存。')+' '+escape(item.action||'请连同图片所在文件夹重新导入。')+'</p></li>').join('')+'</ul></div></details>':'';
