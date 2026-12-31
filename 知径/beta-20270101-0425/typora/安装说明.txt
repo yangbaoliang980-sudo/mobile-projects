@@ -1,0 +1,16 @@
+无需安装的预览方法
+用浏览器打开知径离线预览.html，选择 Typora 保存的 .md 文件。修改保存后请重新选取。预览只显示交互块。
+
+可选的 Typora 桌面扩展（实验版）
+请先备份设置。第三方扩展拥有本机访问权限，仅在信任代码时安装。
+1. 按 https://github.com/obgnail/typora_plugin 的说明安装新版插件框架，退出 Typora。
+2. 把本包 zhijing 文件夹放进框架 plugin 文件夹，使 plugin/zhijing/index.js 与 plugin/echarts/index.js 同级。
+3. 在 plugin/global/settings/settings.user.toml 末尾单独追加下面三行，已有同名配置时请修改已有项。若文件不存在可新建 UTF-8 文本文件。
+
+[zhijing]
+ENABLE = true
+NAME = "知径交互"
+
+4. 重启 Typora，打开示例.md。拖动滑块，观察差值。用源码模式修改，保留 interactive 语言名与围栏。若无预览，请先检查插件框架是否启动。
+5. 卸载时删除上述配置和 zhijing 文件夹。Markdown 文件无需转换。
+扩展仅测试过模拟插件接口，未在实际 Typora 中验证。预览状态不会写回文件。支持知径 INP v1 JSON，不执行用户提供的网页脚本。
