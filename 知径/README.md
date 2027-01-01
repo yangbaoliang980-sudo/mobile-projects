@@ -1,15 +1,15 @@
 # 知径
 
-## 三端 HTML 实验测试版 · 20270101-1150
+## 三端笔记树与自选背景测试版 · 20270102-0145
 
-[安卓测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20270101-1150/%E7%9F%A5%E5%BE%84/beta-20270101-1150/android/Zhijing-Android-20270101-1150.apk) · [iPhone 测试版](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20270101-1150/%E7%9F%A5%E5%BE%84/beta-20270101-1150/Zhijing-iPhone-20270101-1150.zip) · [iPhone 安装说明](./beta-20270101-1150/) · [手机互传说明](./iOS/README.md#怎么选)
+[安卓测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20270102-0145/%E7%9F%A5%E5%BE%84/beta-20270102-0145/android/Zhijing-Android-20270102-0145.apk) · [iPhone 测试版](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20270102-0145/%E7%9F%A5%E5%BE%84/beta-20270102-0145/Zhijing-iPhone-20270102-0145.zip) · [iPhone 安装说明](./beta-20270102-0145/) · [手机互传说明](./iOS/README.md#怎么选)
 
-更新前建议先备份。安卓和 iPhone 的检索页底部都可直接点「随记」。打开即进入随记页，可只记问题，也能补充回答。追加后标绿，废弃后标红并排在搜索末尾。两端更新后可自动选择中转线路。安卓可创建 ZJR1 中转码，iPhone 扫码或粘贴后自动识别，授权后才连接。同一 Wi-Fi 默认直连，VPN 隔开局域网时可授权使用加密中转，也可手动传递离线加密包。iPhone 导入 Scriptable 后点「知径实验版」。
+点「笔记树」可按文件夹、文件和标题逐层浏览。点「背景」可选择本机图片并调整浓度。更新前建议先备份。安卓和 iPhone 的检索页底部都可直接点「随记」。打开即进入随记页，可只记问题，也能补充回答。追加后标绿，废弃后标红并排在搜索末尾。两端更新后可自动选择中转线路。安卓可创建 ZJR1 中转码，iPhone 扫码或粘贴后自动识别，授权后才连接。同一 Wi-Fi 默认直连，VPN 隔开局域网时可授权使用加密中转，也可手动传递离线加密包。iPhone 导入 Scriptable 后点「知径树景版」。
 
 ## 正式版 1.11.0
 
 - [Android 1.11.0 共存版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-v1.11.0/%E7%9F%A5%E5%BE%84/Android/Zhijing-Android-1.11.0.apk)
-- [Windows 20270101-1150 同步版 ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20270101-1150/%E7%9F%A5%E5%BE%84/Windows/Zhijing-Windows-LAN-Sync.zip)
+- [Windows 20270102-0145 同步版 ZIP](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20270102-0145/%E7%9F%A5%E5%BE%84/Windows/Zhijing-Windows-LAN-Sync.zip)
 - [iPhone 安装说明](./iOS/)
 
 [使用手册 · 导入、搜索、编辑和备份](./使用手册.md)

@@ -2924,7 +2924,103 @@ window.ZJLab=function(raw,auto){
  return {box,stop}
 }
 })()
-</script></head>
+</script><style>.ft-tools{display:flex;gap:7px;margin-top:8px;align-items:center}
+.q-head .ft-tools{margin:0 0 0 auto;order:1}
+.q-head #qTools{order:2}
+body .ft-tools button,#forest button{font:600 14px/1.45 system-ui;color:#145d66;background:#e3f2ef;border:0;border-radius:10px;padding:8px 13px;cursor:pointer}
+body .ft-tools button:last-child{background:#f2f5fa;color:#43556c}
+#forest{width:min(94vw,650px);max-height:82vh;max-height:82dvh;margin:auto;border:0;border-radius:20px;padding:0;background:#fbfcfe;color:#213b50;box-shadow:0 12px 68px #18284645;overflow:hidden;--ft-line:#dde7ea}
+#forest::backdrop{background:#10283a70}
+#forest [hidden]{display:none!important}
+#forest .ft-top,#forest .ft-bottom{display:flex;align-items:center;gap:6px;padding:14px;border-bottom:1px solid var(--ft-line)}
+#forest strong{margin-right:auto;font-size:18px}
+#forest .ft-top button{padding:8px;font-size:13px}
+#forest #ftClose{font-size:22px;background:none;padding:0 8px}
+#ftInfo{font-size:13px;color:#526879;padding:10px 16px}
+#ftList{padding:0 12px 20px;overflow:auto;height:57vh;height:57dvh;overscroll-behavior:contain}
+#forest .ft-row{display:flex;align-items:center;min-height:44px;border-radius:9px}
+#forest .ft-row:hover,#forest .ft-active{background:#e5f3f0}
+#forest small{font:600 11px system-ui;color:#527a78;min-width:26px}
+#forest .ft-title{background:none;text-align:left;flex:1;min-width:0;overflow-wrap:anywhere;color:#213b50;padding:10px 6px;font-weight:500;font-size:15px}
+#forest .ft-arrow{background:none;width:36px;min-height:42px;padding:0;font-size:24px;flex-shrink:0}
+#forest .ft-arrow:disabled{color:#94aeb4;cursor:default}
+.ft-children{border-left:1px solid #cedee0;margin-left:16px;padding-left:3px}
+#ftPaper{padding:16px;overflow:auto;max-height:63vh}
+#ftPreview{padding:28px 16px;border-radius:14px;margin-bottom:16px;font-size:16px;background:linear-gradient(rgb(255 255 255 / var(--ft-mask)),rgb(255 255 255 / var(--ft-mask))),var(--ft-image) center/cover}
+#forest label{display:block;margin-top:18px}
+#ftRange{width:100%;accent-color:#14796e}
+#ftHint{font-size:13px;color:#506779}
+#forest .ft-bottom{justify-content:space-between;padding:12px 0 0;border:0}
+#forest #ftSave{background:#136c63;color:white}
+html body.ft-picture{--ft-color:255 255 255;background:transparent!important;isolation:isolate}
+body.ft-picture:before,body.ft-picture .reader-scroll,body.ft-picture dialog#inpEditor,body.ft-picture dialog#qDetail,body.ft-picture #inpSourceText,body.ft-picture #inpPreview{background:linear-gradient(rgb(var(--ft-color) / var(--ft-mask)),rgb(var(--ft-color) / var(--ft-mask))),var(--ft-image) center/cover no-repeat!important}
+body.ft-picture:before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1}
+html:root body.ft-picture :is(.main,.workspace,.app-shell,.search-hero,.results-panel,.result-list,.reader-panel,.reader-content,#capture,.result-title-row,.result-card){background:transparent!important}
+html:root body.ft-picture :is(#qForm,#qList>button,.reader-empty,.search-form,.q-query){background:rgb(var(--ft-color) / .65)!important}
+body.ft-picture #inpSourceText{background:transparent!important}
+body.ft-picture #inpSyntax{background:transparent!important}
+@media(prefers-color-scheme:dark){body.ft-picture.q-active{--ft-color:22 35 42}}
+@media(max-width:410px){.ft-children{margin-left:11px;padding-left:1px}body .ft-tools button{padding:7px 9px}#forest .ft-arrow{width:31px}}
+@media(max-width:760px){
+ html:root body.ft-picture.reader-open #reader.reader-panel{background:var(--reader-paper,#fff)!important}
+ body.reader-open .search-hero{visibility:hidden}
+}
+body.ft-picture #readerScroll{background:linear-gradient(color-mix(in srgb,var(--reader-paper,#fff) calc(var(--ft-mask)*100%),transparent),color-mix(in srgb,var(--reader-paper,#fff) calc(var(--ft-mask)*100%),transparent)),var(--ft-image) center/cover!important}
+body{--ft-width:clamp(270px,23vw,352px)}
+body .ft-tools button{display:inline-flex;align-items:center;gap:6px}
+body .ft-tools button svg{width:16px;height:16px}
+#forest[open]{display:flex;flex-direction:column;position:fixed;inset:0 auto 0 0;margin:0;width:min(87vw,370px);max-width:100%;height:100vh;height:100dvh;max-height:none;border:0;border-right:1px solid #dce3e5;border-radius:0 18px 18px 0;box-shadow:8px 0 50px #17283924;background:#f6f8f9;color:#20343e;padding-top:var(--q-top,env(safe-area-inset-top,0px));padding-bottom:var(--q-base,env(safe-area-inset-bottom,0px));z-index:1100;animation:ft-in .18s ease-out}
+@keyframes ft-in{from{transform:translateX(-95%)}to{transform:none}}
+@media(prefers-reduced-motion:reduce){#forest[open]{animation:none}}
+#forest .ft-top{border:0;gap:3px;padding:18px 13px 13px 20px}
+#forest .ft-top>svg{color:#1e736b;width:21px;height:21px;margin-right:5px}
+#forest .ft-top button,#forest #ftClose{padding:8px;display:grid;place-items:center;color:#526871;background:none}
+#forest .ft-top button:hover{background:#e1eaeb}
+#forest .ft-top button[hidden]{display:none!important}
+#forest #ftTree:not([hidden]){display:flex;flex-direction:column;flex:1;min-height:0}
+#forest #ftSearch{display:flex;align-items:center;gap:9px;background:#fff;color:#526675;border:1px solid #dce4e7;margin:0 15px;padding:10px 12px;font-weight:400}
+#forest #ftInfo{font-size:12px;font-weight:600;letter-spacing:.6px;color:#657980;padding:20px 20px 10px}
+#forest #ftList{flex:1;min-height:0;height:auto;scrollbar-width:thin;padding:0 11px 20px}
+#forest .ft-row{border-radius:7px;margin:1px 0;min-height:40px}
+#forest .ft-row.ft-active{background:#d9eee9;box-shadow:inset 3px 0 #228677}
+#forest .ft-active .ft-title{color:#11675a;font-weight:650}
+#forest .ft-arrow{display:grid;place-items:center;color:#627783;width:30px;min-height:38px}
+#forest .ft-arrow svg{width:13px;height:13px;transition:transform .15s}
+#forest .ft-arrow[aria-expanded=true] svg{transform:rotate(90deg)}
+#forest .ft-arrow:disabled{visibility:hidden}
+#forest small{display:grid;place-items:center;color:#83939b;font:500 11px system-ui;min-width:20px}
+#forest .ft-file small{color:#398579}
+#forest .ft-title{color:#344954;font-size:14px;padding:9px 5px}
+#forest .ft-file .ft-title{font-weight:600}
+#forest .ft-children{padding:0;margin-left:15px;border-color:#dae2e5}
+#forest #ftPaper{max-height:100%;padding-top:0}
+#forest .ft-bottom{flex-wrap:wrap}
+#forest #ftPreview{min-height:200px}
+.ft-rail{display:none!important}
+@media(min-width:961px){
+ .sidebar .ft-rail{display:flex!important}
+ #forest.docked[open]{width:var(--ft-width);box-shadow:none;border-radius:0;animation:none}
+ #forest.docked .ft-row{min-height:31px}
+ #forest.docked .ft-title{padding:6px;font-size:14px}
+ #forest.docked .ft-arrow{min-height:32px}
+ #forest.docked #ftGrip{position:absolute;right:0;top:0;bottom:0;width:6px;touch-action:none;cursor:col-resize}
+ #ftGrip:hover{background:#91c8bf}
+ body.ft-docked .app-shell{display:block!important;margin-left:var(--ft-width)!important;max-width:none}
+ body.ft-docked .sidebar,body.ft-docked .ft-return,body.ft-docked .ft-tools{display:none!important}
+ body.ft-reading .workspace>:not(.results-workspace):not(#storageWarning),body.ft-reading .results-panel,body.ft-reading .topbar{display:none!important}
+ body.ft-reading .workspace{padding:0!important;max-width:none!important;margin:0!important}
+ body.ft-reading .results-workspace{display:block!important;margin:0!important;min-height:0;height:100vh!important}
+ body.ft-reading #reader{height:100vh!important;max-height:none!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+ body.ft-reading #markdownBody{max-width:860px;margin:0 auto;padding:28px clamp(20px,5vw,74px) 72px}
+ body.ft-reading #documentOutline{display:none}
+}
+@media(max-width:370px){.ft-tools button svg{display:none}}
+@media(min-width:961px){
+ body.ft-reading #markdownBody .zj-edit-here{display:block;width:max-content;margin:-4px 0 9px;padding:0;border:0;box-shadow:none;background:none;color:#3d6e73;min-height:23px;font-size:12px}
+ body.ft-reading #markdownBody .zj-edit-here:hover{text-decoration:underline}
+ #forest .ft-row:hover .ft-title{color:#165f57}
+}
+</style></head>
 <body>
 <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 4.5 4.5"/></symbol>
@@ -8763,7 +8859,7 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
     function readerLeft() {
       const previous=origin;
       origin='';
-      if (previous && !$(previous)?.open) showDialog(previous);
+      if(previous==='forest')window.zjTreeReturn();else if (previous && !$(previous)?.open) showDialog(previous);
       else document.querySelector('.result-card.selected')?.focus({preventScroll:true});
     }
     const api={opened,back,readerLeft,enter(source){origin=source||'';},search(query){searching=Boolean(query);typed=false;}};
@@ -9541,7 +9637,7 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
   function patchPreferences(value,immediate=false){state.preferences={...state.preferences,...value};const saved=savePreferences(immediate);reading?.setPreferences(state.preferences);extras?.renderRecent();extras?.renderBackupStatus();return saved;}
   function cancelPendingPreferences(){clearTimeout(preferenceTimer);}
   async function readSetting(key){return (await readStore('settings','get',key))?.value;}
-  function setLibrary(documents){interactive.unmount($('markdownBody'));reading?.remember();reading?.reset();searchController?.cancel();searchGeneration++;state.documents=documents;state.selectedDocuments.clear();state.directRead=null;state.selectedId=null;state.results=[];updateLibraryStats();renderStartupReady();extras?.renderBackupStatus();if($('libraryDialog').open)renderLibrary();}
+  function setLibrary(documents){interactive.unmount($('markdownBody'));reading?.remember();reading?.reset();searchController?.cancel();searchGeneration++;state.documents=documents;window.refreshTree?.();state.selectedDocuments.clear();state.directRead=null;state.selectedId=null;state.results=[];updateLibraryStats();renderStartupReady();extras?.renderBackupStatus();if($('libraryDialog').open)renderLibrary();}
   function cachedSectionCount(doc) { const cached=headingCounts.get(doc); return cached&&cached.content===doc.content?cached.count:null; }
   function sectionCount(doc) {
     const cached=cachedSectionCount(doc); if(cached!==null) return cached;
@@ -9855,7 +9951,231 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
     }
     if(!Native && !window.ZHIJING_STANDALONE && 'serviceWorker' in navigator && /^https?:$/.test(location.protocol))navigator.serviceWorker.register('./sw.js').catch(()=>{});
   }
-  const ready=init().catch(error=>{$('resultList').setAttribute('aria-busy','false');$('resultList').innerHTML='<div class="list-empty"><h3>页面加载未完成</h3><p>'+escape(Native?'请关闭页面，重新运行“知径离线版”。原笔记仍保存在 iPhone 本地文件中。':'请刷新重试。已有笔记仍保存在本地浏览器中。')+'</p><p>'+escape(error.message)+'</p></div>';});
+  function installTree(){
+    const panel=document.createElement('dialog')
+    panel.id='forest'
+    panel.innerHTML=`<div class="ft-top"><strong>笔记树</strong><button id="ftFold">收起全部</button><button id="ftTheme">背景</button><button id="ftClose" aria-label="关闭笔记树">×</button></div>
+    <div id="ftTree"><div id="ftInfo"></div><div id="ftList"></div></div>
+    <div id="ftPaper" hidden>
+     <div id="ftPreview"><b>我的笔记</b><p>调整图片浓度，让文字看得清。</p></div>
+     <input hidden id="ftFile" type="file" accept="image/png,image/jpeg,image/webp">
+     <button id="ftPick">选择本机图片</button>
+     <label>图片浓度 <output id="ftValue"></output><input type="range" min="8" max="60" value="28" id="ftRange"></label>
+     <p id="ftHint" role="status">支持 JPG、PNG 和 WebP。只在本机显示。</p>
+     <div class="ft-bottom"><button id="ftDefault">恢复默认</button><button id="ftSave">应用背景</button></div>
+    </div>`
+    document.body.append(panel)
+    const desktop=matchMedia('(min-width: 961px)')
+    const icon=name=>'<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+({fold:'M6 9l6-6 6 6M6 15l6 6 6-6',folder:'M3 6h7l2 3h9v11H3z M3 6V4h7l2 2h9v3',doc:'M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6M9 17h4',tree:'M3 4h18v16H3z M10 4v16 M5.5 8h2 M5.5 12h2',photo:'M3 4h18v16H3z M3 17l5-5 4 4 4-6 5 7 M8 8h1',search:'M16 16l5 5 M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0',next:'M9 5l7 7-7 7',close:'M6 6l12 12M18 6L6 18'})[name]+'"/></svg>'
+    function mark(btn,name,label){
+      btn.title=label;btn.setAttribute('aria-label',label);btn.innerHTML=icon(name)
+    }
+    mark($('ftFold'),'fold','收起全部')
+    mark($('ftClose'),'close','关闭侧栏')
+    panel.querySelector('strong').insertAdjacentHTML('beforebegin',icon('tree'))
+    $('ftInfo').insertAdjacentHTML('beforebegin','<button id="ftSearch">'+icon('search')+'章节检索</button>')
+    const sticky=()=>desktop.matches&&panel.open&&panel.classList.contains('docked')
+    function leave(){
+      document.body.classList.remove('ft-docked','ft-reading')
+      panel.classList.remove('docked')
+      if(panel.open)closeDialog('forest')
+    }
+    $('ftSearch').onclick=()=>{leave();if(document.body.classList.contains('reader-open')){navigation.readerLeft();document.body.classList.remove('reader-open');if(panel.open)leave()}$('qLookup')?.click();$('searchTab').click();$('query').focus()}
+    desktop.addEventListener('change',()=>{if(panel.open)leave()})
+    const grip=document.createElement('div')
+    grip.id='ftGrip'
+    panel.append(grip)
+    grip.onpointerdown=e=>grip.setPointerCapture(e.pointerId)
+    grip.onpointermove=e=>{if(grip.hasPointerCapture(e.pointerId))document.body.style.setProperty('--ft-width',Math.min(innerWidth*.41,460,Math.max(247,e.clientX))+'px')}
+    
+    const tree=$('ftTree'),list=$('ftList'),paper=$('ftPaper'),range=$('ftRange'),key='zj-local-paper-v1'
+    const expanded=new Set()
+    let last='',scroll=0,stored=null,draft=null,session=0
+    const button=(name,fn,cls='')=>{
+      const b=document.createElement('button');b.type='button';b.textContent=name;b.className=cls;b.onclick=fn;return b
+    }
+    function toolbar(host){
+      if(!host)return
+      const bar=document.createElement('div');bar.className='ft-tools'
+      bar.append(button('笔记树',()=>open(false)),button('背景',()=>open(true)))
+      bar.firstChild.insertAdjacentHTML('afterbegin',icon('tree'))
+      bar.lastChild.insertAdjacentHTML('afterbegin',icon('photo'))
+      host.append(bar)
+    }
+    toolbar(document.querySelector('.intro-copy'))
+    toolbar(document.querySelector('#capture .q-head'))
+    window.zjTreeReturn=()=>open(false)
+    const rail=button('笔记树',()=>open(false),'nav-item ft-rail')
+    rail.insertAdjacentHTML('afterbegin',icon('tree'))
+    $('searchTab').after(rail)
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sticky()&&!document.querySelector('dialog[open]:not(#forest)'))leave()})
+    let edge=null
+    document.addEventListener('touchstart',e=>{const t=e.touches[0];edge=!desktop.matches&&e.touches.length===1&&!document.querySelector('dialog[open]:not(#forest)')&&(panel.open||t.clientX<32)?[t.clientX,t.clientY]:null},{passive:true})
+    document.addEventListener('touchend',e=>{
+      if(!edge)return
+      const [x,y]=edge;edge=null
+      const t=e.changedTouches[0],dx=t.clientX-x
+      if(Math.abs(dx)<75||Math.abs(t.clientY-y)>40)return
+      if(panel.open&&dx<0&&!tree.hidden)leave()
+      else if(!panel.open&&dx>0)open(false)
+    },{passive:true})
+    function select(visit,row){
+      if(sticky()){
+        document.body.classList.add('ft-reading')
+        list.querySelector('.ft-active')?.classList.remove('ft-active')
+        row?.classList.add('ft-active')
+        visit()
+        window.scrollTo(0,0)
+      }else{leave();visit()}
+    }
+    window.refreshTree=()=>{if(sticky()&&!tree.hidden){scroll=list.scrollTop;browse()}}
+    
+    const jump=button('笔记树',()=>open(false),'inp-button ft-return')
+    $('readerCopySection').before(jump)
+    function browse(){
+      list.replaceChildren()
+      const docs=state.documents,root={dirs:new Map(),docs:[]}
+      $('ftInfo').textContent=docs.length?'我的笔记   ·   '+docs.length+' 份文件':'导入笔记或写下随记后，就能在这里查看目录。'
+      for(const doc of docs){
+        const path=(doc.relativePath||doc.name).split(/[\\/]/).filter(Boolean),name=path.pop()||doc.name
+        let folder=root
+        for(const part of path){
+          if(!folder.dirs.has(part))folder.dirs.set(part,{dirs:new Map(),docs:[]})
+          folder=folder.dirs.get(part)
+        }
+        folder.docs.push({doc,name})
+      }
+      function branch(parent,id,label,badge,children,visit){
+        const row=document.createElement('div');row.className='ft-row'
+        if(last===id)row.classList.add('ft-active')
+        const group=document.createElement('div');group.className='ft-children'
+        let built=false
+        function toggle(){
+          const visible=expanded.has(id)
+          group.hidden=!visible
+          arrow.innerHTML=icon('next')
+          arrow.setAttribute('aria-expanded',String(visible))
+          if(visible&&!built){built=true;children(group)}
+        }
+        function flip(){expanded.has(id)?expanded.delete(id):expanded.add(id);toggle()}
+        const arrow=button('›',flip,'ft-arrow')
+        arrow.setAttribute('aria-label','展开或收起 '+label)
+        if(!children){arrow.disabled=true;arrow.textContent='·'}
+        const title=button(label,visit?()=>{
+          last=id;scroll=list.scrollTop
+          if(children)expanded.add(id)
+          if(children&&sticky())toggle()
+          select(visit,row)
+        }:flip,'ft-title')
+        const tag=document.createElement('small');tag.textContent=badge
+        if(badge==='目录'||badge==='文件'){tag.innerHTML=icon(badge==='目录'?'folder':'doc');row.classList.add('ft-file')}
+        else row.dataset.depth=badge
+        row.append(arrow,tag,title);parent.append(row)
+        if(children){parent.append(group);toggle()}
+      }
+      function outline(parent,doc){
+        const top={nodes:[],level:0},stack=[top]
+        for(const s of sectionsFor(doc)){
+          if(!s.level)continue
+          while(stack.length>1&&stack.at(-1).level>=s.level)stack.pop()
+          const node={s,level:s.level,nodes:[]};stack.at(-1).nodes.push(node);stack.push(node)
+        }
+        function append(container,items){
+          for(const {s,nodes} of items)branch(container,'s:'+s.id,s.title||'未命名标题','H'+s.level,nodes.length?el=>append(el,nodes):null,()=>readDocument(doc.id,s.id,s.startLine,'forest'))
+        }
+        if(!top.nodes.length)parent.append(button('无分级标题，阅读全文',()=>{select(()=>readDocument(doc.id,'full',0,'forest'))},'ft-title'))
+        else append(parent,top.nodes)
+      }
+      function folders(el,dir,path){
+        for(const [name,child] of dir.dirs)branch(el,'p:'+path+name,name,'目录',target=>folders(target,child,path+name+'/'))
+        for(const {doc,name} of dir.docs)branch(el,'d:'+doc.id,name,'文件',target=>outline(target,doc),()=>readDocument(doc.id,'full',0,'forest'))
+      }
+      folders(list,root,'')
+      list.scrollTop=scroll
+    }
+    function open(theme){
+      if(!panel.open){
+        session++
+        if(desktop.matches&&!document.body.classList.contains('q-active')){
+          panel.classList.add('docked');document.body.classList.add('ft-docked')
+          panel.show()
+        }else showDialog('forest')
+      }
+      else if(!tree.hidden)scroll=list.scrollTop
+      tree.hidden=theme;paper.hidden=!theme;$('ftFold').hidden=theme
+      panel.querySelector('strong').textContent=theme?'笔记背景':'笔记树'
+      mark($('ftTheme'),theme?'tree':'photo',theme?'笔记树':'背景')
+      if(theme){draft=stored?.url||'';range.value=stored?.strength||28;preview()}
+      else browse()
+    }
+    $('ftClose').onclick=leave
+    $('ftTheme').onclick=()=>open(!tree.hidden)
+    $('ftFold').onclick=()=>{expanded.clear();scroll=0;browse()}
+    panel.addEventListener('close',()=>{session++})
+    function paint(target,value){
+      const url=value?.url
+      const ok=typeof url==='string'&&url.length<=440000&&/^data:image\/jpeg;base64,[a-z0-9+/]+=*$/i.test(url)
+      target.style.setProperty('--ft-image',ok?'url("'+url+'")':'none')
+      target.style.setProperty('--ft-mask',1-(ok?Math.max(8,Math.min(60,+value.strength||28))/100:0))
+      target.classList.toggle('ft-picture',!!ok)
+    }
+    function preview(){
+      $('ftValue').textContent=range.value+'%'
+      paint($('ftPreview'),{url:draft,strength:range.value})
+    }
+    range.oninput=preview
+    const hint=$('ftHint')
+    async function convert(url){
+      const img=new Image()
+      await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=()=>reject(Error('无法读取图片，请选择 JPG 或 PNG'));img.src=url})
+      const c=document.createElement('canvas')
+      let scale=Math.min(1,1600/Math.max(img.width,img.height))
+      for(let n=0;n<6;n++){
+        c.width=Math.max(1,Math.round(img.width*scale));c.height=Math.max(1,Math.round(img.height*scale))
+        const ctx=c.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height)
+        const result=c.toDataURL('image/jpeg',.82)
+        if(result.startsWith('data:image/jpeg;base64,')&&result.length<=440000)return result
+        scale*=.75
+      }
+      throw Error('图片过大，请换一张较小的图片')
+    }
+    async function choose(file){
+      const token=session
+      try{
+        let src
+        if(Native){
+          const picked=await Native.request('files.pick',{folder:false,kind:'image'})
+          if(picked.cancelled)return
+          const pic=Object.values(picked.assets||{})[0]||picked.files?.[0]
+          if(!pic?.data)throw Error(picked.errors?.[0]?.reason||'请从文件中选择一张图片（5 MB 以内）')
+          src='data:'+(/^image\/(png|webp|jpeg)$/.test(pic.mime)?pic.mime:'image/jpeg')+';base64,'+pic.data
+        }else{
+          if(!file)return
+          if(file.size>5*1024*1024)throw Error('请选择 5 MB 以内的图片')
+          src=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(Error('图片读取失败'));r.readAsDataURL(file)})
+        }
+        const img=await convert(src)
+        if(token!==session)return
+        draft=img;preview();hint.textContent='调整浓度后，点「应用背景」。'
+      }catch(e){hint.textContent=e.message}
+    }
+    $('ftPick').onclick=()=>Native?choose():$('ftFile').click()
+    $('ftFile').onchange=e=>{choose(e.target.files[0]);e.target.value=''}
+    async function apply(value){
+      try{
+        if(Native)await Native.request('paper.save',{value})
+        else if(value)localStorage.setItem(key,JSON.stringify(value))
+        else localStorage.removeItem(key)
+        stored=value;paint(document.body,value);if(sticky()&&document.body.classList.contains('ft-reading'))open(false);else leave()
+      }catch(e){hint.textContent='未能保存背景。'+e.message}
+    }
+    $('ftSave').onclick=()=>draft?apply({url:draft,strength:+range.value}):$('ftPick').click()
+    $('ftDefault').onclick=()=>apply(null)
+    panel.addEventListener('click',e=>{if(e.target===panel&&e.clientX>panel.getBoundingClientRect().right)leave()})
+    try{stored=Native?window.zjLocalPaper:JSON.parse(localStorage.getItem(key));paint(document.body,stored)}catch{}
+  }
+
+  const ready=init().then(installTree).catch(error=>{$('resultList').setAttribute('aria-busy','false');$('resultList').innerHTML='<div class="list-empty"><h3>页面加载未完成</h3><p>'+escape(Native?'请关闭页面，重新运行“知径离线版”。原笔记仍保存在 iPhone 本地文件中。':'请刷新重试。已有笔记仍保存在本地浏览器中。')+'</p><p>'+escape(error.message)+'</p></div>';});
 })();
 </script>
 </body>
