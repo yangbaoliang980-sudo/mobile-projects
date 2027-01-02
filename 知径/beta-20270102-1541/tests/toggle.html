@@ -1,0 +1,18 @@
+<div>
+  <button data-toggle="front" id="rpfront">正端</button>
+  <button data-toggle="back" id="rpback">负端</button>
+  <input type="range" id="rpr" min="4" max="20" value="20">
+  <output id="rpinfo">19.00V</output>
+</div>
+<script>
+const output=document.getElementById('rpinfo')
+document.querySelectorAll('[data-toggle]').forEach(button=>{
+  button.addEventListener('click',event=>{
+    const selected=event.target.closest('[data-toggle]')
+    const side=selected.dataset.toggle
+    const voltage=Number(document.querySelector('#rpr').value)*.25
+    output.textContent=(side==='front'?24-voltage:voltage).toFixed(2)+'V'
+    selected.dataset.active='yes'
+  })
+})
+</script>

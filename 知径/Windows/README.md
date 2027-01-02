@@ -1,8 +1,8 @@
 # 知径 Windows 同步版
 
-[下载 Windows 同步整包](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20270102-0219/%E7%9F%A5%E5%BE%84/Windows/Zhijing-Windows-LAN-Sync.zip)
+[下载 Windows 同步整包](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20270102-1541/%E7%9F%A5%E5%BE%84/Windows/Zhijing-Windows-LAN-Sync.zip)
 
-知径 Windows 测试版 20270102-0219
+知径 Windows 测试版 20270102-1541
 
 先导出笔记备份，退出旧接收程序，解压到新文件夹并双击「启动知径局域网同步.cmd」。请沿用原来的浏览器、用户配置和访问地址。不要覆盖旧数据目录。
 

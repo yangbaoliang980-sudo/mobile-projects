@@ -1,0 +1,19 @@
+<div>
+<button id="rpfront">反向</button><button id="rpback">正向</button>
+<input type="range" id="rpr" min="4" max="20" value="20">
+<svg id="rpsvg" viewBox="0 0 180 48"></svg><p id="rpinfo"></p>
+<script>
+const get=id=>document.getElementById(id)
+let reverse=true
+function redraw(){
+ const x=Number(get('rpr').value)/4
+ const output=(reverse?24-x:x).toFixed(2)+'V'
+ get('rpsvg').innerHTML='<text x="10" y="32">B · '+output+'</text>'
+ get('rpinfo').textContent=output
+}
+get('rpfront').onclick=()=>{reverse=true;redraw()}
+get('rpback').onclick=()=>{reverse=false;redraw()}
+get('rpr').oninput=redraw
+redraw()
+</script>
+</div>

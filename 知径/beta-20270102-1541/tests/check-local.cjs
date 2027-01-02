@@ -1,0 +1,24 @@
+const {create,stored,db}=require('./local.cjs');
+const assert=require('node:assert/strict');
+(async()=>{
+ let code,contents;
+ const Pasteboard={copyString(c){code=c;}};
+ const DocumentPicker={async exportString(text){contents=text;return ['saved'];},async openFile(){return '/package.json';}};
+ const extras={Pasteboard,DocumentPicker};
+ await create([['新建笔记'],['保存',['苹果离线','原始内容']],['好'],['退出']]);
+ await create([['离线加密包'],['导出加密包'],['复制口令'],['退出']],extras);
+ assert(code.startsWith('ZJF1@'));assert(!contents.includes('原始内容'));
+ stored.clear();stored.set('/package.json',contents);
+ await create([['离线加密包'],['导入加密包'],['选择文件',[code]],['返回'],['退出']],extras);
+ assert(!stored.has(db));
+ await create([['离线加密包'],['导入加密包'],['选择文件',[code]],['确认合并'],['好'],['退出']],extras);
+ const before=stored.get(db);
+ assert(before.includes('原始内容'));
+ await create([['离线加密包'],['导入加密包'],['选择文件',[code]],['好',[],'已经存在'],['退出']],extras);
+ assert.equal(stored.get(db),before);
+ await create([['离线加密包'],['导入加密包'],['选择文件',['ZJF1@'+'a'.repeat(43)]],['好',[],'口令错误'],['退出']],extras);
+ assert.equal(stored.get(db),before);
+ await create([['导出备份'],['退出']],extras);
+ assert.equal(JSON.parse(contents).documents[0].name,'苹果离线.md');
+ console.log('Export, cancel, merge, deduplicate, wrong passcode and backup OK');
+})().catch(e=>{console.error(String(e.stack).slice(-520));process.exit(1);});

@@ -1,0 +1,22 @@
+#documentOutline,#readerTop,.z-article .reader-meta,.z-article .reader-path,.z-article .reader-navigation,.z-article #readerSearchMatch,.z-article .reader-hit-nav,.z-article #inpEditReader,.z-article #exportDocument,.z-article:not(.z-options) .zhijing-reader-tools,.z-article:not(.z-options) .reader-note-actions,#readerContent:not(.z-article) #articleMore{display:none!important}
+#readerContent #articleTree,.z-article #articleMore{display:inline-flex!important;align-items:center;justify-content:center;font:600 14px system-ui;white-space:nowrap;border:none;background:none;color:var(--reader-link,#21645d);min-height:36px;padding:0 8px;cursor:pointer}
+.z-article .reader-toolbar{gap:6px;min-height:48px;padding-bottom:5px}
+.z-article .reader-file{flex:1;min-width:0}
+.z-article #readerFile{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.z-article .reader-note-actions{margin-bottom:12px}
+#articleBranches{display:flex;flex:none;gap:6px;align-items:center;padding:7px 16px;overflow-x:auto;scrollbar-width:thin;border-bottom:1px solid var(--reader-border,#dae3e7);background:var(--reader-paper,#fff);overscroll-behavior-x:contain}
+#articleBranches button{font:500 14px/1.45 system-ui;flex:none;white-space:nowrap;max-width:min(80vw,370px);text-overflow:ellipsis;overflow:hidden;color:var(--reader-text,#314956);background:#8099a017;border:0;border-radius:8px;padding:7px 12px;cursor:pointer}
+#articleBranches button:hover,#articleBranches [aria-current]{background:#d7ede8;color:#115c53}
+.z-article #markdownBody{padding-top:14px;line-height:1.85;overflow-wrap:anywhere}
+.z-article #markdownBody :is(h1,h2,h3,h4,h5,h6){padding-right:32px;outline:none;line-height:1.48}
+body .z-article #markdownBody .zj-edit-here{float:right;position:relative;border:none!important;background:none!important;padding:4px!important;min-width:32px;min-height:32px!important;margin:-46px 0 0!important;color:var(--reader-link);opacity:.68;cursor:pointer}
+.z-article #markdownBody .zj-edit-here:hover{opacity:1}
+.z-article #markdownBody>.inp-block{margin-block:16px}
+
+#markdownBody .z-lab>small{color:#b44824;display:block;overflow-wrap:anywhere}
+#markdownBody .z-lab>small:empty{display:none}
+#markdownBody .z-lab>details{font-size:12px;margin-top:6px;color:var(--reader-soft)}
+#markdownBody .z-lab>details>summary{cursor:pointer}
+#markdownBody .z-lab>details>pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:40vh}
+.z-article .reader-toolbar .reader-file{justify-content:flex-start}
+#articleBranches::-webkit-scrollbar{height:4px}

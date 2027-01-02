@@ -2822,7 +2822,23 @@ function el(n){
  if(!n)return null;
  if(__cache.has(n))return __cache.get(n);
  const call=(op,...a)=>JSON.parse(__dom(JSON.stringify([n,op,...a])))
+ const dataKey=k=>'data-'+String(k).replace(/[A-Z]/g,m=>'-'+m.toLowerCase())
  const obj={
+ dataset:new Proxy({},{
+  get(_,k){return call('get',dataKey(k))??undefined},
+  set(_,k,v){call('attr',dataKey(k),String(v));return true},
+  deleteProperty(_,k){call('removeAttr',dataKey(k));return true},
+  has(_,k){return call('get',dataKey(k))!==null},
+  ownKeys(){return call('keys')},
+  getOwnPropertyDescriptor(){return {enumerable:true,configurable:true}}
+ }),
+ closest:s=>el(call('closest',s)),matches:s=>call('matches',s),
+ get parentElement(){return el(call('parent'))},get parentNode(){return this.parentElement},
+ get children(){return call('children').map(el)},get firstElementChild(){return this.children[0]||null},
+ hasAttribute:k=>call('get',k)!==null,removeAttribute:k=>call('removeAttr',k),
+ get valueAsNumber(){return Number(this.value)},
+ removeEventListener(t,f){const k=n+':'+t;__listeners.set(k,(__listeners.get(k)||[]).filter(fn=>fn!==f))},
+ click(){__fire(n,'click',n)},
  querySelector:s=>el(call('find',s)),querySelectorAll:s=>call('all',s).map(el),
  addEventListener:(t,f)=>{const k=n+':'+t;__listeners.set(k,[...(__listeners.get(k)||[]),f]);call('listen',t)},
  setAttribute:(k,v)=>call('attr',k,String(v)),getAttribute:k=>call('get',k),
@@ -2830,15 +2846,18 @@ function el(n){
  style:new Proxy({},{set(_,k,v){call('style',k,v);return true}})
  };
  for(const k of ['innerHTML','textContent','className','value','checked','disabled','id','min','max','hidden','innerText'])Object.defineProperty(obj,k,{get:()=>call('read',k),set:v=>call('write',k,v)});
- for(const t of ['click','input','change'])Object.defineProperty(obj,'on'+t,{set:f=>{__listeners.set(n+':'+t,[f]);call('listen',t)}});
+ for(const t of ['click','input','change','keydown','pointerdown','pointerup'])Object.defineProperty(obj,'on'+t,{set:f=>{__listeners.set(n+':'+t,[f]);call('listen',t)}});
  __cache.set(n,obj);return obj;
 }
-const document={getElementById:id=>el(JSON.parse(__dom(JSON.stringify([0,'id',id])))),querySelector:s=>el(1).querySelector(s),querySelectorAll:s=>el(1).querySelectorAll(s),body:el(1),addEventListener:(k,f)=>{if(k==='DOMContentLoaded')__listeners.set('ready',[f])}};
+const document={getElementById:id=>el(JSON.parse(__dom(JSON.stringify([0,'id',id])))),querySelector:s=>el(1).querySelector(s),querySelectorAll:s=>el(1).querySelectorAll(s),body:el(1),readyState:'complete',
+ getElementsByClassName:s=>el(1).querySelectorAll('.'+s),getElementsByTagName:s=>el(1).querySelectorAll(s),
+ addEventListener:(k,f)=>{if(k==='DOMContentLoaded')__listeners.set('ready',[...(__listeners.get('ready')||[]),f]);else el(1).addEventListener(k,f)}};
 const window=globalThis,console={log(){},warn(){},error(){}};
-function __fire(n,t){for(const fn of __listeners.get(n+':'+t)||[])fn.call(el(n),{type:t,target:el(n),currentTarget:el(n),preventDefault(){}})}
+window.addEventListener=(t,f)=>document.addEventListener(t==='load'?'DOMContentLoaded':t,f);
+function __fire(n,t,origin,key){for(const fn of __listeners.get(n+':'+t)||[])if(typeof fn==='function')fn.call(el(n),{type:t,target:el(origin),currentTarget:el(n),key,preventDefault(){},stopPropagation(){}})}
 `
 const safe=(s,svg=false)=>{
- const config={SANITIZE_NAMED_PROPS:true,ALLOWED_TAGS:'div section main article p h1 h2 h3 h4 h5 span label input button small strong em b i u br hr table tr th td tbody thead select option output svg g line polyline polygon path rect circle ellipse text tspan defs marker linearGradient stop'.split(' '),ALLOWED_ATTR:'id class type min max step value disabled checked selected title style width height viewBox d x y x1 x2 y1 y2 dx dy r cx cy rx ry fill stroke stroke-width stroke-linecap stroke-linejoin stroke-dasharray text-anchor font-size font-weight points transform opacity'.split(' '),ALLOW_DATA_ATTR:false,FORBID_TAGS:['a','script','style','iframe','form','object','embed','base','meta','link','foreignObject','animate','set','use','image','img','audio','video','source','inputscript'],FORBID_ATTR:['href','xlink:href','src','srcset','action','formaction','target','autofocus','name','is']}
+ const config={SANITIZE_NAMED_PROPS:true,ALLOWED_TAGS:'div section main article nav header footer ul ol li details summary fieldset legend strong code pre textarea p h1 h2 h3 h4 h5 span label input button small strong em b i u br hr table tr th td tbody thead select option output svg g line polyline polygon path rect circle ellipse text tspan defs marker linearGradient stop'.split(' '),ALLOWED_ATTR:'id class role title placeholder for min max step value disabled checked selected title style width height viewBox d x y x1 x2 y1 y2 dx dy r cx cy rx ry fill stroke stroke-width stroke-linecap stroke-linejoin stroke-dasharray text-anchor font-size font-weight points transform opacity'.split(' '),ALLOW_DATA_ATTR:true,FORBID_TAGS:['a','script','style','iframe','form','object','embed','base','meta','link','foreignObject','animate','set','use','image','img','audio','video','source','inputscript'],FORBID_ATTR:['href','xlink:href','src','srcset','action','formaction','target','autofocus','name','is']}
  if(/(?:url|image|src)\s*\(|@import|\\|\/\*/i.test(s))throw Error('仅支持本地绘图')
  const data=window.ZJRuntime.clean.sanitize(svg?'<svg>'+s+'</svg>':s,config)
  return svg?data.replace(/^<svg[^>]*>|<\/svg>$/g,''):data
@@ -2869,6 +2888,9 @@ window.ZJLab=function(raw,auto){
   for(const type of ['click','input','change','keydown'])f.addEventListener(type,e=>e.stopPropagation())
   try{
     let js='',css=''
+    if(/<script[^>]*\ssrc\s*=/i.test(raw))throw Error('依赖外部脚本，请提供内嵌 JavaScript 的离线版本。')
+    if((raw.match(/<script\b/gi)||[]).length!==(raw.match(/<\/script\s*>/gi)||[]).length)throw Error('脚本标签不完整，请复制至结束标签。')
+    if(/<canvas\b/i.test(raw))throw Error('暂不支持 Canvas，请改用 SVG 绘图。')
     const markup=raw.replace(/<script\b[^>]*>([\s\S]*?)<\/script\s*>/gi,(_,s)=>{js+=s+'\n;\n';return ''}).replace(/<style\b[^>]*>([\s\S]*?)<\/style\s*>/gi,(_,s)=>{css+=s+'\n';return ''})
     css=css.replace(/\/\*[\s\S]*?\*\//g,'')
     if(/:host|::slotted|@(?:import|font-face|namespace)|(?:url|image|src|image-set)\s*\(|\\|\/\*/i.test(css))throw Error('仅支持本地样式')
@@ -2879,7 +2901,21 @@ window.ZJLab=function(raw,auto){
       node.innerHTML=safe(text,node.namespaceURI==='http://www.w3.org/2000/svg')
       for(const el of node.querySelectorAll('[id^="user-content-"]'))el.id=el.id.slice(13)
     }
-    fill(body,markup)
+    // Capture inline handlers before sanitization. They only run in the isolated VM.
+    const inline=[]
+    const cleaner=window.ZJRuntime.clean
+    cleaner.addHook('beforeSanitizeAttributes',node=>{
+      if(!node.getAttribute)return
+      const actions=[]
+      for(const type of ['click','input','change','keydown']){
+        const code=node.getAttribute('on'+type)
+        if(code)actions.push([type,code])
+      }
+      node.removeAttribute('data-zj-bind')
+      if(actions.length)node.setAttribute('data-zj-bind',String(inline.push(actions)-1))
+    })
+    try{fill(body,markup)}finally{cleaner.removeHook('beforeSanitizeAttributes')}
+    if(!js.trim()&&!inline.length)throw Error('只有界面，没有可运行的脚本。请连同 JavaScript 一起复制。')
     let missing=''
     function lookup(el,key){
       if(!el)missing=String(key).slice(0,90)
@@ -2904,7 +2940,18 @@ window.ZJLab=function(raw,auto){
      if(!node)throw Error('节点不存在')
      const props=['innerHTML','textContent','className','value','checked','disabled','id','min','max','hidden','innerText']
      if(op==='find')return lookup(node.querySelector(a),a)
-     if(op==='all')return Array.from(node.querySelectorAll(a),id)
+     if(op==='all'){
+      const matches=Array.from(node.querySelectorAll(a),id)
+      if(!matches.length)missing=String(a).slice(0,90)
+      return matches
+     }
+     if(op==='closest')return id(node.closest(a))
+     if(op==='matches')return node.matches(a)
+     if(op==='parent')return id(node.parentElement)
+     if(op==='children')return Array.from(node.children,id)
+     if(op==='keys')return Object.keys(node.dataset)
+     if(op==='removeAttr'&&typeof a==='string'&&/^(?:data-[a-z0-9_.:-]+|hidden|disabled|checked|class)$/i.test(a))node.removeAttribute(a)
+     if(op==='attr'&&typeof a==='string'&&/^(?:data|aria)-[a-z0-9_.:-]+$/i.test(a))node.setAttribute(a,String(b))
      if(op==='read'&&props.includes(a))return node[a]
      if(op==='write'&&props.includes(a)){
       if(a==='innerHTML')fill(node,String(b))
@@ -2915,9 +2962,9 @@ window.ZJLab=function(raw,auto){
      if(op==='get')return node.getAttribute(a)
      if(op==='class'&&['add','remove','toggle','contains'].includes(a))return c===undefined?node.classList[a](b):node.classList[a](b,c)
      if(op==='style'&&typeof a==='string'&&/^[a-zA-Z]+$/.test(a))node.style.setProperty(a.replace(/[A-Z]/g,m=>'-'+m.toLowerCase()),String(b))
-     if(op==='listen'&&['input','click','change'].includes(a)&&!events.has(n+a)){
+     if(op==='listen'&&['input','click','change','keydown','pointerdown','pointerup'].includes(a)&&!events.has(n+a)){
       events.add(n+a)
-      node.addEventListener(a,()=>{if(token===epoch)try{run('__fire('+n+',"'+a+'")')}catch(e){fail(e)}})
+      node.addEventListener(a,event=>{if(token===epoch)try{run('__fire('+[n,JSON.stringify(a),id(event.target),JSON.stringify(event.key||'')].join(',')+')')}catch(e){fail(e)}})
      }
      return null
     }
@@ -2927,8 +2974,15 @@ window.ZJLab=function(raw,auto){
      return vm.newString(JSON.stringify(dispatch(...JSON.parse(str))??null))
     })
     vm.setProp(vm.global,'__dom',bridge);bridge.dispose()
-    run(prelude+'\n'+js+'\n;for(const f of __listeners.get("ready")||[])f();if(typeof window.onload==="function")window.onload();')
-    msg.textContent='';source.insertBefore(toggle,code);source.open=false
+    let bindings=''
+    for(const node of body.querySelectorAll('[data-zj-bind]')){
+      const actions=inline[Number(node.getAttribute('data-zj-bind'))]||[]
+      node.removeAttribute('data-zj-bind')
+      for(const [type,handler] of actions)bindings+='el('+id(node)+').on'+type+'=function(event){'+handler+'\n};\n'
+    }
+    run(prelude+'\n'+bindings+'\n'+js+'\n;for(const f of __listeners.get("ready")||[])f();if(typeof window.onload==="function")window.onload();')
+    msg.textContent=missing&&!events.size?'找不到元素 '+missing+'，请核对属性和选择器。':''
+    source.insertBefore(toggle,code);source.open=false
    }catch(e){fail(e)}
  }
  toggle.onclick=()=>{if(toggle.textContent==='停止实验'){stop();msg.textContent=''}else start().catch(fail)}
@@ -2945,6 +2999,7 @@ window.ZJLab=function(raw,auto){
  return {box,stop}
 }
 })()
+
 </script><style>#documentOutline,#readerTop,.z-article .reader-meta,.z-article .reader-path,.z-article .reader-navigation,.z-article #readerSearchMatch,.z-article .reader-hit-nav,.z-article #inpEditReader,.z-article #exportDocument,.z-article:not(.z-options) .zhijing-reader-tools,.z-article:not(.z-options) .reader-note-actions,#readerContent:not(.z-article) #articleMore{display:none!important}
 #readerContent #articleTree,.z-article #articleMore{display:inline-flex!important;align-items:center;justify-content:center;font:600 14px system-ui;white-space:nowrap;border:none;background:none;color:var(--reader-link,#21645d);min-height:36px;padding:0 8px;cursor:pointer}
 .z-article .reader-toolbar{gap:6px;min-height:48px;padding-bottom:5px}
@@ -5245,63 +5300,116 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
 (function(root){
  const fence=String.fromCharCode(96).repeat(3)
  function normalize(text,unwrap=false){
-  if(/<script\b/i.test(text)){
-   const parts=text.replace(/\r\n?/g,'\n').split('\n')
-   for(let n=0;n<parts.length;n++){
-    const f=/^\s*(\x60{3,}|~{3,})\s*(\S*)/.exec(parts[n])
-    if(f){
-     let k=n+1
-     while(k<parts.length&&!parts[k].trim().startsWith(f[1]))k++
-     if(k<parts.length&&/^(html|interactive-html|interactive|htm|xml|text|plaintext|)$/i.test(f[2])&&/<script\b/i.test(parts.slice(n+1,k).join('\n'))){
-      parts[n]=f[1]+'interactive-html';parts[k]=f[1]
-     }
-     n=k;continue
-    }
-    if(!/^\s*<(?:div|section|main|html|!doctype|style|article)\b/i.test(parts[n]))continue
-    let k=n
-    while(k<parts.length&&!/<\/script\s*>/i.test(parts[k])&&!/^\s*(?:\x60{3}|~{3}|#{1,6}\s)/.test(parts[k]))k++
-    if(k>=parts.length||!/<\/script\s*>/i.test(parts[k]))continue
-    while(k+1<parts.length&&/^\s*<\/(?:div|section|main|body|html|article)>/i.test(parts[k+1]))k++
-    const marker='~'.repeat(4)
-    parts[n]=marker+'interactive-html\n'+parts[n];parts[k]+='\n'+marker;n=k
-   }
-   text=parts.join('\n')
+  if(typeof text!=='string'||!/[<{\x60~]|&lt;/i.test(text))return text
+  const html=/<(?:button|label|output|input|select|textarea|div|svg|script|style|html|body|canvas|section|article|main|details|span|p|!doctype)\b/i
+  const active=/<script\b|\son(?:click|input|change|keydown|submit)\s*=|\sdata-toggle\b/i
+  function decode(s){
+   if(!/&lt;(?:script|div|button|html|!doctype)/i.test(s)||/<script\b/i.test(s))return s
+   return s.replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&quot;/gi,'"').replace(/&#39;/gi,"'").replace(/&amp;/gi,'&')
   }
-  if(!text.includes('{'))return text
-  const wrapped=/^(\x60{3,}|~{3,})[ \t]*(?:markdown|md)[ \t]*\r?\n([\s\S]*)\r?\n\1$/i.exec(text.trim())
-  if(wrapped && (unwrap||wrapped[1].length>3&&/\x60{3}interactive/i.test(wrapped[2])))text=wrapped[2]
-  const lines=text.split(/\r?\n/)
-  let changed=false
-  function valid(raw){
-   try {root.ZhijingINP.validateSpec(raw.trim());return true}catch{return false}
+  const lines=text.replace(/\r\n?/g,'\n').split('\n'),out=[]
+  const start=/^\s*(\x60{3,}|~{3,})\s*(.*)$/
+  function fenceAt(i){
+   const f=start.exec(lines[i]?.replace(/^[\u200b\ufeff]+/,'')||'')
+   if(!f)return null
+   let j=i+1
+   while(j<lines.length){
+    const end=lines[j].trim().replace(/[\u200b\ufeff]/g,'')
+    if(end.startsWith(f[1])&&end.split(f[1][0]).join('')==='')break
+    j++
+   }
+   return {lang:f[2].toLowerCase().replace(/^[{.]+/,'').split(/[\s}:,]/)[0],raw:lines.slice(i+1,j).join('\n'),end:j,closed:j<lines.length}
+  }
+  function emit(raw,lang){
+   let marker=String.fromCharCode(96).repeat(3)
+   while(raw.includes(marker))marker+=marker[0]
+   out.push(marker+lang,raw,marker)
+  }
+  function kind(raw){
+   if(!raw.trimStart().startsWith('{'))return ''
+   try{root.ZhijingINP.validateSpec(raw.trim());return 'interactive'}catch{}
+   return /"view"\s*:/.test(raw)&&/"(?:state|controls|version)"\s*:/.test(raw)?'interactive':''
   }
   for(let i=0;i<lines.length;i++){
-   const m=/^\s*(\x60{3,}|~{3,})[ \t]*(.*)$/.exec(lines[i])
-   if(m){
-    let j=i+1
-    for(;j<lines.length;j++){
-     const close=lines[j].trim()
-     if(close.startsWith(m[1])&&[...close].every(c=>c===m[1][0]))break
+   const block=fenceAt(i)
+   if(block){
+    let {lang,raw,end,closed}=block
+    if(closed&&['md','markdown',''].includes(lang)&&/^(?:\s*)(?:\x60{3,}|~{3,})\s*(?:html|interactive|inp|json)/im.test(raw)&&(active.test(raw)||/"view"\s*:/.test(raw))){
+     out.push(normalize(raw,true));i=end;continue
     }
-    if(j<lines.length&&/^(?:json|javascript|js|text|plaintext|markdown|md|interactive|inp)?$/i.test(m[2].trim())&&valid(lines.slice(i+1,j).join('\n'))){
-     lines[i]=m[1]+'interactive';lines[j]=m[1];changed=true
+    const value=decode(raw)
+    if(html.test(value)&&(active.test(value)||/^(?:html|htm|interactive-html|xml|svg|xhtml|)$/.test(lang))){
+     raw=value
+     let merged=false
+     if(closed&&!/<script\b/i.test(raw)){
+      let k=end+1
+      for(let count=0;count<2;count++){
+       while(k<lines.length&&!lines[k].trim())k++
+       const next=fenceAt(k)
+       if(!next?.closed||!['css','js','javascript'].includes(next.lang))break
+       const tag=next.lang==='css'?'style':'script'
+       raw+='\n<'+tag+'>'+next.raw+'</'+tag+'>'
+       end=next.end;k=end+1;merged=true
+      }
+     }
+     if(active.test(raw)||merged||lang==='interactive-html'){
+      emit(raw,'interactive-html');i=end;continue
+     }
     }
-    i=j;continue
+    if(/^(html|htm|svg)$/.test(lang)&&/<(?:button|input|canvas)\b/i.test(value)&&!active.test(value)){
+     emit(value,'interactive-html');i=end;continue
+    }
+    if(kind(value)){emit(value.trim(),'interactive');i=end;continue}
+    if(/^(js|javascript|typescript|jsx|tsx|react)$/.test(lang)&&/querySelector|getElementById|addEventListener|useState\(/.test(raw)&&!out.slice(-3).some(t=>t.includes("交互提示"))){
+     out.push('> 交互提示：检测到独立脚本。请同时提供 HTML 控件和脚本，React 组件需要转换成离线 HTML。','')
+    }
+    out.push(lines.slice(i,end+1).join('\n'));i=end;continue
    }
-   if(!/^\s*\{/.test(lines[i]))continue
-   let j=i
-   if(lines[i].trim()==='{'||!lines[i].trim().endsWith('}')){
-    const indent=lines[i].match(/^\s*/)[0];j++
-    while(j<lines.length&&j-i<5000&&lines[j].trimEnd()!==indent+'}')j++
+   const line=decode(lines[i])
+   if(/^\s*</.test(line)&&html.test(line)){
+    let k=i,script=false,found=false
+    for(;k<lines.length&&k-i<6000;k++){
+     const row=decode(lines[k])
+     if(k>i&&!script&&(start.test(row)||/^#{1,6}\s/.test(row)))break
+     if(/<script\b/i.test(row))script=true
+     if(/<\/script\s*>/i.test(row)){
+      found=true;script=false
+      while(k+1<lines.length&&(/^\s*<\/(?:div|section|body|main|article|html)>/i.test(decode(lines[k+1]))||(!lines[k+1].trim()&&/^\s*<\//.test(decode(lines[k+2]||'')))))k++
+      break
+     }
+    }
+    const limit=found?k:k-1
+    const raw=decode(lines.slice(i,limit+1).join('\n'))
+    if(active.test(raw)){
+     if(!found&&!script){
+      let end=i
+      while(end<limit&&lines[end+1].trim())end++
+      emit(decode(lines.slice(i,end+1).join('\n')),'interactive-html');i=end
+     }else{emit(raw,'interactive-html');i=limit}
+     continue
+    }
+    if(limit>=i){out.push(lines.slice(i,limit+1).join('\n'));i=limit;continue}
    }
-   if(j>=lines.length)continue
-   const raw=lines.slice(i,j+1).join('\n')
-   if(valid(raw)){
-    lines[i]=fence+'interactive\n'+lines[i];lines[j]+='\n'+fence;changed=true;i=j
+   if(/^\s*\{/.test(line)){
+    let n=i,depth=0,str=false,escape=false
+    for(;n<lines.length&&n-i<5000;n++){
+     for(const c of lines[n]){
+      if(escape){escape=false;continue}
+      if(str&&c==='\\'){escape=true;continue}
+      if(c==='"')str=!str
+      if(!str)depth+=c==='{'?1:c==='}'?-1:0
+     }
+     if(depth<=0)break
+    }
+    const value=lines.slice(i,n+1).join('\n')
+    if(kind(value)){emit(value.trim(),'interactive');i=n;continue}
+    if(n>i&&depth>0){out.push(lines[i]);continue}
    }
+   out.push(lines[i])
   }
-  return changed?lines.join('\n'):text
+  return out.join('\n')
  }
+
  function insert(input,text){
   const s=input.selectionStart,e=input.selectionEnd
   const left=input.value.slice(0,s),right=input.value.slice(e)
@@ -5324,7 +5432,7 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
    if(!el)continue
    el.addEventListener('paste',e=>{
     const t=e.clipboardData?.getData('text/plain')
-    if(t&&/\{|interactive|<script/i.test(t)){e.preventDefault();insert(el,t)}
+    if(t&&/\{|interactive|<script|<button|data-toggle|&lt;/i.test(t)){e.preventDefault();insert(el,t)}
    })
    const btn=document.createElement('button')
    btn.type='button';btn.className='inp-button';btn.textContent='粘贴交互'
@@ -5381,6 +5489,14 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
           return '<div class="inp-slot" data-inp-slot="' + index + '"></div>';
         },
       });
+      for(const code of container.querySelectorAll('pre code')){
+        if(!/<script\b|data-toggle|on(?:click|input)=|querySelector\(|getElementById\(|"controls"\s*:/i.test(code.textContent))continue;
+        const pre=code.closest('pre');
+        if(pre.previousElementSibling?.textContent.includes('交互提示'))continue;
+        const tip=document.createElement('p');
+        tip.textContent='交互提示：这段代码未能独立运行。请检查是否漏了 HTML、脚本或代码块边界。';
+        pre.before(tip);
+      }
       const components = [];
       for (const slot of container.querySelectorAll('[data-inp-slot]')) {
         const block = pending[Number(slot.dataset.inpSlot)];
@@ -5603,7 +5719,7 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
 
     function sharedPaste(event){
       const text=event.clipboardData?.getData('text/plain');
-      if(!text||!/[{]|interactive|<script/i.test(text))return;
+      if(!text||!/[{]|interactive|<script|<button|data-toggle|&lt;/i.test(text))return;
       event.preventDefault();root.zjPaste.insert(input,text);
     }
 
