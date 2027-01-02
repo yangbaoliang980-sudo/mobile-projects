@@ -2838,25 +2838,25 @@ const window=globalThis,console={log(){},warn(){},error(){}};
 function __fire(n,t){for(const fn of __listeners.get(n+':'+t)||[])fn.call(el(n),{type:t,target:el(n),currentTarget:el(n),preventDefault(){}})}
 `
 const safe=(s,svg=false)=>{
- const config={ALLOWED_TAGS:'div section main article p h1 h2 h3 h4 h5 span label input button small strong em b i u br hr table tr th td tbody thead select option output svg g line polyline polygon path rect circle ellipse text tspan defs marker linearGradient stop'.split(' '),ALLOWED_ATTR:'id class type min max step value disabled checked selected title style width height viewBox d x y x1 x2 y1 y2 dx dy r cx cy rx ry fill stroke stroke-width stroke-linecap stroke-linejoin stroke-dasharray text-anchor font-size font-weight points transform opacity'.split(' '),ALLOW_DATA_ATTR:false,FORBID_TAGS:['a','script','style','iframe','form','object','embed','base','meta','link','foreignObject','animate','set','use','image','img','audio','video','source','inputscript'],FORBID_ATTR:['href','xlink:href','src','srcset','action','formaction','target','autofocus','name','is']}
+ const config={SANITIZE_NAMED_PROPS:true,ALLOWED_TAGS:'div section main article p h1 h2 h3 h4 h5 span label input button small strong em b i u br hr table tr th td tbody thead select option output svg g line polyline polygon path rect circle ellipse text tspan defs marker linearGradient stop'.split(' '),ALLOWED_ATTR:'id class type min max step value disabled checked selected title style width height viewBox d x y x1 x2 y1 y2 dx dy r cx cy rx ry fill stroke stroke-width stroke-linecap stroke-linejoin stroke-dasharray text-anchor font-size font-weight points transform opacity'.split(' '),ALLOW_DATA_ATTR:false,FORBID_TAGS:['a','script','style','iframe','form','object','embed','base','meta','link','foreignObject','animate','set','use','image','img','audio','video','source','inputscript'],FORBID_ATTR:['href','xlink:href','src','srcset','action','formaction','target','autofocus','name','is']}
  if(/(?:url|image|src)\s*\(|@import|\\|\/\*/i.test(s))throw Error('仅支持本地绘图')
  const data=window.ZJRuntime.clean.sanitize(svg?'<svg>'+s+'</svg>':s,config)
  return svg?data.replace(/^<svg[^>]*>|<\/svg>$/g,''):data
 }
 window.ZJLab=function(raw,auto){
  const box=document.createElement('section'),toggle=document.createElement('button'),msg=document.createElement('small')
- box.className='inp-block';toggle.type='button';toggle.className='inp-button';toggle.textContent='运行 HTML 实验'
+ box.className='inp-block z-lab';toggle.type='button';toggle.className='inp-button';toggle.textContent='运行 HTML 实验'
  const source=document.createElement('details'),title=document.createElement('summary'),code=document.createElement('pre')
- title.textContent='查看 HTML 源码';code.textContent=raw;source.append(title,code);box.append(toggle,msg,source)
- let frame,vm,epoch=0
+ title.textContent='实验操作与源码';code.textContent=raw;source.append(title,toggle,code);box.append(msg,source)
+ let frame,vm,observer,epoch=0
  function stop(){
-  epoch++;frame?.remove();frame=null
+  epoch++;observer?.disconnect();frame?.remove();frame=null
   if(vm?.alive)vm.dispose()
-  vm=null;toggle.textContent='运行 HTML 实验'
+  vm=null;toggle.textContent='运行 HTML 实验';box.prepend(toggle)
  }
  function fail(e){stop();msg.textContent=' 无法运行该实验 · '+String(e.message||e).slice(0,130)}
  async function start(){
-  const token=++epoch
+  observer?.disconnect();const token=++epoch
   if(raw.length>180000)throw Error('单个实验不能超过 18 万字符')
   msg.textContent=' 正在加载…';toggle.textContent='停止实验'
   const Q=await window.ZJRuntime.get()
@@ -2870,9 +2870,21 @@ window.ZJLab=function(raw,auto){
   try{
     let js='',css=''
     const markup=raw.replace(/<script\b[^>]*>([\s\S]*?)<\/script\s*>/gi,(_,s)=>{js+=s+'\n;\n';return ''}).replace(/<style\b[^>]*>([\s\S]*?)<\/style\s*>/gi,(_,s)=>{css+=s+'\n';return ''})
+    css=css.replace(/\/\*[\s\S]*?\*\//g,'')
     if(/:host|::slotted|@(?:import|font-face|namespace)|(?:url|image|src|image-set)\s*\(|\\|\/\*/i.test(css))throw Error('仅支持本地样式')
     const sheet=document.createElement('style');sheet.textContent='body{margin:0;font:15px system-ui;overflow-wrap:anywhere}*{box-sizing:border-box}svg{max-width:100%}'+css;doc.prepend(sheet)
-    body.innerHTML=safe(markup)
+    // DOMPurify protects its parsing document with user-content- IDs.
+    // Restore local IDs only after insertion into this lab's isolated shadow tree.
+    function fill(node,text){
+      node.innerHTML=safe(text,node.namespaceURI==='http://www.w3.org/2000/svg')
+      for(const el of node.querySelectorAll('[id^="user-content-"]'))el.id=el.id.slice(13)
+    }
+    fill(body,markup)
+    let missing=''
+    function lookup(el,key){
+      if(!el)missing=String(key).slice(0,90)
+      return id(el)
+    }
     const nodes=[null,body],events=new Set()
     function id(node){if(!node)return 0;if(nodes.length>2000)throw Error('节点过多');const old=nodes.indexOf(node);return old<0?nodes.push(node)-1:old}
     let deadline,budget
@@ -2880,22 +2892,22 @@ window.ZJLab=function(raw,auto){
     vm.runtime.setMemoryLimit(16*1024*1024);vm.runtime.setMaxStackSize(512*1024)
     vm.runtime.setInterruptHandler(()=>performance.now()>deadline)
     function run(s){
-     deadline=performance.now()+350;budget=500000
+     missing='';deadline=performance.now()+350;budget=500000
      const r=vm.evalCode(s)
-     if(r.error){const e=vm.getProp(r.error,'message');const detail=vm.typeof(e)==='string'?vm.getString(e):'运行中断';e.dispose();r.error.dispose();throw Error(detail||'请检查脚本语法和支持的接口')}
+     if(r.error){const e=vm.getProp(r.error,'message');const detail=vm.typeof(e)==='string'?vm.getString(e):'运行中断';e.dispose();r.error.dispose();if(missing&&/null|undefined/.test(detail))throw Error('找不到元素 '+missing+'，请核对 HTML 与脚本中的名称是否一致、代码是否完整。');throw Error(detail||'请检查脚本语法和支持的接口')}
      r.value.dispose()
     }
     function dispatch(n,op,a,b,c){
      if(!Number.isInteger(n)||performance.now()>deadline)throw Error('超时')
      const node=nodes[n]
-     if(op==='id')return id(doc.getElementById(a))
+     if(op==='id')return lookup(doc.getElementById(a),'#'+a)
      if(!node)throw Error('节点不存在')
      const props=['innerHTML','textContent','className','value','checked','disabled','id','min','max','hidden','innerText']
-     if(op==='find')return id(node.querySelector(a))
+     if(op==='find')return lookup(node.querySelector(a),a)
      if(op==='all')return Array.from(node.querySelectorAll(a),id)
      if(op==='read'&&props.includes(a))return node[a]
      if(op==='write'&&props.includes(a)){
-      if(a==='innerHTML')node.innerHTML=safe(String(b),node.namespaceURI==='http://www.w3.org/2000/svg')
+      if(a==='innerHTML')fill(node,String(b))
       else node[a]=b
      }
      if((op==='attr'||op==='style')&&/(?:url|image|src)\s*\(|\\|\/\*/i.test(String(b)))throw Error('不支持外部地址')
@@ -2916,15 +2928,47 @@ window.ZJLab=function(raw,auto){
     })
     vm.setProp(vm.global,'__dom',bridge);bridge.dispose()
     run(prelude+'\n'+js+'\n;for(const f of __listeners.get("ready")||[])f();if(typeof window.onload==="function")window.onload();')
-    msg.textContent=' 本机离线运行'
+    msg.textContent='';source.insertBefore(toggle,code);source.open=false
    }catch(e){fail(e)}
  }
  toggle.onclick=()=>{if(toggle.textContent==='停止实验'){stop();msg.textContent=''}else start().catch(fail)}
+ box.prepend(toggle)
  if(auto)queueMicrotask(()=>{if(box.isConnected)start().catch(fail)})
+ else if(typeof IntersectionObserver==='function'){
+  observer=new IntersectionObserver(entries=>{
+   if(entries.some(e=>e.isIntersecting)&&!vm&&box.isConnected){
+    observer.disconnect();start().catch(fail)
+   }
+  },{rootMargin:'180px'})
+  observer.observe(box)
+ }
  return {box,stop}
 }
 })()
-</script><style>.ft-tools{display:flex;gap:7px;margin-top:8px;align-items:center}
+</script><style>#documentOutline,#readerTop,.z-article .reader-meta,.z-article .reader-path,.z-article .reader-navigation,.z-article #readerSearchMatch,.z-article .reader-hit-nav,.z-article #inpEditReader,.z-article #exportDocument,.z-article:not(.z-options) .zhijing-reader-tools,.z-article:not(.z-options) .reader-note-actions,#readerContent:not(.z-article) #articleMore{display:none!important}
+#readerContent #articleTree,.z-article #articleMore{display:inline-flex!important;align-items:center;justify-content:center;font:600 14px system-ui;white-space:nowrap;border:none;background:none;color:var(--reader-link,#21645d);min-height:36px;padding:0 8px;cursor:pointer}
+.z-article .reader-toolbar{gap:6px;min-height:48px;padding-bottom:5px}
+.z-article .reader-file{flex:1;min-width:0}
+.z-article #readerFile{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.z-article .reader-note-actions{margin-bottom:12px}
+#articleBranches{display:flex;flex:none;gap:6px;align-items:center;padding:7px 16px;overflow-x:auto;scrollbar-width:thin;border-bottom:1px solid var(--reader-border,#dae3e7);background:var(--reader-paper,#fff);overscroll-behavior-x:contain}
+#articleBranches button{font:500 14px/1.45 system-ui;flex:none;white-space:nowrap;max-width:min(80vw,370px);text-overflow:ellipsis;overflow:hidden;color:var(--reader-text,#314956);background:#8099a017;border:0;border-radius:8px;padding:7px 12px;cursor:pointer}
+#articleBranches button:hover,#articleBranches [aria-current]{background:#d7ede8;color:#115c53}
+.z-article #markdownBody{padding-top:14px;line-height:1.85;overflow-wrap:anywhere}
+.z-article #markdownBody :is(h1,h2,h3,h4,h5,h6){padding-right:32px;outline:none;line-height:1.48}
+body .z-article #markdownBody .zj-edit-here{float:right;position:relative;border:none!important;background:none!important;padding:4px!important;min-width:32px;min-height:32px!important;margin:-46px 0 0!important;color:var(--reader-link);opacity:.68;cursor:pointer}
+.z-article #markdownBody .zj-edit-here:hover{opacity:1}
+.z-article #markdownBody>.inp-block{margin-block:16px}
+
+#markdownBody .z-lab>small{color:#b44824;display:block;overflow-wrap:anywhere}
+#markdownBody .z-lab>small:empty{display:none}
+#markdownBody .z-lab>details{font-size:12px;margin-top:6px;color:var(--reader-soft)}
+#markdownBody .z-lab>details>summary{cursor:pointer}
+#markdownBody .z-lab>details>pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:40vh}
+.z-article .reader-toolbar .reader-file{justify-content:flex-start}
+#articleBranches::-webkit-scrollbar{height:4px}
+
+.ft-tools{display:flex;gap:7px;margin-top:8px;align-items:center}
 .q-head .ft-tools{margin:0 0 0 auto;order:1}
 .q-head #qTools{order:2}
 body .ft-tools button,#forest button{font:600 14px/1.45 system-ui;color:#145d66;background:#e3f2ef;border:0;border-radius:10px;padding:8px 13px;cursor:pointer}
@@ -5417,7 +5461,7 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
       }
       const draft = { ...edited, content: input.value };
       render(preview, draft.content, { document: draft, isPreview: true });
-      root.ZhijingSections.prioritize(preview);
+      
     }
 
     function chooseMode(mode) {
@@ -9740,6 +9784,57 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
     updateReader();
     if(openMobile && matchMedia('(max-width:760px)').matches) openReader();
   }
+  function showArticle(doc,result){
+    const panel=$('readerContent'),body=$('markdownBody'),scroller=$('readerScroll')
+    const direct=!!state.directRead
+    panel.classList.toggle('z-article',direct)
+    $('articleBranches')?.remove()
+    if(!direct)return
+    const toolbar=panel.querySelector('.reader-toolbar')
+    if(!$('articleMore')){
+      const more=document.createElement('button')
+      more.type='button';more.id='articleMore';more.textContent='•••';more.title='阅读工具';more.setAttribute('aria-label','阅读工具')
+      more.onclick=()=>more.setAttribute('aria-expanded',String(panel.classList.toggle('z-options')))
+      toolbar.append($('articleTree'),more)
+    }
+    panel.classList.remove('z-options')
+    $('articleMore').setAttribute('aria-expanded','false')
+    const parts=sectionsFor(doc).filter(s=>s.level>0&&s.startLine>=result.startLine&&s.startLine<result.endLine)
+    const heads=[...body.querySelectorAll('h1,h2,h3,h4,h5,h6')].filter(h=>!h.closest('.inp-block,blockquote,li'))
+    const nav=document.createElement('nav')
+    nav.id='articleBranches';nav.setAttribute('aria-label','本节分支')
+    let level=result.level||0,idx=0
+    const links=[]
+    for(const part of parts){
+      const h=heads[idx]
+      if(!h||h.tagName!=='H'+part.level)continue
+      idx++
+      const edit=h.nextElementSibling
+      if(edit?.classList.contains('zj-edit-here')){
+        edit.setAttribute('aria-label','编辑正文 · '+part.title);edit.title='编辑正文'
+        edit.innerHTML='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 16L16 4l4 4L8 20l-5 1zM14 6l4 4"/></svg>'
+        h.after(edit)
+      }
+      if(result.level&&part.startLine===result.startLine)continue
+      while(links.length && links.at(-1).level>=part.level)links.pop()
+      if(!links.length&&part.level>level){
+        const b=document.createElement('button')
+        b.type='button';b.textContent=part.title;b.title=part.title
+        b.onclick=()=>{
+          for(const entry of nav.children)entry.removeAttribute('aria-current')
+          b.setAttribute('aria-current','location')
+          scroller.scrollTop+=h.getBoundingClientRect().top-scroller.getBoundingClientRect().top-14
+          h.tabIndex=-1;h.focus({preventScroll:true})
+          b.scrollIntoView({inline:'nearest',block:'nearest'})
+        }
+        nav.append(b)
+      }
+      links.push(part)
+    }
+    if(nav.childElementCount)scroller.before(nav)
+    scroller.scrollTop=0
+  }
+
   function updateReader() {
     reading?.remember();
     const index=state.results.findIndex(result=>result.id===state.selectedId); const result=state.directRead||state.results[index]; if(!result) return;
@@ -9755,7 +9850,7 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
     const missing=[];
     interactive.render($('markdownBody'),result.markdown,{document:doc,startLine:result.startLine,onMissingImage:item=>missing.push(item)});
     const matchedRegion=window.ZhijingSections.markSearchRanges($('markdownBody'),result,MuluEngine);
-    const folded=window.ZhijingSections.prioritize($('markdownBody'),{section:result.level>0});
+    const folded=false;
     notebook.reader(result);
     if(!state.readOnly){
       const sections=sectionsFor(doc).filter(s=>s.level>0&&s.startLine>=result.startLine&&s.startLine<result.endLine);
@@ -9783,9 +9878,9 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
     }
     if(!reading&&window.ZhijingReader)reading=window.ZhijingReader.create({container:$('markdownBody'),scrollElement:$('readerScroll'),toolbarParent:$('readerContent'),preferences:state.preferences,onPreferences:patchPreferences});
     reading?.setPreferences(state.preferences);
-    reading?.open({meta:{id:result.id,documentId:doc.id,documentName:doc.name,title:result.title,level:result.level,startLine:result.startLine,endLine:result.endLine},tokens:result.matches||[],matchedRegion,autoLocate:!state.directRead && !result.level && !folded,restorePosition:!folded});
+    reading?.open({meta:{id:result.id,documentId:doc.id,documentName:doc.name,title:result.title,level:result.level,startLine:result.startLine,endLine:result.endLine},tokens:result.matches||[],matchedRegion,autoLocate:!state.directRead && !result.level && !folded,restorePosition:!state.directRead});
     if(!reading)$('readerScroll').scrollTop=0;
-    renderOutline(doc);
+    showArticle(doc,result);
     $('readerPosition').textContent=state.directRead?'全文与目录':`${index+1} / ${state.results.length}`;
     $('prevResult').hidden=Boolean(state.directRead);$('nextResult').hidden=Boolean(state.directRead);
     $('prevResult').disabled=index===0; $('nextResult').disabled=index===state.results.length-1;
@@ -10030,8 +10125,8 @@ globalThis.ZHIJING_INP_STARTER="# 欧姆定律计算器\n\n电流遵循 $I=U/R$�
     }
     window.refreshTree=()=>{if(sticky()&&!tree.hidden){scroll=list.scrollTop;browse()}}
     
-    const jump=button('笔记树',()=>open(false),'inp-button ft-return')
-    $('readerCopySection').before(jump)
+    const jump=button('笔记树',()=>sticky()?leave():open(false),'inp-button ft-return')
+    jump.id='articleTree';document.querySelector('#readerContent .reader-toolbar').append(jump)
     function browse(){
       list.replaceChildren()
       const docs=state.documents,root={dirs:new Map(),docs:[]}

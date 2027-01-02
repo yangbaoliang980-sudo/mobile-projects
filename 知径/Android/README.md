@@ -1,8 +1,8 @@
 # 知径 Android
 
-## 测试版 20270102-0145
+## 测试版 20270102-0219
 
-[下载安卓测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20270102-0145/%E7%9F%A5%E5%BE%84/beta-20270102-0145/android/Zhijing-Android-20270102-0145.apk) · [iPhone 互传说明](../beta-20270102-0145/) · [测试版构建和验证](../beta-20270102-0145/开发手册.md)
+[下载安卓测试版 APK](https://raw.githubusercontent.com/yangbaoliang980-sudo/mobile-projects/refs/tags/zhijing-beta-20270102-0219/%E7%9F%A5%E5%BE%84/beta-20270102-0219/android/Zhijing-Android-20270102-0219.apk) · [iPhone 互传说明](../beta-20270102-0219/) · [测试版构建和验证](../beta-20270102-0219/开发手册.md)
 
 请在 1.11.0 先导出备份再覆盖安装。安卓和 iPhone 的检索页底部都可直接点「随记」。打开即进入随记页，可只记标题，或同时写回答。测试版支持安卓与 iPhone 双向互传，也支持两台安卓互传。
 

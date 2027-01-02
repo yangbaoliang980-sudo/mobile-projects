@@ -1,0 +1,28 @@
+const fs=require('fs'),{chromium}=require('playwright'),assert=require('assert/strict')
+;(async()=>{
+const b=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox']})
+try{
+const p=await b.newPage({viewport:{width:1400,height:820}})
+await p.route('https://desktop.invalid/**',r=>r.fulfill({contentType:'text/html;charset=utf-8',body:fs.readFileSync('../Windows/知径-电脑离线版-恢复版.html')}))
+await p.goto('https://desktop.invalid/')
+await p.waitForSelector('.ft-rail')
+await p.evaluate(async()=>{
+ const db=await new Promise(resolve=>indexedDB.open('zhijing-local-library',1).onsuccess=e=>resolve(e.target.result))
+ const t=db.transaction('documents','readwrite')
+ t.objectStore('documents').put({id:'a',name:'调试手册.md',relativePath:'设备调试/调试手册.md',content:'# 传感器与测量\n### 信号与接线\n#### 4～20 mA 回路里，250 Ω 电阻放在前面和后面为什么读数不一样？\n第一节\n#### 同名\n第三节\n### 现场判断\n#### 同名\n第二节'})
+ await new Promise(resolve=>t.oncomplete=resolve)
+})
+await p.reload();await p.click('.ft-rail')
+for(let i=0;i<5;i++)await p.locator('.ft-arrow:not(:disabled)[aria-expanded=false]').first().click()
+await p.locator('.ft-title').filter({hasText:'同名'}).last().click()
+await p.waitForFunction(()=>document.querySelector('#markdownBody').textContent.includes('第二节'))
+const rect=await p.locator('#ftGrip').boundingBox()
+await p.mouse.move(rect.x+3,190);await p.mouse.down();await p.mouse.move(393,190,{steps:8});await p.mouse.up()
+assert((await p.locator('#forest').boundingBox()).width>370)
+await p.locator('.ft-title').filter({hasText:'4～20'}).click()
+await p.waitForFunction(()=>document.querySelector('#markdownBody').textContent.includes('第一节'))
+await p.screenshot({path:process.argv[2]+'/long.png'})
+await p.click('#ftSearch');await p.waitForSelector('#query')
+console.log('PASS long, same name, resize, search')
+}finally{await b.close()}
+})()
